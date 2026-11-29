@@ -378,90 +378,6 @@
     }
   },
   "videos": {
-    "2026-11-21-103": {
-      "topic": {
-        "title": "What actually happens when a bee stings you?",
-        "format": "long",
-        "angle": "Mid-century Cartoon"
-      },
-      "package": {
-        "title": "Why a Bee Stinger Pumps Venom for 70 Seconds Alone \ud83d\udc1d",
-        "description": "What actually happens when a bee stings you? A honeybee's barbed stinger saws itself into your skin, tears away with its venom sac, muscles and nerves, and keeps pumping venom on its own, while melittin sets off your pain nerves and an alarm scent that smells like bananas calls in more bees.\n\n0:00 A stinger with no bee\n0:17 A saw that started as an egg tube\n0:46 The stinger that walks itself in\n1:29 Why it hurts so much\n1:55 Why the bee doesn't make it\n2:22 A sting that calls for backup\n2:46 Why speed matters\n\nSources:\nhttps://www.unsw.edu.au/news/2026/10/the-stinger-that-keeps-pumping-venom-after-the-bee-is-gone\nhttps://ucanr.edu/blog/bug-squad/article/why-do-honey-bees-die-when-they-sting\nhttps://www.livescience.com/do-bees-die-after-stinging\n\nAnimated in the Mid-century Cartoon style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#bees",
-          "#science",
-          "#animalfacts"
-        ],
-        "tags": [
-          "bee sting",
-          "what happens when a bee stings you",
-          "bee stinger",
-          "why do bees die when they sting",
-          "honeybee stinger",
-          "bee venom",
-          "melittin",
-          "bee sting explained",
-          "wasp vs bee sting",
-          "bee alarm pheromone",
-          "bee facts",
-          "insect facts",
-          "science explained",
-          "animal facts",
-          "zorbly ai"
-        ],
-        "category": "27",
-        "pinned_comment": "Before this video, did you know a bee stinger keeps pumping venom with no bee attached? \ud83d\udc1d",
-        "thumbnail_text": "STILL PUMPING",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Why does a bee stinger keep pumping venom into you for up to seventy seconds,\nafter the bee flies away?\nIt's ripped out of her body, and it still works on its own.\nSo what actually happens in those few seconds after a sting?\nLet's take it apart, one tiny piece at a time.\nPart one. A saw that started as an egg tube.\nOnly female bees can sting.\nThat's because the stinger began as an egg-laying tube,\nand male bees, called drones, don't have one at all.\nLook closely and it isn't a needle.\nIt's three parts sliding together.\nA central shaft called the stylet,\nand two thin blades called lancets.\nEach lancet is covered in backward-pointing barbs,\nlike the teeth on a tiny saw.\nPart two. The stinger that walks itself in.\nThe two lancets slide up and down, one after the other.\nOne grips with its barbs, the other pushes deeper,\nso the stinger actually walks itself into your skin.\nAnd here's the wild part.\nWhen the bee pulls away, the barbs hold tight,\nand she leaves behind the whole pumping kit.\nThe venom sac, the muscles, and a little bundle of nerves.\nIn 2026, scientists filmed stingers in clear skin-like gel.\nThey saw a double piston pump.\nTwo pistons pushing in turns,\nso venom only ever flows one way, into you.\nThe strong pumping kept going for fifteen to seventy seconds,\nwith no bee attached.\nPart three. Why it hurts so much.\nUp to half of dry bee venom is one ingredient, called melittin.\nMelittin punches tiny holes in the cells it touches.\nIt also flips on your pain nerves and keeps them firing,\nlike someone leaning on a doorbell.\nThen your body fights back.\nIt floods the spot with fluid from your blood to wash the venom away,\nand that's the red, puffy bump you get.\nPart four. Why the bee doesn't make it.\nYour skin is thick and stretchy,\nso those barbs can't slide back out.\nWhen the bee flies off,\npart of her belly tears away with the stinger.\nShe dies soon after.\nBut honeybees didn't evolve to sting us.\nThey usually fight other insects,\nand a thin insect shell lets the stinger pull right out.\nWasps and bumblebees have smoother stingers,\nso they can sting again and again.\nPart five. A sting that calls for backup.\nA sting also releases an alarm scent,\nand it smells a lot like bananas.\nTo other bees, that smell means one thing.\nDanger, right here.\nIt tags you as the target, so more bees can find you.\nThat's why bees act like a team.\nOne worker gives up her life,\nand the whole hive stays protected.\nAnd here's what scientists found about that leftover stinger.\nScraping it off or pinching it out works about the same.\nWhat matters is speed.\nEvery second it stays in, it pumps a little more.\nNext time, find out why your stomach is full of acid strong enough to eat through some metals,\nand still doesn't digest itself.\n",
-        "key_facts": [
-          "Only female bees (workers and queens) sting; the stinger is a modified egg-laying tube (ovipositor); drones have none",
-          "The stinger is a central stylet plus two barbed lancets that slide alternately and drive it deeper",
-          "A detached honeybee stinger keeps pumping: UNSW (Oct 2026) filmed strong regular pumping for 15-70 seconds, via a double-piston pump",
-          "Melittin is about 40-60% of dry honeybee venom; it forms pores in cells and activates pain receptors",
-          "Redness and swelling come from fluid released from the blood to flush the venom",
-          "Barbs catch in thick mammal skin, so the honeybee's abdomen ruptures and she dies; she can usually sting insects and pull free",
-          "Wasps and bumblebees have smooth stingers and can sting repeatedly",
-          "The alarm pheromone (isoamyl acetate) smells like bananas and recruits other bees",
-          "Scraping vs pinching makes no real difference; removing the stinger quickly is what matters"
-        ],
-        "voice": "Kokoro",
-        "format": "long",
-        "style": "Mid-century Cartoon"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261121-bee-sting",
-      "redos": 0,
-      "updated": "2026-11-21T20:33:00.436845+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Mid-century Cartoon style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-21",
-        "name": "2026-11-21-103.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-21",
-        "name": "2026-11-21-103-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:04,640\nWhy does a bee stinger keep pumping venom into you for up to seventy seconds,\n\n2\n00:00:05,060 --> 00:00:06,690\nafter the bee flies away?\n\n3\n00:00:07,130 --> 00:00:10,180\nIt's ripped out of her body, and it still works on its own.\n\n4\n00:00:10,540 --> 00:00:13,860\nSo what actually happens in those few seconds after a sting?\n\n5\n00:00:14,390 --> 00:00:17,570\nLet's take it apart, one tiny piece at a time.\n\n6\n00:00:17,970 --> 00:00:20,910\nPart one. A saw that started as an egg tube.\n\n7\n00:00:21,260 --> 00:00:23,080\nOnly female bees can sting.\n\n8\n00:00:23,510 --> 00:00:26,390\nThat's because the stinger began as an egg-laying tube,\n\n9\n00:00:26,950 --> 00:00:30,530\nand male bees, called drones, don't have one at all.\n\n10\n00:00:30,980 --> 00:00:33,010\nLook closely and it isn't a needle.\n\n11\n00:00:33,420 --> 00:00:35,260\nIt's three parts sliding together.\n\n12\n00:00:35,690 --> 00:00:37,440\nA central shaft called the stylet,\n\n13\n00:00:37,840 --> 00:00:40,030\nand two thin blades called lancets.\n\n14\n00:00:40,440 --> 00:00:43,890\nEach lancet is covered in backward-pointing barbs,\n\n15\n00:00:43,970 --> 00:00:45,860\nlike the teeth on a tiny saw.\n\n16\n00:00:46,220 --> 00:00:48,860\nPart two. The stinger that walks itself in.\n\n17\n00:00:49,230 --> 00:00:52,630\nThe two lancets slide up and down, one after the other.\n\n18\n00:00:53,010 --> 00:00:55,960\nOne grips with its barbs, the other pushes deeper,\n\n19\n00:00:56,020 --> 00:00:59,390\nso the stinger actually walks itself into your skin.\n\n20\n00:00:59,860 --> 00:01:01,340\nAnd here's the wild part.\n\n21\n00:01:01,810 --> 00:01:04,460\nWhen the bee pulls away, the barbs hold tight,\n\n22\n00:01:04,970 --> 00:01:07,160\nand she leaves behind the whole pumping kit.\n\n23\n00:01:07,590 --> 00:01:10,860\nThe venom sac, the muscles, and a little bundle of nerves.\n\n24\n00:01:11,220 --> 00:01:16,440\nIn 2026, scientists filmed stingers in clear skin-like gel.\n\n25\n00:01:16,920 --> 00:01:18,750\nThey saw a double piston pump.\n\n26\n00:01:19,160 --> 00:01:20,980\nTwo pistons pushing in turns,\n\n27\n00:01:21,390 --> 00:01:24,160\nso venom only ever flows one way, into you.\n\n28\n00:01:24,570 --> 00:01:27,900\nThe strong pumping kept going for fifteen to seventy seconds,\n\n29\n00:01:28,280 --> 00:01:29,650\nwith no bee attached.\n\n30\n00:01:30,050 --> 00:01:32,170\nPart three. Why it hurts so much.\n\n31\n00:01:32,650 --> 00:01:36,770\nUp to half of dry bee venom is one ingredient, called melittin.\n\n32\n00:01:37,160 --> 00:01:40,450\nMelittin punches tiny holes in the cells it touches.\n\n33\n00:01:40,890 --> 00:01:44,010\nIt also flips on your pain nerves and keeps them firing,\n\n34\n00:01:44,540 --> 00:01:46,500\nlike someone leaning on a doorbell.\n\n35\n00:01:46,880 --> 00:01:48,400\nThen your body fights back.\n\n36\n00:01:48,820 --> 00:01:52,510\nIt floods the spot with fluid from your blood to wash the venom away,\n\n37\n00:01:53,050 --> 00:01:55,340\nand that's the red, puffy bump you get.\n\n38\n00:01:55,800 --> 00:01:57,940\nPart four. Why the bee doesn't make it.\n\n39\n00:01:58,350 --> 00:02:00,130\nYour skin is thick and stretchy,\n\n40\n00:02:00,540 --> 00:02:02,730\nso those barbs can't slide back out.\n\n41\n00:02:03,140 --> 00:02:04,300\nWhen the bee flies off,\n\n42\n00:02:04,370 --> 00:02:07,090\npart of her belly tears away with the stinger.\n\n43\n00:02:07,460 --> 00:02:08,810\nShe dies soon after.\n\n44\n00:02:09,080 --> 00:02:11,380\nBut honeybees didn't evolve to sting us.\n\n45\n00:02:11,850 --> 00:02:13,700\nThey usually fight other insects,\n\n46\n00:02:14,100 --> 00:02:17,220\nand a thin insect shell lets the stinger pull right out.\n\n47\n00:02:17,690 --> 00:02:20,320\nWasps and bumblebees have smoother stingers,\n\n48\n00:02:20,710 --> 00:02:22,600\nso they can sting again and again.\n\n49\n00:02:23,000 --> 00:02:25,560\nPart five. A sting that calls for backup.\n\n50\n00:02:26,030 --> 00:02:28,330\nA sting also releases an alarm scent,\n\n51\n00:02:28,840 --> 00:02:30,990\nand it smells a lot like bananas.\n\n52\n00:02:31,380 --> 00:02:33,800\nTo other bees, that smell means one thing.\n\n53\n00:02:34,150 --> 00:02:35,370\nDanger, right here.\n\n54\n00:02:35,710 --> 00:02:39,230\nIt tags you as the target, so more bees can find you.\n\n55\n00:02:39,700 --> 00:02:41,580\nThat's why bees act like a team.\n\n56\n00:02:42,020 --> 00:02:43,630\nOne worker gives up her life,\n\n57\n00:02:43,990 --> 00:02:46,120\nand the whole hive stays protected.\n\n58\n00:02:46,530 --> 00:02:49,630\nAnd here's what scientists found about that leftover stinger.\n\n59\n00:02:50,020 --> 00:02:53,090\nScraping it off or pinching it out works about the same.\n\n60\n00:02:53,520 --> 00:02:54,900\nWhat matters is speed.\n\n61\n00:02:55,170 --> 00:02:58,020\nEvery second it stays in, it pumps a little more.\n\n62\n00:02:58,360 --> 00:03:04,040\nNext time, find out why your stomach is full of acid strong enough to eat through some metals,\n\n63\n00:03:04,490 --> 00:03:06,540\nand still doesn't digest itself.\n\n",
-      "tg_msg": 1190,
-      "approved_by": "auto",
-      "description_full": "What actually happens when a bee stings you? A honeybee's barbed stinger saws itself into your skin, tears away with its venom sac, muscles and nerves, and keeps pumping venom on its own, while melittin sets off your pain nerves and an alarm scent that smells like bananas calls in more bees.\n\n0:00 A stinger with no bee\n0:17 A saw that started as an egg tube\n0:46 The stinger that walks itself in\n1:29 Why it hurts so much\n1:55 Why the bee doesn't make it\n2:22 A sting that calls for backup\n2:46 Why speed matters\n\nSources:\nhttps://www.unsw.edu.au/news/2026/10/the-stinger-that-keeps-pumping-venom-after-the-bee-is-gone\nhttps://ucanr.edu/blog/bug-squad/article/why-do-honey-bees-die-when-they-sting\nhttps://www.livescience.com/do-bees-die-after-stinging\n\nAnimated in the Mid-century Cartoon style.\n\nFollow Zorbly AI for a new Short every day.\n\n#bees #science #animalfacts\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Mid-century Cartoon style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/wnsaQZ4YM8s",
-          "private \u00b7 thumbnail \u2705"
-        ]
-      },
-      "uploaded_at": "2026-11-21T20:33:00.436864+00:00",
-      "slot": "2026-11-22T19:15:00+00:00"
-    },
     "2026-11-21-104": {
       "topic": {
         "title": "Why do we have eyebrows?",
@@ -3116,12 +3032,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261128-three-tears",
       "redos": 0,
-      "updated": "2026-11-28T21:45:02.307025+00:00",
+      "updated": "2026-11-29T03:16:04.367659+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3136,7 +3052,99 @@
         "name": "2026-11-28-104-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,130\nWhy do you cry when you're not even sad?\n\n2\n00:00:02,620 --> 00:00:04,780\nBecause your eyes make three kinds of tears.\n\n3\n00:00:05,140 --> 00:00:06,680\nThe first kind never stops.\n\n4\n00:00:07,050 --> 00:00:09,550\nEvery blink spreads basal tears,\n\n5\n00:00:09,640 --> 00:00:10,600\noil, water and mucus,\n\n6\n00:00:10,890 --> 00:00:12,420\nso your eyes don't dry out.\n\n7\n00:00:12,800 --> 00:00:14,810\nThe second kind is reflex tears.\n\n8\n00:00:15,240 --> 00:00:18,060\nChop an onion, and your eyes flood to wash it away.\n\n9\n00:00:18,520 --> 00:00:19,900\nThe third kind is weird.\n\n10\n00:00:20,270 --> 00:00:23,850\nIn 1981, scientists compared onion tears\n\n11\n00:00:23,920 --> 00:00:25,520\nwith tears from sad movies.\n\n12\n00:00:25,860 --> 00:00:27,730\nThe sad tears carried more protein.\n\n13\n00:00:28,080 --> 00:00:31,440\nHumans seem to be the only animals that cry from feelings.\n\n14\n00:00:31,880 --> 00:00:33,440\nScientists think it's a signal,\n\n15\n00:00:33,800 --> 00:00:35,550\na way to ask for help without a word.\n\n16\n00:00:36,030 --> 00:00:37,790\nSo which kind did you cry last?\n\n",
-      "tg_msg": 1252
+      "tg_msg": 1252,
+      "approved_by": "auto",
+      "description_full": "Why do we cry when we're not sad? Your eyes make three kinds of tears (basal, reflex and emotional), and the emotional ones are different from onion tears.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #tears\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #science #humanbody #tears\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/4kTz29I-2Lg",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "skipped (not configured)"
+        ],
+        "Facebook": [
+          null,
+          "skipped (not configured)"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-11-29T03:16:04.367674+00:00",
+      "slot": "2026-11-30T20:15:00+00:00"
+    },
+    "2026-11-29-101": {
+      "topic": {
+        "title": "Why can a clownfish switch from male to female? (all born male; one anemone group ranked by size: largest = breeding female, second = breeding male, smaller non-breeders; subordinates regulate growth to ~80% of the fish above to avoid eviction (Buston 2003, Nature); when the female dies the male changes sex, brain first, gonads months later; next fish becomes breeding male)",
+        "format": "animated",
+        "angle": "kawaii-anime"
+      },
+      "package": {
+        "title": "Why Is Every Clownfish Born Male? \ud83d\udc20",
+        "description": "Why do clownfish change from male to female? Every clownfish is born male, and when the boss female dies, her mate turns female and the next fish in line becomes the new dad.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #ocean #clownfish\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#animals",
+          "#ocean",
+          "#clownfish"
+        ],
+        "tags": [
+          "clownfish",
+          "clownfish change gender",
+          "clownfish male to female",
+          "finding nemo facts",
+          "finding nemo wrong",
+          "nemo's dad",
+          "sequential hermaphrodite",
+          "clownfish facts",
+          "anemone",
+          "ocean animals",
+          "animal facts",
+          "weird animal facts",
+          "kawaii animation",
+          "science shorts"
+        ],
+        "category": "27",
+        "pinned_comment": "So in a real Finding Nemo, would Marlin end up as Dad or Mom? \ud83d\udc47",
+        "thumbnail_text": "DAD BECOMES MOM?!",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "You were lied to: Nemo's dad would really turn female. Every clownfish is born male. Each anemone holds one strict line, ordered by size. The biggest fish is the female, the boss. Second biggest is her breeding male. Everyone below him waits, and never breeds. The little ones stay small on purpose, each about eighty percent the size of the fish above, so the boss never kicks them out. When the female dies, her male's brain switches first. His body takes months to catch up. Then the next fish in line moves up, to be the new dad. So in a real Finding Nemo, who would Marlin become?",
+        "key_facts": [
+          "Clownfish are born male (protandrous hermaphrodites)",
+          "One anemone group is a size hierarchy: the largest fish is the breeding female, the second largest the breeding male, the rest non-breeders",
+          "Each subordinate stays roughly 80% the size of the fish ranked above it, which avoids conflict and eviction (Buston 2003, Nature)",
+          "When the female dies, the breeding male changes into a female; the change starts in the brain and the gonads follow months later (Rhodes lab work, via BBC Wildlife)",
+          "The next fish in line moves up to become the breeding male"
+        ],
+        "voice": "am_michael",
+        "format": "animated",
+        "style": "kawaii-anime"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261129-clownfish",
+      "redos": 0,
+      "updated": "2026-11-29T03:15:50.017012+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-11-29",
+        "name": "2026-11-29-101.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-11-29",
+        "name": "2026-11-29-101-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:03,770\nYou were lied to: Nemo's dad would really turn female.\n\n2\n00:00:04,200 --> 00:00:06,070\nEvery clownfish is born male.\n\n3\n00:00:06,510 --> 00:00:08,550\nEach anemone holds one strict line,\n\n4\n00:00:08,980 --> 00:00:10,100\nordered by size.\n\n5\n00:00:10,530 --> 00:00:12,990\nThe biggest fish is the female, the boss.\n\n6\n00:00:13,440 --> 00:00:15,560\nSecond biggest is her breeding male.\n\n7\n00:00:15,980 --> 00:00:17,520\nEveryone below him waits,\n\n8\n00:00:17,750 --> 00:00:18,800\nand never breeds.\n\n9\n00:00:19,260 --> 00:00:21,370\nThe little ones stay small on purpose,\n\n10\n00:00:21,820 --> 00:00:24,760\neach about eighty percent the size of the fish above,\n\n11\n00:00:25,270 --> 00:00:27,060\nso the boss never kicks them out.\n\n12\n00:00:27,420 --> 00:00:28,600\nWhen the female dies,\n\n13\n00:00:28,900 --> 00:00:30,760\nher male's brain switches first.\n\n14\n00:00:31,220 --> 00:00:33,260\nHis body takes months to catch up.\n\n15\n00:00:33,670 --> 00:00:35,400\nThen the next fish in line moves up,\n\n16\n00:00:35,800 --> 00:00:36,820\nto be the new dad.\n\n17\n00:00:37,160 --> 00:00:38,980\nSo in a real Finding Nemo,\n\n18\n00:00:39,390 --> 00:00:40,580\nwho would Marlin become?\n\n",
+      "tg_msg": 1255
     }
   },
   "history": [
@@ -3215,7 +3223,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-11-28",
+  "cleanup_day": "2026-11-29",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -3395,7 +3403,8 @@
     "drop/20261128-tardigrade": "2026-11-28-101",
     "drop/20261128-comp-body-facts": "2026-11-28-102",
     "drop/20261128-why-dream": "2026-11-28-103",
-    "drop/20261128-three-tears": "2026-11-28-104"
+    "drop/20261128-three-tears": "2026-11-28-104",
+    "drop/20261129-clownfish": "2026-11-29-101"
   },
-  "refs_day": "2026-11-28"
+  "refs_day": "2026-11-29"
 }
