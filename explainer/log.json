@@ -2193,5 +2193,23 @@
   "sheet_id": "S140",
   "drop": "drop/20261129-duck-half-sleep",
   "notes": "unattended run, no storyboard step; 5:37 slot animal Why/How; S131 bats skipped (no million-view source), added S140; first frame = finished duck + hook text; voice rotated am_michael -> af_heart; 7 scenes: moonlit pond hook, crossed-wire brain close-up, 1999 mint lab row + EEG monitor, teal night row +150%, dusk reeds 86% gaze cone + fox, deep-night ON DUTY, dawn which-eye question"
+ },
+ {
+  "date": "2026-11-29",
+  "id": "20261129-dhaka-surrender",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "1971: 93,000 surrender at once (16 Dec 1971, Ramna Race Course, Dhaka: Niazi signs the Instrument of Surrender to Aurora; ~93,000 POWs incl. ~79,700 uniformed and civilians; 13-day war after 3 Dec air strikes; ~10 million refugees; India: must act, Pakistan: interference; Jacob's account: 26,400 Pakistani troops in Dacca vs ~3,000 Indian, 30-minute deadline, 'I take it as accepted'; Niazi handed over his revolver)",
+  "title": "Why Did 93,000 Surrender in 1971? 🏳️",
+  "seconds": 41.9,
+  "words": 88,
+  "voice": "am_michael",
+  "sheet_id": null,
+  "proven_by": "Dhruv Rathee: India Pakistan 1971 War | Why it happened? | Bangladesh Liberation (mTrsShdSNKg, 20,606,932 views)",
+  "recipe": "12:37 story slot: 'Why did...' question with the big number and a year, one emoji, 36 chars (title.py 100); first frame = finished surrender table + 30 MINUTES TO DECIDE hook text",
+  "hook_score": 44,
+  "title_score": 100,
+  "first_frame": "Ramna racecourse in winter haze: the surrender table with the document and pen, two anime officers seated behind it, a stopwatch, and 30 MINUTES / TO DECIDE at full size; camera already pushing in",
+  "notes": "12:37 story-bank slot; skipped 'Why Britain declared war in 1939 but didn't fight for 8 months' (best YouTube video found 450,806 views, not 1M+ proven) and 'Battle of Kohima's tennis court' (no 1M+ video found). No storyboard (unattended run)."
  }
 ]
