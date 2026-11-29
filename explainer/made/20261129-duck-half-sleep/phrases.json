@@ -1,0 +1,557 @@
+[
+ {
+  "s": 0.25,
+  "e": 1.67,
+  "text": "You'd never sneak up on this duck:",
+  "words": [
+   [
+    "youd",
+    0.25
+   ],
+   [
+    "never",
+    0.47
+   ],
+   [
+    "sneak",
+    0.74
+   ],
+   [
+    "up",
+    1.01
+   ],
+   [
+    "on",
+    1.12
+   ],
+   [
+    "this",
+    1.23
+   ],
+   [
+    "duck",
+    1.45
+   ]
+  ]
+ },
+ {
+  "s": 2.01,
+  "e": 3.48,
+  "text": "half its brain never sleeps.",
+  "words": [
+   [
+    "half",
+    2.01
+   ],
+   [
+    "its",
+    2.27
+   ],
+   [
+    "brain",
+    2.46
+   ],
+   [
+    "never",
+    2.78
+   ],
+   [
+    "sleeps",
+    3.1
+   ]
+  ]
+ },
+ {
+  "s": 3.85,
+  "e": 5.5,
+  "text": "One eye is shut, one is open.",
+  "words": [
+   [
+    "one",
+    3.85
+   ],
+   [
+    "eye",
+    4.08
+   ],
+   [
+    "is",
+    4.32
+   ],
+   [
+    "shut",
+    4.48
+   ],
+   [
+    "one",
+    4.79
+   ],
+   [
+    "is",
+    5.03
+   ],
+   [
+    "open",
+    5.18
+   ]
+  ]
+ },
+ {
+  "s": 5.92,
+  "e": 8.04,
+  "text": "The half wired to the shut eye is asleep.",
+  "words": [
+   [
+    "the",
+    5.92
+   ],
+   [
+    "half",
+    6.12
+   ],
+   [
+    "wired",
+    6.38
+   ],
+   [
+    "to",
+    6.71
+   ],
+   [
+    "the",
+    6.85
+   ],
+   [
+    "shut",
+    7.05
+   ],
+   [
+    "eye",
+    7.31
+   ],
+   [
+    "is",
+    7.51
+   ],
+   [
+    "asleep",
+    7.65
+   ]
+  ]
+ },
+ {
+  "s": 8.4,
+  "e": 10.61,
+  "text": "The other half keeps watch through the open eye.",
+  "words": [
+   [
+    "the",
+    8.4
+   ],
+   [
+    "other",
+    8.57
+   ],
+   [
+    "half",
+    8.86
+   ],
+   [
+    "keeps",
+    9.08
+   ],
+   [
+    "watch",
+    9.37
+   ],
+   [
+    "through",
+    9.65
+   ],
+   [
+    "the",
+    10.05
+   ],
+   [
+    "open",
+    10.22
+   ],
+   [
+    "eye",
+    10.44
+   ]
+  ]
+ },
+ {
+  "s": 10.99,
+  "e": 14.62,
+  "text": "In 1999, scientists lined up four mallards in a row",
+  "words": [
+   [
+    "in",
+    10.99
+   ],
+   [
+    "1999",
+    11.16
+   ],
+   [
+    "scientists",
+    11.52
+   ],
+   [
+    "lined",
+    12.4
+   ],
+   [
+    "up",
+    12.85
+   ],
+   [
+    "four",
+    13.03
+   ],
+   [
+    "mallards",
+    13.38
+   ],
+   [
+    "in",
+    14.09
+   ],
+   [
+    "a",
+    14.27
+   ],
+   [
+    "row",
+    14.35
+   ]
+  ]
+ },
+ {
+  "s": 14.62,
+  "e": 16.48,
+  "text": "to read their brain waves.",
+  "words": [
+   [
+    "to",
+    14.62
+   ],
+   [
+    "read",
+    14.8
+   ],
+   [
+    "their",
+    15.15
+   ],
+   [
+    "brain",
+    15.59
+   ],
+   [
+    "waves",
+    16.04
+   ]
+  ]
+ },
+ {
+  "s": 16.84,
+  "e": 18.22,
+  "text": "The middle ducks felt safe.",
+  "words": [
+   [
+    "the",
+    16.84
+   ],
+   [
+    "middle",
+    17.03
+   ],
+   [
+    "ducks",
+    17.4
+   ],
+   [
+    "felt",
+    17.72
+   ],
+   [
+    "safe",
+    17.97
+   ]
+  ]
+ },
+ {
+  "s": 18.68,
+  "e": 20.0,
+  "text": "But the ducks on the ends",
+  "words": [
+   [
+    "but",
+    18.68
+   ],
+   [
+    "the",
+    18.88
+   ],
+   [
+    "ducks",
+    19.08
+   ],
+   [
+    "on",
+    19.41
+   ],
+   [
+    "the",
+    19.54
+   ],
+   [
+    "ends",
+    19.74
+   ]
+  ]
+ },
+ {
+  "s": 20.3,
+  "e": 22.06,
+  "text": "slept with one eye open",
+  "words": [
+   [
+    "slept",
+    20.3
+   ],
+   [
+    "with",
+    20.76
+   ],
+   [
+    "one",
+    21.13
+   ],
+   [
+    "eye",
+    21.41
+   ],
+   [
+    "open",
+    21.69
+   ]
+  ]
+ },
+ {
+  "s": 22.06,
+  "e": 23.27,
+  "text": "150 percent more.",
+  "words": [
+   [
+    "150",
+    22.06
+   ],
+   [
+    "percent",
+    22.31
+   ],
+   [
+    "more",
+    22.92
+   ]
+  ]
+ },
+ {
+  "s": 23.62,
+  "e": 25.28,
+  "text": "And 86 percent of the time,",
+  "words": [
+   [
+    "and",
+    23.62
+   ],
+   [
+    "86",
+    23.85
+   ],
+   [
+    "percent",
+    24.01
+   ],
+   [
+    "of",
+    24.57
+   ],
+   [
+    "the",
+    24.72
+   ],
+   [
+    "time",
+    24.96
+   ]
+  ]
+ },
+ {
+  "s": 25.62,
+  "e": 27.32,
+  "text": "that open eye pointed outward,",
+  "words": [
+   [
+    "that",
+    25.62
+   ],
+   [
+    "open",
+    25.89
+   ],
+   [
+    "eye",
+    26.16
+   ],
+   [
+    "pointed",
+    26.36
+   ],
+   [
+    "outward",
+    26.84
+   ]
+  ]
+ },
+ {
+  "s": 27.65,
+  "e": 28.92,
+  "text": "where a fox would come from.",
+  "words": [
+   [
+    "where",
+    27.65
+   ],
+   [
+    "a",
+    27.94
+   ],
+   [
+    "fox",
+    27.99
+   ],
+   [
+    "would",
+    28.17
+   ],
+   [
+    "come",
+    28.46
+   ],
+   [
+    "from",
+    28.69
+   ]
+  ]
+ },
+ {
+  "s": 29.28,
+  "e": 31.08,
+  "text": "The end of the row is the night shift.",
+  "words": [
+   [
+    "the",
+    29.28
+   ],
+   [
+    "end",
+    29.46
+   ],
+   [
+    "of",
+    29.65
+   ],
+   [
+    "the",
+    29.77
+   ],
+   [
+    "row",
+    29.96
+   ],
+   [
+    "is",
+    30.15
+   ],
+   [
+    "the",
+    30.27
+   ],
+   [
+    "night",
+    30.46
+   ],
+   [
+    "shift",
+    30.77
+   ]
+  ]
+ },
+ {
+  "s": 31.5,
+  "e": 32.48,
+  "text": "If you were on the end,",
+  "words": [
+   [
+    "if",
+    31.5
+   ],
+   [
+    "you",
+    31.62
+   ],
+   [
+    "were",
+    31.79
+   ],
+   [
+    "on",
+    32.02
+   ],
+   [
+    "the",
+    32.14
+   ],
+   [
+    "end",
+    32.31
+   ]
+  ]
+ },
+ {
+  "s": 32.76,
+  "e": 34.03,
+  "text": "which eye would you keep open?",
+  "words": [
+   [
+    "which",
+    32.76
+   ],
+   [
+    "eye",
+    33.03
+   ],
+   [
+    "would",
+    33.19
+   ],
+   [
+    "you",
+    33.45
+   ],
+   [
+    "keep",
+    33.61
+   ],
+   [
+    "open",
+    33.82
+   ]
+  ]
+ }
+]

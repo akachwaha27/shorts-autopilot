@@ -2175,5 +2175,23 @@
   "sheet_id": "S130",
   "drop": "drop/20261129-clownfish",
   "notes": "unattended run, no storyboard step; 5:37 slot animal Why/How; first frame = finished fish + hook text"
+ },
+ {
+  "date": "2026-11-29",
+  "id": "20261129-duck-half-sleep",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why do ducks sleep with one eye open? (unihemispheric slow-wave sleep: the hemisphere wired to the open eye stays awake; Rattenborg, Lima & Amlaner 1999 Nature: four mallards in a row, end birds used one-eyed sleep ~150% more than centre birds and kept the open eye facing away from the group ~86% of the time; responded rapidly to threats shown to the open eye)",
+  "title": "How Do Sleeping Ducks Watch for Foxes? 🦆",
+  "seconds": 35.0,
+  "words": 109,
+  "voice": "af_heart",
+  "hook_score": 47,
+  "title_score": 94,
+  "proven_by": "Zack D. Films Short 'Why Ducks Sleep With One Eye Open' (9k_UeVDf-0Y, published 2026-11-25, 7,968,607 views in 3 days per content/reference_signals.json)",
+  "recipe": "8.0M-view duck-sleep Short (subject only) + Zorbly's top Shorts: plain 'How do X ...?' question, 40 chars, one emoji; first frame = finished anime mallard, one eye shut + one open, HALF AWAKE / ALL NIGHT hook text",
+  "sheet_id": "S140",
+  "drop": "drop/20261129-duck-half-sleep",
+  "notes": "unattended run, no storyboard step; 5:37 slot animal Why/How; S131 bats skipped (no million-view source), added S140; first frame = finished duck + hook text; voice rotated am_michael -> af_heart; 7 scenes: moonlit pond hook, crossed-wire brain close-up, 1999 mint lab row + EEG monitor, teal night row +150%, dusk reeds 86% gaze cone + fox, deep-night ON DUTY, dawn which-eye question"
  }
 ]
