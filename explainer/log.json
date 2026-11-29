@@ -2157,5 +2157,23 @@
   "hook_score": 46,
   "title_score": 98,
   "note": "no storyboard step (unattended run); 19:37 slot -> body explainer; S130 clownfish skipped again (no million-view source), added S139 tears (TED-Ed 7.1M); voice rotated from am_michael to af_heart"
+ },
+ {
+  "date": "2026-11-29",
+  "id": "20261129-clownfish",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why can a clownfish switch from male to female? (all born male; one anemone group ranked by size: largest = breeding female, second = breeding male, smaller non-breeders; subordinates regulate growth to ~80% of the fish above to avoid eviction (Buston 2003, Nature); when the female dies the male changes sex, brain first, gonads months later; next fish becomes breeding male)",
+  "title": "Why Is Every Clownfish Born Male? 🐠",
+  "seconds": 41.6,
+  "words": 108,
+  "voice": "am_michael",
+  "hook_score": 40,
+  "title_score": 94,
+  "proven_by": "YouTube Short 'These Clownfish Switched Genders' (H4Fol5uqI04, 46 s, 13,489,739 views)",
+  "recipe": "13.5M-view clownfish Short + Zorbly's top Shorts: plain 'Why is every X born Y?' searched question, 35 chars, one emoji; first frame = finished anime clownfish over anemone + DAD BECOMES MOM?! hook text",
+  "sheet_id": "S130",
+  "drop": "drop/20261129-clownfish",
+  "notes": "unattended run, no storyboard step; 5:37 slot animal Why/How; first frame = finished fish + hook text"
  }
 ]
