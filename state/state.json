@@ -378,97 +378,6 @@
     }
   },
   "videos": {
-    "2026-11-22-102": {
-      "topic": {
-        "title": "Why do kangaroos hop instead of run?",
-        "format": "animated",
-        "angle": "Kawaii Anime"
-      },
-      "package": {
-        "title": "Why Kangaroos Hop 50 km/h Without Getting Tired \ud83e\udd98",
-        "description": "Why do kangaroos hop instead of run? Their huge Achilles tendons stretch like springs on every landing and snap back to launch the next hop, so a red kangaroo's oxygen use barely rises as it hops faster, and each bounce even pumps air in and out of its lungs.\n\nSources:\nhttps://pubmed.ncbi.nlm.nih.gov/9787777/\nhttps://www.eurekalert.org/news-releases/1110663\nhttps://www.discoverwildlife.com/wildlife/mammals/how-and-why-do-kangaroos-hop\n\nAnimated in the Kawaii Anime style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#kangaroo",
-          "#animals",
-          "#science"
-        ],
-        "tags": [
-          "why do kangaroos hop",
-          "kangaroo hopping",
-          "kangaroo facts",
-          "achilles tendon",
-          "how fast is a kangaroo",
-          "red kangaroo",
-          "animal facts",
-          "kangaroo tail fifth leg",
-          "animals explained",
-          "science explained",
-          "zorbly ai",
-          "kawaii animation",
-          "explainer short"
-        ],
-        "category": "27",
-        "pinned_comment": "If you had pogo-spring legs, would you ever walk again? \ud83e\udd98",
-        "thumbnail_text": "FREE SPEED",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "How do kangaroos hit 50 kilometres an hour with almost no extra energy, when you'd be gasping? As a red kangaroo hops faster, its oxygen use barely changes. So why hop instead of run? It's all in the legs. Each one has a huge Achilles tendon, and it works like a pogo spring. When the kangaroo lands, the tendon stretches, storing energy. Then it snaps back and launches the next hop. One bound can cover up to nine metres. And there's a bonus. Every bounce sloshes its gut up and down, which pumps air in and out of its lungs. So hopping helps it breathe too. Going slow is the clumsy part. Then it walks on five legs, using its tail as the fifth. So if you had pogo-spring legs, would you ever walk again?",
-        "key_facts": [
-          "As red kangaroos hop faster, their rate of oxygen consumption remains nearly the same (Kram & Dawson 1998, PubMed 9787777)",
-          "Long springy Achilles tendons stretch on landing and recoil to launch the next hop (Discover Wildlife; eLife/EurekAlert 2025)",
-          "Red kangaroos can reach roughly 56-70 km/h in short bursts and cover up to about 9 m in a single hop (Discover Wildlife)",
-          "The hopping motion drives the gut up and down, inflating and deflating the lungs (Discover Wildlife)",
-          "At slow speeds kangaroos use a pentapedal gait with forelimbs, hindlimbs and tail on the ground (eLife/EurekAlert)"
-        ],
-        "voice": "Kokoro",
-        "format": "animated",
-        "style": "Kawaii Anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261122-kangaroo-hop",
-      "redos": 0,
-      "updated": "2026-11-22T20:44:43.755375+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Kawaii Anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-22",
-        "name": "2026-11-22-102.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-22",
-        "name": "2026-11-22-102-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:04,940\nHow do kangaroos hit 50 kilometres an hour with almost no extra energy,\n\n2\n00:00:05,410 --> 00:00:06,510\nwhen you'd be gasping?\n\n3\n00:00:06,960 --> 00:00:08,900\nAs a red kangaroo hops faster,\n\n4\n00:00:09,380 --> 00:00:11,580\nits oxygen use barely changes.\n\n5\n00:00:11,980 --> 00:00:13,660\nSo why hop instead of run?\n\n6\n00:00:14,200 --> 00:00:15,460\nIt's all in the legs.\n\n7\n00:00:15,900 --> 00:00:18,230\nEach one has a huge Achilles tendon,\n\n8\n00:00:18,700 --> 00:00:20,440\nand it works like a pogo spring.\n\n9\n00:00:20,840 --> 00:00:23,330\nWhen the kangaroo lands, the tendon stretches,\n\n10\n00:00:23,400 --> 00:00:24,470\nstoring energy.\n\n11\n00:00:24,920 --> 00:00:25,900\nThen it snaps back\n\n12\n00:00:25,970 --> 00:00:27,410\nand launches the next hop.\n\n13\n00:00:27,870 --> 00:00:30,210\nOne bound can cover up to nine metres.\n\n14\n00:00:30,630 --> 00:00:31,750\nAnd there's a bonus.\n\n15\n00:00:32,070 --> 00:00:34,430\nEvery bounce sloshes its gut up and down,\n\n16\n00:00:34,940 --> 00:00:37,160\nwhich pumps air in and out of its lungs.\n\n17\n00:00:37,550 --> 00:00:39,270\nSo hopping helps it breathe too.\n\n18\n00:00:39,730 --> 00:00:41,670\nGoing slow is the clumsy part.\n\n19\n00:00:42,090 --> 00:00:43,630\nThen it walks on five legs,\n\n20\n00:00:44,000 --> 00:00:45,620\nusing its tail as the fifth.\n\n21\n00:00:46,030 --> 00:00:48,010\nSo if you had pogo-spring legs,\n\n22\n00:00:48,340 --> 00:00:49,530\nwould you ever walk again?\n\n",
-      "tg_msg": 1199,
-      "approved_by": "auto",
-      "description_full": "Why do kangaroos hop instead of run? Their huge Achilles tendons stretch like springs on every landing and snap back to launch the next hop, so a red kangaroo's oxygen use barely rises as it hops faster, and each bounce even pumps air in and out of its lungs.\n\nSources:\nhttps://pubmed.ncbi.nlm.nih.gov/9787777/\nhttps://www.eurekalert.org/news-releases/1110663\nhttps://www.discoverwildlife.com/wildlife/mammals/how-and-why-do-kangaroos-hop\n\nAnimated in the Kawaii Anime style.\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #kangaroo #animals #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Kawaii Anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/v9hX3IKango",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "skipped (not configured)"
-        ],
-        "Facebook": [
-          null,
-          "skipped (not configured)"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-11-22T20:44:43.755392+00:00",
-      "slot": "2026-11-24T17:15:00+00:00"
-    },
     "2026-11-22-103": {
       "topic": {
         "title": "Why do male seahorses get pregnant?",
@@ -3128,12 +3037,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261130-mouth-breathing",
       "redos": 0,
-      "updated": "2026-11-30T02:12:31.691932+00:00",
+      "updated": "2026-11-30T11:50:51.914026+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3148,7 +3057,98 @@
         "name": "2026-11-30-101-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:03,720\nMouth breathing can stretch your face longer, and you'd never notice.\n\n2\n00:00:04,120 --> 00:00:05,310\nBreathe through your nose,\n\n3\n00:00:05,310 --> 00:00:06,450\nand your lips stay closed.\n\n4\n00:00:06,920 --> 00:00:08,870\nYour tongue rests on the roof of your mouth,\n\n5\n00:00:09,070 --> 00:00:12,470\nand that soft push helps a growing upper jaw spread wide.\n\n6\n00:00:12,820 --> 00:00:13,930\nBut breathe through your mouth,\n\n7\n00:00:14,050 --> 00:00:15,400\nand your jaw hangs open.\n\n8\n00:00:15,790 --> 00:00:16,440\nYour tongue drops,\n\n9\n00:00:16,500 --> 00:00:18,650\nand the face can grow longer and narrower.\n\n10\n00:00:18,990 --> 00:00:23,870\nIn 1981, scientists plugged young monkeys' noses with silicone.\n\n11\n00:00:24,330 --> 00:00:25,380\nForced to mouth-breathe,\n\n12\n00:00:25,590 --> 00:00:28,130\ntheir faces grew longer and their bites changed.\n\n13\n00:00:28,600 --> 00:00:29,830\nDoctors have a name for it:\n\n14\n00:00:30,070 --> 00:00:31,250\nlong face syndrome.\n\n15\n00:00:31,700 --> 00:00:34,960\nIt mostly happens in kids, while faces are still growing.\n\n16\n00:00:35,330 --> 00:00:37,420\nSo, which way are you breathing right now?\n\n",
-      "tg_msg": 1261
+      "tg_msg": 1261,
+      "approved_by": "auto",
+      "description_full": "Can mouth breathing change your face shape? Breathing through your mouth as a kid drops the tongue off the roof of the mouth, and a 1981 monkey study showed faces growing longer.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #mouthbreathing\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #science #humanbody #mouthbreathing\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/8wAwEcKjMn0",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "skipped (not configured)"
+        ],
+        "Facebook": [
+          null,
+          "skipped (not configured)"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-11-30T11:50:51.914045+00:00",
+      "slot": "2026-12-01T20:15:00+00:00"
+    },
+    "2026-11-30-102": {
+      "topic": {
+        "title": "Why do you look better in a group? (cheerleader effect: Walker & Vul, UC San Diego, Psychological Science; 5 experiments, 130+ students rated 100 people shown in a group photo or cropped alone; group image rated higher, ~49th to 51st percentile; groups of 4, 9 or 16 gave the same boost; brain encodes groups as an ensemble average, members seen as closer to the average, average/composite faces rated more attractive as idiosyncrasies average out; named by Barney Stinson on How I Met Your Mother)",
+        "format": "animated",
+        "angle": "kawaii-anime"
+      },
+      "package": {
+        "title": "Why Do You Look Better in a Group? \ud83d\udc6f",
+        "description": "Why do people look more attractive in a group photo? It's called the cheerleader effect: your brain averages faces in a group, and average faces look better.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #psychology\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#science",
+          "#humanbody",
+          "#psychology"
+        ],
+        "tags": [
+          "cheerleader effect",
+          "why do people look better in groups",
+          "group photo attractiveness",
+          "average face",
+          "attractiveness psychology",
+          "brain facts",
+          "psychology facts",
+          "human body facts",
+          "science shorts",
+          "kawaii animation",
+          "ensemble coding",
+          "face perception",
+          "how i met your mother cheerleader effect"
+        ],
+        "category": "27",
+        "pinned_comment": "Who in your friend group is secretly making you look good? Tag them \ud83d\udc6f",
+        "thumbnail_text": "SAME FACE?",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "Why does your face lose points when you're alone? Scientists actually measured it. In 2013, researchers in San Diego showed students a hundred faces, once in a group photo, once cropped alone. On average, the same face scored higher in the group. Why? Your brain gets lazy with crowds. It doesn't study every face. It blends them into one average face, and judges everyone a little like it. Average faces look good, because blending smooths out each person's odd little quirks. A sitcom named it: the cheerleader effect. But the boost is tiny, about two percentile points. So, who in your group photo is making you look good?",
+        "key_facts": [
+          "Drew Walker & Edward Vul (UC San Diego), Psychological Science; APS release dated Oct 29, 2013",
+          "Five experiments with over 130 undergraduates; photos of 100 people shown in a group photo and cropped alone; group versions rated more attractive",
+          "Effect is small: roughly 49th to 51st percentile of attractiveness",
+          "Explanation: the visual system encodes groups as an ensemble average; average faces are more attractive because unattractive idiosyncrasies average out",
+          "Name coined by Barney Stinson on How I Met Your Mother"
+        ],
+        "voice": "af_bella",
+        "format": "animated",
+        "style": "kawaii-anime"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261130-cheerleader-effect",
+      "redos": 0,
+      "updated": "2026-11-30T11:50:38.701405+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-11-30",
+        "name": "2026-11-30-102.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-11-30",
+        "name": "2026-11-30-102-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,380\nWhy does your face lose points when you're alone?\n\n2\n00:00:02,840 --> 00:00:04,510\nScientists actually measured it.\n\n3\n00:00:04,910 --> 00:00:10,060\nIn 2013, researchers in San Diego showed students a hundred faces,\n\n4\n00:00:10,510 --> 00:00:13,200\nonce in a group photo, once cropped alone.\n\n5\n00:00:13,560 --> 00:00:16,540\nOn average, the same face scored higher in the group.\n\n6\n00:00:16,990 --> 00:00:19,330\nWhy? Your brain gets lazy with crowds.\n\n7\n00:00:19,690 --> 00:00:21,150\nIt doesn't study every face.\n\n8\n00:00:21,510 --> 00:00:23,660\nIt blends them into one average face,\n\n9\n00:00:24,050 --> 00:00:25,830\nand judges everyone a little like it.\n\n10\n00:00:26,190 --> 00:00:27,600\nAverage faces look good,\n\n11\n00:00:27,990 --> 00:00:31,120\nbecause blending smooths out each person's odd little quirks.\n\n12\n00:00:31,550 --> 00:00:34,030\nA sitcom named it: the cheerleader effect.\n\n13\n00:00:34,390 --> 00:00:37,430\nBut the boost is tiny, about two percentile points.\n\n14\n00:00:37,870 --> 00:00:40,630\nSo, who in your group photo is making you look good?\n\n",
+      "tg_msg": 1263
     }
   },
   "history": [
@@ -3238,7 +3238,7 @@
   "visual_searches": {
     "2026-10-25": 3
   },
-  "signals_day": "2026-11-29",
+  "signals_day": "2026-11-30",
   "drops_done": {
     "drop/20261025-autumn-leaves": "2026-10-25-101",
     "drop/20261025-roman-hypocaust": "2026-10-25-102",
@@ -3411,7 +3411,8 @@
     "drop/20261129-clownfish": "2026-11-29-101",
     "drop/20261129-duck-half-sleep": "2026-11-29-102",
     "drop/20261129-dhaka-surrender": "2026-11-29-103",
-    "drop/20261130-mouth-breathing": "2026-11-30-101"
+    "drop/20261130-mouth-breathing": "2026-11-30-101",
+    "drop/20261130-cheerleader-effect": "2026-11-30-102"
   },
   "refs_day": "2026-11-30"
 }
