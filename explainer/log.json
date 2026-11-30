@@ -2211,5 +2211,23 @@
   "title_score": 100,
   "first_frame": "Ramna racecourse in winter haze: the surrender table with the document and pen, two anime officers seated behind it, a stopwatch, and 30 MINUTES / TO DECIDE at full size; camera already pushing in",
   "notes": "12:37 story-bank slot; skipped 'Why Britain declared war in 1939 but didn't fight for 8 months' (best YouTube video found 450,806 views, not 1M+ proven) and 'Battle of Kohima's tennis court' (no 1M+ video found). No storyboard (unattended run)."
+ },
+ {
+  "date": "2026-11-30",
+  "id": "20261130-mouth-breathing",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "How can mouth breathing stretch your face? (nose breathing: lips closed, tongue rests on the palate and helps the growing upper jaw widen; mouth breathing: jaw hangs open, tongue drops, face can grow longer and narrower; Harvold et al. 1981: young rhesus monkeys with silicone nose plugs developed longer faces and changed bites; 'long face syndrome'; mostly matters while kids' faces are growing)",
+  "title": "How Can Breathing Stretch Your Face? 😮",
+  "seconds": 38.6,
+  "words": 108,
+  "voice": "am_fenrir",
+  "sheet_id": "S141",
+  "proven_by": "Zack D. Films: How Mouth Breathing Can Change Your Face 😬 (16,646,784 views in 6.5 days, 3.2x channel median; content/reference_signals.json)",
+  "recipe": "Zack D Films breakout (3.2x) + Zorbly body lane: 'How can X change your face?' shape, 38 chars, one emoji; first frame = finished anime kid mouth-breathing with stretch arrows + NOSE OR MOUTH? hook text",
+  "hook_score": 46,
+  "title_score": 94,
+  "first_frame": "finished front-view brown-haired anime kid breathing through an open mouth (breath puffs flowing in), yellow up/down stretch arrows either side, 'NOSE OR / MOUTH?' at full size",
+  "storyboard": "none (unattended run)"
  }
 ]
