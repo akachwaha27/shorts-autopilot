@@ -1,0 +1,532 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.38,
+  "text": "Why does your face lose points when you're alone?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "does",
+    0.41
+   ],
+   [
+    "your",
+    0.63
+   ],
+   [
+    "face",
+    0.85
+   ],
+   [
+    "lose",
+    1.07
+   ],
+   [
+    "points",
+    1.29
+   ],
+   [
+    "when",
+    1.62
+   ],
+   [
+    "youre",
+    1.84
+   ],
+   [
+    "alone",
+    2.11
+   ]
+  ]
+ },
+ {
+  "s": 2.84,
+  "e": 4.51,
+  "text": "Scientists actually measured it.",
+  "words": [
+   [
+    "scientists",
+    2.84
+   ],
+   [
+    "actually",
+    3.44
+   ],
+   [
+    "measured",
+    3.92
+   ],
+   [
+    "it",
+    4.39
+   ]
+  ]
+ },
+ {
+  "s": 4.91,
+  "e": 10.06,
+  "text": "In 2013, researchers in San Diego showed students a hundred faces,",
+  "words": [
+   [
+    "in",
+    4.91
+   ],
+   [
+    "2013",
+    5.1
+   ],
+   [
+    "researchers",
+    5.48
+   ],
+   [
+    "in",
+    6.53
+   ],
+   [
+    "san",
+    6.72
+   ],
+   [
+    "diego",
+    7.01
+   ],
+   [
+    "showed",
+    7.48
+   ],
+   [
+    "students",
+    8.05
+   ],
+   [
+    "a",
+    8.82
+   ],
+   [
+    "hundred",
+    8.91
+   ],
+   [
+    "faces",
+    9.58
+   ]
+  ]
+ },
+ {
+  "s": 10.51,
+  "e": 13.2,
+  "text": "once in a group photo, once cropped alone.",
+  "words": [
+   [
+    "once",
+    10.51
+   ],
+   [
+    "in",
+    10.83
+   ],
+   [
+    "a",
+    11.0
+   ],
+   [
+    "group",
+    11.08
+   ],
+   [
+    "photo",
+    11.49
+   ],
+   [
+    "once",
+    11.89
+   ],
+   [
+    "cropped",
+    12.22
+   ],
+   [
+    "alone",
+    12.79
+   ]
+  ]
+ },
+ {
+  "s": 13.56,
+  "e": 16.54,
+  "text": "On average, the same face scored higher in the group.",
+  "words": [
+   [
+    "on",
+    13.56
+   ],
+   [
+    "average",
+    13.71
+   ],
+   [
+    "the",
+    14.2
+   ],
+   [
+    "same",
+    14.41
+   ],
+   [
+    "face",
+    14.7
+   ],
+   [
+    "scored",
+    14.98
+   ],
+   [
+    "higher",
+    15.4
+   ],
+   [
+    "in",
+    15.83
+   ],
+   [
+    "the",
+    15.97
+   ],
+   [
+    "group",
+    16.18
+   ]
+  ]
+ },
+ {
+  "s": 16.99,
+  "e": 19.33,
+  "text": "Why? Your brain gets lazy with crowds.",
+  "words": [
+   [
+    "why",
+    16.99
+   ],
+   [
+    "your",
+    17.22
+   ],
+   [
+    "brain",
+    17.53
+   ],
+   [
+    "gets",
+    17.92
+   ],
+   [
+    "lazy",
+    18.24
+   ],
+   [
+    "with",
+    18.55
+   ],
+   [
+    "crowds",
+    18.86
+   ]
+  ]
+ },
+ {
+  "s": 19.69,
+  "e": 21.15,
+  "text": "It doesn't study every face.",
+  "words": [
+   [
+    "it",
+    19.69
+   ],
+   [
+    "doesnt",
+    19.83
+   ],
+   [
+    "study",
+    20.22
+   ],
+   [
+    "every",
+    20.55
+   ],
+   [
+    "face",
+    20.89
+   ]
+  ]
+ },
+ {
+  "s": 21.51,
+  "e": 23.66,
+  "text": "It blends them into one average face,",
+  "words": [
+   [
+    "it",
+    21.51
+   ],
+   [
+    "blends",
+    21.65
+   ],
+   [
+    "them",
+    22.08
+   ],
+   [
+    "into",
+    22.37
+   ],
+   [
+    "one",
+    22.66
+   ],
+   [
+    "average",
+    22.87
+   ],
+   [
+    "face",
+    23.37
+   ]
+  ]
+ },
+ {
+  "s": 24.05,
+  "e": 25.83,
+  "text": "and judges everyone a little like it.",
+  "words": [
+   [
+    "and",
+    24.05
+   ],
+   [
+    "judges",
+    24.23
+   ],
+   [
+    "everyone",
+    24.58
+   ],
+   [
+    "a",
+    25.06
+   ],
+   [
+    "little",
+    25.12
+   ],
+   [
+    "like",
+    25.47
+   ],
+   [
+    "it",
+    25.71
+   ]
+  ]
+ },
+ {
+  "s": 26.19,
+  "e": 27.6,
+  "text": "Average faces look good,",
+  "words": [
+   [
+    "average",
+    26.19
+   ],
+   [
+    "faces",
+    26.69
+   ],
+   [
+    "look",
+    27.04
+   ],
+   [
+    "good",
+    27.32
+   ]
+  ]
+ },
+ {
+  "s": 27.99,
+  "e": 31.12,
+  "text": "because blending smooths out each person's odd little quirks.",
+  "words": [
+   [
+    "because",
+    27.99
+   ],
+   [
+    "blending",
+    28.42
+   ],
+   [
+    "smooths",
+    28.91
+   ],
+   [
+    "out",
+    29.34
+   ],
+   [
+    "each",
+    29.53
+   ],
+   [
+    "persons",
+    29.77
+   ],
+   [
+    "odd",
+    30.2
+   ],
+   [
+    "little",
+    30.39
+   ],
+   [
+    "quirks",
+    30.75
+   ]
+  ]
+ },
+ {
+  "s": 31.55,
+  "e": 34.03,
+  "text": "A sitcom named it: the cheerleader effect.",
+  "words": [
+   [
+    "a",
+    31.55
+   ],
+   [
+    "sitcom",
+    31.62
+   ],
+   [
+    "named",
+    32.06
+   ],
+   [
+    "it",
+    32.42
+   ],
+   [
+    "the",
+    32.57
+   ],
+   [
+    "cheerleader",
+    32.79
+   ],
+   [
+    "effect",
+    33.59
+   ]
+  ]
+ },
+ {
+  "s": 34.39,
+  "e": 37.43,
+  "text": "But the boost is tiny, about two percentile points.",
+  "words": [
+   [
+    "but",
+    34.39
+   ],
+   [
+    "the",
+    34.61
+   ],
+   [
+    "boost",
+    34.83
+   ],
+   [
+    "is",
+    35.2
+   ],
+   [
+    "tiny",
+    35.35
+   ],
+   [
+    "about",
+    35.65
+   ],
+   [
+    "two",
+    36.02
+   ],
+   [
+    "percentile",
+    36.24
+   ],
+   [
+    "points",
+    36.99
+   ]
+  ]
+ },
+ {
+  "s": 37.87,
+  "e": 40.63,
+  "text": "So, who in your group photo is making you look good?",
+  "words": [
+   [
+    "so",
+    37.87
+   ],
+   [
+    "who",
+    38.0
+   ],
+   [
+    "in",
+    38.21
+   ],
+   [
+    "your",
+    38.35
+   ],
+   [
+    "group",
+    38.63
+   ],
+   [
+    "photo",
+    38.97
+   ],
+   [
+    "is",
+    39.32
+   ],
+   [
+    "making",
+    39.45
+   ],
+   [
+    "you",
+    39.87
+   ],
+   [
+    "look",
+    40.08
+   ],
+   [
+    "good",
+    40.35
+   ]
+  ]
+ }
+]
