@@ -378,179 +378,6 @@
     }
   },
   "videos": {
-    "2026-11-22-104": {
-      "topic": {
-        "title": "Your Stomach Explained in Simple Words: why it doesn't digest itself",
-        "format": "long",
-        "angle": "Flat-Vector Science"
-      },
-      "package": {
-        "title": "Why Doesn't Your Stomach Digest Itself?",
-        "description": "Your stomach is full of hydrochloric acid strong enough to dissolve zinc, so why doesn't it digest itself? Your stomach explained in simple words: parietal cells and pepsin, the bicarbonate mucus shield, tight junctions, and a lining that replaces itself every few days.\n\nSources:\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach\nhttps://www.scientificamerican.com/article/why-dont-our-digestive-ac/\nhttps://www.livescience.com/health/why-doesnt-stomach-acid-burn-through-our-stomachs\n\nAnimated in the Flat-Vector Science style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#stomach",
-          "#digestion",
-          "#science"
-        ],
-        "tags": [
-          "stomach",
-          "why doesn't the stomach digest itself",
-          "stomach acid",
-          "digestion explained",
-          "stomach explained in simple words",
-          "hydrochloric acid",
-          "pepsin",
-          "stomach lining",
-          "mucus",
-          "human body facts",
-          "how the body works",
-          "science explained",
-          "animated explainer",
-          "zorbly ai"
-        ],
-        "category": "27",
-        "pinned_comment": "Before this video, did you think stomach acid could actually dissolve metal? \ud83e\uddea",
-        "thumbnail_text": "EATS METAL, NOT YOU?",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Your stomach is full of acid strong enough to dissolve metal. So why doesn't it dissolve you? The secret is a wall that rebuilds itself every few days. Every day it breaks down steak, cheese and crunchy vegetables, but it never eats the walls holding it all in. For a long time, nobody knew what a stomach actually did. Some thought it just ground food up like a mill. Then in the 1700s, an Italian scientist named Lazzaro Spallanzani pulled stomach juice out on a sponge tied to a string. And he showed that this juice could dissolve meat even outside the body. So the stomach wasn't just a grinder. It was a chemistry lab. And later, the French scientist Claude Bernard noticed something odd. The stomach wall acts as if it were made of porcelain. So what's inside this lab? Your stomach lining is covered in millions of tiny pits. Deep down in them, special cells called parietal cells pump out hydrochloric acid. That gives your stomach juice a pH of about one and a half to three and a half. At its strongest, it's even more acidic than lemon juice. Strong enough to dissolve a piece of zinc. Next door, chief cells make an enzyme called pepsin, which chops proteins into little pieces. And here's the clever part. Pepsin is made switched off. It leaves the cell as a harmless version called pepsinogen, and only the acid outside can switch it on. So the knife is never sharp inside the cell that makes it. But that still leaves the stomach wall sitting in acid. That's where defense number one comes in: slime. The lining is coated in a thick, sticky layer of mucus. And that mucus is loaded with bicarbonate, the same kind of stuff as baking soda. Acid trickles in from one side, bicarbonate soaks it up from the other. In lab studies, the acid on one side of the mucus was strong, but right against the cells, it was close to neutral. Under the slime, the cells are zipped together with tight junctions, so acid can't leak between them. Defense number two is even wilder. Your stomach just keeps replacing itself. The surface lining is completely renewed every three to six days. One old estimate says about half a million cells get shed every minute. So even if a few cells get burned, fresh ones are already on the way. And this stomach is built to stretch. Empty, it's about the size of your fist. But it can hold up to four liters, more than seventy-five times its empty size. Every twenty seconds or so, a wave of muscle squeezes the mix, and two to four hours after a meal, it's pushed on into your gut. So what can break the shield? A corkscrew-shaped bacterium called H. pylori can burrow into the mucus and weaken it. That's why some sores in the stomach lining are now treated as infections. So the next time you eat a big meal, remember there's a pool of acid in your belly, and a slimy, self-repairing wall that never lets it win. Next time, why do some people sweat so much more than others?",
-        "key_facts": [
-          "Stomach contents have a pH of about 1.5 to 3.5 (OpenStax)",
-          "Parietal cells secrete hydrochloric acid; chief cells secrete inactive pepsinogen, which HCl converts to pepsin (OpenStax; Scientific American)",
-          "Gastric acid can dissolve zinc (Alaska Science Forum; IFLScience)",
-          "Spallanzani (1780) collected gastric juice with a sponge on a string and showed it acts outside the body (historyofmedicine.com)",
-          "Claude Bernard said the stomach wall behaves as if made of porcelain (quoted in IFLScience)",
-          "A thick bicarbonate-rich mucus coat neutralizes acid; tight junctions block gastric juice (OpenStax)",
-          "In rat studies the pH right at the epithelium stayed about 7.4 with luminal pH 2 (Ross & Turnberg, Gut 1983)",
-          "The surface epithelium is replaced every 3 to 6 days (OpenStax); ~500,000 cells shed per minute (Alaska Science Forum, 1983 estimate)",
-          "The stomach stretches from fist size to about 4 liters, over 75 times its empty volume; mixing waves about every 20 s; empties in 2-4 hours (OpenStax)",
-          "H. pylori degrades the mucus layer (Live Science; Scientific American)"
-        ],
-        "voice": "Kokoro",
-        "format": "long",
-        "style": "Flat-Vector Science"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261122-stomach",
-      "redos": 0,
-      "updated": "2026-11-22T20:44:54.379369+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Flat-Vector Science style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-22",
-        "name": "2026-11-22-104.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-22",
-        "name": "2026-11-22-104-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:03,630\nYour stomach is full of acid strong enough to dissolve metal.\n\n2\n00:00:03,980 --> 00:00:05,760\nSo why doesn't it dissolve you?\n\n3\n00:00:06,280 --> 00:00:10,190\nThe secret is a wall that rebuilds itself every few days.\n\n4\n00:00:10,590 --> 00:00:14,510\nEvery day it breaks down steak, cheese and crunchy vegetables,\n\n5\n00:00:14,970 --> 00:00:17,420\nbut it never eats the walls holding it all in.\n\n6\n00:00:17,900 --> 00:00:21,520\nFor a long time, nobody knew what a stomach actually did.\n\n7\n00:00:21,890 --> 00:00:24,370\nSome thought it just ground food up like a mill.\n\n8\n00:00:24,840 --> 00:00:29,940\nThen in the 1700s, an Italian scientist named Lazzaro Spallanzani\n\n9\n00:00:30,000 --> 00:00:34,330\npulled stomach juice out on a sponge tied to a string.\n\n10\n00:00:34,680 --> 00:00:37,120\nAnd he showed that this juice could dissolve meat\n\n11\n00:00:37,460 --> 00:00:38,770\neven outside the body.\n\n12\n00:00:39,230 --> 00:00:41,340\nSo the stomach wasn't just a grinder.\n\n13\n00:00:41,740 --> 00:00:43,170\nIt was a chemistry lab.\n\n14\n00:00:43,560 --> 00:00:47,500\nAnd later, the French scientist Claude Bernard noticed something odd.\n\n15\n00:00:47,960 --> 00:00:51,040\nThe stomach wall acts as if it were made of porcelain.\n\n16\n00:00:51,390 --> 00:00:53,020\nSo what's inside this lab?\n\n17\n00:00:53,470 --> 00:00:56,920\nYour stomach lining is covered in millions of tiny pits.\n\n18\n00:00:57,380 --> 00:01:01,170\nDeep down in them, special cells called parietal cells\n\n19\n00:01:01,270 --> 00:01:03,160\npump out hydrochloric acid.\n\n20\n00:01:03,520 --> 00:01:08,140\nThat gives your stomach juice a pH of about one and a half to three and a half.\n\n21\n00:01:08,500 --> 00:01:12,110\nAt its strongest, it's even more acidic than lemon juice.\n\n22\n00:01:12,460 --> 00:01:14,700\nStrong enough to dissolve a piece of zinc.\n\n23\n00:01:15,150 --> 00:01:18,480\nNext door, chief cells make an enzyme called pepsin,\n\n24\n00:01:18,970 --> 00:01:21,230\nwhich chops proteins into little pieces.\n\n25\n00:01:21,700 --> 00:01:23,220\nAnd here's the clever part.\n\n26\n00:01:23,560 --> 00:01:25,190\nPepsin is made switched off.\n\n27\n00:01:25,610 --> 00:01:28,980\nIt leaves the cell as a harmless version called pepsinogen,\n\n28\n00:01:29,560 --> 00:01:32,240\nand only the acid outside can switch it on.\n\n29\n00:01:32,640 --> 00:01:35,880\nSo the knife is never sharp inside the cell that makes it.\n\n30\n00:01:36,240 --> 00:01:39,330\nBut that still leaves the stomach wall sitting in acid.\n\n31\n00:01:39,690 --> 00:01:42,690\nThat's where defense number one comes in: slime.\n\n32\n00:01:43,030 --> 00:01:46,150\nThe lining is coated in a thick, sticky layer of mucus.\n\n33\n00:01:46,500 --> 00:01:48,890\nAnd that mucus is loaded with bicarbonate,\n\n34\n00:01:49,470 --> 00:01:51,890\nthe same kind of stuff as baking soda.\n\n35\n00:01:52,290 --> 00:01:56,750\nAcid trickles in from one side, bicarbonate soaks it up from the other.\n\n36\n00:01:57,230 --> 00:02:01,040\nIn lab studies, the acid on one side of the mucus was strong,\n\n37\n00:02:01,120 --> 00:02:04,610\nbut right against the cells, it was close to neutral.\n\n38\n00:02:04,970 --> 00:02:09,310\nUnder the slime, the cells are zipped together with tight junctions,\n\n39\n00:02:09,410 --> 00:02:11,190\nso acid can't leak between them.\n\n40\n00:02:11,610 --> 00:02:13,960\nDefense number two is even wilder.\n\n41\n00:02:14,390 --> 00:02:16,720\nYour stomach just keeps replacing itself.\n\n42\n00:02:17,130 --> 00:02:21,410\nThe surface lining is completely renewed every three to six days.\n\n43\n00:02:21,770 --> 00:02:26,130\nOne old estimate says about half a million cells get shed every minute.\n\n44\n00:02:26,580 --> 00:02:30,940\nSo even if a few cells get burned, fresh ones are already on the way.\n\n45\n00:02:31,330 --> 00:02:33,200\nAnd this stomach is built to stretch.\n\n46\n00:02:33,560 --> 00:02:35,830\nEmpty, it's about the size of your fist.\n\n47\n00:02:36,200 --> 00:02:38,060\nBut it can hold up to four liters,\n\n48\n00:02:38,480 --> 00:02:41,450\nmore than seventy-five times its empty size.\n\n49\n00:02:41,850 --> 00:02:45,650\nEvery twenty seconds or so, a wave of muscle squeezes the mix,\n\n50\n00:02:46,020 --> 00:02:49,790\nand two to four hours after a meal, it's pushed on into your gut.\n\n51\n00:02:50,190 --> 00:02:51,710\nSo what can break the shield?\n\n52\n00:02:52,160 --> 00:02:55,360\nA corkscrew-shaped bacterium called H. pylori\n\n53\n00:02:55,650 --> 00:02:57,660\ncan burrow into the mucus and weaken it.\n\n54\n00:02:58,090 --> 00:03:02,800\nThat's why some sores in the stomach lining are now treated as infections.\n\n55\n00:03:03,280 --> 00:03:05,010\nSo the next time you eat a big meal,\n\n56\n00:03:05,470 --> 00:03:07,750\nremember there's a pool of acid in your belly,\n\n57\n00:03:08,300 --> 00:03:11,880\nand a slimy, self-repairing wall that never lets it win.\n\n58\n00:03:12,320 --> 00:03:15,910\nNext time, why do some people sweat so much more than others?\n\n",
-      "tg_msg": 1201,
-      "approved_by": "auto",
-      "description_full": "Your stomach is full of hydrochloric acid strong enough to dissolve zinc, so why doesn't it digest itself? Your stomach explained in simple words: parietal cells and pepsin, the bicarbonate mucus shield, tight junctions, and a lining that replaces itself every few days.\n\nSources:\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach\nhttps://www.scientificamerican.com/article/why-dont-our-digestive-ac/\nhttps://www.livescience.com/health/why-doesnt-stomach-acid-burn-through-our-stomachs\n\nAnimated in the Flat-Vector Science style.\n\nFollow Zorbly AI for a new Short every day.\n\n#stomach #digestion #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Flat-Vector Science style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/98cF68rqZAs",
-          "private \u00b7 thumbnail \u2705"
-        ]
-      },
-      "uploaded_at": "2026-11-22T20:44:54.379388+00:00",
-      "slot": "2026-11-24T20:15:00+00:00"
-    },
-    "2026-11-22-105": {
-      "topic": {
-        "title": "Why do birds fly straight into windows?",
-        "format": "animated",
-        "angle": "Whiteboard Explainer"
-      },
-      "package": {
-        "title": "Why Do Birds Hit Windows? Up to 1 Billion a Year \ud83d\udc26",
-        "description": "Why do birds fly straight into windows? Clear glass looks like open sky, and reflections of trees and clouds look like a real flight path, so birds crash into a wall they never see.\n\nSources:\nhttps://abcbirds.org/?p=19069\nhttps://www.audubon.org/news/window-strikes-are-even-deadlier-birds-we-thought\nhttps://www.birdsavers.com/decalsdontwork/\n\nAnimated in the Whiteboard Explainer style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#birds",
-          "#science",
-          "#animalfacts"
-        ],
-        "tags": [
-          "why do birds fly into windows",
-          "bird window strikes",
-          "birds hit windows",
-          "bird window collision",
-          "how to stop birds hitting windows",
-          "window decals birds",
-          "bird facts",
-          "animal facts",
-          "science explained",
-          "whiteboard animation",
-          "glass reflection birds",
-          "bird safety",
-          "nature facts"
-        ],
-        "category": "27",
-        "pinned_comment": "Have you ever heard a bird hit your window? What was reflecting in it?",
-        "thumbnail_text": "THEY CAN'T SEE IT",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Your window kills birds,\nand they never see it coming. But why?\nTo a bird, your window is just more sky.\nClear glass lets a bird look straight through,\nright at the plants inside.\nOr the glass acts like a mirror,\nshowing trees and clouds behind it.\nEither way, it sees an open path,\nand flies full speed into a wall it never saw.\nNothing in nature is solid and see-through,\nso birds never learned to expect it.\nIn the US,\nscientists think windows kill up to a billion birds a year.\nSo what actually helps?\nOne hawk sticker barely helps.\nThe bird just flies around it.\nBut dots spaced about two inches apart\nlook like a fence,\nso the bird turns away.\nNext time you hear a thump,\ngo look at your window from outside.\nWhat does a bird see in it?",
-        "key_facts": [
-          "Birds perceive clear glass as open space and reflections of sky or vegetation as real habitat (American Bird Conservancy)",
-          "Collisions likely kill 365 million to about 1 billion birds a year in the US, median ~599 million (Loss et al. 2014 via ABC); newer studies suggest over 1 billion (Audubon 2024)",
-          "A single decal is just an obstacle to fly around; markings need gaps no larger than about 2 inches (ABC)"
-        ],
-        "voice": "Kokoro",
-        "format": "animated",
-        "style": "Whiteboard Explainer"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261122-bird-windows",
-      "redos": 0,
-      "updated": "2026-11-22T22:46:27.141177+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Whiteboard Explainer style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-22",
-        "name": "2026-11-22-105.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-22",
-        "name": "2026-11-22-105-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:01,710\nYour window kills birds,\n\n2\n00:00:01,710 --> 00:00:03,820\nand they never see it coming. But why?\n\n3\n00:00:04,310 --> 00:00:06,850\nTo a bird, your window is just more sky.\n\n4\n00:00:07,290 --> 00:00:09,580\nClear glass lets a bird look straight through,\n\n5\n00:00:10,000 --> 00:00:11,520\nright at the plants inside.\n\n6\n00:00:11,890 --> 00:00:13,430\nOr the glass acts like a mirror,\n\n7\n00:00:13,860 --> 00:00:16,070\nshowing trees and clouds behind it.\n\n8\n00:00:16,550 --> 00:00:18,530\nEither way, it sees an open path,\n\n9\n00:00:19,100 --> 00:00:21,860\nand flies full speed into a wall it never saw.\n\n10\n00:00:22,220 --> 00:00:24,630\nNothing in nature is solid and see-through,\n\n11\n00:00:25,100 --> 00:00:27,070\nso birds never learned to expect it.\n\n12\n00:00:27,430 --> 00:00:28,120\nIn the US,\n\n13\n00:00:28,180 --> 00:00:32,150\nscientists think windows kill up to a billion birds a year.\n\n14\n00:00:32,550 --> 00:00:33,970\nSo what actually helps?\n\n15\n00:00:34,500 --> 00:00:36,320\nOne hawk sticker barely helps.\n\n16\n00:00:36,750 --> 00:00:38,480\nThe bird just flies around it.\n\n17\n00:00:38,870 --> 00:00:41,250\nBut dots spaced about two inches apart\n\n18\n00:00:41,300 --> 00:00:42,150\nlook like a fence,\n\n19\n00:00:42,560 --> 00:00:44,150\nso the bird turns away.\n\n20\n00:00:44,570 --> 00:00:45,960\nNext time you hear a thump,\n\n21\n00:00:46,430 --> 00:00:48,480\ngo look at your window from outside.\n\n22\n00:00:48,880 --> 00:00:50,210\nWhat does a bird see in it?\n\n",
-      "tg_msg": 1202,
-      "approved_by": "auto",
-      "description_full": "Why do birds fly straight into windows? Clear glass looks like open sky, and reflections of trees and clouds look like a real flight path, so birds crash into a wall they never see.\n\nSources:\nhttps://abcbirds.org/?p=19069\nhttps://www.audubon.org/news/window-strikes-are-even-deadlier-birds-we-thought\nhttps://www.birdsavers.com/decalsdontwork/\n\nAnimated in the Whiteboard Explainer style.\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #birds #science #animalfacts\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Whiteboard Explainer style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/pgikDwpEC9k",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "skipped (not configured)"
-        ],
-        "Facebook": [
-          null,
-          "skipped (not configured)"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-11-22T22:46:27.141195+00:00",
-      "slot": "2026-11-25T00:15:00+00:00"
-    },
     "2026-11-23-101": {
       "topic": {
         "title": "Why does your arm hair stay short but your head hair keeps growing?",
@@ -3129,12 +2956,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261130-kargil-yak",
       "redos": 0,
-      "updated": "2026-12-01T01:07:38.808622+00:00",
+      "updated": "2026-12-01T04:43:31.572690+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3149,7 +2976,29 @@
         "name": "2026-12-01-101-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,920\nWhy did a shepherd's lost yak expose a war?\n\n2\n00:00:03,450 --> 00:00:05,610\nLadakh, 1999.\n\n3\n00:00:05,930 --> 00:00:08,080\nTashi Namgyal climbs after his yak\n\n4\n00:00:08,170 --> 00:00:11,180\nand spots armed men digging bunkers on the peaks.\n\n5\n00:00:11,540 --> 00:00:14,440\nIndia's troops left these frozen heights every winter.\n\n6\n00:00:14,850 --> 00:00:16,840\nThis time, someone moved in first.\n\n7\n00:00:17,290 --> 00:00:19,260\nIndia said Pakistani soldiers.\n\n8\n00:00:19,640 --> 00:00:21,960\nPakistan first said Kashmiri fighters.\n\n9\n00:00:22,380 --> 00:00:24,490\nTheir guns now covered the road to Leh.\n\n10\n00:00:24,970 --> 00:00:26,730\nSo Indian troops climbed at night,\n\n11\n00:00:27,250 --> 00:00:28,900\nnearly eighteen thousand feet up,\n\n12\n00:00:29,400 --> 00:00:32,070\nroping up a thousand-foot cliff on Tiger Hill.\n\n13\n00:00:32,460 --> 00:00:35,480\nBy late July, Pakistan's forces pulled back.\n\n14\n00:00:35,870 --> 00:00:38,240\nHundreds on both sides never came home.\n\n15\n00:00:38,600 --> 00:00:40,370\nAll because of one lost yak.\n\n16\n00:00:40,830 --> 00:00:42,460\nWould you have climbed down to tell?\n\n",
-      "tg_msg": 1265
+      "tg_msg": 1265,
+      "approved_by": "auto",
+      "description_full": "How did a shepherd searching for his lost yak discover the 1999 Kargil War, fought at nearly 18,000 feet in Ladakh?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #history #kargilwar #ladakh\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #history #kargilwar #ladakh\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/6RHateze4R8",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "skipped (not configured)"
+        ],
+        "Facebook": [
+          null,
+          "skipped (not configured)"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-01T04:43:31.572707+00:00",
+      "slot": "2026-12-02T02:15:00+00:00"
     },
     "2026-12-01-102": {
       "topic": {
@@ -3197,12 +3046,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261201-brain-pruning",
       "redos": 0,
-      "updated": "2026-12-01T01:07:50.256364+00:00",
+      "updated": "2026-12-01T04:43:36.203470+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3217,7 +3066,29 @@
         "name": "2026-12-01-102-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:04,310\nA toddler has up to sixty percent more brain connections than you. Why?\n\n2\n00:00:04,800 --> 00:00:07,660\nAs a baby, your brain wired itself like crazy,\n\n3\n00:00:08,130 --> 00:00:10,390\nthousands of new links every single second.\n\n4\n00:00:10,760 --> 00:00:12,290\nThen it started deleting them.\n\n5\n00:00:12,660 --> 00:00:18,540\nIn the 1970s, neurologist Peter Huttenlocher counted synapses under a microscope,\n\n6\n00:00:18,610 --> 00:00:21,330\nand watched the numbers rise, then fall.\n\n7\n00:00:21,680 --> 00:00:22,970\nSo why throw them away?\n\n8\n00:00:23,540 --> 00:00:26,370\nBecause a brain that keeps everything is slow and noisy.\n\n9\n00:00:26,820 --> 00:00:28,290\nLinks you use get stronger.\n\n10\n00:00:28,720 --> 00:00:32,710\nThe ones you don't get trimmed away, like pruning a bush, right into your teens.\n\n11\n00:00:33,080 --> 00:00:35,810\nIt's part of why kids pick up languages so fast.\n\n12\n00:00:36,270 --> 00:00:39,370\nSo which skill do you wish you'd practiced before the trimming started?\n\n",
-      "tg_msg": 1266
+      "tg_msg": 1266,
+      "approved_by": "auto",
+      "description_full": "Why does a toddler's brain have more connections than an adult's? It's called synaptic pruning: your brain builds extra synapses as a baby, then trims the ones you don't use.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #brain\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #science #humanbody #brain\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/ESomM4jG2fM",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "skipped (not configured)"
+        ],
+        "Facebook": [
+          null,
+          "skipped (not configured)"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-01T04:43:36.203485+00:00",
+      "slot": "2026-12-02T17:15:00+00:00"
     }
   },
   "history": [
