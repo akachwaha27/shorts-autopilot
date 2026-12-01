@@ -1,0 +1,51 @@
+{
+ "kind": "short",
+ "title": "How Do You Pack 2 Meters of DNA in a Cell? 🧬",
+ "description": "How does 2 meters of DNA fit inside every cell in your body? It wraps around histone spools, coils into a fiber and folds again and again, and all your DNA together could reach the Sun and back about 60 times.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #dna",
+ "hashtags": [
+  "#shorts",
+  "#science",
+  "#humanbody",
+  "#dna"
+ ],
+ "tags": [
+  "how long is your dna",
+  "dna packing",
+  "how does dna fit in a cell",
+  "histones",
+  "nucleosome",
+  "chromatin",
+  "chromosomes",
+  "dna facts",
+  "human body facts",
+  "science shorts",
+  "kawaii animation",
+  "dna stretched out",
+  "cell biology"
+ ],
+ "pinned_comment": "Which is wilder: 2 meters of DNA in one cell, or 60 trips to the Sun? 🧬",
+ "thumbnail_text": "TOO BIG TO FIT?",
+ "style": "kawaii-anime",
+ "topic": "How does 2 meters of DNA fit in every cell? (about 2 m of DNA per diploid cell; nucleus only microns across; DNA wraps ~1.65 turns around histone octamers (nucleosomes, 'beads on a string'), coils into a fiber, loops and folds; condenses into X-shaped chromosomes during division; all DNA end to end: low estimate (10 trillion cells, KQED) ~61 Sun round trips, Scitable 50 trillion cells >300)",
+ "script": "Every one of your cells hides two meters of DNA. How doesn't it burst? That's taller than most people, crammed into a nucleus thinner than a hair. First, the strand wraps around tiny protein spools called histones, almost twice around each one, like thread on millions of bobbins. Those beads coil into a thick fiber, and the fiber loops and folds again and again. When a cell divides, it squeezes into those X-shaped chromosomes. Now line up the DNA from all your cells. Even a low estimate reaches the Sun and back about sixty times. So which is wilder, two meters in one cell, or sixty trips to the Sun?",
+ "key_facts": [
+  "Each diploid human cell contains about 2 m of DNA (Nature Scitable; BBC Science Focus)",
+  "The nucleus is only microns across (Science Focus: 6 microns; Scitable: typically 10-20 microns); a human hair is far thicker",
+  "In a nucleosome, DNA is wound 1.65 times around eight histone proteins, giving a 'beads on a string' look (Scitable)",
+  "Chromatin coils and folds further; it condenses into visible X-shaped chromosomes when a cell divides",
+  "All the DNA in a body end to end: a low estimate of 10 trillion cells gives ~61 trips to the Sun and back (KQED); Scitable's 50 trillion cells gives more than 300"
+ ],
+ "sources": [
+  "https://www.nature.com/scitable/topicpage/dna-packaging-nucleosomes-and-chromatin-310",
+  "https://www.sciencefocus.com/the-human-body/how-long-is-your-dna",
+  "https://www.kqed.org/quest/1219/a-long-and-winding-dna"
+ ],
+ "category": "27",
+ "proven_by": "Zack D. Films: How Far Could Your DNA Stretch? 🤯 (5,558,857 views in 2 days; content/reference_signals.json)",
+ "recipe": "Zorbly body lane + Zack D. Films 5.56M-view Short subject: 'How do you <verb> <number> <thing>?' question, 44 chars, number + one emoji (title.py 100); first frame = finished chibi nucleus with a double helix spiralling out past the cell + TOO BIG TO FIT? hook text",
+ "hook_score": 55,
+ "title_score": 100,
+ "voice": "bm_george",
+ "sheet_id": "S144",
+ "first_frame": "finished aqua cell with a chibi lavender nucleus in the centre and a long pastel double helix spiralling out past the cell edge, 'TOO BIG / TO FIT?' at full size"
+}

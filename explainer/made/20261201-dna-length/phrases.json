@@ -1,0 +1,547 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.77,
+  "text": "Every one of your cells hides two meters of DNA.",
+  "words": [
+   [
+    "every",
+    0.25
+   ],
+   [
+    "one",
+    0.71
+   ],
+   [
+    "of",
+    0.99
+   ],
+   [
+    "your",
+    1.18
+   ],
+   [
+    "cells",
+    1.55
+   ],
+   [
+    "hides",
+    2.01
+   ],
+   [
+    "two",
+    2.47
+   ],
+   [
+    "meters",
+    2.75
+   ],
+   [
+    "of",
+    3.31
+   ],
+   [
+    "dna",
+    3.49
+   ]
+  ]
+ },
+ {
+  "s": 4.16,
+  "e": 5.47,
+  "text": "How doesn't it burst?",
+  "words": [
+   [
+    "how",
+    4.16
+   ],
+   [
+    "doesnt",
+    4.4
+   ],
+   [
+    "it",
+    4.9
+   ],
+   [
+    "burst",
+    5.06
+   ]
+  ]
+ },
+ {
+  "s": 5.95,
+  "e": 7.51,
+  "text": "That's taller than most people,",
+  "words": [
+   [
+    "thats",
+    5.95
+   ],
+   [
+    "taller",
+    6.26
+   ],
+   [
+    "than",
+    6.63
+   ],
+   [
+    "most",
+    6.88
+   ],
+   [
+    "people",
+    7.13
+   ]
+  ]
+ },
+ {
+  "s": 7.83,
+  "e": 10.22,
+  "text": "crammed into a nucleus thinner than a hair.",
+  "words": [
+   [
+    "crammed",
+    7.83
+   ],
+   [
+    "into",
+    8.31
+   ],
+   [
+    "a",
+    8.58
+   ],
+   [
+    "nucleus",
+    8.65
+   ],
+   [
+    "thinner",
+    9.13
+   ],
+   [
+    "than",
+    9.61
+   ],
+   [
+    "a",
+    9.88
+   ],
+   [
+    "hair",
+    9.95
+   ]
+  ]
+ },
+ {
+  "s": 10.65,
+  "e": 15.47,
+  "text": "First, the strand wraps around tiny protein spools called histones,",
+  "words": [
+   [
+    "first",
+    10.65
+   ],
+   [
+    "the",
+    11.08
+   ],
+   [
+    "strand",
+    11.34
+   ],
+   [
+    "wraps",
+    11.86
+   ],
+   [
+    "around",
+    12.29
+   ],
+   [
+    "tiny",
+    12.8
+   ],
+   [
+    "protein",
+    13.15
+   ],
+   [
+    "spools",
+    13.75
+   ],
+   [
+    "called",
+    14.27
+   ],
+   [
+    "histones",
+    14.78
+   ]
+  ]
+ },
+ {
+  "s": 15.55,
+  "e": 16.85,
+  "text": "almost twice around each one,",
+  "words": [
+   [
+    "almost",
+    15.55
+   ],
+   [
+    "twice",
+    15.88
+   ],
+   [
+    "around",
+    16.15
+   ],
+   [
+    "each",
+    16.47
+   ],
+   [
+    "one",
+    16.69
+   ]
+  ]
+ },
+ {
+  "s": 17.2,
+  "e": 19.6,
+  "text": "like thread on millions of bobbins.",
+  "words": [
+   [
+    "like",
+    17.2
+   ],
+   [
+    "thread",
+    17.53
+   ],
+   [
+    "on",
+    18.03
+   ],
+   [
+    "millions",
+    18.2
+   ],
+   [
+    "of",
+    18.86
+   ],
+   [
+    "bobbins",
+    19.02
+   ]
+  ]
+ },
+ {
+  "s": 19.94,
+  "e": 22.0,
+  "text": "Those beads coil into a thick fiber,",
+  "words": [
+   [
+    "those",
+    19.94
+   ],
+   [
+    "beads",
+    20.3
+   ],
+   [
+    "coil",
+    20.65
+   ],
+   [
+    "into",
+    20.94
+   ],
+   [
+    "a",
+    21.22
+   ],
+   [
+    "thick",
+    21.29
+   ],
+   [
+    "fiber",
+    21.65
+   ]
+  ]
+ },
+ {
+  "s": 22.34,
+  "e": 25.04,
+  "text": "and the fiber loops and folds again and again.",
+  "words": [
+   [
+    "and",
+    22.34
+   ],
+   [
+    "the",
+    22.56
+   ],
+   [
+    "fiber",
+    22.78
+   ],
+   [
+    "loops",
+    23.15
+   ],
+   [
+    "and",
+    23.51
+   ],
+   [
+    "folds",
+    23.73
+   ],
+   [
+    "again",
+    24.09
+   ],
+   [
+    "and",
+    24.46
+   ],
+   [
+    "again",
+    24.67
+   ]
+  ]
+ },
+ {
+  "s": 25.47,
+  "e": 26.57,
+  "text": "When a cell divides,",
+  "words": [
+   [
+    "when",
+    25.47
+   ],
+   [
+    "a",
+    25.74
+   ],
+   [
+    "cell",
+    25.81
+   ],
+   [
+    "divides",
+    26.09
+   ]
+  ]
+ },
+ {
+  "s": 26.91,
+  "e": 29.8,
+  "text": "it squeezes into those X-shaped chromosomes.",
+  "words": [
+   [
+    "it",
+    26.91
+   ],
+   [
+    "squeezes",
+    27.06
+   ],
+   [
+    "into",
+    27.69
+   ],
+   [
+    "those",
+    28.0
+   ],
+   [
+    "xshaped",
+    28.39
+   ],
+   [
+    "chromosomes",
+    28.94
+   ]
+  ]
+ },
+ {
+  "s": 30.28,
+  "e": 32.94,
+  "text": "Now line up the DNA from all your cells.",
+  "words": [
+   [
+    "now",
+    30.28
+   ],
+   [
+    "line",
+    30.53
+   ],
+   [
+    "up",
+    30.88
+   ],
+   [
+    "the",
+    31.05
+   ],
+   [
+    "dna",
+    31.31
+   ],
+   [
+    "from",
+    31.57
+   ],
+   [
+    "all",
+    31.91
+   ],
+   [
+    "your",
+    32.17
+   ],
+   [
+    "cells",
+    32.51
+   ]
+  ]
+ },
+ {
+  "s": 33.36,
+  "e": 37.66,
+  "text": "Even a low estimate reaches the Sun and back about sixty times.",
+  "words": [
+   [
+    "even",
+    33.36
+   ],
+   [
+    "a",
+    33.7
+   ],
+   [
+    "low",
+    33.78
+   ],
+   [
+    "estimate",
+    34.03
+   ],
+   [
+    "reaches",
+    34.71
+   ],
+   [
+    "the",
+    35.3
+   ],
+   [
+    "sun",
+    35.55
+   ],
+   [
+    "and",
+    35.81
+   ],
+   [
+    "back",
+    36.06
+   ],
+   [
+    "about",
+    36.4
+   ],
+   [
+    "sixty",
+    36.82
+   ],
+   [
+    "times",
+    37.24
+   ]
+  ]
+ },
+ {
+  "s": 38.14,
+  "e": 39.2,
+  "text": "So which is wilder,",
+  "words": [
+   [
+    "so",
+    38.14
+   ],
+   [
+    "which",
+    38.28
+   ],
+   [
+    "is",
+    38.63
+   ],
+   [
+    "wilder",
+    38.77
+   ]
+  ]
+ },
+ {
+  "s": 39.48,
+  "e": 42.51,
+  "text": "two meters in one cell, or sixty trips to the Sun?",
+  "words": [
+   [
+    "two",
+    39.48
+   ],
+   [
+    "meters",
+    39.72
+   ],
+   [
+    "in",
+    40.2
+   ],
+   [
+    "one",
+    40.36
+   ],
+   [
+    "cell",
+    40.59
+   ],
+   [
+    "or",
+    40.91
+   ],
+   [
+    "sixty",
+    41.07
+   ],
+   [
+    "trips",
+    41.47
+   ],
+   [
+    "to",
+    41.87
+   ],
+   [
+    "the",
+    42.03
+   ],
+   [
+    "sun",
+    42.27
+   ]
+  ]
+ }
+]
