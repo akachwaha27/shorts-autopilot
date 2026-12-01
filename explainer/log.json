@@ -2266,5 +2266,23 @@
   "first_frame": "Dusk Himalayan ridge: shepherd in a maroon wool hat and a big-eyed yak fully drawn and centred, a far peak with tiny bunker silhouettes, WAR ABOVE / THE CLOUDS at full size; camera already pushing in",
   "drop": "drop/20261130-kargil-yak",
   "notes": "12:37 story-bank slot (17:37 UTC): next unmade story-bank topic 'Kargil: a war at 18,000 feet' told through the shepherd's lost yak; serious muted Himalayan palette (dusk violet, slate, snow, maroon), equal treatment of both sides' claims, no flags or violence shown, deaths stated factually near the end. No storyboard (unattended run)."
+ },
+ {
+  "date": "2026-12-01",
+  "id": "20261201-brain-pruning",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why does a toddler have more brain connections than you? (synaptic pruning: early childhood forms thousands of new connections per second (NPR/Eliot: 10-20k per second); Huttenlocher counted synapses in post-mortem frontal cortex, density rose to 50-60% above adult levels in early childhood then declined to adult values; pruning keeps used connections and removes weak/unused ones, continuing into adolescence; part of why young kids learn languages easily)",
+  "title": "Why Does a Toddler Have 60% More Brain Links? 🧠",
+  "seconds": 40.4,
+  "words": 109,
+  "voice": "af_heart",
+  "sheet_id": "S143",
+  "proven_by": "Kurzgesagt – In a Nutshell: Your Brain Peaked at Birth (xfyKqOmr7Wk, 1,769,928 views; content/reference_signals.json)",
+  "recipe": "Zorbly body lane + Kurzgesagt 1.77M-view Short subject: 'Why does X have <number> more Y?' question, 47 chars, number + one emoji (title.py 98); first frame = finished chibi toddler under a huge brain full of links + YOU PEAKED AT 2? hook text",
+  "hook_score": 51,
+  "title_score": 98,
+  "first_frame": "finished chibi toddler in a mint onesie waving a rattle in a peach nursery, a huge pastel-pink brain packed with neuron links above its head, 'YOU PEAKED / AT 2?' at full size",
+  "storyboard": "none (unattended run)"
  }
 ]

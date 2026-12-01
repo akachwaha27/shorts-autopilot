@@ -1,0 +1,50 @@
+{
+ "kind": "short",
+ "title": "Why Does a Toddler Have 60% More Brain Links? 🧠",
+ "description": "Why does a toddler's brain have more connections than an adult's? It's called synaptic pruning: your brain builds extra synapses as a baby, then trims the ones you don't use.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #brain",
+ "hashtags": [
+  "#shorts",
+  "#science",
+  "#humanbody",
+  "#brain"
+ ],
+ "tags": [
+  "synaptic pruning",
+  "toddler brain",
+  "brain development",
+  "why do babies have more synapses",
+  "use it or lose it brain",
+  "neuroplasticity",
+  "brain facts",
+  "human body facts",
+  "science shorts",
+  "kawaii animation",
+  "Peter Huttenlocher",
+  "child brain development",
+  "why kids learn languages fast"
+ ],
+ "pinned_comment": "Which skill do you wish you'd started as a kid? 🧠",
+ "thumbnail_text": "YOU PEAKED AT 2?",
+ "style": "kawaii-anime",
+ "topic": "Why does a toddler have more brain connections than you? (synaptic pruning: early childhood forms thousands of new connections per second (NPR/Eliot: 10-20k per second); Huttenlocher counted synapses in post-mortem frontal cortex, density rose to 50-60% above adult levels in early childhood then declined to adult values; pruning keeps used connections and removes weak/unused ones, continuing into adolescence; part of why young kids learn languages easily)",
+ "script": "A toddler has up to sixty percent more brain connections than you. Why? As a baby, your brain wired itself like crazy, thousands of new links every single second. Then it started deleting them. In the 1970s, neurologist Peter Huttenlocher counted synapses under a microscope, and watched the numbers rise, then fall. So why throw them away? Because a brain that keeps everything is slow and noisy. Links you use get stronger. The ones you don't get trimmed away, like pruning a bush, right into your teens. It's part of why kids pick up languages so fast. So which skill do you wish you'd practiced before the trimming started?",
+ "key_facts": [
+  "Peter Huttenlocher (University of Chicago neurologist) counted synapses in human frontal cortex tissue; density rose to 50-60% above adult levels, then gradually fell to adult values",
+  "Infant brains form thousands of new connections every second (NPR: 'ten, twenty thousand new connections every second')",
+  "Synaptic pruning strengthens frequently used connections and eliminates weak or unused ones, continuing into the teen years",
+  "Language learning is easier early in childhood (hedged as 'part of why')"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Peter_Huttenlocher",
+  "https://www.npr.org/sections/krulwich/2011/01/06/132648837/watch-him-roll-baby-edwards-amazing-brain",
+  "https://socialsci.libretexts.org/Courses/Pittsburg_State_University/The_Developing_Child/11%3A_Physical_Development_in_Infancy_and_Toddlerhood/11.01%3A_Brain_Development/11.1.01%3A_Developmental_Processes"
+ ],
+ "category": "27",
+ "proven_by": "Kurzgesagt – In a Nutshell: Your Brain Peaked at Birth (xfyKqOmr7Wk, 1,769,928 views; content/reference_signals.json)",
+ "recipe": "Zorbly body lane + Kurzgesagt 1.77M-view Short subject: 'Why does X have <number> more Y?' question, 47 chars, number + one emoji (title.py 98); first frame = finished chibi toddler under a huge brain full of links + YOU PEAKED AT 2? hook text",
+ "hook_score": 51,
+ "title_score": 98,
+ "voice": "af_heart",
+ "sheet_id": "S143",
+ "first_frame": "finished chibi toddler in a mint onesie waving a rattle in a peach nursery, a huge pastel-pink brain packed with neuron links above its head, 'YOU PEAKED / AT 2?' at full size"
+}
