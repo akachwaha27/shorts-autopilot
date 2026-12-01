@@ -2330,5 +2330,24 @@
   ],
   "drop": "drop/20261201-hitler-rise-doc",
   "note": "no storyboard step (unattended run); 1920x1080 shell copy; 64 test frames checked before full render"
+ },
+ {
+  "date": "2026-12-01",
+  "id": "20261201-phoney-war",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why Britain declared war in 1939 but didn't fight for 8 months (Phoney War: Germany invaded Poland 1 Sep 1939; UK declared war 3 Sep, France hours later; Saar Offensive from 7 Sep: French advanced up to 8 km, took ~12 villages, Gamelin ordered withdrawal 21 Sep, last troops out 17 Oct; RAF propaganda leaflet flights jokingly called 'pamphlet raids' / 'Confetti War' by the British press; Allies chose a defensive posture, were building up forces, and feared retaliation bombing of cities; Leo Amery suggested burning the Black Forest's ammunition dumps, Air Secretary Kingsley Wood reportedly said it was 'private property'; ended 10 May 1940 with the German offensive in the west)",
+  "title": "Why Did British Bombers Drop Paper in 1939? 📄",
+  "seconds": 44.2,
+  "words": 108,
+  "voice": "am_fenrir",
+  "sheet_id": null,
+  "proven_by": "The Armchair Historian: France's Failed 1939 Invasion of Germany | Animated History (Ov5dMkZcfyA, 2,036,770 views, 5.4x channel usual; YouTube search via Everygen)",
+  "recipe": "12:37 story slot: 'Why did...' question with an odd concrete image (bombers dropping paper) + a year, one emoji, 45 chars (title.py 98); first frame = finished bomber over a town with leaflets falling and 8 MONTHS, NO BATTLE at full size",
+  "hook_score": 45,
+  "title_score": 98,
+  "first_frame": "Low dusk sky over a German town: a big olive RAF twin-engine bomber fully drawn and centred with its bay open, leaflets already falling over the rooftops and steeple, 8 MONTHS, / NO BATTLE at full size; plane bobbing with speed lines from frame 0",
+  "drop": "drop/20261201-phoney-war",
+  "notes": "12:37 story-bank slot (17:37 UTC): next unmade story-bank topic (Why Britain declared war in 1939 but didn't fight for 8 months). Serious muted autumn palette, 9 scenes, leaflet-flurry wipes. No storyboard step (unattended run)."
  }
 ]

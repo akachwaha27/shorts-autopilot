@@ -1,0 +1,574 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.31,
+  "text": "Why did Britain bomb Germany with paper?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "did",
+    0.44
+   ],
+   [
+    "britain",
+    0.62
+   ],
+   [
+    "bomb",
+    1.06
+   ],
+   [
+    "germany",
+    1.31
+   ],
+   [
+    "with",
+    1.74
+   ],
+   [
+    "paper",
+    1.99
+   ]
+  ]
+ },
+ {
+  "s": 2.88,
+  "e": 4.33,
+  "text": "Germany invaded Poland,",
+  "words": [
+   [
+    "germany",
+    2.88
+   ],
+   [
+    "invaded",
+    3.39
+   ],
+   [
+    "poland",
+    3.9
+   ]
+  ]
+ },
+ {
+  "s": 4.44,
+  "e": 6.42,
+  "text": "so Britain and France declared war.",
+  "words": [
+   [
+    "so",
+    4.44
+   ],
+   [
+    "britain",
+    4.58
+   ],
+   [
+    "and",
+    5.06
+   ],
+   [
+    "france",
+    5.26
+   ],
+   [
+    "declared",
+    5.67
+   ],
+   [
+    "war",
+    6.21
+   ]
+  ]
+ },
+ {
+  "s": 6.76,
+  "e": 8.08,
+  "text": "Then almost nothing happened.",
+  "words": [
+   [
+    "then",
+    6.76
+   ],
+   [
+    "almost",
+    6.97
+   ],
+   [
+    "nothing",
+    7.29
+   ],
+   [
+    "happened",
+    7.66
+   ]
+  ]
+ },
+ {
+  "s": 8.46,
+  "e": 11.17,
+  "text": "French troops pushed eight kilometers into Germany,",
+  "words": [
+   [
+    "french",
+    8.46
+   ],
+   [
+    "troops",
+    8.83
+   ],
+   [
+    "pushed",
+    9.2
+   ],
+   [
+    "eight",
+    9.57
+   ],
+   [
+    "kilometers",
+    9.88
+   ],
+   [
+    "into",
+    10.49
+   ],
+   [
+    "germany",
+    10.74
+   ]
+  ]
+ },
+ {
+  "s": 11.31,
+  "e": 12.92,
+  "text": "took a dozen villages,",
+  "words": [
+   [
+    "took",
+    11.31
+   ],
+   [
+    "a",
+    11.67
+   ],
+   [
+    "dozen",
+    11.76
+   ],
+   [
+    "villages",
+    12.21
+   ]
+  ]
+ },
+ {
+  "s": 13.01,
+  "e": 13.49,
+  "text": "and walked back.",
+  "words": [
+   [
+    "and",
+    13.01
+   ],
+   [
+    "walked",
+    13.12
+   ],
+   [
+    "back",
+    13.35
+   ]
+  ]
+ },
+ {
+  "s": 13.86,
+  "e": 16.57,
+  "text": "RAF bombers flew over German towns",
+  "words": [
+   [
+    "raf",
+    13.86
+   ],
+   [
+    "bombers",
+    14.15
+   ],
+   [
+    "flew",
+    14.8
+   ],
+   [
+    "over",
+    15.17
+   ],
+   [
+    "german",
+    15.55
+   ],
+   [
+    "towns",
+    16.11
+   ]
+  ]
+ },
+ {
+  "s": 16.63,
+  "e": 18.3,
+  "text": "dropping leaflets, not bombs.",
+  "words": [
+   [
+    "dropping",
+    16.63
+   ],
+   [
+    "leaflets",
+    17.19
+   ],
+   [
+    "not",
+    17.75
+   ],
+   [
+    "bombs",
+    17.95
+   ]
+  ]
+ },
+ {
+  "s": 18.76,
+  "e": 20.49,
+  "text": "The press called it the Confetti War.",
+  "words": [
+   [
+    "the",
+    18.76
+   ],
+   [
+    "press",
+    18.94
+   ],
+   [
+    "called",
+    19.22
+   ],
+   [
+    "it",
+    19.57
+   ],
+   [
+    "the",
+    19.68
+   ],
+   [
+    "confetti",
+    19.86
+   ],
+   [
+    "war",
+    20.32
+   ]
+  ]
+ },
+ {
+  "s": 20.97,
+  "e": 21.63,
+  "text": "Why wait?",
+  "words": [
+   [
+    "why",
+    20.97
+   ],
+   [
+    "wait",
+    21.25
+   ]
+  ]
+ },
+ {
+  "s": 22.17,
+  "e": 23.95,
+  "text": "France planned a defensive war,",
+  "words": [
+   [
+    "france",
+    22.17
+   ],
+   [
+    "planned",
+    22.58
+   ],
+   [
+    "a",
+    23.06
+   ],
+   [
+    "defensive",
+    23.12
+   ],
+   [
+    "war",
+    23.74
+   ]
+  ]
+ },
+ {
+  "s": 24.1,
+  "e": 26.39,
+  "text": "Britain was still building its army,",
+  "words": [
+   [
+    "britain",
+    24.1
+   ],
+   [
+    "was",
+    24.63
+   ],
+   [
+    "still",
+    24.86
+   ],
+   [
+    "building",
+    25.24
+   ],
+   [
+    "its",
+    25.85
+   ],
+   [
+    "army",
+    26.08
+   ]
+  ]
+ },
+ {
+  "s": 26.46,
+  "e": 28.31,
+  "text": "and both feared bombs on their own cities.",
+  "words": [
+   [
+    "and",
+    26.46
+   ],
+   [
+    "both",
+    26.62
+   ],
+   [
+    "feared",
+    26.84
+   ],
+   [
+    "bombs",
+    27.16
+   ],
+   [
+    "on",
+    27.44
+   ],
+   [
+    "their",
+    27.55
+   ],
+   [
+    "own",
+    27.82
+   ],
+   [
+    "cities",
+    27.98
+   ]
+  ]
+ },
+ {
+  "s": 28.73,
+  "e": 31.88,
+  "text": "One MP proposed burning a forest full of ammunition.",
+  "words": [
+   [
+    "one",
+    28.73
+   ],
+   [
+    "mp",
+    28.95
+   ],
+   [
+    "proposed",
+    29.1
+   ],
+   [
+    "burning",
+    29.68
+   ],
+   [
+    "a",
+    30.2
+   ],
+   [
+    "forest",
+    30.27
+   ],
+   [
+    "full",
+    30.71
+   ],
+   [
+    "of",
+    31.0
+   ],
+   [
+    "ammunition",
+    31.15
+   ]
+  ]
+ },
+ {
+  "s": 32.24,
+  "e": 34.12,
+  "text": "The Air Minister reportedly refused.",
+  "words": [
+   [
+    "the",
+    32.24
+   ],
+   [
+    "air",
+    32.42
+   ],
+   [
+    "minister",
+    32.6
+   ],
+   [
+    "reportedly",
+    33.09
+   ],
+   [
+    "refused",
+    33.7
+   ]
+  ]
+ },
+ {
+  "s": 34.5,
+  "e": 35.68,
+  "text": "It was private property.",
+  "words": [
+   [
+    "it",
+    34.5
+   ],
+   [
+    "was",
+    34.62
+   ],
+   [
+    "private",
+    34.8
+   ],
+   [
+    "property",
+    35.21
+   ]
+  ]
+ },
+ {
+  "s": 36.05,
+  "e": 37.78,
+  "text": "The quiet lasted eight months,",
+  "words": [
+   [
+    "the",
+    36.05
+   ],
+   [
+    "quiet",
+    36.26
+   ],
+   [
+    "lasted",
+    36.6
+   ],
+   [
+    "eight",
+    37.02
+   ],
+   [
+    "months",
+    37.37
+   ]
+  ]
+ },
+ {
+  "s": 37.94,
+  "e": 41.09,
+  "text": "until Germany struck France in May 1940.",
+  "words": [
+   [
+    "until",
+    37.94
+   ],
+   [
+    "germany",
+    38.42
+   ],
+   [
+    "struck",
+    39.08
+   ],
+   [
+    "france",
+    39.66
+   ],
+   [
+    "in",
+    40.23
+   ],
+   [
+    "may",
+    40.42
+   ],
+   [
+    "1940",
+    40.71
+   ]
+  ]
+ },
+ {
+  "s": 41.48,
+  "e": 43.16,
+  "text": "Smart patience, or a missed chance?",
+  "words": [
+   [
+    "smart",
+    41.48
+   ],
+   [
+    "patience",
+    41.78
+   ],
+   [
+    "or",
+    42.26
+   ],
+   [
+    "a",
+    42.38
+   ],
+   [
+    "missed",
+    42.44
+   ],
+   [
+    "chance",
+    42.8
+   ]
+  ]
+ }
+]
