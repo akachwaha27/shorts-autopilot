@@ -378,272 +378,6 @@
     }
   },
   "videos": {
-    "2026-11-23-103": {
-      "topic": {
-        "title": "Why do some people sweat so much more than others?",
-        "format": "long",
-        "angle": "Flat-Vector Science"
-      },
-      "package": {
-        "title": "4 Million Sweat Glands: Why Do Some People Sweat More?",
-        "description": "Why do some people sweat so much more than others? This animated explainer shows how your 2 to 4 million sweat glands switch on, why body size, genes and fitness change how much you sweat, and why sweating a lot often means you're fitter.\n\nSources:\nhttps://my.clevelandclinic.org/health/body/eccrine-glands\nhttps://www.livescience.com/8725-women-sweat-effectively-men.html\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3710196\n\nAnimated in the Flat-Vector Science style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#sweat",
-          "#humanbody",
-          "#science"
-        ],
-        "tags": [
-          "why do some people sweat more",
-          "sweat glands",
-          "how sweating works",
-          "why do we sweat",
-          "sweating explained",
-          "heat acclimation",
-          "does sweating mean you are fit",
-          "hypothalamus",
-          "evaporative cooling",
-          "human body facts",
-          "science explained",
-          "animated explainer",
-          "Zorbly AI",
-          "body curiosities"
-        ],
-        "category": "27",
-        "pinned_comment": "Are you the one dripping at the gym or the one who barely sweats? \ud83d\udca7",
-        "thumbnail_text": "SWEATY = FITTER?",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "You have up to four million sweat glands.\nSo why do some people drip,\nwhile others barely look damp?\nPicture two people, same hot room, same workout.\nOne is soaked. The other is fine.\nIt's not about being healthy or unhealthy.\nIt comes down to your body's cooling system,\nand how hard it's been trained.\nLet's start with the hardware.\nYour skin is packed with two to four million sweat glands.\nEach one is a tiny coiled tube,\nburied in your skin like a curly straw.\nThey cover almost your whole body,\nwith the most on your palms, the soles of your feet,\nand your forehead.\nNow here's how they switch on.\nDeep in your brain sits a thermostat called the hypothalamus.\nWhen your core gets even slightly too warm,\nit fires a signal down your nerves.\nThe glands squeeze out salty water onto your skin.\nAnd then comes the clever part.\nSweat doesn't cool you by being wet.\nIt cools you by disappearing.\nWhen it evaporates, it carries heat away with it.\nThat's why a humid day feels so awful.\nThe air is already full of water,\nso your sweat just sits there and drips.\nAnd fresh sweat barely smells at all.\nThe smell comes from bacteria\nmunching on sweat from your armpit glands.\nSo why does one person drip while another stays dry?\nFirst, size.\nA bigger body makes more heat when it moves,\nso it needs more sweat to dump it.\nSecond, your genes.\nSome people simply have more active glands,\nor glands that pump harder.\nThird, men and women tend to differ.\nIn a study in Japan,\nfit men started sweating fastest of everyone,\nand inactive women sweated the least.\nBut here's the twist most people get backwards.\nSweating a lot usually means you're fitter, not less fit.\nA trained body is like an upgraded air conditioner.\nIt turns on sooner,\nbefore you even feel hot,\nand it pumps out more sweat once it gets going.\nHeat training does the same thing.\nSpend around one to two weeks exercising in the heat,\nand your body starts sweating earlier,\npours out more,\nand holds on to more of its salt.\nNow let's talk numbers.\nSitting still on a cool day,\nyou lose a little sweat without ever noticing.\nBut during hard exercise in the heat,\nan adult can sweat more than a litre an hour.\nSome athletes lose two litres or more.\nThat's a big bottle of water,\nleaving your body through your skin.\nAnd every drop that evaporates\npulls a surprising amount of heat out with it.\nSo why does all this matter?\nBecause sweating is one of humanity's superpowers.\nMost furry animals cool down by panting.\nWe cool our whole body surface at once,\nwhich is part of why humans are so good\nat long, slow runs in the heat.\nSo if you're the one dripping at the gym,\ndon't be embarrassed.\nYour cooling system might just be top of the line.\nJust remember to drink water and replace what you lose.\nNext time, why do you have two nostrils,\nand why is one of them always more blocked?\n",
-        "key_facts": [
-          "Humans have about 2-4 million eccrine sweat glands (Cleveland Clinic)",
-          "The hypothalamus acts as the body's thermostat and triggers sweating",
-          "Sweat cools by evaporating; humid air slows evaporation",
-          "Fresh sweat is nearly odourless; smell comes from bacteria breaking down apocrine (armpit) sweat",
-          "Bigger bodies make more heat and sweat more",
-          "2010 Osaka International University study: fit men sweated most readily, inactive women least (LiveScience)",
-          "Fit people start sweating at a lower core temperature and can sweat more (LiveScience, Precision Hydration)",
-          "Heat acclimation over roughly 1-2 weeks: earlier onset, higher sweat rate, more salt conserved",
-          "Hard exercise in heat: over 1 L/hour, some athletes 2 L+ (PMC3710196)"
-        ],
-        "voice": "Kokoro",
-        "format": "long",
-        "style": "Flat-Vector Science"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261123-why-some-sweat",
-      "redos": 0,
-      "updated": "2026-11-24T01:12:46.505135+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Flat-Vector Science style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-23",
-        "name": "2026-11-23-103.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-23",
-        "name": "2026-11-23-103-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,570\nYou have up to four million sweat glands.\n\n2\n00:00:02,930 --> 00:00:04,430\nSo why do some people drip,\n\n3\n00:00:04,800 --> 00:00:06,450\nwhile others barely look damp?\n\n4\n00:00:06,980 --> 00:00:09,990\nPicture two people, same hot room, same workout.\n\n5\n00:00:10,450 --> 00:00:12,440\nOne is soaked. The other is fine.\n\n6\n00:00:12,890 --> 00:00:15,300\nIt's not about being healthy or unhealthy.\n\n7\n00:00:15,650 --> 00:00:18,040\nIt comes down to your body's cooling system,\n\n8\n00:00:18,430 --> 00:00:20,220\nand how hard it's been trained.\n\n9\n00:00:20,600 --> 00:00:22,150\nLet's start with the hardware.\n\n10\n00:00:22,550 --> 00:00:25,940\nYour skin is packed with two to four million sweat glands.\n\n11\n00:00:26,420 --> 00:00:28,280\nEach one is a tiny coiled tube,\n\n12\n00:00:28,740 --> 00:00:31,020\nburied in your skin like a curly straw.\n\n13\n00:00:31,480 --> 00:00:33,390\nThey cover almost your whole body,\n\n14\n00:00:33,890 --> 00:00:36,660\nwith the most on your palms, the soles of your feet,\n\n15\n00:00:36,900 --> 00:00:37,810\nand your forehead.\n\n16\n00:00:38,160 --> 00:00:39,790\nNow here's how they switch on.\n\n17\n00:00:40,240 --> 00:00:44,050\nDeep in your brain sits a thermostat called the hypothalamus.\n\n18\n00:00:44,390 --> 00:00:46,810\nWhen your core gets even slightly too warm,\n\n19\n00:00:47,350 --> 00:00:49,580\nit fires a signal down your nerves.\n\n20\n00:00:49,970 --> 00:00:52,710\nThe glands squeeze out salty water onto your skin.\n\n21\n00:00:53,110 --> 00:00:54,720\nAnd then comes the clever part.\n\n22\n00:00:55,160 --> 00:00:57,190\nSweat doesn't cool you by being wet.\n\n23\n00:00:57,620 --> 00:00:59,370\nIt cools you by disappearing.\n\n24\n00:00:59,730 --> 00:01:02,390\nWhen it evaporates, it carries heat away with it.\n\n25\n00:01:02,840 --> 00:01:05,150\nThat's why a humid day feels so awful.\n\n26\n00:01:05,550 --> 00:01:07,360\nThe air is already full of water,\n\n27\n00:01:07,770 --> 00:01:09,950\nso your sweat just sits there and drips.\n\n28\n00:01:10,420 --> 00:01:12,460\nAnd fresh sweat barely smells at all.\n\n29\n00:01:12,830 --> 00:01:14,450\nThe smell comes from bacteria\n\n30\n00:01:14,850 --> 00:01:17,200\nmunching on sweat from your armpit glands.\n\n31\n00:01:17,570 --> 00:01:20,880\nSo why does one person drip while another stays dry?\n\n32\n00:01:21,390 --> 00:01:22,350\nFirst, size.\n\n33\n00:01:22,690 --> 00:01:25,170\nA bigger body makes more heat when it moves,\n\n34\n00:01:25,520 --> 00:01:27,270\nso it needs more sweat to dump it.\n\n35\n00:01:27,660 --> 00:01:28,880\nSecond, your genes.\n\n36\n00:01:29,260 --> 00:01:31,680\nSome people simply have more active glands,\n\n37\n00:01:32,080 --> 00:01:33,680\nor glands that pump harder.\n\n38\n00:01:34,120 --> 00:01:36,180\nThird, men and women tend to differ.\n\n39\n00:01:36,600 --> 00:01:37,880\nIn a study in Japan,\n\n40\n00:01:38,300 --> 00:01:40,910\nfit men started sweating fastest of everyone,\n\n41\n00:01:41,480 --> 00:01:43,460\nand inactive women sweated the least.\n\n42\n00:01:43,830 --> 00:01:46,700\nBut here's the twist most people get backwards.\n\n43\n00:01:47,050 --> 00:01:50,390\nSweating a lot usually means you're fitter, not less fit.\n\n44\n00:01:50,840 --> 00:01:54,010\nA trained body is like an upgraded air conditioner.\n\n45\n00:01:54,350 --> 00:01:55,650\nIt turns on sooner,\n\n46\n00:01:55,980 --> 00:01:57,260\nbefore you even feel hot,\n\n47\n00:01:57,790 --> 00:02:00,330\nand it pumps out more sweat once it gets going.\n\n48\n00:02:00,790 --> 00:02:02,720\nHeat training does the same thing.\n\n49\n00:02:03,180 --> 00:02:06,300\nSpend around one to two weeks exercising in the heat,\n\n50\n00:02:06,770 --> 00:02:08,780\nand your body starts sweating earlier,\n\n51\n00:02:09,210 --> 00:02:10,150\npours out more,\n\n52\n00:02:10,620 --> 00:02:12,560\nand holds on to more of its salt.\n\n53\n00:02:13,020 --> 00:02:14,460\nNow let's talk numbers.\n\n54\n00:02:14,820 --> 00:02:16,290\nSitting still on a cool day,\n\n55\n00:02:16,760 --> 00:02:19,120\nyou lose a little sweat without ever noticing.\n\n56\n00:02:19,510 --> 00:02:21,640\nBut during hard exercise in the heat,\n\n57\n00:02:22,190 --> 00:02:24,820\nan adult can sweat more than a litre an hour.\n\n58\n00:02:25,240 --> 00:02:27,540\nSome athletes lose two litres or more.\n\n59\n00:02:27,980 --> 00:02:29,450\nThat's a big bottle of water,\n\n60\n00:02:29,900 --> 00:02:31,640\nleaving your body through your skin.\n\n61\n00:02:32,040 --> 00:02:33,800\nAnd every drop that evaporates\n\n62\n00:02:33,880 --> 00:02:36,400\npulls a surprising amount of heat out with it.\n\n63\n00:02:36,800 --> 00:02:38,420\nSo why does all this matter?\n\n64\n00:02:38,860 --> 00:02:41,910\nBecause sweating is one of humanity's superpowers.\n\n65\n00:02:42,320 --> 00:02:44,890\nMost furry animals cool down by panting.\n\n66\n00:02:45,270 --> 00:02:47,600\nWe cool our whole body surface at once,\n\n67\n00:02:48,080 --> 00:02:50,870\nwhich is part of why humans are so good\n\n68\n00:02:51,110 --> 00:02:52,530\nat long, slow runs in the heat.\n\n69\n00:02:53,000 --> 00:02:55,000\nSo if you're the one dripping at the gym,\n\n70\n00:02:55,350 --> 00:02:56,500\ndon't be embarrassed.\n\n71\n00:02:56,900 --> 00:02:59,950\nYour cooling system might just be top of the line.\n\n72\n00:03:00,300 --> 00:03:03,790\nJust remember to drink water and replace what you lose.\n\n73\n00:03:04,180 --> 00:03:06,540\nNext time, why do you have two nostrils,\n\n74\n00:03:06,630 --> 00:03:09,520\nand why is one of them always more blocked?\n\n",
-      "tg_msg": 1209,
-      "approved_by": "auto",
-      "description_full": "Why do some people sweat so much more than others? This animated explainer shows how your 2 to 4 million sweat glands switch on, why body size, genes and fitness change how much you sweat, and why sweating a lot often means you're fitter.\n\nSources:\nhttps://my.clevelandclinic.org/health/body/eccrine-glands\nhttps://www.livescience.com/8725-women-sweat-effectively-men.html\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3710196\n\nAnimated in the Flat-Vector Science style.\n\nFollow Zorbly AI for a new Short every day.\n\n#sweat #humanbody #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Flat-Vector Science style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/EG36G6OjQP8",
-          "private \u00b7 thumbnail \u2705"
-        ]
-      },
-      "uploaded_at": "2026-11-24T01:12:46.505153+00:00",
-      "slot": "2026-11-25T20:15:00+00:00"
-    },
-    "2026-11-24-101": {
-      "topic": {
-        "title": "Why doesn't an egg crack when a hen sits on it?",
-        "format": "animated",
-        "angle": "Brick Toy"
-      },
-      "package": {
-        "title": "An Egg Holds 3 kg, So How Does a Chick Get Out? \ud83d\udc23",
-        "description": "Why doesn't an egg crack when a hen sits on it? The egg's dome shape spreads outside pressure across the whole shell, so an egg squeezed end to end can hold about 3 kg, while a chick pecking one spot from the inside, and pulling calcium from the shell as it grows, breaks out easily.\n\nSources:\nhttps://www.scienceworld.ca/resource/unsqueezable-egg/\nhttps://scienceinsights.org/how-much-force-does-it-take-to-break-an-egg/\nhttps://www.sciencebuddies.org/stem-activities/eggshells-strength\n\nAnimated in the Brick Toy style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#eggs",
-          "#sciencefacts",
-          "#chickens"
-        ],
-        "tags": [
-          "egg shell strength",
-          "why don't eggs break under a hen",
-          "egg dome shape",
-          "how does a chick hatch",
-          "egg arch strength",
-          "squeeze an egg end to end",
-          "eggshell calcium",
-          "chicken facts",
-          "hatching",
-          "science explained",
-          "animal facts",
-          "egg science",
-          "brick animation",
-          "how eggs work"
-        ],
-        "category": "27",
-        "pinned_comment": "Have you ever tried squeezing an egg end to end in one hand? Did it crack? \ud83e\udd5a",
-        "thumbnail_text": "WHY NO CRACK?",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "A hen sits on her eggs for 21 days,\nand they don't crack.\nSo how does a tiny chick break out?\nIt's all about the shape.\nAn egg is a dome, like a stone arch.\nPush on the outside,\nand the force spreads across the whole shell,\nso no single spot takes the load.\nSqueezed end to end,\nan egg can hold about three kilos.\nPlus the hen's weight is shared by the nest and the other eggs.\nFrom the inside, it's a different story.\nThe chick pecks one tiny spot,\nand a dome is weak against a push from inside.\nHere's the clever part.\nThe chick pulls calcium from the shell to build its bones,\nso the shell gets thinner as it grows.\nStrong outside, weak inside.\nSo could you crack an egg squeezing it end to end?\n",
-        "key_facts": [
-          "A chicken egg takes about 21 days to hatch",
-          "The dome/arch shape spreads an outside load across the whole shell",
-          "A fresh egg pressed evenly takes roughly 30-40 N (about 3-4 kg) to break",
-          "A hen's weight is spread over the nest and the clutch",
-          "Pressure from inside on one spot is the shell's weak direction",
-          "During incubation the embryo draws calcium from the shell's inner layers, thinning it"
-        ],
-        "voice": "Kokoro",
-        "format": "animated",
-        "style": "Brick Toy"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261123-egg-hen",
-      "redos": 0,
-      "updated": "2026-11-24T11:05:25.058600+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Brick Toy style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-101.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-101-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,880\nA hen sits on her eggs for 21 days,\n\n2\n00:00:03,260 --> 00:00:04,280\nand they don't crack.\n\n3\n00:00:04,740 --> 00:00:06,680\nSo how does a tiny chick break out?\n\n4\n00:00:07,190 --> 00:00:08,440\nIt's all about the shape.\n\n5\n00:00:08,890 --> 00:00:11,250\nAn egg is a dome, like a stone arch.\n\n6\n00:00:11,670 --> 00:00:12,900\nPush on the outside,\n\n7\n00:00:13,180 --> 00:00:15,220\nand the force spreads across the whole shell,\n\n8\n00:00:15,700 --> 00:00:17,920\nso no single spot takes the load.\n\n9\n00:00:18,300 --> 00:00:19,530\nSqueezed end to end,\n\n10\n00:00:19,910 --> 00:00:22,080\nan egg can hold about three kilos.\n\n11\n00:00:22,460 --> 00:00:25,920\nPlus the hen's weight is shared by the nest and the other eggs.\n\n12\n00:00:26,320 --> 00:00:28,450\nFrom the inside, it's a different story.\n\n13\n00:00:28,870 --> 00:00:30,680\nThe chick pecks one tiny spot,\n\n14\n00:00:31,170 --> 00:00:33,830\nand a dome is weak against a push from inside.\n\n15\n00:00:34,290 --> 00:00:35,640\nHere's the clever part.\n\n16\n00:00:35,930 --> 00:00:39,070\nThe chick pulls calcium from the shell to build its bones,\n\n17\n00:00:39,520 --> 00:00:41,660\nso the shell gets thinner as it grows.\n\n18\n00:00:42,000 --> 00:00:43,880\nStrong outside, weak inside.\n\n19\n00:00:44,170 --> 00:00:46,810\nSo could you crack an egg squeezing it end to end?\n\n",
-      "tg_msg": 1211,
-      "approved_by": "auto",
-      "description_full": "Why doesn't an egg crack when a hen sits on it? The egg's dome shape spreads outside pressure across the whole shell, so an egg squeezed end to end can hold about 3 kg, while a chick pecking one spot from the inside, and pulling calcium from the shell as it grows, breaks out easily.\n\nSources:\nhttps://www.scienceworld.ca/resource/unsqueezable-egg/\nhttps://scienceinsights.org/how-much-force-does-it-take-to-break-an-egg/\nhttps://www.sciencebuddies.org/stem-activities/eggshells-strength\n\nAnimated in the Brick Toy style.\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #eggs #sciencefacts #chickens\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Brick Toy style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/xvtUrMRhmzs",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "skipped (not configured)"
-        ],
-        "Facebook": [
-          null,
-          "skipped (not configured)"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-11-24T11:05:25.058618+00:00",
-      "slot": "2026-11-26T00:15:00+00:00"
-    },
-    "2026-11-24-102": {
-      "topic": {
-        "title": "How does a snail crawl on just one foot?",
-        "format": "animated",
-        "angle": "Kawaii Anime"
-      },
-      "package": {
-        "title": "How Does a Snail Move on Just 1 Foot? \ud83d\udc0c",
-        "description": "How do snails move on one foot? Waves of muscle ripple along a snail's foot while its slime acts as glue under the still parts and turns runny where a wave pushes, so the snail slides forward at roughly a millimetre a second.\n\nSources:\nhttps://www.nature.com/articles/285160a0\nhttps://www.popsci.com/environment/why-snail-slug-slow/\nhttps://scienceinsights.org/how-fast-can-a-snail-travel-the-science-explained/\n\nAnimated in the Kawaii Anime style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#snail",
-          "#animalfacts",
-          "#science"
-        ],
-        "tags": [
-          "how do snails move",
-          "snail slime",
-          "snail foot",
-          "how snails crawl",
-          "snail mucus",
-          "pedal waves",
-          "snail facts",
-          "animal facts",
-          "why is snail slime sticky",
-          "how fast is a snail",
-          "snail science",
-          "gastropod locomotion",
-          "explainer"
-        ],
-        "category": "27",
-        "pinned_comment": "Would you trade your two feet for one slimy snail foot? \ud83d\udc0c Be honest.",
-        "thumbnail_text": "GLUE OR SLIDE?",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "A snail never lifts its one foot.\nCan you guess how it moves?\nPut a snail on glass and look underneath.\nDark stripes ripple along the sole,\nfrom the tail toward the head.\nThose are waves of muscle,\nsqueezing and stretching the foot.\nBut the real trick is the slime.\nUnder the still parts of the foot,\nit's thick and sticky, like glue.\nWhere a wave pushes on it,\nit turns runny and slippery.\nSo each wave slides forward on liquid,\nwhile the rest stays stuck down.\nGlue, slide, glue, slide.\nThat grip lets a snail climb straight up a stem,\nor hang under a leaf.\nThe catch? It's slow.\nRoughly one millimetre a second.\nSo would you trade your two feet\nfor one slimy one?",
-        "key_facts": [
-          "Snails crawl on one muscular foot; waves of muscle contraction (pedal waves) ripple along the sole, tail to head (Conversation/PopSci; ScienceInsights)",
-          "Pedal mucus acts as a glue for adhesion, and shear-thins to flow where a wave passes, then re-gels (Denny 1980, Nature; ScienceInsights)",
-          "Adhesion lets snails resist gravity on plants (Denny 1980)",
-          "A common garden snail moves roughly 1 mm per second (ScienceInsights; sources vary)"
-        ],
-        "voice": "Kokoro",
-        "format": "animated",
-        "style": "Kawaii Anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261123-snail-foot",
-      "redos": 0,
-      "updated": "2026-11-24T11:05:28.883896+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Kawaii Anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-102.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-102-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,250\nA snail never lifts its one foot.\n\n2\n00:00:02,620 --> 00:00:04,130\nCan you guess how it moves?\n\n3\n00:00:04,700 --> 00:00:07,050\nPut a snail on glass and look underneath.\n\n4\n00:00:07,410 --> 00:00:09,450\nDark stripes ripple along the sole,\n\n5\n00:00:09,810 --> 00:00:11,290\nfrom the tail toward the head.\n\n6\n00:00:11,710 --> 00:00:13,130\nThose are waves of muscle,\n\n7\n00:00:13,470 --> 00:00:15,140\nsqueezing and stretching the foot.\n\n8\n00:00:15,600 --> 00:00:17,370\nBut the real trick is the slime.\n\n9\n00:00:17,780 --> 00:00:19,920\nUnder the still parts of the foot,\n\n10\n00:00:19,980 --> 00:00:21,440\nit's thick and sticky, like glue.\n\n11\n00:00:21,820 --> 00:00:23,140\nWhere a wave pushes on it,\n\n12\n00:00:23,490 --> 00:00:25,060\nit turns runny and slippery.\n\n13\n00:00:25,420 --> 00:00:27,720\nSo each wave slides forward on liquid,\n\n14\n00:00:28,160 --> 00:00:29,850\nwhile the rest stays stuck down.\n\n15\n00:00:30,320 --> 00:00:31,900\nGlue, slide, glue, slide.\n\n16\n00:00:32,180 --> 00:00:34,790\nThat grip lets a snail climb straight up a stem,\n\n17\n00:00:35,240 --> 00:00:36,560\nor hang under a leaf.\n\n18\n00:00:36,990 --> 00:00:38,270\nThe catch? It's slow.\n\n19\n00:00:38,650 --> 00:00:40,660\nRoughly one millimetre a second.\n\n20\n00:00:41,100 --> 00:00:42,510\nSo would you trade your two feet\n\n21\n00:00:42,590 --> 00:00:43,780\nfor one slimy one?\n\n",
-      "tg_msg": 1212,
-      "approved_by": "auto",
-      "description_full": "How do snails move on one foot? Waves of muscle ripple along a snail's foot while its slime acts as glue under the still parts and turns runny where a wave pushes, so the snail slides forward at roughly a millimetre a second.\n\nSources:\nhttps://www.nature.com/articles/285160a0\nhttps://www.popsci.com/environment/why-snail-slug-slow/\nhttps://scienceinsights.org/how-fast-can-a-snail-travel-the-science-explained/\n\nAnimated in the Kawaii Anime style.\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #snail #animalfacts #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Kawaii Anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/0HZ1metkgig",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "skipped (not configured)"
-        ],
-        "Facebook": [
-          null,
-          "skipped (not configured)"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-11-24T11:05:28.883915+00:00",
-      "slot": "2026-11-26T02:15:00+00:00"
-    },
     "2026-11-24-103": {
       "topic": {
         "title": "Why do squirrels bury nuts they never dig up?",
@@ -3130,12 +2864,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261201-bat-crowd",
       "redos": 0,
-      "updated": "2026-12-02T12:29:21.547104+00:00",
+      "updated": "2026-12-02T14:37:42.112652+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3150,7 +2884,29 @@
         "name": "2026-12-02-101-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:01,570\nYour sonar would fail here.\n\n2\n00:00:01,920 --> 00:00:04,700\nNinety-four percent of these bats' calls get jammed.\n\n3\n00:00:05,130 --> 00:00:06,300\nSo why don't they crash?\n\n4\n00:00:06,780 --> 00:00:08,160\nA bat sees by shouting.\n\n5\n00:00:08,580 --> 00:00:10,760\nIt squeaks, then listens for the echo.\n\n6\n00:00:11,190 --> 00:00:12,980\nPicture thousands leaving one cave,\n\n7\n00:00:13,370 --> 00:00:14,590\nall shouting at once.\n\n8\n00:00:14,940 --> 00:00:18,570\nScientists in Israel put tiny trackers and microphones\n\n9\n00:00:18,840 --> 00:00:21,240\non greater mouse-tailed bats to find out.\n\n10\n00:00:21,660 --> 00:00:23,620\nWithin five seconds of leaving the cave,\n\n11\n00:00:24,030 --> 00:00:26,010\nthe bats spread out from the packed middle.\n\n12\n00:00:26,360 --> 00:00:27,510\nAnd they changed their calls:\n\n13\n00:00:27,900 --> 00:00:29,900\nshorter, quieter, and higher pitched.\n\n14\n00:00:30,280 --> 00:00:32,290\nEach bat mostly hears the one in front.\n\n15\n00:00:32,740 --> 00:00:35,500\nIt's like driving by watching just the car ahead.\n\n16\n00:00:35,890 --> 00:00:37,630\nSo if you flew blind in a crowd,\n\n17\n00:00:38,060 --> 00:00:38,890\nwho would you follow?\n\n",
-      "tg_msg": 1272
+      "tg_msg": 1272,
+      "approved_by": "auto",
+      "description_full": "How do bats not crash into each other in the dark when 94% of their echolocation calls get jammed? Leaving the cave, they spread out and switch to shorter, quieter, higher-pitched calls that focus on the bat right in front.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #bats #science\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #animals #bats #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/TlVPVJfD-vw",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "skipped (not configured)"
+        ],
+        "Facebook": [
+          null,
+          "skipped (not configured)"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-02T14:37:42.112667+00:00",
+      "slot": "2026-12-03T02:15:00+00:00"
     },
     "2026-12-02-102": {
       "topic": {
@@ -3200,12 +2956,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261201-phoney-war",
       "redos": 0,
-      "updated": "2026-12-02T12:29:32.050693+00:00",
+      "updated": "2026-12-02T14:37:46.562950+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3220,7 +2976,29 @@
         "name": "2026-12-02-102-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,310\nWhy did Britain bomb Germany with paper?\n\n2\n00:00:02,880 --> 00:00:04,330\nGermany invaded Poland,\n\n3\n00:00:04,440 --> 00:00:06,420\nso Britain and France declared war.\n\n4\n00:00:06,760 --> 00:00:08,080\nThen almost nothing happened.\n\n5\n00:00:08,460 --> 00:00:11,170\nFrench troops pushed eight kilometers into Germany,\n\n6\n00:00:11,310 --> 00:00:12,920\ntook a dozen villages,\n\n7\n00:00:13,010 --> 00:00:13,490\nand walked back.\n\n8\n00:00:13,860 --> 00:00:16,570\nRAF bombers flew over German towns\n\n9\n00:00:16,630 --> 00:00:18,300\ndropping leaflets, not bombs.\n\n10\n00:00:18,760 --> 00:00:20,490\nThe press called it the Confetti War.\n\n11\n00:00:20,970 --> 00:00:21,630\nWhy wait?\n\n12\n00:00:22,170 --> 00:00:23,950\nFrance planned a defensive war,\n\n13\n00:00:24,100 --> 00:00:26,390\nBritain was still building its army,\n\n14\n00:00:26,460 --> 00:00:28,310\nand both feared bombs on their own cities.\n\n15\n00:00:28,730 --> 00:00:31,880\nOne MP proposed burning a forest full of ammunition.\n\n16\n00:00:32,240 --> 00:00:34,120\nThe Air Minister reportedly refused.\n\n17\n00:00:34,500 --> 00:00:35,680\nIt was private property.\n\n18\n00:00:36,050 --> 00:00:37,780\nThe quiet lasted eight months,\n\n19\n00:00:37,940 --> 00:00:41,090\nuntil Germany struck France in May 1940.\n\n20\n00:00:41,480 --> 00:00:43,160\nSmart patience, or a missed chance?\n\n",
-      "tg_msg": 1273
+      "tg_msg": 1273,
+      "approved_by": "auto",
+      "description_full": "Why did Britain declare war on Germany in 1939 and then drop leaflets instead of bombs during the Phoney War?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #history #ww2 #phoneywar\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #history #ww2 #phoneywar\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/mz3EEhxqo3M",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "skipped (not configured)"
+        ],
+        "Facebook": [
+          null,
+          "skipped (not configured)"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-02T14:37:46.562964+00:00",
+      "slot": "2026-12-03T17:15:00+00:00"
     },
     "2026-12-02-103": {
       "topic": {
@@ -3270,12 +3048,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261202-skunk-bath",
       "redos": 0,
-      "updated": "2026-12-02T12:29:39.259976+00:00",
+      "updated": "2026-12-02T14:37:51.127394+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3290,7 +3068,29 @@
         "name": "2026-12-02-103-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:03,020\nWhy does your skunked dog stink again after a bath?\n\n2\n00:00:03,530 --> 00:00:05,510\nThe spray is loaded with thiols,\n\n3\n00:00:05,930 --> 00:00:08,940\nsulfur molecules you can smell half a mile away.\n\n4\n00:00:09,310 --> 00:00:10,760\nBut skunks hate wasting it.\n\n5\n00:00:11,200 --> 00:00:12,590\nFirst they stamp and hiss,\n\n6\n00:00:12,900 --> 00:00:14,020\nthen lift the tail.\n\n7\n00:00:14,460 --> 00:00:16,660\nSpotted skunks even do a handstand.\n\n8\n00:00:17,140 --> 00:00:20,910\nIgnore that, and two tiny nozzles fire about ten feet.\n\n9\n00:00:21,390 --> 00:00:23,360\nSome of the spray is thioacetates,\n\n10\n00:00:23,700 --> 00:00:25,170\nwhich barely smell at all.\n\n11\n00:00:25,600 --> 00:00:28,250\nAdd water, and they turn into fresh thiols.\n\n12\n00:00:28,710 --> 00:00:30,580\nSo the bath wakes the stink back up.\n\n13\n00:00:30,940 --> 00:00:33,240\nOne big blast nearly empties the tank,\n\n14\n00:00:33,740 --> 00:00:35,730\nand refilling takes up to ten days.\n\n15\n00:00:36,120 --> 00:00:37,930\nSo, would you still grab the hose?\n\n",
-      "tg_msg": 1274
+      "tg_msg": 1274,
+      "approved_by": "auto",
+      "description_full": "Why does a skunked dog stink all over again after a bath? Skunk spray hides odorless thioacetates that turn back into smelly thiols when they get wet.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #skunk #science\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #animals #skunk #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/mbro-j9FON8",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "skipped (not configured)"
+        ],
+        "Facebook": [
+          null,
+          "skipped (not configured)"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-02T14:37:51.127409+00:00",
+      "slot": "2026-12-03T20:15:00+00:00"
     }
   },
   "history": [
