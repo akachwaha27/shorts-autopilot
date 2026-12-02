@@ -1,0 +1,553 @@
+[
+ {
+  "s": 0.25,
+  "e": 1.57,
+  "text": "Your sonar would fail here.",
+  "words": [
+   [
+    "your",
+    0.25
+   ],
+   [
+    "sonar",
+    0.49
+   ],
+   [
+    "would",
+    0.79
+   ],
+   [
+    "fail",
+    1.09
+   ],
+   [
+    "here",
+    1.33
+   ]
+  ]
+ },
+ {
+  "s": 1.92,
+  "e": 4.7,
+  "text": "Ninety-four percent of these bats' calls get jammed.",
+  "words": [
+   [
+    "ninetyfour",
+    1.92
+   ],
+   [
+    "percent",
+    2.58
+   ],
+   [
+    "of",
+    3.05
+   ],
+   [
+    "these",
+    3.18
+   ],
+   [
+    "bats",
+    3.51
+   ],
+   [
+    "calls",
+    3.78
+   ],
+   [
+    "get",
+    4.11
+   ],
+   [
+    "jammed",
+    4.3
+   ]
+  ]
+ },
+ {
+  "s": 5.13,
+  "e": 6.3,
+  "text": "So why don't they crash?",
+  "words": [
+   [
+    "so",
+    5.13
+   ],
+   [
+    "why",
+    5.26
+   ],
+   [
+    "dont",
+    5.45
+   ],
+   [
+    "they",
+    5.71
+   ],
+   [
+    "crash",
+    5.97
+   ]
+  ]
+ },
+ {
+  "s": 6.78,
+  "e": 8.16,
+  "text": "A bat sees by shouting.",
+  "words": [
+   [
+    "a",
+    6.78
+   ],
+   [
+    "bat",
+    6.86
+   ],
+   [
+    "sees",
+    7.09
+   ],
+   [
+    "by",
+    7.4
+   ],
+   [
+    "shouting",
+    7.55
+   ]
+  ]
+ },
+ {
+  "s": 8.58,
+  "e": 10.76,
+  "text": "It squeaks, then listens for the echo.",
+  "words": [
+   [
+    "it",
+    8.58
+   ],
+   [
+    "squeaks",
+    8.73
+   ],
+   [
+    "then",
+    9.24
+   ],
+   [
+    "listens",
+    9.53
+   ],
+   [
+    "for",
+    10.04
+   ],
+   [
+    "the",
+    10.25
+   ],
+   [
+    "echo",
+    10.47
+   ]
+  ]
+ },
+ {
+  "s": 11.19,
+  "e": 12.98,
+  "text": "Picture thousands leaving one cave,",
+  "words": [
+   [
+    "picture",
+    11.19
+   ],
+   [
+    "thousands",
+    11.6
+   ],
+   [
+    "leaving",
+    12.14
+   ],
+   [
+    "one",
+    12.56
+   ],
+   [
+    "cave",
+    12.74
+   ]
+  ]
+ },
+ {
+  "s": 13.37,
+  "e": 14.59,
+  "text": "all shouting at once.",
+  "words": [
+   [
+    "all",
+    13.37
+   ],
+   [
+    "shouting",
+    13.58
+   ],
+   [
+    "at",
+    14.16
+   ],
+   [
+    "once",
+    14.3
+   ]
+  ]
+ },
+ {
+  "s": 14.94,
+  "e": 18.57,
+  "text": "Scientists in Israel put tiny trackers and microphones",
+  "words": [
+   [
+    "scientists",
+    14.94
+   ],
+   [
+    "in",
+    15.71
+   ],
+   [
+    "israel",
+    15.86
+   ],
+   [
+    "put",
+    16.33
+   ],
+   [
+    "tiny",
+    16.56
+   ],
+   [
+    "trackers",
+    16.87
+   ],
+   [
+    "and",
+    17.49
+   ],
+   [
+    "microphones",
+    17.72
+   ]
+  ]
+ },
+ {
+  "s": 18.84,
+  "e": 21.24,
+  "text": "on greater mouse-tailed bats to find out.",
+  "words": [
+   [
+    "on",
+    18.84
+   ],
+   [
+    "greater",
+    18.98
+   ],
+   [
+    "mousetailed",
+    19.49
+   ],
+   [
+    "bats",
+    20.3
+   ],
+   [
+    "to",
+    20.59
+   ],
+   [
+    "find",
+    20.73
+   ],
+   [
+    "out",
+    21.02
+   ]
+  ]
+ },
+ {
+  "s": 21.66,
+  "e": 23.62,
+  "text": "Within five seconds of leaving the cave,",
+  "words": [
+   [
+    "within",
+    21.66
+   ],
+   [
+    "five",
+    22.02
+   ],
+   [
+    "seconds",
+    22.26
+   ],
+   [
+    "of",
+    22.67
+   ],
+   [
+    "leaving",
+    22.79
+   ],
+   [
+    "the",
+    23.21
+   ],
+   [
+    "cave",
+    23.39
+   ]
+  ]
+ },
+ {
+  "s": 24.03,
+  "e": 26.01,
+  "text": "the bats spread out from the packed middle.",
+  "words": [
+   [
+    "the",
+    24.03
+   ],
+   [
+    "bats",
+    24.2
+   ],
+   [
+    "spread",
+    24.43
+   ],
+   [
+    "out",
+    24.77
+   ],
+   [
+    "from",
+    24.94
+   ],
+   [
+    "the",
+    25.16
+   ],
+   [
+    "packed",
+    25.33
+   ],
+   [
+    "middle",
+    25.67
+   ]
+  ]
+ },
+ {
+  "s": 26.36,
+  "e": 27.51,
+  "text": "And they changed their calls:",
+  "words": [
+   [
+    "and",
+    26.36
+   ],
+   [
+    "they",
+    26.5
+   ],
+   [
+    "changed",
+    26.7
+   ],
+   [
+    "their",
+    27.03
+   ],
+   [
+    "calls",
+    27.27
+   ]
+  ]
+ },
+ {
+  "s": 27.9,
+  "e": 29.9,
+  "text": "shorter, quieter, and higher pitched.",
+  "words": [
+   [
+    "shorter",
+    27.9
+   ],
+   [
+    "quieter",
+    28.37
+   ],
+   [
+    "and",
+    28.84
+   ],
+   [
+    "higher",
+    29.04
+   ],
+   [
+    "pitched",
+    29.44
+   ]
+  ]
+ },
+ {
+  "s": 30.28,
+  "e": 32.29,
+  "text": "Each bat mostly hears the one in front.",
+  "words": [
+   [
+    "each",
+    30.28
+   ],
+   [
+    "bat",
+    30.54
+   ],
+   [
+    "mostly",
+    30.74
+   ],
+   [
+    "hears",
+    31.13
+   ],
+   [
+    "the",
+    31.45
+   ],
+   [
+    "one",
+    31.65
+   ],
+   [
+    "in",
+    31.84
+   ],
+   [
+    "front",
+    31.97
+   ]
+  ]
+ },
+ {
+  "s": 32.74,
+  "e": 35.5,
+  "text": "It's like driving by watching just the car ahead.",
+  "words": [
+   [
+    "its",
+    32.74
+   ],
+   [
+    "like",
+    32.95
+   ],
+   [
+    "driving",
+    33.23
+   ],
+   [
+    "by",
+    33.73
+   ],
+   [
+    "watching",
+    33.87
+   ],
+   [
+    "just",
+    34.44
+   ],
+   [
+    "the",
+    34.72
+   ],
+   [
+    "car",
+    34.93
+   ],
+   [
+    "ahead",
+    35.14
+   ]
+  ]
+ },
+ {
+  "s": 35.89,
+  "e": 37.63,
+  "text": "So if you flew blind in a crowd,",
+  "words": [
+   [
+    "so",
+    35.89
+   ],
+   [
+    "if",
+    36.03
+   ],
+   [
+    "you",
+    36.18
+   ],
+   [
+    "flew",
+    36.39
+   ],
+   [
+    "blind",
+    36.68
+   ],
+   [
+    "in",
+    37.05
+   ],
+   [
+    "a",
+    37.19
+   ],
+   [
+    "crowd",
+    37.26
+   ]
+  ]
+ },
+ {
+  "s": 38.06,
+  "e": 38.89,
+  "text": "who would you follow?",
+  "words": [
+   [
+    "who",
+    38.06
+   ],
+   [
+    "would",
+    38.2
+   ],
+   [
+    "you",
+    38.45
+   ],
+   [
+    "follow",
+    38.6
+   ]
+  ]
+ }
+]

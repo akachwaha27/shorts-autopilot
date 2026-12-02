@@ -2349,5 +2349,23 @@
   "first_frame": "Low dusk sky over a German town: a big olive RAF twin-engine bomber fully drawn and centred with its bay open, leaflets already falling over the rooftops and steeple, 8 MONTHS, / NO BATTLE at full size; plane bobbing with speed lines from frame 0",
   "drop": "drop/20261201-phoney-war",
   "notes": "12:37 story-bank slot (17:37 UTC): next unmade story-bank topic (Why Britain declared war in 1939 but didn't fight for 8 months). Serious muted autumn palette, 9 scenes, leaflet-flurry wipes. No storyboard step (unattended run)."
+ },
+ {
+  "date": "2026-12-01",
+  "id": "20261201-bat-crowd",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "How do bats not crash into each other in the dark? (Goldshtein, Mazar & Yovel, PNAS 31 Mar 2025: greater mouse-tailed bats, Hula Valley, Israel; trackers logging position every second, some with ultrasonic microphones; ~94% of calls jammed on leaving the cave; within 5 s bats fanned out from the dense core and emitted shorter, weaker, higher-frequency calls, focusing on the bat ahead)",
+  "title": "How Do Bats Beat 94% Sonar Jamming? 🦇",
+  "seconds": 39.9,
+  "words": 108,
+  "voice": "af_bella",
+  "sheet_id": "S131",
+  "proven_by": "Blippi: Blippi Wonders - Learn How Bats See In The Dark! (zoq-VIp7bLw, 1,400,344 views; YouTube search via Everygen)",
+  "recipe": "MinuteEarth Short 5.0x 'Why Don't Birds Cause MORE Crashes?' (animal crowd-collision question) in the Zorbly animal lane; 'How do <animal> beat <number> <thing>?' 37 chars + number + one emoji (title.py 100); first frame = finished chibi bat, wings spread, in a jammed swarm at a cave + BLIND RUSH HOUR",
+  "hook_score": 65,
+  "title_score": 100,
+  "first_frame": "finished chibi greater mouse-tailed bat, wings spread and centered, shouting sound arcs inside a swarm of mini bats with red jam zigzags in front of a sunset cave, 'BLIND / RUSH HOUR' at full size",
+  "storyboard": "none (unattended run)"
  }
 ]

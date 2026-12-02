@@ -1,0 +1,51 @@
+{
+ "kind": "short",
+ "title": "How Do Bats Beat 94% Sonar Jamming? 🦇",
+ "description": "How do bats not crash into each other in the dark when 94% of their echolocation calls get jammed? Leaving the cave, they spread out and switch to shorter, quieter, higher-pitched calls that focus on the bat right in front.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #bats #science",
+ "hashtags": [
+  "#shorts",
+  "#animals",
+  "#bats",
+  "#science"
+ ],
+ "tags": [
+  "how do bats not crash",
+  "bat echolocation",
+  "echolocation jamming",
+  "bats in the dark",
+  "bat swarm",
+  "greater mouse-tailed bat",
+  "how bats see with sound",
+  "animal facts",
+  "bat facts",
+  "science shorts",
+  "kawaii animation",
+  "why don't bats collide",
+  "cocktail party problem bats"
+ ],
+ "pinned_comment": "If you had to fly blind in a crowd, who would you follow? 🦇",
+ "thumbnail_text": "BLIND RUSH HOUR",
+ "style": "kawaii-anime",
+ "topic": "How do bats not crash into each other in the dark? (Goldshtein, Mazar & Yovel, PNAS 31 Mar 2025: greater mouse-tailed bats, Hula Valley, Israel; trackers logging position every second, some with ultrasonic microphones; ~94% of calls jammed on leaving the cave; within 5 s bats fanned out from the dense core and emitted shorter, weaker, higher-frequency calls, focusing on the bat ahead)",
+ "script": "Your sonar would fail here. Ninety-four percent of these bats' calls get jammed. So why don't they crash? A bat sees by shouting. It squeaks, then listens for the echo. Picture thousands leaving one cave, all shouting at once. Scientists in Israel put tiny trackers and microphones on greater mouse-tailed bats to find out. Within five seconds of leaving the cave, the bats spread out from the packed middle. And they changed their calls: shorter, quieter, and higher pitched. Each bat mostly hears the one in front. It's like driving by watching just the car ahead. So if you flew blind in a crowd, who would you follow?",
+ "key_facts": [
+  "Greater mouse-tailed bats (Rhinopoma microphyllum) were tracked emerging from a cave in Israel's Hula Valley (PNAS, 31 March 2025; Goldshtein, Mazar, Yovel)",
+  "Trackers logged each bat's position every second; some carried ultrasonic microphones recording the bat's soundscape",
+  "About 94% of echolocation calls were jammed as bats left the cave",
+  "Within about five seconds of leaving the cave, jamming dropped significantly as bats fanned out from the dense core while keeping the group structure",
+  "Bats emitted shorter, weaker, higher-frequency calls, interpreted as focusing on the nearest bat ahead to avoid collisions"
+ ],
+ "sources": [
+  "https://www.eurekalert.org/news-releases/1078371",
+  "https://www.popsci.com/environment/how-bats-avoid-crashing/",
+  "https://elifesciences.org/digests/105571/how-bats-beat-acoustic-jamming"
+ ],
+ "category": "27",
+ "proven_by": "Blippi: Blippi Wonders - Learn How Bats See In The Dark! (zoq-VIp7bLw, 1,400,344 views; YouTube search via Everygen)",
+ "recipe": "MinuteEarth Short 5.0x 'Why Don't Birds Cause MORE Crashes?' (animal crowd-collision question) in the Zorbly animal lane; 'How do <animal> beat <number> <thing>?' 37 chars + number + one emoji (title.py 100); first frame = finished chibi bat, wings spread, in a jammed swarm at a cave + BLIND RUSH HOUR",
+ "hook_score": 65,
+ "title_score": 100,
+ "voice": "af_bella",
+ "sheet_id": "S131",
+ "first_frame": "finished chibi greater mouse-tailed bat, wings spread and centered, shouting sound arcs inside a swarm of mini bats with red jam zigzags in front of a sunset cave, 'BLIND / RUSH HOUR' at full size"
+}
