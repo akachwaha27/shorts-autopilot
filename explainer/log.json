@@ -2387,5 +2387,23 @@
   "drop": "drop/20261202-skunk-bath",
   "storyboard": "none (unattended run)",
   "notes": "5:37 ET animal/body slot (10:38 UTC). pick.py offered S001 train tracks (not animal/body) and S012 birds sleeping in flight (already covered in the Oct 9 animal-sleep top 5), so added S145 skunk from a 2.1M-view Peekaboo Kidz video in reference_signals (Everygen out of credits, so no fresh YouTube search). 8 scenes, heart/star iris wipes, pastel bathroom/lab/meadow/night palettes."
+ },
+ {
+  "date": "2026-12-02",
+  "id": "20261202-four-day-war",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "India-Pakistan May 2025 four-day conflict (22 Apr 2025 Pahalgam attack, 26 civilians killed; India blamed Pakistan-backed militants, Pakistan denied and called it a false flag; 7 May Operation Sindoor: India struck nine sites it called militant camps in ~25 minutes (01:05-01:30 IST); Pakistan said civilian areas incl. mosques were hit and called it an act of war; drones and missiles both ways 7-10 May incl. air bases; 10 May ceasefire from 17:00 IST, announced first by Trump on social media before either government; India: agreed directly via existing military channels (DGMO call); Pakistan's PM credited Trump's role; both claimed victory)",
+  "title": "How Did the 2025 India-Pakistan War End? 🕊️",
+  "seconds": 45.0,
+  "words": 112,
+  "voice": "af_heart",
+  "sheet_id": null,
+  "proven_by": "Indian Defence Updates: JF-17 Shot Down, PL-15 Missile Recovered, SCALP Strike, Operation Sindoor (66FzuOa4d_s, 1.48M views, 11.6x, per vidIQ public stats page)",
+  "recipe": "12:37 story slot: 'How did...' question with the year and the two countries people search for, one emoji, 43 chars (title.py 98); first frame = finished phone with a CEASEFIRE post + dove, two officials, 4 DAYS. / ONE POST. at full size",
+  "hook_score": 41,
+  "title_score": 98,
+  "first_frame": "Dusk hills with a big smartphone centred showing a CEASEFIRE post and a white dove, an Indian and a Pakistani official looking up at it from left and right, 4 DAYS. / ONE POST. at full size; camera already pushing in",
+  "notes": "12:37 story-bank slot; took 'India-Pakistan May 2025 four-day conflict' (Kohima still unproven; earlier bank items made). vidIQ connector needs reconnecting, proven_by read from vidIQ's public stats page. Neutral framing: each side's stated position, Trump post shown as a generic avatar. No storyboard (unattended run)."
  }
 ]
