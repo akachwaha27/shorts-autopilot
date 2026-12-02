@@ -2367,5 +2367,25 @@
   "title_score": 100,
   "first_frame": "finished chibi greater mouse-tailed bat, wings spread and centered, shouting sound arcs inside a swarm of mini bats with red jam zigzags in front of a sunset cave, 'BLIND / RUSH HOUR' at full size",
   "storyboard": "none (unattended run)"
+ },
+ {
+  "date": "2026-12-02",
+  "id": "20261202-skunk-bath",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why does a skunked dog stink again when wet? (skunk spray = thiols, sulfur compounds detectable ~half a mile away; also odorless thioacetates that become thiols on contact with water, so a sprayed pet re-stinks after a bath; warnings: stamping, hissing, tail raised; spotted skunks do a handstand; two aimable nozzles, ~10 ft accepted range; one spray can nearly deplete the glands, refill up to 10 days)",
+  "title": "Why Do Skunked Dogs Stink When Wet? 🦨",
+  "seconds": 38.9,
+  "words": 103,
+  "voice": "am_michael",
+  "sheet_id": "S145",
+  "proven_by": "Peekaboo Kidz: Stinkiest Animal Facts | What if a Skunk Sprays On You? (i-C8P9H86Ps, 2,141,906 views; content/reference_signals.json, Dec 1 2026)",
+  "recipe": "5:37 ET animal slot: plain 'Why do <animal-thing> <verb> when <condition>?' 37 chars + one emoji (title.py 94), Zorbly animal lane; first frame = finished puppy in a sudsy tub with stink waves + JUST ADD WATER?!",
+  "hook_score": 44,
+  "title_score": 94,
+  "first_frame": "lilac tiled bathroom: big clawfoot tub centered with a soaked chibi puppy in suds, green stink waves curling up, a skunk peeking through the moonlit window, 'JUST ADD / WATER?!' at full size; puppy bobbing and bubbles rising from frame 0",
+  "drop": "drop/20261202-skunk-bath",
+  "storyboard": "none (unattended run)",
+  "notes": "5:37 ET animal/body slot (10:38 UTC). pick.py offered S001 train tracks (not animal/body) and S012 birds sleeping in flight (already covered in the Oct 9 animal-sleep top 5), so added S145 skunk from a 2.1M-view Peekaboo Kidz video in reference_signals (Everygen out of credits, so no fresh YouTube search). 8 scenes, heart/star iris wipes, pastel bathroom/lab/meadow/night palettes."
  }
 ]

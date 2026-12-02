@@ -1,0 +1,519 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.02,
+  "text": "Why does your skunked dog stink again after a bath?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "does",
+    0.45
+   ],
+   [
+    "your",
+    0.72
+   ],
+   [
+    "skunked",
+    0.99
+   ],
+   [
+    "dog",
+    1.46
+   ],
+   [
+    "stink",
+    1.67
+   ],
+   [
+    "again",
+    2.0
+   ],
+   [
+    "after",
+    2.34
+   ],
+   [
+    "a",
+    2.68
+   ],
+   [
+    "bath",
+    2.75
+   ]
+  ]
+ },
+ {
+  "s": 3.53,
+  "e": 5.51,
+  "text": "The spray is loaded with thiols,",
+  "words": [
+   [
+    "the",
+    3.53
+   ],
+   [
+    "spray",
+    3.75
+   ],
+   [
+    "is",
+    4.14
+   ],
+   [
+    "loaded",
+    4.29
+   ],
+   [
+    "with",
+    4.74
+   ],
+   [
+    "thiols",
+    5.05
+   ]
+  ]
+ },
+ {
+  "s": 5.93,
+  "e": 8.94,
+  "text": "sulfur molecules you can smell half a mile away.",
+  "words": [
+   [
+    "sulfur",
+    5.93
+   ],
+   [
+    "molecules",
+    6.39
+   ],
+   [
+    "you",
+    7.09
+   ],
+   [
+    "can",
+    7.32
+   ],
+   [
+    "smell",
+    7.55
+   ],
+   [
+    "half",
+    7.94
+   ],
+   [
+    "a",
+    8.25
+   ],
+   [
+    "mile",
+    8.32
+   ],
+   [
+    "away",
+    8.63
+   ]
+  ]
+ },
+ {
+  "s": 9.31,
+  "e": 10.76,
+  "text": "But skunks hate wasting it.",
+  "words": [
+   [
+    "but",
+    9.31
+   ],
+   [
+    "skunks",
+    9.51
+   ],
+   [
+    "hate",
+    9.9
+   ],
+   [
+    "wasting",
+    10.17
+   ],
+   [
+    "it",
+    10.62
+   ]
+  ]
+ },
+ {
+  "s": 11.2,
+  "e": 12.59,
+  "text": "First they stamp and hiss,",
+  "words": [
+   [
+    "first",
+    11.2
+   ],
+   [
+    "they",
+    11.53
+   ],
+   [
+    "stamp",
+    11.8
+   ],
+   [
+    "and",
+    12.13
+   ],
+   [
+    "hiss",
+    12.33
+   ]
+  ]
+ },
+ {
+  "s": 12.9,
+  "e": 14.02,
+  "text": "then lift the tail.",
+  "words": [
+   [
+    "then",
+    12.9
+   ],
+   [
+    "lift",
+    13.2
+   ],
+   [
+    "the",
+    13.5
+   ],
+   [
+    "tail",
+    13.72
+   ]
+  ]
+ },
+ {
+  "s": 14.46,
+  "e": 16.66,
+  "text": "Spotted skunks even do a handstand.",
+  "words": [
+   [
+    "spotted",
+    14.46
+   ],
+   [
+    "skunks",
+    14.99
+   ],
+   [
+    "even",
+    15.45
+   ],
+   [
+    "do",
+    15.75
+   ],
+   [
+    "a",
+    15.9
+   ],
+   [
+    "handstand",
+    15.98
+   ]
+  ]
+ },
+ {
+  "s": 17.14,
+  "e": 20.91,
+  "text": "Ignore that, and two tiny nozzles fire about ten feet.",
+  "words": [
+   [
+    "ignore",
+    17.14
+   ],
+   [
+    "that",
+    17.66
+   ],
+   [
+    "and",
+    18.01
+   ],
+   [
+    "two",
+    18.28
+   ],
+   [
+    "tiny",
+    18.54
+   ],
+   [
+    "nozzles",
+    18.89
+   ],
+   [
+    "fire",
+    19.51
+   ],
+   [
+    "about",
+    19.86
+   ],
+   [
+    "ten",
+    20.3
+   ],
+   [
+    "feet",
+    20.56
+   ]
+  ]
+ },
+ {
+  "s": 21.39,
+  "e": 23.36,
+  "text": "Some of the spray is thioacetates,",
+  "words": [
+   [
+    "some",
+    21.39
+   ],
+   [
+    "of",
+    21.67
+   ],
+   [
+    "the",
+    21.82
+   ],
+   [
+    "spray",
+    22.03
+   ],
+   [
+    "is",
+    22.38
+   ],
+   [
+    "thioacetates",
+    22.52
+   ]
+  ]
+ },
+ {
+  "s": 23.7,
+  "e": 25.17,
+  "text": "which barely smell at all.",
+  "words": [
+   [
+    "which",
+    23.7
+   ],
+   [
+    "barely",
+    24.05
+   ],
+   [
+    "smell",
+    24.47
+   ],
+   [
+    "at",
+    24.82
+   ],
+   [
+    "all",
+    24.96
+   ]
+  ]
+ },
+ {
+  "s": 25.6,
+  "e": 28.25,
+  "text": "Add water, and they turn into fresh thiols.",
+  "words": [
+   [
+    "add",
+    25.6
+   ],
+   [
+    "water",
+    25.83
+   ],
+   [
+    "and",
+    26.22
+   ],
+   [
+    "they",
+    26.46
+   ],
+   [
+    "turn",
+    26.77
+   ],
+   [
+    "into",
+    27.08
+   ],
+   [
+    "fresh",
+    27.39
+   ],
+   [
+    "thiols",
+    27.78
+   ]
+  ]
+ },
+ {
+  "s": 28.71,
+  "e": 30.58,
+  "text": "So the bath wakes the stink back up.",
+  "words": [
+   [
+    "so",
+    28.71
+   ],
+   [
+    "the",
+    28.84
+   ],
+   [
+    "bath",
+    29.04
+   ],
+   [
+    "wakes",
+    29.31
+   ],
+   [
+    "the",
+    29.64
+   ],
+   [
+    "stink",
+    29.84
+   ],
+   [
+    "back",
+    30.18
+   ],
+   [
+    "up",
+    30.44
+   ]
+  ]
+ },
+ {
+  "s": 30.94,
+  "e": 33.24,
+  "text": "One big blast nearly empties the tank,",
+  "words": [
+   [
+    "one",
+    30.94
+   ],
+   [
+    "big",
+    31.16
+   ],
+   [
+    "blast",
+    31.38
+   ],
+   [
+    "nearly",
+    31.75
+   ],
+   [
+    "empties",
+    32.2
+   ],
+   [
+    "the",
+    32.72
+   ],
+   [
+    "tank",
+    32.94
+   ]
+  ]
+ },
+ {
+  "s": 33.74,
+  "e": 35.73,
+  "text": "and refilling takes up to ten days.",
+  "words": [
+   [
+    "and",
+    33.74
+   ],
+   [
+    "refilling",
+    33.95
+   ],
+   [
+    "takes",
+    34.59
+   ],
+   [
+    "up",
+    34.95
+   ],
+   [
+    "to",
+    35.09
+   ],
+   [
+    "ten",
+    35.23
+   ],
+   [
+    "days",
+    35.45
+   ]
+  ]
+ },
+ {
+  "s": 36.12,
+  "e": 37.93,
+  "text": "So, would you still grab the hose?",
+  "words": [
+   [
+    "so",
+    36.12
+   ],
+   [
+    "would",
+    36.26
+   ],
+   [
+    "you",
+    36.61
+   ],
+   [
+    "still",
+    36.82
+   ],
+   [
+    "grab",
+    37.16
+   ],
+   [
+    "the",
+    37.44
+   ],
+   [
+    "hose",
+    37.65
+   ]
+  ]
+ }
+]
