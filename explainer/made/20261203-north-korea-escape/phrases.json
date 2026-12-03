@@ -1,0 +1,538 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.34,
+  "text": "Why travel 3,000 miles to escape North Korea?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "travel",
+    0.51
+   ],
+   [
+    "3000",
+    1.02
+   ],
+   [
+    "miles",
+    1.37
+   ],
+   [
+    "to",
+    1.79
+   ],
+   [
+    "escape",
+    1.97
+   ],
+   [
+    "north",
+    2.48
+   ],
+   [
+    "korea",
+    2.91
+   ]
+  ]
+ },
+ {
+  "s": 3.88,
+  "e": 6.58,
+  "text": "The way south is only four kilometers across.",
+  "words": [
+   [
+    "the",
+    3.88
+   ],
+   [
+    "way",
+    4.1
+   ],
+   [
+    "south",
+    4.32
+   ],
+   [
+    "is",
+    4.68
+   ],
+   [
+    "only",
+    4.83
+   ],
+   [
+    "four",
+    5.12
+   ],
+   [
+    "kilometers",
+    5.41
+   ],
+   [
+    "across",
+    6.14
+   ]
+  ]
+ },
+ {
+  "s": 6.98,
+  "e": 8.12,
+  "text": "But that's the DMZ:",
+  "words": [
+   [
+    "but",
+    6.98
+   ],
+   [
+    "thats",
+    7.22
+   ],
+   [
+    "the",
+    7.63
+   ],
+   [
+    "dmz",
+    7.87
+   ]
+  ]
+ },
+ {
+  "s": 8.59,
+  "e": 11.1,
+  "text": "mines, fences, and guards on both sides.",
+  "words": [
+   [
+    "mines",
+    8.59
+   ],
+   [
+    "fences",
+    8.99
+   ],
+   [
+    "and",
+    9.48
+   ],
+   [
+    "guards",
+    9.72
+   ],
+   [
+    "on",
+    10.21
+   ],
+   [
+    "both",
+    10.37
+   ],
+   [
+    "sides",
+    10.69
+   ]
+  ]
+ },
+ {
+  "s": 11.47,
+  "e": 13.92,
+  "text": "So people cross a river into China instead,",
+  "words": [
+   [
+    "so",
+    11.47
+   ],
+   [
+    "people",
+    11.61
+   ],
+   [
+    "cross",
+    12.03
+   ],
+   [
+    "a",
+    12.38
+   ],
+   [
+    "river",
+    12.45
+   ],
+   [
+    "into",
+    12.8
+   ],
+   [
+    "china",
+    13.08
+   ],
+   [
+    "instead",
+    13.43
+   ]
+  ]
+ },
+ {
+  "s": 14.33,
+  "e": 15.24,
+  "text": "wading in summer,",
+  "words": [
+   [
+    "wading",
+    14.33
+   ],
+   [
+    "in",
+    14.72
+   ],
+   [
+    "summer",
+    14.85
+   ]
+  ]
+ },
+ {
+  "s": 15.6,
+  "e": 17.24,
+  "text": "creeping over the ice in winter.",
+  "words": [
+   [
+    "creeping",
+    15.6
+   ],
+   [
+    "over",
+    16.11
+   ],
+   [
+    "the",
+    16.36
+   ],
+   [
+    "ice",
+    16.55
+   ],
+   [
+    "in",
+    16.73
+   ],
+   [
+    "winter",
+    16.86
+   ]
+  ]
+ },
+ {
+  "s": 17.61,
+  "e": 19.64,
+  "text": "But China calls them illegal migrants,",
+  "words": [
+   [
+    "but",
+    17.61
+   ],
+   [
+    "china",
+    17.8
+   ],
+   [
+    "calls",
+    18.11
+   ],
+   [
+    "them",
+    18.43
+   ],
+   [
+    "illegal",
+    18.68
+   ],
+   [
+    "migrants",
+    19.13
+   ]
+  ]
+ },
+ {
+  "s": 20.0,
+  "e": 21.74,
+  "text": "and sends back the ones it catches.",
+  "words": [
+   [
+    "and",
+    20.0
+   ],
+   [
+    "sends",
+    20.18
+   ],
+   [
+    "back",
+    20.5
+   ],
+   [
+    "the",
+    20.75
+   ],
+   [
+    "ones",
+    20.93
+   ],
+   [
+    "it",
+    21.18
+   ],
+   [
+    "catches",
+    21.31
+   ]
+  ]
+ },
+ {
+  "s": 22.12,
+  "e": 24.75,
+  "text": "So the real escape is a secret trip through China,",
+  "words": [
+   [
+    "so",
+    22.12
+   ],
+   [
+    "the",
+    22.25
+   ],
+   [
+    "real",
+    22.45
+   ],
+   [
+    "escape",
+    22.71
+   ],
+   [
+    "is",
+    23.1
+   ],
+   [
+    "a",
+    23.24
+   ],
+   [
+    "secret",
+    23.3
+   ],
+   [
+    "trip",
+    23.7
+   ],
+   [
+    "through",
+    23.96
+   ],
+   [
+    "china",
+    24.42
+   ]
+  ]
+ },
+ {
+  "s": 25.16,
+  "e": 26.85,
+  "text": "all the way to Southeast Asia.",
+  "words": [
+   [
+    "all",
+    25.16
+   ],
+   [
+    "the",
+    25.37
+   ],
+   [
+    "way",
+    25.58
+   ],
+   [
+    "to",
+    25.79
+   ],
+   [
+    "southeast",
+    25.93
+   ],
+   [
+    "asia",
+    26.57
+   ]
+  ]
+ },
+ {
+  "s": 27.23,
+  "e": 30.31,
+  "text": "In 2009, more than twenty-nine hundred made it.",
+  "words": [
+   [
+    "in",
+    27.23
+   ],
+   [
+    "2009",
+    27.39
+   ],
+   [
+    "more",
+    27.73
+   ],
+   [
+    "than",
+    28.06
+   ],
+   [
+    "twentynine",
+    28.39
+   ],
+   [
+    "hundred",
+    29.23
+   ],
+   [
+    "made",
+    29.81
+   ],
+   [
+    "it",
+    30.14
+   ]
+  ]
+ },
+ {
+  "s": 30.71,
+  "e": 33.06,
+  "text": "In the first half of 2026?",
+  "words": [
+   [
+    "in",
+    30.71
+   ],
+   [
+    "the",
+    30.95
+   ],
+   [
+    "first",
+    31.3
+   ],
+   [
+    "half",
+    31.88
+   ],
+   [
+    "of",
+    32.35
+   ],
+   [
+    "2026",
+    32.59
+   ]
+  ]
+ },
+ {
+  "s": 33.57,
+  "e": 34.54,
+  "text": "Just sixty-three.",
+  "words": [
+   [
+    "just",
+    33.57
+   ],
+   [
+    "sixtythree",
+    33.85
+   ]
+  ]
+ },
+ {
+  "s": 34.91,
+  "e": 38.54,
+  "text": "North Korea even lays strips of sand to record footprints.",
+  "words": [
+   [
+    "north",
+    34.91
+   ],
+   [
+    "korea",
+    35.29
+   ],
+   [
+    "even",
+    35.67
+   ],
+   [
+    "lays",
+    35.97
+   ],
+   [
+    "strips",
+    36.27
+   ],
+   [
+    "of",
+    36.73
+   ],
+   [
+    "sand",
+    36.88
+   ],
+   [
+    "to",
+    37.18
+   ],
+   [
+    "record",
+    37.33
+   ],
+   [
+    "footprints",
+    37.79
+   ]
+  ]
+ },
+ {
+  "s": 39.01,
+  "e": 41.95,
+  "text": "So, four kilometers, or three thousand miles?",
+  "words": [
+   [
+    "so",
+    39.01
+   ],
+   [
+    "four",
+    39.18
+   ],
+   [
+    "kilometers",
+    39.5
+   ],
+   [
+    "or",
+    40.32
+   ],
+   [
+    "three",
+    40.48
+   ],
+   [
+    "thousand",
+    40.89
+   ],
+   [
+    "miles",
+    41.54
+   ]
+  ]
+ }
+]

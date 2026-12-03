@@ -2443,5 +2443,24 @@
   "first_frame": "finished chibi anime liver mascot (coral, glossy blue anime eyes, blush) large and centred on a mint plus-dot clinic background with a dashed cut line and scissors, 'IT GROWS BACK!?' at full size",
   "storyboard": "none (unattended run)",
   "note": "unattended run, no storyboard step; 7 scenes (mint clinic hook, rose honeycomb cell zoom, butter regrowth room, lavender cheat lab, peach donor ward, muted dusk Aegean cliff, mint clinic loop); circle-iris zoom, anime whip-pans, star/heart iris wipes"
+ },
+ {
+  "date": "2026-12-03",
+  "id": "20261203-north-korea-escape",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why escaping North Korea is so hard (DMZ 250 km long, 4 km wide, mined, fenced, guarded, so escapees cross the Tumen/Yalu river into China (wading in summer, over the ice in winter); China treats them as illegal economic migrants and forcibly returns those it catches under a 1986 border treaty (HRW: at least 406 returned since 2024); the real route is a ~3,000-mile trip through China to Southeast Asia (LiNK); arrivals in the South: 2,900+ in 2009, 63 in H1 2026 (Unification Ministry via AFP/The Star); North Korea added fences, cameras and sand strips that record footprints)",
+  "title": "Why Can't North Koreans Cross 4 km South? 🚧",
+  "seconds": 42.9,
+  "words": 106,
+  "voice": "af_bella",
+  "sheet_id": null,
+  "proven_by": "TED: Hyeonseo Lee, My escape from North Korea (TED2013; 27,134,557 plays on ted.com, also posted on TED's YouTube channel)",
+  "recipe": "12:37 story slot: 'Why can't X...?' question with the place people search for and one number (4 km), 43 chars (title.py 98), one emoji; first frame = finished anime escapee in front of a border fence + THE LONG WAY OUT at full size",
+  "hook_score": 45,
+  "title_score": 98,
+  "first_frame": "snowy night border: a finished anime girl in a berry beanie, mustard scarf and olive coat, large and centred, worried big eyes, barbed-wire fence and two lit guard towers behind her, footprints leading to a 3,000 MI signpost, 'THE LONG / WAY OUT' at full size; camera push-in and snowfall from frame 0",
+  "storyboard": "none (unattended run)",
+  "notes": "12:37 ET story-bank slot (17:37 UTC). Skipped 'Why the US used a 30,000-pound bomb on Fordow', 'The bin Laden raid's first minute' and 'Operation Entebbe': could not confirm a 1M+ view video this run (YouTube view counts blocked to fetch, Everygen out of credits, vidIQ connector needs reconnecting). Took 'Why escaping North Korea is so hard' (proven by Hyeonseo Lee's TED talk, 27.1M plays). Serious muted winter palette (midnight blue, frost, river teal, brick), 8 scenes, snow-gust diagonal wipes, generic characters only, neutral on China's stated policy. No storyboard (unattended run)."
  }
 ]
