@@ -1,0 +1,554 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.88,
+  "text": "Why can you lose two thirds of your liver and get it back?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "can",
+    0.43
+   ],
+   [
+    "you",
+    0.6
+   ],
+   [
+    "lose",
+    0.78
+   ],
+   [
+    "two",
+    1.01
+   ],
+   [
+    "thirds",
+    1.19
+   ],
+   [
+    "of",
+    1.54
+   ],
+   [
+    "your",
+    1.65
+   ],
+   [
+    "liver",
+    1.89
+   ],
+   [
+    "and",
+    2.18
+   ],
+   [
+    "get",
+    2.36
+   ],
+   [
+    "it",
+    2.53
+   ],
+   [
+    "back",
+    2.65
+   ]
+  ]
+ },
+ {
+  "s": 3.37,
+  "e": 4.95,
+  "text": "Your liver cells usually rest.",
+  "words": [
+   [
+    "your",
+    3.37
+   ],
+   [
+    "liver",
+    3.62
+   ],
+   [
+    "cells",
+    3.94
+   ],
+   [
+    "usually",
+    4.26
+   ],
+   [
+    "rest",
+    4.7
+   ]
+  ]
+ },
+ {
+  "s": 5.41,
+  "e": 6.2,
+  "text": "But lose a chunk,",
+  "words": [
+   [
+    "but",
+    5.41
+   ],
+   [
+    "lose",
+    5.59
+   ],
+   [
+    "a",
+    5.84
+   ],
+   [
+    "chunk",
+    5.9
+   ]
+  ]
+ },
+ {
+  "s": 6.2,
+  "e": 8.03,
+  "text": "and they wake up and start splitting.",
+  "words": [
+   [
+    "and",
+    6.2
+   ],
+   [
+    "they",
+    6.39
+   ],
+   [
+    "wake",
+    6.63
+   ],
+   [
+    "up",
+    6.87
+   ],
+   [
+    "and",
+    7.0
+   ],
+   [
+    "start",
+    7.18
+   ],
+   [
+    "splitting",
+    7.48
+   ]
+  ]
+ },
+ {
+  "s": 8.46,
+  "e": 10.43,
+  "text": "In a few months, it's full size again.",
+  "words": [
+   [
+    "in",
+    8.46
+   ],
+   [
+    "a",
+    8.6
+   ],
+   [
+    "few",
+    8.67
+   ],
+   [
+    "months",
+    8.88
+   ],
+   [
+    "its",
+    9.31
+   ],
+   [
+    "full",
+    9.52
+   ],
+   [
+    "size",
+    9.8
+   ],
+   [
+    "again",
+    10.08
+   ]
+  ]
+ },
+ {
+  "s": 10.88,
+  "e": 11.63,
+  "text": "But it cheats.",
+  "words": [
+   [
+    "but",
+    10.88
+   ],
+   [
+    "it",
+    11.08
+   ],
+   [
+    "cheats",
+    11.22
+   ]
+  ]
+ },
+ {
+  "s": 11.99,
+  "e": 13.72,
+  "text": "It never rebuilds the missing piece.",
+  "words": [
+   [
+    "it",
+    11.99
+   ],
+   [
+    "never",
+    12.11
+   ],
+   [
+    "rebuilds",
+    12.4
+   ],
+   [
+    "the",
+    12.85
+   ],
+   [
+    "missing",
+    13.03
+   ],
+   [
+    "piece",
+    13.43
+   ]
+  ]
+ },
+ {
+  "s": 14.07,
+  "e": 15.58,
+  "text": "The leftover part swells up",
+  "words": [
+   [
+    "the",
+    14.07
+   ],
+   [
+    "leftover",
+    14.26
+   ],
+   [
+    "part",
+    14.79
+   ],
+   [
+    "swells",
+    15.05
+   ],
+   [
+    "up",
+    15.44
+   ]
+  ]
+ },
+ {
+  "s": 15.65,
+  "e": 18.2,
+  "text": "until it's the exact size your body needs,",
+  "words": [
+   [
+    "until",
+    15.65
+   ],
+   [
+    "its",
+    16.03
+   ],
+   [
+    "the",
+    16.26
+   ],
+   [
+    "exact",
+    16.5
+   ],
+   [
+    "size",
+    16.88
+   ],
+   [
+    "your",
+    17.19
+   ],
+   [
+    "body",
+    17.5
+   ],
+   [
+    "needs",
+    17.81
+   ]
+  ]
+ },
+ {
+  "s": 18.41,
+  "e": 19.6,
+  "text": "then the cells stop.",
+  "words": [
+   [
+    "then",
+    18.41
+   ],
+   [
+    "the",
+    18.7
+   ],
+   [
+    "cells",
+    18.93
+   ],
+   [
+    "stop",
+    19.3
+   ]
+  ]
+ },
+ {
+  "s": 19.99,
+  "e": 22.77,
+  "text": "That's why a living donor can give part of their liver",
+  "words": [
+   [
+    "thats",
+    19.99
+   ],
+   [
+    "why",
+    20.31
+   ],
+   [
+    "a",
+    20.51
+   ],
+   [
+    "living",
+    20.57
+   ],
+   [
+    "donor",
+    20.96
+   ],
+   [
+    "can",
+    21.28
+   ],
+   [
+    "give",
+    21.48
+   ],
+   [
+    "part",
+    21.74
+   ],
+   [
+    "of",
+    22.0
+   ],
+   [
+    "their",
+    22.12
+   ],
+   [
+    "liver",
+    22.45
+   ]
+  ]
+ },
+ {
+  "s": 22.9,
+  "e": 25.4,
+  "text": "and both people end up with a full-size one.",
+  "words": [
+   [
+    "and",
+    22.9
+   ],
+   [
+    "both",
+    23.12
+   ],
+   [
+    "people",
+    23.42
+   ],
+   [
+    "end",
+    23.86
+   ],
+   [
+    "up",
+    24.08
+   ],
+   [
+    "with",
+    24.23
+   ],
+   [
+    "a",
+    24.52
+   ],
+   [
+    "fullsize",
+    24.59
+   ],
+   [
+    "one",
+    25.18
+   ]
+  ]
+ },
+ {
+  "s": 25.82,
+  "e": 27.64,
+  "text": "Ancient Greeks told of an eagle",
+  "words": [
+   [
+    "ancient",
+    25.82
+   ],
+   [
+    "greeks",
+    26.31
+   ],
+   [
+    "told",
+    26.73
+   ],
+   [
+    "of",
+    27.01
+   ],
+   [
+    "an",
+    27.15
+   ],
+   [
+    "eagle",
+    27.29
+   ]
+  ]
+ },
+ {
+  "s": 27.7,
+  "e": 29.94,
+  "text": "eating Prometheus's liver every day,",
+  "words": [
+   [
+    "eating",
+    27.7
+   ],
+   [
+    "prometheuss",
+    28.15
+   ],
+   [
+    "liver",
+    28.97
+   ],
+   [
+    "every",
+    29.34
+   ],
+   [
+    "day",
+    29.71
+   ]
+  ]
+ },
+ {
+  "s": 30.19,
+  "e": 31.77,
+  "text": "and it grew back every night.",
+  "words": [
+   [
+    "and",
+    30.19
+   ],
+   [
+    "it",
+    30.4
+   ],
+   [
+    "grew",
+    30.53
+   ],
+   [
+    "back",
+    30.81
+   ],
+   [
+    "every",
+    31.08
+   ],
+   [
+    "night",
+    31.43
+   ]
+  ]
+ },
+ {
+  "s": 32.15,
+  "e": 34.3,
+  "text": "So did they know, or was it a lucky guess?",
+  "words": [
+   [
+    "so",
+    32.15
+   ],
+   [
+    "did",
+    32.29
+   ],
+   [
+    "they",
+    32.5
+   ],
+   [
+    "know",
+    32.77
+   ],
+   [
+    "or",
+    33.05
+   ],
+   [
+    "was",
+    33.19
+   ],
+   [
+    "it",
+    33.4
+   ],
+   [
+    "a",
+    33.54
+   ],
+   [
+    "lucky",
+    33.61
+   ],
+   [
+    "guess",
+    33.96
+   ]
+  ]
+ }
+]
