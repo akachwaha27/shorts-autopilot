@@ -31,6 +31,8 @@ IG_USER_ID = env("IG_USER_ID")
 IG_ACCESS_TOKEN = env("IG_ACCESS_TOKEN") or FB_PAGE_TOKEN  # the same Page token works for Instagram
 IG_GRAPH_HOST = env("IG_GRAPH_HOST", "graph.facebook.com")
 IG_API_VERSION = env("IG_API_VERSION", "v23.0")
+CROSSPOST_ON_PUBLIC = env("CROSSPOST_ON_PUBLIC", True, bool)  # Reels go out when the Short turns public on YouTube
+CROSSPOST_MAX_AGE_HOURS = env("CROSSPOST_MAX_AGE_HOURS", 48, int)  # skip videos that went public before this
 
 TIKTOK_ACCESS_TOKEN = env("TIKTOK_ACCESS_TOKEN")
 TIKTOK_REFRESH_TOKEN = env("TIKTOK_REFRESH_TOKEN")
