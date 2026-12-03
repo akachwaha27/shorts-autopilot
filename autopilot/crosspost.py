@@ -31,7 +31,7 @@ def _pending(st):
         res = v.get("results") or {}
         if v.get("status") != "published" or v.get("package", {}).get("format") == "long" or not v.get("file"):
             continue
-        if all((res.get(p) or [None])[0] for p in PLATFORMS) or v.get("crosspost_done") or v.get("crosspost_tries", 0) >= 3:
+        if all((res.get(p) or [None])[0] for p in PLATFORMS) or v.get("crosspost_done"):
             continue
         yid = _yt_id(v)
         if yid:
@@ -82,19 +82,20 @@ def run(st):
             v["crosspost_done"] = f"file missing: {str(e)[:100]}"
             continue
         res = v.setdefault("results", {})
-        v["crosspost_tries"] = v.get("crosspost_tries", 0) + 1
+        tries = v["crosspost_tries"] = v.get("crosspost_tries") if isinstance(v.get("crosspost_tries"), dict) else {}
         lines = [f"📲 <b>Now public on YouTube, posted as Reels:</b> {html.escape(pkg['title'])}"]
         for name, fn in (("Instagram", lambda: publish.instagram(path, publish.social_caption(pkg["title"], desc, tags, "instagram"))),
                          ("Facebook", lambda: publish.facebook(path, publish.social_caption(pkg["title"], desc, tags, "facebook"), pkg["title"]))):
-            if (res.get(name) or [None])[0]:
+            if (res.get(name) or [None])[0] or tries.get(name, 0) >= 3:
                 continue
+            tries[name] = tries.get(name, 0) + 1
             try:
                 link, status = fn()
             except Exception as e:  # noqa: BLE001
                 link, status = None, f"FAILED: {str(e)[:300]}"
             res[name] = [link, status]
             lines.append(f"{'✅' if link else '⚠️'} {name}: {html.escape(link or '')} {html.escape(status)}")
-        if all((res.get(p) or [None])[0] or "not configured" in str((res.get(p) or ["", ""])[1]) for p in PLATFORMS):
+        if all((res.get(p) or [None])[0] or tries.get(p, 0) >= 3 or "not configured" in str((res.get(p) or ["", ""])[1]) for p in PLATFORMS):
             v["crosspost_done"] = state.iso()
         v["updated"] = state.iso()
         posted += 1

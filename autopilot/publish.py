@@ -123,11 +123,23 @@ def instagram(path, caption):
 
 
 # ---------------- Facebook Page Reels ----------------
+_PAGE_TOKEN = {}
+
+
+def page_token():
+    """The Page's own token. FB_PAGE_TOKEN may hold the long-lived user token instead; ask the Page for its token."""
+    if "t" not in _PAGE_TOKEN:
+        r = requests.get(f"https://graph.facebook.com/{config.IG_API_VERSION}/{config.FB_PAGE_ID}", timeout=30,
+                         params={"fields": "access_token", "access_token": config.FB_PAGE_TOKEN}).json()
+        _PAGE_TOKEN["t"] = r.get("access_token") or config.FB_PAGE_TOKEN
+    return _PAGE_TOKEN["t"]
+
+
 def facebook(path, caption, title=""):
     if not (config.FB_PAGE_ID and config.FB_PAGE_TOKEN):
         return None, "skipped (not configured)"
     g = f"https://graph.facebook.com/{config.IG_API_VERSION}"
-    tok = config.FB_PAGE_TOKEN
+    tok = page_token()
     r = requests.post(f"{g}/{config.FB_PAGE_ID}/video_reels", timeout=60,
                       data={"upload_phase": "start", "access_token": tok}).json()
     if "video_id" not in r:

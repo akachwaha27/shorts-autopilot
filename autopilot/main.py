@@ -570,6 +570,12 @@ def poll_once(st, wait=0):
             state.save(st)
     except Exception as e:  # noqa: BLE001
         print("crosspost failed:", e)
+    try:  # one carousel a day from a Short that just went out as a Reel
+        from . import carousel
+        if carousel.run(st):
+            state.save(st)
+    except Exception as e:  # noqa: BLE001
+        print("carousel failed:", e)
     auto_select(st)
     state.save(st)  # save choices before long work
     for vid, v in sorted(st["videos"].items()):
