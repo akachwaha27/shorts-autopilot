@@ -249,6 +249,9 @@ def publish_all(path, title, description, hashtags, tags=(), category="24", thum
                ("Facebook", lambda: facebook(path, cap["facebook"], title)),
                ("TikTok", lambda: tiktok(path, cap["tiktok"])))
     for name, fn in targets[:1] if youtube_only else targets:
+        if name in ("Instagram", "Facebook") and config.CROSSPOST_ON_PUBLIC:
+            results[name] = (None, "waits until public on YouTube")
+            continue
         try:
             results[name] = fn()
         except Exception as e:  # noqa: BLE001
