@@ -2405,5 +2405,24 @@
   "title_score": 98,
   "first_frame": "Dusk hills with a big smartphone centred showing a CEASEFIRE post and a white dove, an Indian and a Pakistani official looking up at it from left and right, 4 DAYS. / ONE POST. at full size; camera already pushing in",
   "notes": "12:37 story-bank slot; took 'India-Pakistan May 2025 four-day conflict' (Kohima still unproven; earlier bank items made). vidIQ connector needs reconnecting, proven_by read from vidIQ's public stats page. Neutral framing: each side's stated position, Trump post shown as a generic avatar. No storyboard (unattended run)."
+ },
+ {
+  "date": "2026-12-03",
+  "id": "20261203-unfinished-tasks",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why can't you forget an unfinished task? (Zeigarnik effect: anecdote of a waiter remembering unpaid orders and forgetting them once paid (often credited to Kurt Lewin, may be apocryphal); Bluma Zeigarnik, Psychologische Forschung 1927: ~22 short tasks, about half interrupted, interrupted tasks recalled roughly twice as often; Ghibellini & Meier 2025 meta-analysis (Humanities & Social Sciences Communications): no universal memory advantage for unfinished tasks, but a robust tendency to resume them (Ovsiankina effect); Masicampo & Baumeister 2011 JPSP 'Consider it done!': making a specific plan removed intrusive thoughts from unfulfilled goals)",
+  "title": "Why Can't You Forget Unfinished Tasks? 🧠",
+  "seconds": 43.8,
+  "words": 110,
+  "voice": "bm_george",
+  "sheet_id": "S146",
+  "proven_by": "Zack D. Films: Why Half-Done Tasks Stay In Your Mind 😮 (JP9am9UYRUo, 4,861,877 views in ~2 days; content/reference_signals.json)",
+  "recipe": "Zorbly body/brain lane + Zack D Films 4.9M-view subject: plain 'Why can't you X?' question, 40 chars, one emoji, no number; first frame = finished anime girl at her night desk under a giant checklist thought bubble + STUCK ON REPEAT?! hook text",
+  "hook_score": 54,
+  "title_score": 94,
+  "first_frame": "finished chibi anime girl at her desk in a lavender night study (lamp, moon window, bookshelf), huge thought bubble above her with a checklist (HOMEWORK and EMAILS ticked, THAT ONE TASK empty with a ?), 'STUCK ON / REPEAT?!' at full size",
+  "storyboard": "none (unattended run)",
+  "note": "unattended run, no storyboard step; 6 scenes (night study, amber dusk cafe, mint 1927 lab, rain-blue window, peach morning desk, night study loop); anime whip-pan + star/heart iris transitions, push-ins, camera slide to the task grid"
  }
 ]

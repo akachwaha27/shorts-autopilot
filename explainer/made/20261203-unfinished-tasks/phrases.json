@@ -1,0 +1,547 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.9,
+  "text": "Why can't you forget the task you never finished?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "cant",
+    0.45
+   ],
+   [
+    "you",
+    0.73
+   ],
+   [
+    "forget",
+    0.93
+   ],
+   [
+    "the",
+    1.34
+   ],
+   [
+    "task",
+    1.54
+   ],
+   [
+    "you",
+    1.82
+   ],
+   [
+    "never",
+    2.02
+   ],
+   [
+    "finished",
+    2.36
+   ]
+  ]
+ },
+ {
+  "s": 3.47,
+  "e": 7.22,
+  "text": "The story goes, a waiter remembered every unpaid order.",
+  "words": [
+   [
+    "the",
+    3.47
+   ],
+   [
+    "story",
+    3.72
+   ],
+   [
+    "goes",
+    4.14
+   ],
+   [
+    "a",
+    4.47
+   ],
+   [
+    "waiter",
+    4.56
+   ],
+   [
+    "remembered",
+    5.06
+   ],
+   [
+    "every",
+    5.89
+   ],
+   [
+    "unpaid",
+    6.3
+   ],
+   [
+    "order",
+    6.8
+   ]
+  ]
+ },
+ {
+  "s": 7.68,
+  "e": 10.1,
+  "text": "But once the bill was paid, it vanished.",
+  "words": [
+   [
+    "but",
+    7.68
+   ],
+   [
+    "once",
+    7.92
+   ],
+   [
+    "the",
+    8.23
+   ],
+   [
+    "bill",
+    8.46
+   ],
+   [
+    "was",
+    8.77
+   ],
+   [
+    "paid",
+    9.01
+   ],
+   [
+    "it",
+    9.32
+   ],
+   [
+    "vanished",
+    9.47
+   ]
+  ]
+ },
+ {
+  "s": 10.45,
+  "e": 11.86,
+  "text": "In nineteen twenty-seven,",
+  "words": [
+   [
+    "in",
+    10.45
+   ],
+   [
+    "nineteen",
+    10.59
+   ],
+   [
+    "twentyseven",
+    11.12
+   ]
+  ]
+ },
+ {
+  "s": 12.18,
+  "e": 13.93,
+  "text": "Bluma Zeigarnik tested it.",
+  "words": [
+   [
+    "bluma",
+    12.18
+   ],
+   [
+    "zeigarnik",
+    12.58
+   ],
+   [
+    "tested",
+    13.29
+   ],
+   [
+    "it",
+    13.77
+   ]
+  ]
+ },
+ {
+  "s": 14.4,
+  "e": 16.62,
+  "text": "She gave people twenty-two quick tasks",
+  "words": [
+   [
+    "she",
+    14.4
+   ],
+   [
+    "gave",
+    14.61
+   ],
+   [
+    "people",
+    14.89
+   ],
+   [
+    "twentytwo",
+    15.3
+   ],
+   [
+    "quick",
+    15.93
+   ],
+   [
+    "tasks",
+    16.28
+   ]
+  ]
+ },
+ {
+  "s": 16.94,
+  "e": 18.61,
+  "text": "and stopped half of them halfway.",
+  "words": [
+   [
+    "and",
+    16.94
+   ],
+   [
+    "stopped",
+    17.13
+   ],
+   [
+    "half",
+    17.56
+   ],
+   [
+    "of",
+    17.81
+   ],
+   [
+    "them",
+    17.93
+   ],
+   [
+    "halfway",
+    18.18
+   ]
+  ]
+ },
+ {
+  "s": 19.07,
+  "e": 23.13,
+  "text": "Later, they recalled the unfinished ones roughly twice as often.",
+  "words": [
+   [
+    "later",
+    19.07
+   ],
+   [
+    "they",
+    19.45
+   ],
+   [
+    "recalled",
+    19.76
+   ],
+   [
+    "the",
+    20.37
+   ],
+   [
+    "unfinished",
+    20.6
+   ],
+   [
+    "ones",
+    21.37
+   ],
+   [
+    "roughly",
+    21.67
+   ],
+   [
+    "twice",
+    22.21
+   ],
+   [
+    "as",
+    22.59
+   ],
+   [
+    "often",
+    22.75
+   ]
+  ]
+ },
+ {
+  "s": 23.6,
+  "e": 24.87,
+  "text": "But here's the catch.",
+  "words": [
+   [
+    "but",
+    23.6
+   ],
+   [
+    "heres",
+    23.83
+   ],
+   [
+    "the",
+    24.23
+   ],
+   [
+    "catch",
+    24.47
+   ]
+  ]
+ },
+ {
+  "s": 25.2,
+  "e": 29.27,
+  "text": "A twenty twenty-five review says the boost doesn't always show up.",
+  "words": [
+   [
+    "a",
+    25.2
+   ],
+   [
+    "twenty",
+    25.28
+   ],
+   [
+    "twentyfive",
+    25.74
+   ],
+   [
+    "review",
+    26.51
+   ],
+   [
+    "says",
+    26.97
+   ],
+   [
+    "the",
+    27.27
+   ],
+   [
+    "boost",
+    27.5
+   ],
+   [
+    "doesnt",
+    27.89
+   ],
+   [
+    "always",
+    28.35
+   ],
+   [
+    "show",
+    28.81
+   ],
+   [
+    "up",
+    29.12
+   ]
+  ]
+ },
+ {
+  "s": 29.67,
+  "e": 32.79,
+  "text": "What does hold up is the itch to go back and finish.",
+  "words": [
+   [
+    "what",
+    29.67
+   ],
+   [
+    "does",
+    29.98
+   ],
+   [
+    "hold",
+    30.29
+   ],
+   [
+    "up",
+    30.6
+   ],
+   [
+    "is",
+    30.76
+   ],
+   [
+    "the",
+    30.92
+   ],
+   [
+    "itch",
+    31.15
+   ],
+   [
+    "to",
+    31.46
+   ],
+   [
+    "go",
+    31.62
+   ],
+   [
+    "back",
+    31.78
+   ],
+   [
+    "and",
+    32.09
+   ],
+   [
+    "finish",
+    32.32
+   ]
+  ]
+ },
+ {
+  "s": 33.19,
+  "e": 35.11,
+  "text": "The fix? Write down a plan.",
+  "words": [
+   [
+    "the",
+    33.19
+   ],
+   [
+    "fix",
+    33.47
+   ],
+   [
+    "write",
+    33.76
+   ],
+   [
+    "down",
+    34.24
+   ],
+   [
+    "a",
+    34.63
+   ],
+   [
+    "plan",
+    34.72
+   ]
+  ]
+ },
+ {
+  "s": 35.53,
+  "e": 38.01,
+  "text": "One study found a plan quiets the nagging,",
+  "words": [
+   [
+    "one",
+    35.53
+   ],
+   [
+    "study",
+    35.75
+   ],
+   [
+    "found",
+    36.11
+   ],
+   [
+    "a",
+    36.48
+   ],
+   [
+    "plan",
+    36.55
+   ],
+   [
+    "quiets",
+    36.84
+   ],
+   [
+    "the",
+    37.28
+   ],
+   [
+    "nagging",
+    37.5
+   ]
+  ]
+ },
+ {
+  "s": 38.35,
+  "e": 39.71,
+  "text": "before anything is done.",
+  "words": [
+   [
+    "before",
+    38.35
+   ],
+   [
+    "anything",
+    38.76
+   ],
+   [
+    "is",
+    39.3
+   ],
+   [
+    "done",
+    39.43
+   ]
+  ]
+ },
+ {
+  "s": 40.13,
+  "e": 42.74,
+  "text": "So which task is stuck in your head right now?",
+  "words": [
+   [
+    "so",
+    40.13
+   ],
+   [
+    "which",
+    40.27
+   ],
+   [
+    "task",
+    40.64
+   ],
+   [
+    "is",
+    40.93
+   ],
+   [
+    "stuck",
+    41.07
+   ],
+   [
+    "in",
+    41.43
+   ],
+   [
+    "your",
+    41.58
+   ],
+   [
+    "head",
+    41.87
+   ],
+   [
+    "right",
+    42.16
+   ],
+   [
+    "now",
+    42.52
+   ]
+  ]
+ }
+]
