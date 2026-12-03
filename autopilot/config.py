@@ -33,6 +33,7 @@ IG_GRAPH_HOST = env("IG_GRAPH_HOST", "graph.facebook.com")
 IG_API_VERSION = env("IG_API_VERSION", "v23.0")
 CROSSPOST_ON_PUBLIC = env("CROSSPOST_ON_PUBLIC", True, bool)  # Reels go out when the Short turns public on YouTube
 CROSSPOST_MAX_AGE_HOURS = env("CROSSPOST_MAX_AGE_HOURS", 48, int)  # skip videos that went public before this
+CAROUSEL_DAILY = env("CAROUSEL_DAILY", True, bool)  # one IG/FB carousel a day from a Short that just went public
 
 TIKTOK_ACCESS_TOKEN = env("TIKTOK_ACCESS_TOKEN")
 TIKTOK_REFRESH_TOKEN = env("TIKTOK_REFRESH_TOKEN")
