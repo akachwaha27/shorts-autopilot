@@ -378,267 +378,6 @@
     }
   },
   "videos": {
-    "2026-11-24-103": {
-      "topic": {
-        "title": "Why do squirrels bury nuts they never dig up?",
-        "format": "animated",
-        "angle": "One-line Drawing"
-      },
-      "package": {
-        "title": "How Does a Squirrel Find 3,000 Buried Nuts? \ud83d\udc3f\ufe0f",
-        "description": "A squirrel can bury around 3,000 nuts in one season, and it finds most of them again using a memory map of landmarks plus its sense of smell. The nuts it never digs up are already planted, which is how squirrels help new trees grow.\n\nSources:\nhttps://www.popsci.com/science/how-squirrels-find-nuts/\nhttps://www.reconnectwithnature.org/headlines/news/nature-curiosity-why-do-squirrels-bury-nuts\nhttps://www.livescience.com/64104-how-do-squirrels-find-buried-nuts.html\n\nAnimated in the One-line Drawing style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#squirrels",
-          "#animalfacts",
-          "#science"
-        ],
-        "tags": [
-          "squirrels",
-          "why do squirrels bury nuts",
-          "how do squirrels find nuts",
-          "squirrel memory",
-          "scatter hoarding",
-          "animal facts",
-          "nature facts",
-          "squirrels plant trees",
-          "acorns",
-          "oak trees",
-          "animal behavior",
-          "science shorts",
-          "explainer"
-        ],
-        "category": "27",
-        "pinned_comment": "Which tree near you do you think a squirrel planted? \ud83c\udf33",
-        "thumbnail_text": "Forgot = Tree",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Your backyard squirrel buries 3,000 nuts a year. How does it find them? Each one goes in its own little hole. Mostly, it remembers. It builds a map in its head, a tree, a rock, a fence post, and that map can last up to two months. Then its nose finds the exact spot. But what if another squirrel is watching? It fakes it. It digs a hole, pretends to drop the nut, and sneaks off with it still in its mouth. Sneaky, right? Still, some nuts never get dug up. The squirrel moves on, or it just has plenty to eat. And that forgotten nut is already planted. Come spring, it sprouts. So some trees around you were planted by a squirrel that forgot. Which tree near you did a squirrel plant?",
-        "key_facts": [
-          "A squirrel can bury up to about 3,000 nuts in a single season (PopSci, Reconnect With Nature)",
-          "Spatial memory does most of the work; smell helps; memory is strong for weeks and up to about two months (PopSci)",
-          "Squirrels sometimes fake-bury a nut while keeping it in their mouth when watched (PopSci)",
-          "Forgotten nuts can grow into trees and aid forest regeneration (Reconnect With Nature)"
-        ],
-        "voice": "Kokoro",
-        "format": "animated",
-        "style": "One-line Drawing"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261123-squirrel-nuts",
-      "redos": 0,
-      "updated": "2026-11-24T11:05:33.328045+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (One-line Drawing style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-103.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-103-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:03,460\nYour backyard squirrel buries 3,000 nuts a year.\n\n2\n00:00:03,860 --> 00:00:05,120\nHow does it find them?\n\n3\n00:00:05,610 --> 00:00:07,690\nEach one goes in its own little hole.\n\n4\n00:00:08,100 --> 00:00:09,570\nMostly, it remembers.\n\n5\n00:00:09,960 --> 00:00:11,400\nIt builds a map in its head,\n\n6\n00:00:11,750 --> 00:00:13,570\na tree, a rock, a fence post,\n\n7\n00:00:13,630 --> 00:00:16,620\nand that map can last up to two months.\n\n8\n00:00:17,090 --> 00:00:19,180\nThen its nose finds the exact spot.\n\n9\n00:00:19,650 --> 00:00:21,640\nBut what if another squirrel is watching?\n\n10\n00:00:22,190 --> 00:00:23,030\nIt fakes it.\n\n11\n00:00:23,420 --> 00:00:25,630\nIt digs a hole, pretends to drop the nut,\n\n12\n00:00:25,730 --> 00:00:28,560\nand sneaks off with it still in its mouth.\n\n13\n00:00:29,020 --> 00:00:30,030\nSneaky, right?\n\n14\n00:00:30,520 --> 00:00:32,470\nStill, some nuts never get dug up.\n\n15\n00:00:32,920 --> 00:00:34,050\nThe squirrel moves on,\n\n16\n00:00:34,380 --> 00:00:35,920\nor it just has plenty to eat.\n\n17\n00:00:36,280 --> 00:00:38,730\nAnd that forgotten nut is already planted.\n\n18\n00:00:39,150 --> 00:00:40,540\nCome spring, it sprouts.\n\n19\n00:00:40,880 --> 00:00:42,450\nSo some trees around you\n\n20\n00:00:42,510 --> 00:00:44,470\nwere planted by a squirrel that forgot.\n\n21\n00:00:44,940 --> 00:00:46,890\nWhich tree near you did a squirrel plant?\n\n",
-      "tg_msg": 1213,
-      "approved_by": "auto",
-      "description_full": "A squirrel can bury around 3,000 nuts in one season, and it finds most of them again using a memory map of landmarks plus its sense of smell. The nuts it never digs up are already planted, which is how squirrels help new trees grow.\n\nSources:\nhttps://www.popsci.com/science/how-squirrels-find-nuts/\nhttps://www.reconnectwithnature.org/headlines/news/nature-curiosity-why-do-squirrels-bury-nuts\nhttps://www.livescience.com/64104-how-do-squirrels-find-buried-nuts.html\n\nAnimated in the One-line Drawing style.\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #squirrels #animalfacts #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (One-line Drawing style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/A2Jnn2NopRM",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "skipped (not configured)"
-        ],
-        "Facebook": [
-          null,
-          "skipped (not configured)"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-11-24T11:05:33.328064+00:00",
-      "slot": "2026-11-26T17:15:00+00:00"
-    },
-    "2026-11-24-104": {
-      "topic": {
-        "title": "Why do earthworms come up when it rains?",
-        "format": "animated",
-        "angle": "Claymation Set"
-      },
-      "package": {
-        "title": "Why Do Worms Come Out When It Rains? 2 Theories \ud83e\udeb1",
-        "description": "Why do earthworms come out when it rains if they don't drown? Worms breathe through their wet skin and can survive days underwater, so scientists think rain vibrations or an easy chance to travel far on wet ground bring them up.\n\nSources:\nhttps://www.scientificamerican.com/article/why-earthworms-surface-after-rain/\nhttps://blog.nature.org/2019/04/15/the-real-reason-you-see-earthworms-after-rain\nhttps://www.earthwormsoc.org.uk/node/60\n\nAnimated in the Claymation Set style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#earthworms",
-          "#animalfacts",
-          "#science"
-        ],
-        "tags": [
-          "earthworms",
-          "why do worms come out when it rains",
-          "worms after rain",
-          "earthworm facts",
-          "do worms drown",
-          "how do worms breathe",
-          "worm migration",
-          "animal facts",
-          "nature facts",
-          "science for kids",
-          "claymation",
-          "explainer",
-          "zorbly ai"
-        ],
-        "category": "27",
-        "pinned_comment": "Be honest: do you move stranded sidewalk worms back to the grass, or leave them? \ud83e\udeb1",
-        "thumbnail_text": "NOT DROWNING",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "That worm on your sidewalk isn't drowning.\nSo why did it crawl out?\nWe're told rain floods their tunnels.\nBut a worm doesn't have lungs.\nIt breathes through its skin,\nand that skin has to stay wet.\nScientists have kept worms underwater for days,\nand they just keep wiggling.\nSo what's going on?\nOne idea is drumming.\nRaindrops tap the ground like a digging mole,\nand worms escape moles by heading up.\nBut lots of experts doubt it.\nThe favorite theory is simpler.\nUnderground, a worm squeezes through dirt bit by bit.\nOn wet ground it slides fast and far,\nto find food, a new home, or a mate.\nDry ground would dry out its skin,\nso rain is the perfect chance.\nBasically, a worm highway.\nSo next time you spot one,\nis it escaping a flood,\nor going on a road trip?",
-        "key_facts": [
-          "Earthworms have no lungs and breathe through their skin, which must stay moist (Scientific American, Earthworm Society)",
-          "Earthworms can survive several days fully submerged; many species two weeks or more (Scientific American; The Nature Conservancy)",
-          "Rain vibrations resembling digging moles is one theory, but it has never been shown in lab tests and many experts doubt it (The Nature Conservancy, Live Science)",
-          "The theory with the most evidence: wet ground lets worms travel faster and farther on the surface to find food, new habitat or mates (Earthworm Society; Scientific American)"
-        ],
-        "voice": "Kokoro",
-        "format": "animated",
-        "style": "Claymation Set"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261124-worms-rain",
-      "redos": 0,
-      "updated": "2026-11-24T21:22:09.246741+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Claymation Set style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-104.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-104-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,530\nThat worm on your sidewalk isn't drowning.\n\n2\n00:00:02,890 --> 00:00:04,250\nSo why did it crawl out?\n\n3\n00:00:04,760 --> 00:00:06,810\nWe're told rain floods their tunnels.\n\n4\n00:00:07,150 --> 00:00:08,820\nBut a worm doesn't have lungs.\n\n5\n00:00:09,210 --> 00:00:10,570\nIt breathes through its skin,\n\n6\n00:00:10,940 --> 00:00:12,620\nand that skin has to stay wet.\n\n7\n00:00:13,080 --> 00:00:15,710\nScientists have kept worms underwater for days,\n\n8\n00:00:15,820 --> 00:00:17,530\nand they just keep wiggling.\n\n9\n00:00:17,920 --> 00:00:19,110\nSo what's going on?\n\n10\n00:00:19,560 --> 00:00:21,020\nOne idea is drumming.\n\n11\n00:00:21,280 --> 00:00:23,610\nRaindrops tap the ground like a digging mole,\n\n12\n00:00:24,050 --> 00:00:26,460\nand worms escape moles by heading up.\n\n13\n00:00:26,890 --> 00:00:28,500\nBut lots of experts doubt it.\n\n14\n00:00:28,850 --> 00:00:30,630\nThe favorite theory is simpler.\n\n15\n00:00:31,080 --> 00:00:34,250\nUnderground, a worm squeezes through dirt bit by bit.\n\n16\n00:00:34,690 --> 00:00:36,810\nOn wet ground it slides fast and far,\n\n17\n00:00:37,260 --> 00:00:39,830\nto find food, a new home, or a mate.\n\n18\n00:00:40,190 --> 00:00:41,980\nDry ground would dry out its skin,\n\n19\n00:00:42,390 --> 00:00:44,320\nso rain is the perfect chance.\n\n20\n00:00:44,780 --> 00:00:46,490\nBasically, a worm highway.\n\n21\n00:00:46,810 --> 00:00:48,300\nSo next time you spot one,\n\n22\n00:00:48,720 --> 00:00:50,080\nis it escaping a flood,\n\n23\n00:00:50,330 --> 00:00:51,750\nor going on a road trip?\n\n",
-      "tg_msg": 1216,
-      "approved_by": "auto",
-      "description_full": "Why do earthworms come out when it rains if they don't drown? Worms breathe through their wet skin and can survive days underwater, so scientists think rain vibrations or an easy chance to travel far on wet ground bring them up.\n\nSources:\nhttps://www.scientificamerican.com/article/why-earthworms-surface-after-rain/\nhttps://blog.nature.org/2019/04/15/the-real-reason-you-see-earthworms-after-rain\nhttps://www.earthwormsoc.org.uk/node/60\n\nAnimated in the Claymation Set style.\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #earthworms #animalfacts #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Claymation Set style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/i7JA1E6W2OQ",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "skipped (not configured)"
-        ],
-        "Facebook": [
-          null,
-          "skipped (not configured)"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-11-24T21:22:09.246756+00:00",
-      "slot": "2026-11-26T20:15:00+00:00"
-    },
-    "2026-11-24-105": {
-      "topic": {
-        "title": "Your Kidneys Explained in Simple Words: how they clean all your blood",
-        "format": "long",
-        "angle": "Cut-Paper Diorama"
-      },
-      "package": {
-        "title": "Your Kidneys Filter 180 Litres a Day. Why Don't You Pee It?",
-        "description": "How do your kidneys work? About a million tiny filters called nephrons in each kidney sieve around 180 litres of fluid a day, then take back about 99 percent of it, so only 1 to 2 litres leaves as urine.\n\nSources:\nhttps://kidneycareuk.org/kidney-disease-information/about-kidney-health/facts-about-your-kidneys/\nhttps://courses.lumenlearning.com/suny-ap2/chapter/physiology-of-urine-formation/\nhttps://www.informedhealth.org/how-do-the-kidneys-work.html\n\nAnimated in the Cut-Paper Diorama style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#kidneys",
-          "#humanbody",
-          "#science"
-        ],
-        "tags": [
-          "how kidneys work",
-          "kidneys explained",
-          "how do kidneys filter blood",
-          "nephron",
-          "glomerulus",
-          "urine",
-          "180 litres a day",
-          "human body facts",
-          "biology explained",
-          "science for kids",
-          "renal system",
-          "urinary system",
-          "kidney facts",
-          "zorbly ai"
-        ],
-        "category": "27",
-        "pinned_comment": "Did you know your kidneys sit up under your ribs, not down by your lower back? \ud83e\uded8",
-        "thumbnail_text": "99% RECYCLED",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Your kidneys filter 180 litres a day, so why don't you pee 180 litres? That's like 180 big bottles of water, every single day. And each kidney is only about the size of your fist. So how do two little beans wash all of your blood, and still know exactly what to keep? Let's go inside. First, where are they? Not down low where most people point. Your kidneys sit high up in your back, tucked under your bottom ribs, one on each side. Each one weighs about 150 grams, about as much as a smartphone. But they're hungry for blood. Around one fifth of everything your heart pumps, goes straight to your kidneys. That's about a litre of blood, every minute. So over a day, your blood passes through them again and again. Now let's zoom in. Each kidney is packed with about a million tiny filters, called nephrons. And every nephron starts with a little ball of blood vessels, called the glomerulus. Think of it like a coffee filter made of blood vessels. Or a kitchen sieve that lets the water through but keeps the pasta. Blood squeezes through it under pressure. Water, salt, sugar and waste slip through the thin walls. But big things, like blood cells and proteins, are too large, so they stay in the blood. That liquid that slips through is called filtrate. And this is where those 180 litres come from. But wait. If you peed out 180 litres a day, you'd be in the bathroom nonstop. So here's the clever part. The filtrate flows down a long, twisty tube. And along the way, the tube grabs back almost everything useful. Sugar, back into the blood. Most of the salt, back into the blood. And water, back into the blood. In fact, about 99 percent of the filtrate gets reabsorbed. What's left is mostly extra water and waste, like urea, a leftover from breaking down protein. That's your urine. Only about one to two litres a day. So out of 180 litres filtered, you keep almost all of it. That's some serious recycling. It drips down a tube called the ureter, into your bladder, and waits there until you're ready to go. So the kidneys don't just throw out the trash. They pick the treasure back out of it. And cleaning is only half the job. Your kidneys also keep your water balanced. Drink a lot, and they let more water go. Get thirsty, and they hold on to it. That's why your pee changes color during the day. They also make chemical messengers. One, called renin, helps control your blood pressure. Another, called EPO, tells your bone marrow to make more red blood cells. And they turn vitamin D into its active form, which helps keep your bones strong. They even keep your blood from getting too acidic, and when your blood sugar runs low, they can make a little sugar of their own. So a million filters, a litre of blood a minute, and 180 litres cleaned every day, all from two organs the size of your fist. Pretty amazing for something you never even feel working. Next time, why do you have two nostrils, and why is one always more blocked?",
-        "key_facts": [
-          "Each kidney has about a million nephrons (KCUK)",
-          "Kidneys filter roughly 180 L of fluid a day (Lumen: ~180 L/day men, ~150 L/day women; KCUK says ~200 L)",
-          "About 99 percent of the filtrate is reabsorbed; 1-2 L of urine a day",
-          "About 20 percent of the heart's output, roughly 1 L of blood per minute, goes to the kidneys",
-          "Each kidney is about fist-sized and about 150 g",
-          "Glomerulus: cluster of tiny blood vessels whose thin walls let water, salts, wastes through; blood cells and large proteins stay",
-          "Kidneys release renin (blood pressure), EPO (red blood cells), activate vitamin D, balance water and acid, and can make glucose"
-        ],
-        "voice": "Kokoro",
-        "format": "long",
-        "style": "Cut-Paper Diorama"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261124-kidneys",
-      "redos": 0,
-      "updated": "2026-11-24T23:30:20.958919+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Cut-Paper Diorama style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-105.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-105-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,810\nYour kidneys filter 180 litres a day,\n\n2\n00:00:03,190 --> 00:00:05,500\nso why don't you pee 180 litres?\n\n3\n00:00:05,950 --> 00:00:09,590\nThat's like 180 big bottles of water, every single day.\n\n4\n00:00:10,010 --> 00:00:12,890\nAnd each kidney is only about the size of your fist.\n\n5\n00:00:13,350 --> 00:00:15,910\nSo how do two little beans wash all of your blood,\n\n6\n00:00:16,300 --> 00:00:18,020\nand still know exactly what to keep?\n\n7\n00:00:18,590 --> 00:00:19,710\nLet's go inside.\n\n8\n00:00:20,090 --> 00:00:21,120\nFirst, where are they?\n\n9\n00:00:21,580 --> 00:00:23,650\nNot down low where most people point.\n\n10\n00:00:24,000 --> 00:00:25,810\nYour kidneys sit high up in your back,\n\n11\n00:00:26,090 --> 00:00:28,730\ntucked under your bottom ribs, one on each side.\n\n12\n00:00:29,110 --> 00:00:31,530\nEach one weighs about 150 grams,\n\n13\n00:00:31,870 --> 00:00:33,350\nabout as much as a smartphone.\n\n14\n00:00:33,720 --> 00:00:35,080\nBut they're hungry for blood.\n\n15\n00:00:35,420 --> 00:00:37,590\nAround one fifth of everything your heart pumps,\n\n16\n00:00:37,910 --> 00:00:39,230\ngoes straight to your kidneys.\n\n17\n00:00:39,610 --> 00:00:41,840\nThat's about a litre of blood, every minute.\n\n18\n00:00:42,220 --> 00:00:45,210\nSo over a day, your blood passes through them again and again.\n\n19\n00:00:45,590 --> 00:00:46,630\nNow let's zoom in.\n\n20\n00:00:46,950 --> 00:00:49,860\nEach kidney is packed with about a million tiny filters,\n\n21\n00:00:50,180 --> 00:00:51,120\ncalled nephrons.\n\n22\n00:00:51,540 --> 00:00:54,620\nAnd every nephron starts with a little ball of blood vessels,\n\n23\n00:00:54,990 --> 00:00:56,160\ncalled the glomerulus.\n\n24\n00:00:56,550 --> 00:00:59,440\nThink of it like a coffee filter made of blood vessels.\n\n25\n00:00:59,790 --> 00:01:03,360\nOr a kitchen sieve that lets the water through but keeps the pasta.\n\n26\n00:01:03,790 --> 00:01:05,680\nBlood squeezes through it under pressure.\n\n27\n00:01:06,150 --> 00:01:09,250\nWater, salt, sugar and waste slip through the thin walls.\n\n28\n00:01:09,630 --> 00:01:12,240\nBut big things, like blood cells and proteins,\n\n29\n00:01:12,400 --> 00:01:14,670\nare too large, so they stay in the blood.\n\n30\n00:01:15,020 --> 00:01:17,530\nThat liquid that slips through is called filtrate.\n\n31\n00:01:18,000 --> 00:01:21,060\nAnd this is where those 180 litres come from.\n\n32\n00:01:21,480 --> 00:01:22,200\nBut wait.\n\n33\n00:01:22,490 --> 00:01:24,730\nIf you peed out 180 litres a day,\n\n34\n00:01:25,140 --> 00:01:26,790\nyou'd be in the bathroom nonstop.\n\n35\n00:01:27,230 --> 00:01:28,660\nSo here's the clever part.\n\n36\n00:01:29,010 --> 00:01:31,400\nThe filtrate flows down a long, twisty tube.\n\n37\n00:01:31,870 --> 00:01:35,410\nAnd along the way, the tube grabs back almost everything useful.\n\n38\n00:01:35,880 --> 00:01:37,360\nSugar, back into the blood.\n\n39\n00:01:37,830 --> 00:01:39,810\nMost of the salt, back into the blood.\n\n40\n00:01:40,220 --> 00:01:41,880\nAnd water, back into the blood.\n\n41\n00:01:42,230 --> 00:01:45,980\nIn fact, about 99 percent of the filtrate gets reabsorbed.\n\n42\n00:01:46,320 --> 00:01:48,830\nWhat's left is mostly extra water and waste,\n\n43\n00:01:49,010 --> 00:01:52,080\nlike urea, a leftover from breaking down protein.\n\n44\n00:01:52,530 --> 00:01:53,410\nThat's your urine.\n\n45\n00:01:53,740 --> 00:01:55,710\nOnly about one to two litres a day.\n\n46\n00:01:56,130 --> 00:01:59,750\nSo out of 180 litres filtered, you keep almost all of it.\n\n47\n00:02:00,180 --> 00:02:01,760\nThat's some serious recycling.\n\n48\n00:02:02,080 --> 00:02:03,900\nIt drips down a tube called the ureter,\n\n49\n00:02:04,280 --> 00:02:05,030\ninto your bladder,\n\n50\n00:02:05,420 --> 00:02:07,340\nand waits there until you're ready to go.\n\n51\n00:02:07,730 --> 00:02:09,780\nSo the kidneys don't just throw out the trash.\n\n52\n00:02:10,250 --> 00:02:11,850\nThey pick the treasure back out of it.\n\n53\n00:02:12,240 --> 00:02:14,120\nAnd cleaning is only half the job.\n\n54\n00:02:14,580 --> 00:02:16,930\nYour kidneys also keep your water balanced.\n\n55\n00:02:17,310 --> 00:02:19,500\nDrink a lot, and they let more water go.\n\n56\n00:02:19,970 --> 00:02:21,970\nGet thirsty, and they hold on to it.\n\n57\n00:02:22,340 --> 00:02:24,630\nThat's why your pee changes color during the day.\n\n58\n00:02:25,000 --> 00:02:26,920\nThey also make chemical messengers.\n\n59\n00:02:27,390 --> 00:02:30,220\nOne, called renin, helps control your blood pressure.\n\n60\n00:02:30,620 --> 00:02:35,020\nAnother, called EPO, tells your bone marrow to make more red blood cells.\n\n61\n00:02:35,490 --> 00:02:38,050\nAnd they turn vitamin D into its active form,\n\n62\n00:02:38,390 --> 00:02:39,990\nwhich helps keep your bones strong.\n\n63\n00:02:40,450 --> 00:02:42,780\nThey even keep your blood from getting too acidic,\n\n64\n00:02:43,210 --> 00:02:47,030\nand when your blood sugar runs low, they can make a little sugar of their own.\n\n65\n00:02:47,400 --> 00:02:50,070\nSo a million filters, a litre of blood a minute,\n\n66\n00:02:50,470 --> 00:02:52,930\nand 180 litres cleaned every day,\n\n67\n00:02:53,370 --> 00:02:55,750\nall from two organs the size of your fist.\n\n68\n00:02:56,210 --> 00:02:59,130\nPretty amazing for something you never even feel working.\n\n69\n00:02:59,550 --> 00:03:01,750\nNext time, why do you have two nostrils,\n\n70\n00:03:02,080 --> 00:03:03,850\nand why is one always more blocked?\n\n",
-      "tg_msg": 1220,
-      "approved_by": "auto",
-      "description_full": "How do your kidneys work? About a million tiny filters called nephrons in each kidney sieve around 180 litres of fluid a day, then take back about 99 percent of it, so only 1 to 2 litres leaves as urine.\n\nSources:\nhttps://kidneycareuk.org/kidney-disease-information/about-kidney-health/facts-about-your-kidneys/\nhttps://courses.lumenlearning.com/suny-ap2/chapter/physiology-of-urine-formation/\nhttps://www.informedhealth.org/how-do-the-kidneys-work.html\n\nAnimated in the Cut-Paper Diorama style.\n\nFollow Zorbly AI for a new Short every day.\n\n#kidneys #humanbody #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Cut-Paper Diorama style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/-bil2e27t4c",
-          "private \u00b7 thumbnail \u2705"
-        ]
-      },
-      "uploaded_at": "2026-11-24T23:30:20.958936+00:00",
-      "slot": "2026-11-27T00:15:00+00:00"
-    },
     "2026-11-24-106": {
       "topic": {
         "title": "How does a clam (the shipworm) eat through wood?",
@@ -729,7 +468,8 @@
         ]
       },
       "uploaded_at": "2026-11-24T23:30:25.972419+00:00",
-      "slot": "2026-11-27T02:15:00+00:00"
+      "slot": "2026-11-27T02:15:00+00:00",
+      "crosspost_done": "too old"
     },
     "2026-11-24-107": {
       "topic": {
@@ -781,7 +521,7 @@
       "source": "claude",
       "branch": "drop/20261124-tomato-fridge",
       "redos": 0,
-      "updated": "2026-11-25T14:34:39.592589+00:00",
+      "updated": "2026-12-03T21:11:14.872649+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Napkin Sketch style). Voice: Kokoro text-to-speech."
       ],
@@ -806,12 +546,12 @@
           "private"
         ],
         "Instagram": [
-          null,
-          "skipped (not configured)"
+          "https://www.instagram.com/reel/DggEBNXKvhw/",
+          "published"
         ],
         "Facebook": [
           null,
-          "skipped (not configured)"
+          "FAILED: FB start failed: {'error': {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'ASDdKzEV1iFaU56ReVIPHlf'}}"
         ],
         "TikTok": [
           null,
@@ -819,7 +559,8 @@
         ]
       },
       "uploaded_at": "2026-11-25T14:34:39.592605+00:00",
-      "slot": "2026-11-27T17:15:00+00:00"
+      "slot": "2026-11-27T17:15:00+00:00",
+      "crosspost_tries": 3
     },
     "2026-11-25-101": {
       "topic": {
@@ -872,7 +613,7 @@
       "source": "claude",
       "branch": "drop/20261125-coffee-awake",
       "redos": 0,
-      "updated": "2026-11-25T14:34:43.039933+00:00",
+      "updated": "2026-12-03T21:11:16.353127+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -896,12 +637,12 @@
           "private"
         ],
         "Instagram": [
-          null,
-          "skipped (not configured)"
+          "https://www.instagram.com/reel/DggD3nAqjlN/",
+          "published"
         ],
         "Facebook": [
           null,
-          "skipped (not configured)"
+          "FAILED: FB start failed: {'error': {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AFFpWKiWzGEWVJ9fvNExIKK'}}"
         ],
         "TikTok": [
           null,
@@ -909,7 +650,8 @@
         ]
       },
       "uploaded_at": "2026-11-25T14:34:43.039952+00:00",
-      "slot": "2026-11-27T20:15:00+00:00"
+      "slot": "2026-11-27T20:15:00+00:00",
+      "crosspost_tries": 3
     },
     "2026-11-25-102": {
       "topic": {
@@ -3142,12 +2884,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261202-four-day-war",
       "redos": 0,
-      "updated": "2026-12-03T16:37:01.536503+00:00",
+      "updated": "2026-12-03T21:09:27.243943+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3162,7 +2904,29 @@
         "name": "2026-12-03-101-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,470\nWho told the world this four-day war was over?\n\n2\n00:00:02,920 --> 00:00:04,410\nNot India or Pakistan.\n\n3\n00:00:04,790 --> 00:00:10,000\nIn April 2025, gunmen kill twenty-six people in Pahalgam, Kashmir.\n\n4\n00:00:10,380 --> 00:00:13,270\nIndia blames militants it says Pakistan backs.\n\n5\n00:00:13,660 --> 00:00:15,130\nPakistan denies any role.\n\n6\n00:00:15,400 --> 00:00:19,080\nOn May 7th, India strikes nine sites it calls militant camps,\n\n7\n00:00:19,420 --> 00:00:20,730\nin about twenty-five minutes.\n\n8\n00:00:21,200 --> 00:00:22,950\nPakistan says civilians were hit,\n\n9\n00:00:23,270 --> 00:00:24,610\nand calls it an act of war.\n\n10\n00:00:25,090 --> 00:00:27,850\nFor four days, drones and missiles fly both ways.\n\n11\n00:00:28,230 --> 00:00:32,860\nThen on May 10th, President Trump posts that both sides agreed to a ceasefire,\n\n12\n00:00:33,210 --> 00:00:34,900\nbefore either government says a word.\n\n13\n00:00:35,280 --> 00:00:38,640\nIndia says it was settled directly, military to military.\n\n14\n00:00:39,030 --> 00:00:40,540\nPakistan thanks Washington.\n\n15\n00:00:40,820 --> 00:00:42,230\nBoth sides claim victory.\n\n16\n00:00:42,510 --> 00:00:44,070\nSo who really ended this war?\n\n",
-      "tg_msg": 1280
+      "tg_msg": 1280,
+      "approved_by": "auto",
+      "description_full": "How did the four-day India-Pakistan war of May 2025 (Operation Sindoor) end, and why was the ceasefire announced first by the US president?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #history #indiapakistan #operationsindoor\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #history #indiapakistan #operationsindoor\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/WGMy5U-BYr8",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-03T21:09:27.243962+00:00",
+      "slot": "2026-12-04T00:15:00+00:00"
     },
     "2026-12-03-102": {
       "topic": {
@@ -3212,12 +2976,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261203-liver-regrow",
       "redos": 0,
-      "updated": "2026-12-03T16:37:12.032743+00:00",
+      "updated": "2026-12-03T21:09:32.840173+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3232,7 +2996,29 @@
         "name": "2026-12-03-102-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,880\nWhy can you lose two thirds of your liver and get it back?\n\n2\n00:00:03,370 --> 00:00:04,950\nYour liver cells usually rest.\n\n3\n00:00:05,410 --> 00:00:06,200\nBut lose a chunk,\n\n4\n00:00:06,200 --> 00:00:08,030\nand they wake up and start splitting.\n\n5\n00:00:08,460 --> 00:00:10,430\nIn a few months, it's full size again.\n\n6\n00:00:10,880 --> 00:00:11,630\nBut it cheats.\n\n7\n00:00:11,990 --> 00:00:13,720\nIt never rebuilds the missing piece.\n\n8\n00:00:14,070 --> 00:00:15,580\nThe leftover part swells up\n\n9\n00:00:15,650 --> 00:00:18,200\nuntil it's the exact size your body needs,\n\n10\n00:00:18,410 --> 00:00:19,600\nthen the cells stop.\n\n11\n00:00:19,990 --> 00:00:22,770\nThat's why a living donor can give part of their liver\n\n12\n00:00:22,900 --> 00:00:25,400\nand both people end up with a full-size one.\n\n13\n00:00:25,820 --> 00:00:27,640\nAncient Greeks told of an eagle\n\n14\n00:00:27,700 --> 00:00:29,940\neating Prometheus's liver every day,\n\n15\n00:00:30,190 --> 00:00:31,770\nand it grew back every night.\n\n16\n00:00:32,150 --> 00:00:34,300\nSo did they know, or was it a lucky guess?\n\n",
-      "tg_msg": 1281
+      "tg_msg": 1281,
+      "approved_by": "auto",
+      "description_full": "Why can your liver grow back after losing two thirds of itself? Liver regeneration explained: how resting liver cells wake up and split, why the leftover part swells instead of rebuilding the missing piece, and why living liver donors get theirs back.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #science #liver\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #humanbody #science #liver\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/MHDiQEXYs_k",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-03T21:09:32.840193+00:00",
+      "slot": "2026-12-04T02:15:00+00:00"
     },
     "2026-12-03-103": {
       "topic": {
@@ -3281,12 +3067,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261203-unfinished-tasks",
       "redos": 0,
-      "updated": "2026-12-03T16:37:21.192760+00:00",
+      "updated": "2026-12-03T21:09:38.120585+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3301,7 +3087,99 @@
         "name": "2026-12-03-103-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,900\nWhy can't you forget the task you never finished?\n\n2\n00:00:03,470 --> 00:00:07,220\nThe story goes, a waiter remembered every unpaid order.\n\n3\n00:00:07,680 --> 00:00:10,100\nBut once the bill was paid, it vanished.\n\n4\n00:00:10,450 --> 00:00:11,860\nIn nineteen twenty-seven,\n\n5\n00:00:12,180 --> 00:00:13,930\nBluma Zeigarnik tested it.\n\n6\n00:00:14,400 --> 00:00:16,620\nShe gave people twenty-two quick tasks\n\n7\n00:00:16,940 --> 00:00:18,610\nand stopped half of them halfway.\n\n8\n00:00:19,070 --> 00:00:23,130\nLater, they recalled the unfinished ones roughly twice as often.\n\n9\n00:00:23,600 --> 00:00:24,870\nBut here's the catch.\n\n10\n00:00:25,200 --> 00:00:29,270\nA twenty twenty-five review says the boost doesn't always show up.\n\n11\n00:00:29,670 --> 00:00:32,790\nWhat does hold up is the itch to go back and finish.\n\n12\n00:00:33,190 --> 00:00:35,110\nThe fix? Write down a plan.\n\n13\n00:00:35,530 --> 00:00:38,010\nOne study found a plan quiets the nagging,\n\n14\n00:00:38,350 --> 00:00:39,710\nbefore anything is done.\n\n15\n00:00:40,130 --> 00:00:42,740\nSo which task is stuck in your head right now?\n\n",
-      "tg_msg": 1282
+      "tg_msg": 1282,
+      "approved_by": "auto",
+      "description_full": "Why can't you stop thinking about an unfinished task? It's called the Zeigarnik effect, and the 1927 experiment behind it, plus what newer research says and the simple fix.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #psychology #brain #humanbody\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #psychology #brain #humanbody\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/1iDZpWD1hy8",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-03T21:09:38.120605+00:00",
+      "slot": "2026-12-04T17:15:00+00:00"
+    },
+    "2026-12-03-104": {
+      "topic": {
+        "title": "Why escaping North Korea is so hard (DMZ 250 km long, 4 km wide, mined, fenced, guarded, so escapees cross the Tumen/Yalu river into China (wading in summer, over the ice in winter); China treats them as illegal economic migrants and forcibly returns those it catches under a 1986 border treaty (HRW: at least 406 returned since 2024); the real route is a ~3,000-mile trip through China to Southeast Asia (LiNK); arrivals in the South: 2,900+ in 2009, 63 in H1 2026 (Unification Ministry via AFP/The Star); North Korea added fences, cameras and sand strips that record footprints)",
+        "format": "animated",
+        "angle": "kawaii-anime"
+      },
+      "package": {
+        "title": "Why Can't North Koreans Cross 4 km South? \ud83d\udea7",
+        "description": "Why is escaping North Korea so hard, and why do defectors travel 3,000 miles through China instead of crossing the 4 km DMZ?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #northkorea #history #geography\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#northkorea",
+          "#history",
+          "#geography"
+        ],
+        "tags": [
+          "escaping north korea",
+          "north korea escape",
+          "north korean defectors",
+          "dmz",
+          "korean demilitarized zone",
+          "tumen river",
+          "north korea china border",
+          "why is escaping north korea so hard",
+          "defector route southeast asia",
+          "north korea explained",
+          "history shorts",
+          "anime history",
+          "geography explained"
+        ],
+        "category": "27",
+        "pinned_comment": "Only 63 people reached South Korea in the first half of 2026, down from 2,900+ in 2009. What do you think makes the biggest difference: the fences, the cameras, or China sending people back?",
+        "thumbnail_text": "THE LONG WAY OUT",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "Why travel 3,000 miles to escape North Korea? The way south is only four kilometers across. But that's the DMZ: mines, fences, and guards on both sides. So people cross a river into China instead, wading in summer, creeping over the ice in winter. But China calls them illegal migrants, and sends back the ones it catches. So the real escape is a secret trip through China, all the way to Southeast Asia. In 2009, more than twenty-nine hundred made it. In the first half of 2026? Just sixty-three. North Korea even lays strips of sand to record footprints. So, four kilometers, or three thousand miles?",
+        "key_facts": [
+          "DMZ is about 250 km long and 4 km wide, mined, fenced and heavily guarded; escapees go through China instead (Times of Israel explainer)",
+          "Escapees typically cross the Tumen River into China, wading in summer or crossing the ice in winter (Times of Israel)",
+          "China calls unregistered North Koreans illegal economic migrants and returns them under the 1986 China-North Korea border treaty; at least 406 forcibly returned since 2024 (Human Rights Watch, Oct 2025)",
+          "LiNK describes a 3,000-mile trek through China to safety in Southeast Asia",
+          "More than 2,900 defectors reached the South in 2009; 63 in the first half of 2026 (Unification Ministry via AFP, The Star, Sep 2026)",
+          "North Korea has built fences, installed cameras and laid strips of sand that record footprints along the China border (AFP, The Star)"
+        ],
+        "voice": "af_bella",
+        "format": "animated",
+        "style": "kawaii-anime"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261203-north-korea-escape",
+      "redos": 0,
+      "updated": "2026-12-03T21:07:54.403004+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-03",
+        "name": "2026-12-03-104.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-03",
+        "name": "2026-12-03-104-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:03,340\nWhy travel 3,000 miles to escape North Korea?\n\n2\n00:00:03,880 --> 00:00:06,580\nThe way south is only four kilometers across.\n\n3\n00:00:06,980 --> 00:00:08,120\nBut that's the DMZ:\n\n4\n00:00:08,590 --> 00:00:11,100\nmines, fences, and guards on both sides.\n\n5\n00:00:11,470 --> 00:00:13,920\nSo people cross a river into China instead,\n\n6\n00:00:14,330 --> 00:00:15,240\nwading in summer,\n\n7\n00:00:15,600 --> 00:00:17,240\ncreeping over the ice in winter.\n\n8\n00:00:17,610 --> 00:00:19,640\nBut China calls them illegal migrants,\n\n9\n00:00:20,000 --> 00:00:21,740\nand sends back the ones it catches.\n\n10\n00:00:22,120 --> 00:00:24,750\nSo the real escape is a secret trip through China,\n\n11\n00:00:25,160 --> 00:00:26,850\nall the way to Southeast Asia.\n\n12\n00:00:27,230 --> 00:00:30,310\nIn 2009, more than twenty-nine hundred made it.\n\n13\n00:00:30,710 --> 00:00:33,060\nIn the first half of 2026?\n\n14\n00:00:33,570 --> 00:00:34,540\nJust sixty-three.\n\n15\n00:00:34,910 --> 00:00:38,540\nNorth Korea even lays strips of sand to record footprints.\n\n16\n00:00:39,010 --> 00:00:41,950\nSo, four kilometers, or three thousand miles?\n\n",
+      "tg_msg": 1284
     }
   },
   "history": [
@@ -3575,7 +3453,8 @@
     "drop/20261202-skunk-bath": "2026-12-02-103",
     "drop/20261202-four-day-war": "2026-12-03-101",
     "drop/20261203-liver-regrow": "2026-12-03-102",
-    "drop/20261203-unfinished-tasks": "2026-12-03-103"
+    "drop/20261203-unfinished-tasks": "2026-12-03-103",
+    "drop/20261203-north-korea-escape": "2026-12-03-104"
   },
   "refs_day": "2026-12-03"
 }
