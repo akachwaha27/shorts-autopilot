@@ -3125,6 +3125,73 @@
       },
       "uploaded_at": "2026-12-03T23:16:04.786330+00:00",
       "slot": "2026-12-04T20:15:00+00:00"
+    },
+    "2026-12-04-101": {
+      "topic": {
+        "title": "How did wolves become dogs, and why do dogs have puppy eyes? (domestication at least 15,000 years ago (Durham/Nature 2022 background); bolder, friendlier wolves near human camps got scraps and passed on friendliness; Kaminski et al., PNAS 2019: dissected 6 dogs and 4 grey wolves, the levator anguli oculi medialis (raises the inner eyebrow, AU101) present in all dogs, almost absent in wolves; the movement makes eyes look bigger, more infant-like and resembles a human sad face; Waller et al. 2013 shelter study: dogs that raised inner brows more were rehomed faster)",
+        "format": "animated",
+        "angle": "kawaii-anime"
+      },
+      "package": {
+        "title": "How Did Your Dog Get Puppy Eyes? \ud83e\udd7a",
+        "description": "How did wolves turn into dogs, and why can your dog make puppy eyes when wolves can't? Dogs evolved an inner-eyebrow muscle that wolves almost don't have.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #dogs #animals #science\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#dogs",
+          "#animals",
+          "#science"
+        ],
+        "tags": [
+          "why do dogs have puppy eyes",
+          "puppy dog eyes",
+          "how did wolves become dogs",
+          "dog evolution",
+          "wolf vs dog",
+          "dog eyebrow muscle",
+          "levator anguli oculi medialis",
+          "dog domestication",
+          "dog facts",
+          "why dogs look sad",
+          "animal facts",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Be honest: has your dog ever used puppy eyes to get your food? \ud83e\udd7a",
+        "thumbnail_text": "THE SECRET EYEBROW",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "Wolves can't really do puppy eyes. Your dog can. Why? At least fifteen thousand years ago, some wolves started hanging around human camps. The shy ones kept their distance. The bold, friendly ones got the scraps. Generation after generation, friendly wolves had friendlier pups, and slowly, wolves became dogs. Then in 2019, scientists dissected six dogs and four wolves. Every dog had a muscle that lifts the inner eyebrow. The wolves barely had one. That tiny lift makes eyes look big and sad, like a baby's. And in one shelter study, dogs that did it more got adopted faster. So did we tame dogs, or did dogs tame us?",
+        "key_facts": [
+          "Dogs were domesticated from wolves at least 15,000 years ago (Durham University / Nature 2022)",
+          "Kaminski et al. 2019 (PNAS) dissected six dogs and four grey wolves; the inner-brow-raising muscle (LAOM) was in all dogs and almost absent in wolves (National Geographic; PNAS)",
+          "The inner brow raise makes the eyes look bigger and more infant-like and resembles a human sad expression (PNAS 2019)",
+          "A 2013 shelter study found dogs that raised their inner brows more were adopted faster (National Geographic)"
+        ],
+        "voice": "am_michael",
+        "format": "animated",
+        "style": "kawaii-anime"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261204-puppy-eyes",
+      "redos": 0,
+      "updated": "2026-12-04T09:06:50.638825+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-04",
+        "name": "2026-12-04-101.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-04",
+        "name": "2026-12-04-101-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,230\nWolves can't really do puppy eyes.\n\n2\n00:00:02,610 --> 00:00:03,810\nYour dog can. Why?\n\n3\n00:00:04,330 --> 00:00:06,110\nAt least fifteen thousand years ago,\n\n4\n00:00:06,590 --> 00:00:09,350\nsome wolves started hanging around human camps.\n\n5\n00:00:09,720 --> 00:00:11,550\nThe shy ones kept their distance.\n\n6\n00:00:12,030 --> 00:00:14,330\nThe bold, friendly ones got the scraps.\n\n7\n00:00:14,770 --> 00:00:16,410\nGeneration after generation,\n\n8\n00:00:16,830 --> 00:00:18,820\nfriendly wolves had friendlier pups,\n\n9\n00:00:19,170 --> 00:00:21,520\nand slowly, wolves became dogs.\n\n10\n00:00:21,930 --> 00:00:27,060\nThen in 2019, scientists dissected six dogs and four wolves.\n\n11\n00:00:27,530 --> 00:00:30,440\nEvery dog had a muscle that lifts the inner eyebrow.\n\n12\n00:00:30,790 --> 00:00:32,290\nThe wolves barely had one.\n\n13\n00:00:32,750 --> 00:00:35,320\nThat tiny lift makes eyes look big and sad,\n\n14\n00:00:35,690 --> 00:00:36,560\nlike a baby's.\n\n15\n00:00:36,980 --> 00:00:38,330\nAnd in one shelter study,\n\n16\n00:00:38,760 --> 00:00:41,230\ndogs that did it more got adopted faster.\n\n17\n00:00:41,640 --> 00:00:42,870\nSo did we tame dogs,\n\n18\n00:00:43,030 --> 00:00:44,440\nor did dogs tame us?\n\n",
+      "tg_msg": 1298
     }
   },
   "history": [
@@ -3203,7 +3270,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-12-03",
+  "cleanup_day": "2026-12-04",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -3399,8 +3466,9 @@
     "drop/20261202-four-day-war": "2026-12-03-101",
     "drop/20261203-liver-regrow": "2026-12-03-102",
     "drop/20261203-unfinished-tasks": "2026-12-03-103",
-    "drop/20261203-north-korea-escape": "2026-12-03-104"
+    "drop/20261203-north-korea-escape": "2026-12-03-104",
+    "drop/20261204-puppy-eyes": "2026-12-04-101"
   },
-  "refs_day": "2026-12-03",
+  "refs_day": "2026-12-04",
   "carousel_day": "2026-12-03"
 }
