@@ -2482,5 +2482,23 @@
   "storyboard": "none (unattended run)",
   "drop": "drop/20261204-puppy-eyes",
   "notes": "Animal slot (00:37 UTC run). Wombat cube poop considered but no 1M+ video could be confirmed (Everygen out of credits, YouTube counts not fetchable), so took a subject from content/reference_signals.json. 9 scenes: sunset meadow hook, snowy dusk Ice Age camp (two shots), mint generations path (ears flop, fur goes gold), lilac lab clipboard, sky-blue muscle diagram, butter close-up + baby face, pink shelter street, golden porch loop; star/heart iris wipes; no dissection imagery. Voice rotated af_bella -> am_michael at speed 1.05, 0.5 s tail to stay at 45 s. No storyboard (unattended run)."
+ },
+ {
+  "date": "2026-12-04",
+  "id": "20261204-white-blood-cells",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why do some white blood cells explode on purpose? (neutrophils: 50-80% of white blood cells; bone marrow makes ~100 billion (10^11) a day (Britannica; PMC5581313); chemotaxis toward chemical signals from damaged tissue; they leave blood vessels and crawl to the infection; usually engulf microbes in a phagosome and kill them with hydrogen peroxide, superoxide and enzymes (myeloperoxidase makes bleach-like hypochlorous acid); can also release NETs, webs of their own DNA (chromatin with histones and granule proteins) that trap and kill bacteria outside the cell (Brinkmann/Zychlinsky, Science 2004, Max Planck); lifespan hours to ~5 days, disputed, not stated in the script)",
+  "title": "Why Do Your White Blood Cells Explode? 💥",
+  "seconds": 36.4,
+  "words": 106,
+  "voice": "af_heart",
+  "sheet_id": "S149",
+  "proven_by": "Peekaboo Kidz: What Are White Blood Cells? | The Body's Tiny Defenders Explained | Learn with Dr. Binocs (GLCUztzlxAs, 1,461,499 views, 2.1x; content/reference_signals.json, Dec 4 2026)",
+  "recipe": "5:37 animal/body slot: plain 'Why do your <body part> <strange verb>?' 40 chars + one emoji (title.py 94), question hook (hookscore 44), Zorbly body lane; first frame = finished chibi neutrophil centred + SELF-DESTRUCT / HEROES",
+  "hook_score": 44,
+  "title_score": 94,
+  "first_frame": "rose blood-plasma scene: a finished chibi neutrophil (white blob, lilac lobed nucleus, pink granules, big violet anime eyes, determined brows) large and centred, red blood cell discs and three grumpy green rod germs around it; 'SELF-DESTRUCT / HEROES' at full size; speed lines and push-in from frame 0",
+  "storyboard": "none (unattended run)"
  }
 ]

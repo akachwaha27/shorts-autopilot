@@ -1,0 +1,531 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.19,
+  "text": "Why do some of your white blood cells explode on purpose?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "do",
+    0.44
+   ],
+   [
+    "some",
+    0.57
+   ],
+   [
+    "of",
+    0.82
+   ],
+   [
+    "your",
+    0.95
+   ],
+   [
+    "white",
+    1.21
+   ],
+   [
+    "blood",
+    1.53
+   ],
+   [
+    "cells",
+    1.85
+   ],
+   [
+    "explode",
+    2.17
+   ],
+   [
+    "on",
+    2.61
+   ],
+   [
+    "purpose",
+    2.74
+   ]
+  ]
+ },
+ {
+  "s": 3.67,
+  "e": 4.95,
+  "text": "They're called neutrophils,",
+  "words": [
+   [
+    "theyre",
+    3.67
+   ],
+   [
+    "called",
+    4.0
+   ],
+   [
+    "neutrophils",
+    4.33
+   ]
+  ]
+ },
+ {
+  "s": 5.32,
+  "e": 8.73,
+  "text": "and your bone marrow makes about a hundred billion of them every day.",
+  "words": [
+   [
+    "and",
+    5.32
+   ],
+   [
+    "your",
+    5.5
+   ],
+   [
+    "bone",
+    5.74
+   ],
+   [
+    "marrow",
+    5.99
+   ],
+   [
+    "makes",
+    6.35
+   ],
+   [
+    "about",
+    6.66
+   ],
+   [
+    "a",
+    6.96
+   ],
+   [
+    "hundred",
+    7.02
+   ],
+   [
+    "billion",
+    7.45
+   ],
+   [
+    "of",
+    7.88
+   ],
+   [
+    "them",
+    8.0
+   ],
+   [
+    "every",
+    8.24
+   ],
+   [
+    "day",
+    8.55
+   ]
+  ]
+ },
+ {
+  "s": 9.12,
+  "e": 10.62,
+  "text": "Say a splinter breaks your skin.",
+  "words": [
+   [
+    "say",
+    9.12
+   ],
+   [
+    "a",
+    9.3
+   ],
+   [
+    "splinter",
+    9.35
+   ],
+   [
+    "breaks",
+    9.81
+   ],
+   [
+    "your",
+    10.16
+   ],
+   [
+    "skin",
+    10.39
+   ]
+  ]
+ },
+ {
+  "s": 11.09,
+  "e": 13.15,
+  "text": "The hurt cells leak chemical alarms.",
+  "words": [
+   [
+    "the",
+    11.09
+   ],
+   [
+    "hurt",
+    11.3
+   ],
+   [
+    "cells",
+    11.57
+   ],
+   [
+    "leak",
+    11.92
+   ],
+   [
+    "chemical",
+    12.19
+   ],
+   [
+    "alarms",
+    12.74
+   ]
+  ]
+ },
+ {
+  "s": 13.62,
+  "e": 15.13,
+  "text": "Neutrophils sniff that trail,",
+  "words": [
+   [
+    "neutrophils",
+    13.62
+   ],
+   [
+    "sniff",
+    14.28
+   ],
+   [
+    "that",
+    14.58
+   ],
+   [
+    "trail",
+    14.83
+   ]
+  ]
+ },
+ {
+  "s": 15.48,
+  "e": 17.31,
+  "text": "squeeze right out of your blood vessels,",
+  "words": [
+   [
+    "squeeze",
+    15.48
+   ],
+   [
+    "right",
+    15.87
+   ],
+   [
+    "out",
+    16.14
+   ],
+   [
+    "of",
+    16.31
+   ],
+   [
+    "your",
+    16.42
+   ],
+   [
+    "blood",
+    16.64
+   ],
+   [
+    "vessels",
+    16.92
+   ]
+  ]
+ },
+ {
+  "s": 17.52,
+  "e": 18.95,
+  "text": "and crawl straight at the germs.",
+  "words": [
+   [
+    "and",
+    17.52
+   ],
+   [
+    "crawl",
+    17.68
+   ],
+   [
+    "straight",
+    17.96
+   ],
+   [
+    "at",
+    18.4
+   ],
+   [
+    "the",
+    18.51
+   ],
+   [
+    "germs",
+    18.67
+   ]
+  ]
+ },
+ {
+  "s": 19.43,
+  "e": 21.15,
+  "text": "Usually, they just swallow them whole",
+  "words": [
+   [
+    "usually",
+    19.43
+   ],
+   [
+    "they",
+    19.82
+   ],
+   [
+    "just",
+    20.04
+   ],
+   [
+    "swallow",
+    20.26
+   ],
+   [
+    "them",
+    20.65
+   ],
+   [
+    "whole",
+    20.87
+   ]
+  ]
+ },
+ {
+  "s": 21.48,
+  "e": 23.49,
+  "text": "and melt them with bleach-like chemicals.",
+  "words": [
+   [
+    "and",
+    21.48
+   ],
+   [
+    "melt",
+    21.66
+   ],
+   [
+    "them",
+    21.89
+   ],
+   [
+    "with",
+    22.13
+   ],
+   [
+    "bleachlike",
+    22.37
+   ],
+   [
+    "chemicals",
+    22.96
+   ]
+  ]
+ },
+ {
+  "s": 23.97,
+  "e": 25.41,
+  "text": "But when the germs keep coming,",
+  "words": [
+   [
+    "but",
+    23.97
+   ],
+   [
+    "when",
+    24.14
+   ],
+   [
+    "the",
+    24.37
+   ],
+   [
+    "germs",
+    24.55
+   ],
+   [
+    "keep",
+    24.83
+   ],
+   [
+    "coming",
+    25.06
+   ]
+  ]
+ },
+ {
+  "s": 25.84,
+  "e": 27.22,
+  "text": "a neutrophil can burst open",
+  "words": [
+   [
+    "a",
+    25.84
+   ],
+   [
+    "neutrophil",
+    25.9
+   ],
+   [
+    "can",
+    26.5
+   ],
+   [
+    "burst",
+    26.68
+   ],
+   [
+    "open",
+    26.98
+   ]
+  ]
+ },
+ {
+  "s": 27.28,
+  "e": 30.59,
+  "text": "and fling out its own DNA like a sticky spider web.",
+  "words": [
+   [
+    "and",
+    27.28
+   ],
+   [
+    "fling",
+    27.53
+   ],
+   [
+    "out",
+    27.94
+   ],
+   [
+    "its",
+    28.19
+   ],
+   [
+    "own",
+    28.44
+   ],
+   [
+    "dna",
+    28.69
+   ],
+   [
+    "like",
+    28.93
+   ],
+   [
+    "a",
+    29.26
+   ],
+   [
+    "sticky",
+    29.35
+   ],
+   [
+    "spider",
+    29.84
+   ],
+   [
+    "web",
+    30.34
+   ]
+  ]
+ },
+ {
+  "s": 31.04,
+  "e": 32.72,
+  "text": "The germs get tangled and die.",
+  "words": [
+   [
+    "the",
+    31.04
+   ],
+   [
+    "germs",
+    31.25
+   ],
+   [
+    "get",
+    31.6
+   ],
+   [
+    "tangled",
+    31.81
+   ],
+   [
+    "and",
+    32.3
+   ],
+   [
+    "die",
+    32.51
+   ]
+  ]
+ },
+ {
+  "s": 33.18,
+  "e": 35.42,
+  "text": "So would you blow yourself up to stop a splinter?",
+  "words": [
+   [
+    "so",
+    33.18
+   ],
+   [
+    "would",
+    33.3
+   ],
+   [
+    "you",
+    33.58
+   ],
+   [
+    "blow",
+    33.76
+   ],
+   [
+    "yourself",
+    33.99
+   ],
+   [
+    "up",
+    34.44
+   ],
+   [
+    "to",
+    34.56
+   ],
+   [
+    "stop",
+    34.67
+   ],
+   [
+    "a",
+    34.9
+   ],
+   [
+    "splinter",
+    34.96
+   ]
+  ]
+ }
+]

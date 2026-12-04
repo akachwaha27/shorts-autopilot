@@ -1,0 +1,50 @@
+{
+ "kind": "short",
+ "title": "Why Do Your White Blood Cells Explode? 💥",
+ "description": "Why do some white blood cells explode on purpose? Neutrophils, your body's germ fighters, can burst and throw out a sticky web of their own DNA to trap bacteria.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #biology",
+ "hashtags": [
+  "#shorts",
+  "#science",
+  "#humanbody",
+  "#biology"
+ ],
+ "tags": [
+  "why do white blood cells explode",
+  "white blood cells",
+  "neutrophils",
+  "how white blood cells fight germs",
+  "neutrophil extracellular traps",
+  "NETs",
+  "immune system",
+  "how your body fights infection",
+  "splinter infection",
+  "bone marrow",
+  "human body facts",
+  "biology for kids",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: would you blow yourself up to stop a splinter? 💥",
+ "thumbnail_text": "SELF-DESTRUCT HEROES",
+ "style": "kawaii-anime",
+ "topic": "Why do some white blood cells explode on purpose? (neutrophils: 50-80% of white blood cells; bone marrow makes ~100 billion (10^11) a day (Britannica; PMC5581313); chemotaxis toward chemical signals from damaged tissue; they leave blood vessels and crawl to the infection; usually engulf microbes in a phagosome and kill them with hydrogen peroxide, superoxide and enzymes (myeloperoxidase makes bleach-like hypochlorous acid); can also release NETs, webs of their own DNA (chromatin with histones and granule proteins) that trap and kill bacteria outside the cell (Brinkmann/Zychlinsky, Science 2004, Max Planck); lifespan hours to ~5 days, disputed, not stated in the script)",
+ "script": "Why do some of your white blood cells explode on purpose? They're called neutrophils, and your bone marrow makes about a hundred billion of them every day. Say a splinter breaks your skin. The hurt cells leak chemical alarms. Neutrophils sniff that trail, squeeze right out of your blood vessels, and crawl straight at the germs. Usually, they just swallow them whole and melt them with bleach-like chemicals. But when the germs keep coming, a neutrophil can burst open and fling out its own DNA like a sticky spider web. The germs get tangled and die. So would you blow yourself up to stop a splinter?",
+ "key_facts": [
+  "Neutrophils make up roughly 50-80% of white blood cells, and adult bone marrow makes about 100 billion a day (Britannica; Frontiers/PMC review)",
+  "They follow chemical signals from damaged tissue (chemotaxis), leave the blood vessels and crawl to the infection (Britannica)",
+  "They usually engulf microbes and kill them with hydrogen peroxide, superoxide and enzymes; myeloperoxidase makes bleach-like hypochlorous acid (Britannica)",
+  "Neutrophils can also release NETs, webs of their own DNA, histones and granule proteins that trap and kill bacteria (Brinkmann et al., Science 2004; Max Planck Institute for Infection Biology)"
+ ],
+ "sources": [
+  "https://www.britannica.com/science/neutrophil",
+  "https://www.mpg.de/494603/pressRelease200402091",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5581313"
+ ],
+ "category": "27",
+ "proven_by": "Peekaboo Kidz: What Are White Blood Cells? | The Body's Tiny Defenders Explained | Learn with Dr. Binocs (GLCUztzlxAs, 1,461,499 views, 2.1x; content/reference_signals.json, Dec 4 2026)",
+ "recipe": "5:37 animal/body slot: plain 'Why do your <body part> <strange verb>?' 40 chars + one emoji (title.py 94), question hook (hookscore 44), Zorbly body lane; first frame = finished chibi neutrophil centred + SELF-DESTRUCT / HEROES",
+ "hook_score": 44,
+ "title_score": 94,
+ "voice": "af_heart",
+ "sheet_id": "S149",
+ "first_frame": "rose blood-plasma scene: a finished chibi neutrophil (white blob, lilac lobed nucleus, pink granules, big violet anime eyes, determined brows) large and centred, red blood cell discs and three grumpy green rod germs around it; 'SELF-DESTRUCT / HEROES' at full size; speed lines and push-in from frame 0"
+}
