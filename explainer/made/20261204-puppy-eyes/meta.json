@@ -1,0 +1,49 @@
+{
+ "kind": "short",
+ "title": "How Did Your Dog Get Puppy Eyes? 🥺",
+ "description": "How did wolves turn into dogs, and why can your dog make puppy eyes when wolves can't? Dogs evolved an inner-eyebrow muscle that wolves almost don't have.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #dogs #animals #science",
+ "hashtags": [
+  "#shorts",
+  "#dogs",
+  "#animals",
+  "#science"
+ ],
+ "tags": [
+  "why do dogs have puppy eyes",
+  "puppy dog eyes",
+  "how did wolves become dogs",
+  "dog evolution",
+  "wolf vs dog",
+  "dog eyebrow muscle",
+  "levator anguli oculi medialis",
+  "dog domestication",
+  "dog facts",
+  "why dogs look sad",
+  "animal facts",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: has your dog ever used puppy eyes to get your food? 🥺",
+ "thumbnail_text": "THE SECRET EYEBROW",
+ "style": "kawaii-anime",
+ "topic": "How did wolves become dogs, and why do dogs have puppy eyes? (domestication at least 15,000 years ago (Durham/Nature 2022 background); bolder, friendlier wolves near human camps got scraps and passed on friendliness; Kaminski et al., PNAS 2019: dissected 6 dogs and 4 grey wolves, the levator anguli oculi medialis (raises the inner eyebrow, AU101) present in all dogs, almost absent in wolves; the movement makes eyes look bigger, more infant-like and resembles a human sad face; Waller et al. 2013 shelter study: dogs that raised inner brows more were rehomed faster)",
+ "script": "Wolves can't really do puppy eyes. Your dog can. Why? At least fifteen thousand years ago, some wolves started hanging around human camps. The shy ones kept their distance. The bold, friendly ones got the scraps. Generation after generation, friendly wolves had friendlier pups, and slowly, wolves became dogs. Then in 2019, scientists dissected six dogs and four wolves. Every dog had a muscle that lifts the inner eyebrow. The wolves barely had one. That tiny lift makes eyes look big and sad, like a baby's. And in one shelter study, dogs that did it more got adopted faster. So did we tame dogs, or did dogs tame us?",
+ "key_facts": [
+  "Dogs were domesticated from wolves at least 15,000 years ago (Durham University / Nature 2022)",
+  "Kaminski et al. 2019 (PNAS) dissected six dogs and four grey wolves; the inner-brow-raising muscle (LAOM) was in all dogs and almost absent in wolves (National Geographic; PNAS)",
+  "The inner brow raise makes the eyes look bigger and more infant-like and resembles a human sad expression (PNAS 2019)",
+  "A 2013 shelter study found dogs that raised their inner brows more were adopted faster (National Geographic)"
+ ],
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6642381",
+  "https://www.nationalgeographic.com/animals/article/dogs-eyebrows-humans-communication",
+  "https://dur.ac.uk/news-events/latest-news/2022/06/uncovering-the-mystery-of-the-origins-of-dogs"
+ ],
+ "category": "27",
+ "proven_by": "Peekaboo Kidz: The Incredible Evolution of Dogs | How Humans Accidentally Created Dog? | How Wolves Became Dogs? (LHQVf1gaLI8, 1,289,202 views; content/reference_signals.json, Dec 3 2026)",
+ "recipe": "animal slot: plain 'How did your <animal> get <trait>?' 34 chars + one emoji (title.py 94), Zorbly animal lane; first frame = finished golden anime dog doing puppy eyes beside a grey wolf + THE SECRET / EYEBROW",
+ "hook_score": 41,
+ "title_score": 94,
+ "voice": "am_michael",
+ "sheet_id": "S148",
+ "first_frame": "golden sunset meadow: a finished golden anime dog sitting large and centred with inner brows raised and huge glossy eyes, a smaller grey wolf with a ruff beside it, sun, sparkles and speed lines; 'THE SECRET / EYEBROW' at full size; push-in and wagging tail from frame 0"
+}

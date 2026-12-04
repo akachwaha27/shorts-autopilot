@@ -2462,5 +2462,25 @@
   "first_frame": "snowy night border: a finished anime girl in a berry beanie, mustard scarf and olive coat, large and centred, worried big eyes, barbed-wire fence and two lit guard towers behind her, footprints leading to a 3,000 MI signpost, 'THE LONG / WAY OUT' at full size; camera push-in and snowfall from frame 0",
   "storyboard": "none (unattended run)",
   "notes": "12:37 ET story-bank slot (17:37 UTC). Skipped 'Why the US used a 30,000-pound bomb on Fordow', 'The bin Laden raid's first minute' and 'Operation Entebbe': could not confirm a 1M+ view video this run (YouTube view counts blocked to fetch, Everygen out of credits, vidIQ connector needs reconnecting). Took 'Why escaping North Korea is so hard' (proven by Hyeonseo Lee's TED talk, 27.1M plays). Serious muted winter palette (midnight blue, frost, river teal, brick), 8 scenes, snow-gust diagonal wipes, generic characters only, neutral on China's stated policy. No storyboard (unattended run)."
+ },
+ {
+  "date": "2026-12-04",
+  "id": "20261204-puppy-eyes",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "How did wolves become dogs, and why do dogs have puppy eyes? (domestication at least 15,000 years ago (Durham/Nature 2022 background); bolder, friendlier wolves near human camps got scraps and passed on friendliness; Kaminski et al., PNAS 2019: dissected 6 dogs and 4 grey wolves, the levator anguli oculi medialis (raises the inner eyebrow, AU101) present in all dogs, almost absent in wolves; the movement makes eyes look bigger, more infant-like and resembles a human sad face; Waller et al. 2013 shelter study: dogs that raised inner brows more were rehomed faster)",
+  "title": "How Did Your Dog Get Puppy Eyes? 🥺",
+  "seconds": 45.0,
+  "words": 109,
+  "voice": "am_michael",
+  "sheet_id": "S148",
+  "proven_by": "Peekaboo Kidz: The Incredible Evolution of Dogs | How Humans Accidentally Created Dog? | How Wolves Became Dogs? (LHQVf1gaLI8, 1,289,202 views; content/reference_signals.json, Dec 3 2026)",
+  "recipe": "animal slot: plain 'How did your <animal> get <trait>?' 34 chars + one emoji (title.py 94), Zorbly animal lane; first frame = finished golden anime dog doing puppy eyes beside a grey wolf + THE SECRET / EYEBROW",
+  "hook_score": 41,
+  "title_score": 94,
+  "first_frame": "golden sunset meadow: a finished golden anime dog sitting large and centred with inner brows raised and huge glossy eyes, a smaller grey wolf with a ruff beside it, sun, sparkles and speed lines; 'THE SECRET / EYEBROW' at full size; push-in and wagging tail from frame 0",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20261204-puppy-eyes",
+  "notes": "Animal slot (00:37 UTC run). Wombat cube poop considered but no 1M+ video could be confirmed (Everygen out of credits, YouTube counts not fetchable), so took a subject from content/reference_signals.json. 9 scenes: sunset meadow hook, snowy dusk Ice Age camp (two shots), mint generations path (ears flop, fur goes gold), lilac lab clipboard, sky-blue muscle diagram, butter close-up + baby face, pink shelter street, golden porch loop; star/heart iris wipes; no dissection imagery. Voice rotated af_bella -> am_michael at speed 1.05, 0.5 s tail to stay at 45 s. No storyboard (unattended run)."
  }
 ]
