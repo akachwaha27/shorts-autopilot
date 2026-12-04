@@ -378,100 +378,6 @@
     }
   },
   "videos": {
-    "2026-11-24-107": {
-      "topic": {
-        "title": "Why do tomatoes lose their flavor in the fridge?",
-        "format": "animated",
-        "angle": "Napkin Sketch"
-      },
-      "package": {
-        "title": "Why Fridges Steal 65% of Tomato Flavor \ud83c\udf45",
-        "description": "Why do tomatoes lose their flavor in the fridge? Cold storage turns down the genes that make a tomato's aroma, cutting its smell molecules by up to 65% while the sugar and acid stay the same.\n\nSources:\nhttps://www.pnas.org/doi/10.1073/pnas.1613910113\nhttps://cosmosmagazine.com/science/chemistry/why-you-shouldnt-store-tomatoes-in-the-fridge\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5098663/\n\nAnimated in the Napkin Sketch style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#tomatoes",
-          "#foodscience",
-          "#kitchenhacks"
-        ],
-        "tags": [
-          "tomatoes",
-          "tomato fridge",
-          "why tomatoes lose flavor",
-          "food science",
-          "tomato storage",
-          "should you refrigerate tomatoes",
-          "flavor science",
-          "smell and taste",
-          "kitchen tips",
-          "explainer",
-          "zorbly ai",
-          "science shorts"
-        ],
-        "category": "27",
-        "pinned_comment": "Be honest: are your tomatoes in the fridge or on the counter right now? \ud83c\udf45",
-        "thumbnail_text": "WET CARDBOARD",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Your fridge is killing your tomatoes' flavor. Most people never notice why. A ripe tomato's taste isn't just sweet and sour. It's hundreds of tiny smell molecules, and your nose does most of the tasting. Those smells are made by genes inside the fruit, switched on while it sits somewhere warm. But scientists kept tomatoes at five degrees Celsius for a week. The cold turned those genes way down. The smell molecules dropped by up to sixty-five percent! The sugar and acid didn't change at all. So it's still sweet, but it tastes like wet cardboard. Seventy-six taste testers noticed right away. And a week in the cold leaves marks on the fruit's DNA switches, so warming it back up barely helps. Keep ripe ones on the counter instead. So, where are your tomatoes right now?",
-        "key_facts": [
-          "University of Florida researchers (Klee lab, PNAS 2016) stored ripe tomatoes at 5 C for up to 7 days",
-          "Flavor volatiles dropped by as much as 65%; sugar and acid did not change",
-          "Chilling turned down the activity of genes that make aroma volatiles and changed DNA methylation",
-          "A 76-person taste panel rated 7-day chilled tomatoes far less tasty; warming them afterwards barely helped"
-        ],
-        "voice": "Kokoro",
-        "format": "animated",
-        "style": "Napkin Sketch"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261124-tomato-fridge",
-      "redos": 0,
-      "updated": "2026-12-03T23:14:08.832911+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Napkin Sketch style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-107.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-24",
-        "name": "2026-11-24-107-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,810\nYour fridge is killing your tomatoes' flavor.\n\n2\n00:00:03,180 --> 00:00:04,970\nMost people never notice why.\n\n3\n00:00:05,330 --> 00:00:08,200\nA ripe tomato's taste isn't just sweet and sour.\n\n4\n00:00:08,580 --> 00:00:11,050\nIt's hundreds of tiny smell molecules,\n\n5\n00:00:11,140 --> 00:00:13,720\nand your nose does most of the tasting.\n\n6\n00:00:14,180 --> 00:00:16,760\nThose smells are made by genes inside the fruit,\n\n7\n00:00:17,300 --> 00:00:19,460\nswitched on while it sits somewhere warm.\n\n8\n00:00:19,840 --> 00:00:21,640\nBut scientists kept tomatoes\n\n9\n00:00:21,790 --> 00:00:23,600\nat five degrees Celsius for a week.\n\n10\n00:00:24,020 --> 00:00:26,200\nThe cold turned those genes way down.\n\n11\n00:00:26,620 --> 00:00:28,310\nThe smell molecules dropped\n\n12\n00:00:28,380 --> 00:00:29,990\nby up to sixty-five percent!\n\n13\n00:00:30,450 --> 00:00:32,710\nThe sugar and acid didn't change at all.\n\n14\n00:00:33,130 --> 00:00:34,050\nSo it's still sweet,\n\n15\n00:00:34,350 --> 00:00:36,100\nbut it tastes like wet cardboard.\n\n16\n00:00:36,500 --> 00:00:39,250\nSeventy-six taste testers noticed right away.\n\n17\n00:00:39,700 --> 00:00:41,280\nAnd a week in the cold\n\n18\n00:00:41,530 --> 00:00:43,580\nleaves marks on the fruit's DNA switches,\n\n19\n00:00:44,030 --> 00:00:46,230\nso warming it back up barely helps.\n\n20\n00:00:46,690 --> 00:00:48,930\nKeep ripe ones on the counter instead.\n\n21\n00:00:49,330 --> 00:00:51,530\nSo, where are your tomatoes right now?\n\n",
-      "tg_msg": 1222,
-      "approved_by": "auto",
-      "quota_note": "2026-11-25",
-      "description_full": "Why do tomatoes lose their flavor in the fridge? Cold storage turns down the genes that make a tomato's aroma, cutting its smell molecules by up to 65% while the sugar and acid stay the same.\n\nSources:\nhttps://www.pnas.org/doi/10.1073/pnas.1613910113\nhttps://cosmosmagazine.com/science/chemistry/why-you-shouldnt-store-tomatoes-in-the-fridge\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5098663/\n\nAnimated in the Napkin Sketch style.\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #tomatoes #foodscience #kitchenhacks\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Napkin Sketch style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/KLFYyY8T7R4",
-          "private"
-        ],
-        "Instagram": [
-          "https://www.instagram.com/reel/DggEBNXKvhw/",
-          "published"
-        ],
-        "Facebook": [
-          "https://www.facebook.com/reel/3467693250082581",
-          "published"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-11-25T14:34:39.592605+00:00",
-      "slot": "2026-11-27T17:15:00+00:00",
-      "crosspost_tries": {
-        "Facebook": 1
-      },
-      "crosspost_done": "2026-12-03T23:14:08.832893+00:00"
-    },
     "2026-11-25-101": {
       "topic": {
         "title": "Why does coffee wake you up? (caffeine blocks adenosine)",
@@ -3171,12 +3077,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261204-puppy-eyes",
       "redos": 0,
-      "updated": "2026-12-04T09:06:50.638825+00:00",
+      "updated": "2026-12-04T18:08:09.549456+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3191,7 +3097,167 @@
         "name": "2026-12-04-101-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,230\nWolves can't really do puppy eyes.\n\n2\n00:00:02,610 --> 00:00:03,810\nYour dog can. Why?\n\n3\n00:00:04,330 --> 00:00:06,110\nAt least fifteen thousand years ago,\n\n4\n00:00:06,590 --> 00:00:09,350\nsome wolves started hanging around human camps.\n\n5\n00:00:09,720 --> 00:00:11,550\nThe shy ones kept their distance.\n\n6\n00:00:12,030 --> 00:00:14,330\nThe bold, friendly ones got the scraps.\n\n7\n00:00:14,770 --> 00:00:16,410\nGeneration after generation,\n\n8\n00:00:16,830 --> 00:00:18,820\nfriendly wolves had friendlier pups,\n\n9\n00:00:19,170 --> 00:00:21,520\nand slowly, wolves became dogs.\n\n10\n00:00:21,930 --> 00:00:27,060\nThen in 2019, scientists dissected six dogs and four wolves.\n\n11\n00:00:27,530 --> 00:00:30,440\nEvery dog had a muscle that lifts the inner eyebrow.\n\n12\n00:00:30,790 --> 00:00:32,290\nThe wolves barely had one.\n\n13\n00:00:32,750 --> 00:00:35,320\nThat tiny lift makes eyes look big and sad,\n\n14\n00:00:35,690 --> 00:00:36,560\nlike a baby's.\n\n15\n00:00:36,980 --> 00:00:38,330\nAnd in one shelter study,\n\n16\n00:00:38,760 --> 00:00:41,230\ndogs that did it more got adopted faster.\n\n17\n00:00:41,640 --> 00:00:42,870\nSo did we tame dogs,\n\n18\n00:00:43,030 --> 00:00:44,440\nor did dogs tame us?\n\n",
-      "tg_msg": 1298
+      "tg_msg": 1298,
+      "approved_by": "auto",
+      "description_full": "How did wolves turn into dogs, and why can your dog make puppy eyes when wolves can't? Dogs evolved an inner-eyebrow muscle that wolves almost don't have.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #dogs #animals #science\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #dogs #animals #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/HNrKD0x8EYk",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-04T18:08:09.549471+00:00",
+      "slot": "2026-12-05T00:15:00+00:00"
+    },
+    "2026-12-04-102": {
+      "topic": {
+        "title": "Alcatraz 1962 spoons escape (night of 11 June 1962: Frank Morris, John and Clarence Anglin; months chipping around cell air vents with sharpened spoons from the cafeteria (History.com) and a homemade drill from a broken vacuum cleaner motor (FBI); utility corridor, climbed ~30 ft to the roof; dummy heads of soap/paper/plaster with real hair from the prison barbershop fooled night guards; more than 50 raincoats made into a 6x14 ft raft and life preservers, seams vulcanized on steam pipes; discovered at the morning bed check 12 June; paddle pieces and a life vest washed up (vest at Cronkhite Beach, a paddle on Angel Island); FBI investigated 17 years, concluded they most likely drowned; never found)",
+        "format": "animated",
+        "angle": "kawaii-anime"
+      },
+      "package": {
+        "title": "How Did 3 Men Dig Out of Alcatraz? \ud83e\udd44",
+        "description": "How did Frank Morris and the Anglin brothers escape Alcatraz in 1962 with sharpened spoons, dummy heads and a raincoat raft?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #alcatraz #history #truecrime\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#alcatraz",
+          "#history",
+          "#truecrime"
+        ],
+        "tags": [
+          "alcatraz escape",
+          "escape from alcatraz",
+          "alcatraz 1962",
+          "frank morris",
+          "anglin brothers",
+          "alcatraz spoons",
+          "alcatraz dummy heads",
+          "raincoat raft",
+          "how did they escape alcatraz",
+          "prison escape",
+          "history shorts",
+          "anime history",
+          "unsolved mysteries"
+        ],
+        "category": "27",
+        "pinned_comment": "The FBI searched for 17 years and closed the case saying they most likely drowned, but the men were never found. Drowned in the bay, or made it to shore? What's your guess?",
+        "thumbnail_text": "THE SPOON ESCAPE",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "How do you break out of Alcatraz with a spoon? In nineteen sixty-two, Frank Morris and the Anglin brothers chipped around their cell vents for months, with sharpened spoons and a homemade vacuum-motor drill. In their beds, they left dummy heads, made of soap, paper, and real hair from the prison barbershop. They stitched over fifty raincoats into a raft, climbed to the roof, and paddled into the cold bay. At the morning count, guards found only the heads. The FBI hunted for seventeen years. A paddle and a life vest washed up. The three men were never found. So did they drown, or make it?",
+        "key_facts": [
+          "Escape on the night of June 11, 1962 by Frank Morris and John and Clarence Anglin; Allen West was left behind (FBI)",
+          "Holes chipped around cell air vents; a homemade drill from a broken vacuum cleaner motor (FBI); sharpened cafeteria spoons over about three months (History.com)",
+          "Dummy heads of soap, paper/plaster and real human hair from the prison barbershop fooled the night guards (FBI, History.com)",
+          "More than 50 raincoats became life preservers and a 6x14 ft rubber raft, seams vulcanized on hot steam pipes (FBI)",
+          "Discovered at the routine early-morning bed check on June 12, 1962 (FBI)",
+          "A homemade life vest washed up on Cronkhite Beach and a paddle was found on Angel Island; FBI investigated for 17 years and concluded the men likely did not survive; never found (FBI)"
+        ],
+        "voice": "bm_george",
+        "format": "animated",
+        "style": "kawaii-anime"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261204-alcatraz-spoons",
+      "redos": 0,
+      "updated": "2026-12-04T18:07:48.007695+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-04",
+        "name": "2026-12-04-102.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-04",
+        "name": "2026-12-04-102-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,880\nHow do you break out of Alcatraz with a spoon?\n\n2\n00:00:03,380 --> 00:00:07,250\nIn nineteen sixty-two, Frank Morris and the Anglin brothers\n\n3\n00:00:07,400 --> 00:00:09,450\nchipped around their cell vents for months,\n\n4\n00:00:09,890 --> 00:00:13,480\nwith sharpened spoons and a homemade vacuum-motor drill.\n\n5\n00:00:13,890 --> 00:00:15,990\nIn their beds, they left dummy heads,\n\n6\n00:00:16,340 --> 00:00:19,890\nmade of soap, paper, and real hair from the prison barbershop.\n\n7\n00:00:20,240 --> 00:00:22,890\nThey stitched over fifty raincoats into a raft,\n\n8\n00:00:23,270 --> 00:00:26,380\nclimbed to the roof, and paddled into the cold bay.\n\n9\n00:00:26,830 --> 00:00:29,940\nAt the morning count, guards found only the heads.\n\n10\n00:00:30,350 --> 00:00:33,390\nThe FBI hunted for seventeen years.\n\n11\n00:00:33,770 --> 00:00:36,380\nA paddle and a life vest washed up.\n\n12\n00:00:36,810 --> 00:00:39,050\nThe three men were never found.\n\n13\n00:00:39,410 --> 00:00:41,570\nSo did they drown, or make it?\n\n",
+      "tg_msg": 1299
+    },
+    "2026-12-04-103": {
+      "topic": {
+        "title": "Why do some white blood cells explode on purpose? (neutrophils: 50-80% of white blood cells; bone marrow makes ~100 billion (10^11) a day (Britannica; PMC5581313); chemotaxis toward chemical signals from damaged tissue; they leave blood vessels and crawl to the infection; usually engulf microbes in a phagosome and kill them with hydrogen peroxide, superoxide and enzymes (myeloperoxidase makes bleach-like hypochlorous acid); can also release NETs, webs of their own DNA (chromatin with histones and granule proteins) that trap and kill bacteria outside the cell (Brinkmann/Zychlinsky, Science 2004, Max Planck); lifespan hours to ~5 days, disputed, not stated in the script)",
+        "format": "animated",
+        "angle": "kawaii-anime"
+      },
+      "package": {
+        "title": "Why Do Your White Blood Cells Explode? \ud83d\udca5",
+        "description": "Why do some white blood cells explode on purpose? Neutrophils, your body's germ fighters, can burst and throw out a sticky web of their own DNA to trap bacteria.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #biology\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#science",
+          "#humanbody",
+          "#biology"
+        ],
+        "tags": [
+          "why do white blood cells explode",
+          "white blood cells",
+          "neutrophils",
+          "how white blood cells fight germs",
+          "neutrophil extracellular traps",
+          "NETs",
+          "immune system",
+          "how your body fights infection",
+          "splinter infection",
+          "bone marrow",
+          "human body facts",
+          "biology for kids",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Be honest: would you blow yourself up to stop a splinter? \ud83d\udca5",
+        "thumbnail_text": "SELF-DESTRUCT HEROES",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "Why do some of your white blood cells explode on purpose? They're called neutrophils, and your bone marrow makes about a hundred billion of them every day. Say a splinter breaks your skin. The hurt cells leak chemical alarms. Neutrophils sniff that trail, squeeze right out of your blood vessels, and crawl straight at the germs. Usually, they just swallow them whole and melt them with bleach-like chemicals. But when the germs keep coming, a neutrophil can burst open and fling out its own DNA like a sticky spider web. The germs get tangled and die. So would you blow yourself up to stop a splinter?",
+        "key_facts": [
+          "Neutrophils make up roughly 50-80% of white blood cells, and adult bone marrow makes about 100 billion a day (Britannica; Frontiers/PMC review)",
+          "They follow chemical signals from damaged tissue (chemotaxis), leave the blood vessels and crawl to the infection (Britannica)",
+          "They usually engulf microbes and kill them with hydrogen peroxide, superoxide and enzymes; myeloperoxidase makes bleach-like hypochlorous acid (Britannica)",
+          "Neutrophils can also release NETs, webs of their own DNA, histones and granule proteins that trap and kill bacteria (Brinkmann et al., Science 2004; Max Planck Institute for Infection Biology)"
+        ],
+        "voice": "af_heart",
+        "format": "animated",
+        "style": "kawaii-anime"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261204-white-blood-cells",
+      "redos": 0,
+      "updated": "2026-12-04T18:07:57.423881+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-04",
+        "name": "2026-12-04-103.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-04",
+        "name": "2026-12-04-103-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:03,190\nWhy do some of your white blood cells explode on purpose?\n\n2\n00:00:03,670 --> 00:00:04,950\nThey're called neutrophils,\n\n3\n00:00:05,320 --> 00:00:08,730\nand your bone marrow makes about a hundred billion of them every day.\n\n4\n00:00:09,120 --> 00:00:10,620\nSay a splinter breaks your skin.\n\n5\n00:00:11,090 --> 00:00:13,150\nThe hurt cells leak chemical alarms.\n\n6\n00:00:13,620 --> 00:00:15,130\nNeutrophils sniff that trail,\n\n7\n00:00:15,480 --> 00:00:17,310\nsqueeze right out of your blood vessels,\n\n8\n00:00:17,520 --> 00:00:18,950\nand crawl straight at the germs.\n\n9\n00:00:19,430 --> 00:00:21,150\nUsually, they just swallow them whole\n\n10\n00:00:21,480 --> 00:00:23,490\nand melt them with bleach-like chemicals.\n\n11\n00:00:23,970 --> 00:00:25,410\nBut when the germs keep coming,\n\n12\n00:00:25,840 --> 00:00:27,220\na neutrophil can burst open\n\n13\n00:00:27,280 --> 00:00:30,590\nand fling out its own DNA like a sticky spider web.\n\n14\n00:00:31,040 --> 00:00:32,720\nThe germs get tangled and die.\n\n15\n00:00:33,180 --> 00:00:35,420\nSo would you blow yourself up to stop a splinter?\n\n",
+      "tg_msg": 1300
     }
   },
   "history": [
@@ -3281,7 +3347,7 @@
   "visual_searches": {
     "2026-10-25": 3
   },
-  "signals_day": "2026-12-03",
+  "signals_day": "2026-12-04",
   "drops_done": {
     "drop/20261025-autumn-leaves": "2026-10-25-101",
     "drop/20261025-roman-hypocaust": "2026-10-25-102",
@@ -3467,7 +3533,9 @@
     "drop/20261203-liver-regrow": "2026-12-03-102",
     "drop/20261203-unfinished-tasks": "2026-12-03-103",
     "drop/20261203-north-korea-escape": "2026-12-03-104",
-    "drop/20261204-puppy-eyes": "2026-12-04-101"
+    "drop/20261204-puppy-eyes": "2026-12-04-101",
+    "drop/20261204-alcatraz-spoons": "2026-12-04-102",
+    "drop/20261204-white-blood-cells": "2026-12-04-103"
   },
   "refs_day": "2026-12-04",
   "carousel_day": "2026-12-03"
