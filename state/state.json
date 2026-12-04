@@ -378,200 +378,6 @@
     }
   },
   "videos": {
-    "2026-11-25-101": {
-      "topic": {
-        "title": "Why does coffee wake you up? (caffeine blocks adenosine)",
-        "format": "animated",
-        "angle": "kawaii-anime"
-      },
-      "package": {
-        "title": "Why Does Coffee Wake You Up? \u2615",
-        "description": "Why does coffee wake you up? Caffeine doesn't give you energy: it blocks adenosine, the sleepy molecule your brain builds up all day, until the crash hits.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #coffee\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#science",
-          "#humanbody",
-          "#coffee"
-        ],
-        "tags": [
-          "why does coffee wake you up",
-          "how does caffeine work",
-          "caffeine",
-          "adenosine",
-          "caffeine crash",
-          "coffee science",
-          "how caffeine keeps you awake",
-          "brain science",
-          "human body facts",
-          "sleep science",
-          "caffeine half life",
-          "science shorts",
-          "kawaii animation"
-        ],
-        "category": "27",
-        "pinned_comment": "What time do you drink your last coffee of the day?",
-        "thumbnail_text": "IT'S A TRICK",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Coffee doesn't give you energy.\nIt hides how tired you already are.\nYour brain makes a molecule called adenosine.\nThe longer you're awake,\nthe more it piles up,\nand when it locks onto your brain cells,\nyou feel sleepy.\nCaffeine is shaped almost exactly like adenosine.\nSo it jumps into those docks first,\nand just sits there,\nblocking the sleepy signal.\nBut the adenosine doesn't leave.\nIt keeps piling up outside.\nFive hours later, half the caffeine's gone,\nand all that tiredness hits at once.\nThat's the crash.\nThe weirdest part?\nPlants didn't make caffeine for us.\nIt's probably bug poison.\nSo, what time is your last coffee?",
-        "key_facts": [
-          "Adenosine builds up in the brain the longer you are awake and binds receptors that make you feel sleepy",
-          "Caffeine is shaped like adenosine and blocks its receptors without activating them",
-          "Caffeine's half-life is about 5 hours on average",
-          "Scientists think plants make caffeine as a natural pesticide (Nathanson, Science 1984)"
-        ],
-        "voice": "af_heart",
-        "format": "animated",
-        "style": "kawaii-anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261125-coffee-awake",
-      "redos": 0,
-      "updated": "2026-12-03T23:14:40.834480+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-25",
-        "name": "2026-11-25-101.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-25",
-        "name": "2026-11-25-101-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:01,770\nCoffee doesn't give you energy.\n\n2\n00:00:02,240 --> 00:00:04,110\nIt hides how tired you already are.\n\n3\n00:00:04,530 --> 00:00:07,120\nYour brain makes a molecule called adenosine.\n\n4\n00:00:07,480 --> 00:00:08,540\nThe longer you're awake,\n\n5\n00:00:08,800 --> 00:00:09,720\nthe more it piles up,\n\n6\n00:00:09,800 --> 00:00:11,900\nand when it locks onto your brain cells,\n\n7\n00:00:11,960 --> 00:00:12,790\nyou feel sleepy.\n\n8\n00:00:13,140 --> 00:00:16,460\nCaffeine is shaped almost exactly like adenosine.\n\n9\n00:00:16,930 --> 00:00:18,680\nSo it jumps into those docks first,\n\n10\n00:00:18,920 --> 00:00:19,790\nand just sits there,\n\n11\n00:00:20,120 --> 00:00:21,490\nblocking the sleepy signal.\n\n12\n00:00:21,880 --> 00:00:23,580\nBut the adenosine doesn't leave.\n\n13\n00:00:24,030 --> 00:00:25,530\nIt keeps piling up outside.\n\n14\n00:00:25,930 --> 00:00:28,330\nFive hours later, half the caffeine's gone,\n\n15\n00:00:28,640 --> 00:00:30,520\nand all that tiredness hits at once.\n\n16\n00:00:30,980 --> 00:00:31,860\nThat's the crash.\n\n17\n00:00:32,180 --> 00:00:33,190\nThe weirdest part?\n\n18\n00:00:33,680 --> 00:00:35,370\nPlants didn't make caffeine for us.\n\n19\n00:00:35,790 --> 00:00:37,260\nIt's probably bug poison.\n\n20\n00:00:37,570 --> 00:00:39,370\nSo, what time is your last coffee?\n\n",
-      "tg_msg": 1227,
-      "approved_by": "auto",
-      "description_full": "Why does coffee wake you up? Caffeine doesn't give you energy: it blocks adenosine, the sleepy molecule your brain builds up all day, until the crash hits.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #coffee\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #science #humanbody #coffee\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/qHWizazuVOY",
-          "private"
-        ],
-        "Instagram": [
-          "https://www.instagram.com/reel/DggD3nAqjlN/",
-          "published"
-        ],
-        "Facebook": [
-          "https://www.facebook.com/reel/1191316223417515",
-          "published"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-11-25T14:34:43.039952+00:00",
-      "slot": "2026-11-27T20:15:00+00:00",
-      "crosspost_tries": {
-        "Facebook": 1
-      },
-      "crosspost_done": "2026-12-03T23:14:40.834462+00:00",
-      "carousel": {
-        "Instagram": [
-          "https://www.instagram.com/p/DggSXDMj_9Z/",
-          "published"
-        ],
-        "Facebook": [
-          "https://www.facebook.com/1390070587532874_122099401677570293",
-          "published"
-        ]
-      }
-    },
-    "2026-11-25-102": {
-      "topic": {
-        "title": "Why do you forget why you walked into a room? (the doorway effect)",
-        "format": "animated",
-        "angle": "kawaii-anime"
-      },
-      "package": {
-        "title": "Why Do You Forget Why You Walked In? \ud83d\udeaa",
-        "description": "Why do you forget why you walked into a room? Walking through a doorway is an event boundary, so your brain files the last scene away, and your plan goes with it.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #brain #memory\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#science",
-          "#brain",
-          "#memory"
-        ],
-        "tags": [
-          "why do i forget why i walked into a room",
-          "doorway effect",
-          "walking through doorways causes forgetting",
-          "forget why you walked in",
-          "memory science",
-          "event boundary",
-          "brain facts",
-          "psychology facts",
-          "why do we forget things",
-          "Radvansky doorway study",
-          "human brain",
-          "science shorts",
-          "anime animation"
-        ],
-        "category": "27",
-        "pinned_comment": "What's the last thing you forgot the second you walked into a room?",
-        "thumbnail_text": "DOORS DELETE PLANS",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Why do you forget why you walked into a room?\nBlame the door.\nIn 2011, psychologist Gabriel Radvansky tested it.\nPeople carried objects between tables, in virtual rooms.\nCrossing one big room, they remembered better.\nWalking through a doorway, they forgot more.\nYour brain saves life in chapters, called events.\nA doorway tells it: new scene.\nSo it files the last chapter away,\nwith your plan inside.\nWeirdly, walking back into the first room didn't help.\nA 2021 study found it hits hardest\nwhen your mind is already juggling something else.\nSo what did a door make you forget today?",
-        "key_facts": [
-          "Radvansky, Krawietz & Tamplin (2011, Quarterly Journal of Experimental Psychology): people forgot more after walking through a doorway than after covering the same distance within one room, in virtual and real rooms",
-          "Doorways act as an 'event boundary' that updates the brain's event model and files the previous episode away",
-          "Returning to the original room did not improve memory",
-          "McFadyen et al. 2021 (BMC Psychology): doorways do not always cause forgetting; the effect showed up when people were under extra mental load"
-        ],
-        "voice": "bm_george",
-        "format": "animated",
-        "style": "kawaii-anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261125-doorway-forget",
-      "redos": 0,
-      "updated": "2026-11-25T23:07:17.782624+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-11-25",
-        "name": "2026-11-25-102.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-11-25",
-        "name": "2026-11-25-102-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,810\nWhy do you forget why you walked into a room?\n\n2\n00:00:03,280 --> 00:00:04,370\nBlame the door.\n\n3\n00:00:04,670 --> 00:00:09,100\nIn 2011, psychologist Gabriel Radvansky tested it.\n\n4\n00:00:09,500 --> 00:00:13,250\nPeople carried objects between tables, in virtual rooms.\n\n5\n00:00:13,630 --> 00:00:16,470\nCrossing one big room, they remembered better.\n\n6\n00:00:16,950 --> 00:00:19,660\nWalking through a doorway, they forgot more.\n\n7\n00:00:20,020 --> 00:00:23,170\nYour brain saves life in chapters, called events.\n\n8\n00:00:23,540 --> 00:00:25,680\nA doorway tells it: new scene.\n\n9\n00:00:26,060 --> 00:00:28,110\nSo it files the last chapter away,\n\n10\n00:00:28,410 --> 00:00:29,840\nwith your plan inside.\n\n11\n00:00:30,320 --> 00:00:33,500\nWeirdly, walking back into the first room didn't help.\n\n12\n00:00:33,890 --> 00:00:35,660\nA 2021 study found it hits hardest\n\n13\n00:00:35,980 --> 00:00:40,250\nwhen your mind is already juggling something else.\n\n14\n00:00:40,680 --> 00:00:43,350\nSo what did a door make you forget today?\n\n",
-      "tg_msg": 1229,
-      "approved_by": "auto",
-      "description_full": "Why do you forget why you walked into a room? Walking through a doorway is an event boundary, so your brain files the last scene away, and your plan goes with it.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #brain #memory\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #science #brain #memory\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/c7fKYxXyxjo",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "skipped (not configured)"
-        ],
-        "Facebook": [
-          null,
-          "skipped (not configured)"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-11-25T23:07:17.782641+00:00",
-      "slot": "2026-11-28T00:15:00+00:00"
-    },
     "2026-11-25-103": {
       "topic": {
         "title": "How did Hitler rise to power? (never won a majority; appointed by insiders, then the Reichstag Fire Decree and Enabling Act)",
@@ -3169,12 +2975,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261204-alcatraz-spoons",
       "redos": 0,
-      "updated": "2026-12-04T18:07:48.007695+00:00",
+      "updated": "2026-12-04T22:00:38.079923+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3189,7 +2995,29 @@
         "name": "2026-12-04-102-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,880\nHow do you break out of Alcatraz with a spoon?\n\n2\n00:00:03,380 --> 00:00:07,250\nIn nineteen sixty-two, Frank Morris and the Anglin brothers\n\n3\n00:00:07,400 --> 00:00:09,450\nchipped around their cell vents for months,\n\n4\n00:00:09,890 --> 00:00:13,480\nwith sharpened spoons and a homemade vacuum-motor drill.\n\n5\n00:00:13,890 --> 00:00:15,990\nIn their beds, they left dummy heads,\n\n6\n00:00:16,340 --> 00:00:19,890\nmade of soap, paper, and real hair from the prison barbershop.\n\n7\n00:00:20,240 --> 00:00:22,890\nThey stitched over fifty raincoats into a raft,\n\n8\n00:00:23,270 --> 00:00:26,380\nclimbed to the roof, and paddled into the cold bay.\n\n9\n00:00:26,830 --> 00:00:29,940\nAt the morning count, guards found only the heads.\n\n10\n00:00:30,350 --> 00:00:33,390\nThe FBI hunted for seventeen years.\n\n11\n00:00:33,770 --> 00:00:36,380\nA paddle and a life vest washed up.\n\n12\n00:00:36,810 --> 00:00:39,050\nThe three men were never found.\n\n13\n00:00:39,410 --> 00:00:41,570\nSo did they drown, or make it?\n\n",
-      "tg_msg": 1299
+      "tg_msg": 1299,
+      "approved_by": "auto",
+      "description_full": "How did Frank Morris and the Anglin brothers escape Alcatraz in 1962 with sharpened spoons, dummy heads and a raincoat raft?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #alcatraz #history #truecrime\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #alcatraz #history #truecrime\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/zfKAhpU966E",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-04T22:00:38.079938+00:00",
+      "slot": "2026-12-05T02:15:00+00:00"
     },
     "2026-12-04-103": {
       "topic": {
@@ -3237,12 +3065,12 @@
         "format": "animated",
         "style": "kawaii-anime"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261204-white-blood-cells",
       "redos": 0,
-      "updated": "2026-12-04T18:07:57.423881+00:00",
+      "updated": "2026-12-04T22:00:42.821920+00:00",
       "credits": [
         "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
       ],
@@ -3257,7 +3085,29 @@
         "name": "2026-12-04-103-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:03,190\nWhy do some of your white blood cells explode on purpose?\n\n2\n00:00:03,670 --> 00:00:04,950\nThey're called neutrophils,\n\n3\n00:00:05,320 --> 00:00:08,730\nand your bone marrow makes about a hundred billion of them every day.\n\n4\n00:00:09,120 --> 00:00:10,620\nSay a splinter breaks your skin.\n\n5\n00:00:11,090 --> 00:00:13,150\nThe hurt cells leak chemical alarms.\n\n6\n00:00:13,620 --> 00:00:15,130\nNeutrophils sniff that trail,\n\n7\n00:00:15,480 --> 00:00:17,310\nsqueeze right out of your blood vessels,\n\n8\n00:00:17,520 --> 00:00:18,950\nand crawl straight at the germs.\n\n9\n00:00:19,430 --> 00:00:21,150\nUsually, they just swallow them whole\n\n10\n00:00:21,480 --> 00:00:23,490\nand melt them with bleach-like chemicals.\n\n11\n00:00:23,970 --> 00:00:25,410\nBut when the germs keep coming,\n\n12\n00:00:25,840 --> 00:00:27,220\na neutrophil can burst open\n\n13\n00:00:27,280 --> 00:00:30,590\nand fling out its own DNA like a sticky spider web.\n\n14\n00:00:31,040 --> 00:00:32,720\nThe germs get tangled and die.\n\n15\n00:00:33,180 --> 00:00:35,420\nSo would you blow yourself up to stop a splinter?\n\n",
-      "tg_msg": 1300
+      "tg_msg": 1300,
+      "approved_by": "auto",
+      "description_full": "Why do some white blood cells explode on purpose? Neutrophils, your body's germ fighters, can burst and throw out a sticky web of their own DNA to trap bacteria.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #biology\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #science #humanbody #biology\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/2g77Nc5quvY",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-04T22:00:42.821934+00:00",
+      "slot": "2026-12-05T15:15:00+00:00"
     }
   },
   "history": [
