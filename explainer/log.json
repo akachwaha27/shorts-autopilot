@@ -2553,5 +2553,36 @@
   "hook_score": 46,
   "title_score": 80,
   "storyboard": "none (unattended run)"
+ },
+ {
+  "date": "2026-12-05",
+  "id": "20261205-comp-animal-mysteries",
+  "kind": "long",
+  "format": "compilation",
+  "style": "Compilation: 1930s Rubber Hose Cartoon, Brick Toy, Cut-Paper Diorama, Halftone Dossier, Kawaii Anime, Low-Poly Faceted, Napkin Sketch",
+  "topic": "Compilation: 12 animal Shorts",
+  "title": "12 Animal Mysteries Finally Explained",
+  "seconds": 601.8,
+  "words": null,
+  "chapters": 12,
+  "shorts": [
+   "20261111-cat-kneading",
+   "20261115-ostrich-heads",
+   "20261111-crab-sideways",
+   "20261107-koala-eucalyptus",
+   "20261114-cat-sleep",
+   "20261113-cheetah-sprint",
+   "20261109-tick-grip",
+   "20261123-egg-hen",
+   "20261116-giraffe-tongue",
+   "20261109-owl-silent-flight",
+   "20261108-flamingo-upside-down",
+   "20261110-hummingbird-torpor"
+  ],
+  "proven_by": "Zorbly's own top unused Shorts by views (archive/videos.json youtube_stats, 256-1,023 views each); compilation shape proven by '15 Animal Facts That Sound Fake' and '10 Facts About Your Body That Sound Fake'",
+  "recipe": "'<N> Animal Mysteries Finally Explained' listicle compilation, best-viewed Short first, each Short re-laid out natively for 16:9",
+  "title_score": 100,
+  "drop": "drop/20261205-comp-animal-mysteries",
+  "notes": "Saturday compilation, unattended run. 12 unused animal Shorts by views; each story.js re-laid out natively for 1920x1080 (3 parallel subagents, 13-20 test frames each), full render, muxed with the original Short's audio from its GitHub release, concatenated best-viewed first, encoded to 87.6 MB. Bats, hippo, anteater skipped (releases gone). No Synthwave Shorts."
  }
 ]

@@ -39,7 +39,28 @@
     "20261104-why-we-blink"
    ],
    "drop": "drop/20261128-comp-body-facts"
+  },
+  {
+   "date": "2026-12-05",
+   "id": "20261205-comp-animal-mysteries",
+   "title": "12 Animal Mysteries Finally Explained",
+   "theme": "animals",
+   "shorts": [
+    "20261111-cat-kneading",
+    "20261115-ostrich-heads",
+    "20261111-crab-sideways",
+    "20261107-koala-eucalyptus",
+    "20261114-cat-sleep",
+    "20261113-cheetah-sprint",
+    "20261109-tick-grip",
+    "20261123-egg-hen",
+    "20261116-giraffe-tongue",
+    "20261109-owl-silent-flight",
+    "20261108-flamingo-upside-down",
+    "20261110-hummingbird-torpor"
+   ],
+   "drop": "drop/20261205-comp-animal-mysteries"
   }
  ],
- "notes": "Shorts listed here are used; skip them in future compilations. 20261029-onion-tears and 20261027-ear-pop were skipped on 2026-11-28 because their GitHub releases (videos-2026-10-29, videos-2026-10-28) no longer exist, so the original audio track can't be downloaded."
+ "notes": "Shorts listed here are used; skip them in future compilations. 20261029-onion-tears and 20261027-ear-pop were skipped on 2026-11-28 because their GitHub releases (videos-2026-10-29, videos-2026-10-28) no longer exist, so the original audio track can't be downloaded. 2026-12-05: 20261026-bat-sleep, 20261030-hippo-sweat and 20261104-anteater-no-teeth skipped because their releases (videos-2026-10-26, -10-30, -11-04) no longer exist."
 }
