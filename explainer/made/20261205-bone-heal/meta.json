@@ -1,0 +1,50 @@
+{
+ "kind": "short",
+ "title": "Why Don't Broken Bones Leave Scars? 🦴",
+ "description": "Why don't broken bones leave scars? A broken bone heals by rebuilding itself, from a blood clot to a soft callus to new bone that gets reshaped for months.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #science #bones",
+ "hashtags": [
+  "#shorts",
+  "#humanbody",
+  "#science",
+  "#bones"
+ ],
+ "tags": [
+  "broken bone",
+  "bone healing",
+  "fracture healing",
+  "why don't broken bones scar",
+  "callus",
+  "cartilage",
+  "osteoblasts",
+  "osteoclasts",
+  "bone remodeling",
+  "human body facts",
+  "how bones heal",
+  "science shorts",
+  "zorbly"
+ ],
+ "pinned_comment": "Have you ever broken a bone? Can you still tell where it broke? 🦴",
+ "thumbnail_text": "BONE MAGIC",
+ "style": "kawaii-anime",
+ "topic": "Why don't broken bones leave scars? (fracture healing: bone is one of few tissues that heals without a fibrous scar (Marsell & Einhorn, Injury 2011); torn vessels form a haematoma/clot, the first bridge; soft callus from ~1 week; hardens over 2-6 weeks (KidsHealth); remodelling removes excess callus over months to years (McGill OSS: 3 weeks to 5 years; RCH); young children can correct residual angulation (RCH))",
+ "script": "Why does your broken bone heal with zero scars?\nYour skin can't do that.\nFirst, torn blood vessels flood the gap,\nand a blood clot forms the very first bridge.\nAbout a week later, cells swap that clot for a soft callus,\na rubbery patch of cartilage.\nOver the next few weeks, bone builders harden it\ninto a lumpy ring of new bone.\nAnd here's the weird part.\nBone eaters then chew that extra lump away,\nreshaping it for months, even years.\nIn little kids, it can even straighten a slightly crooked break.\nIt's not patched. It's rebuilt.\nSo if you've ever broken a bone, can you still tell where?",
+ "voice": "am_fenrir",
+ "key_facts": [
+  "Bone is one of few tissues that can heal without forming a fibrous scar (Marsell & Einhorn, The Biology of Fracture Healing, Injury 2011)",
+  "Torn blood vessels form a blood clot (haematoma) that is the first bridge (KidsHealth, RCH)",
+  "About a week after the break a soft callus replaces the clot; it hardens over roughly 2-6 weeks (KidsHealth)",
+  "Remodelling removes excess callus and reshapes the bone over months to years (RCH; McGill OSS: 3 weeks to 5 years)",
+  "Young children have excellent remodelling potential; residual angulation may be slowly corrected (RCH)"
+ ],
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/3105171",
+  "https://kidshealth.org/en/parents/fractures-heal.html",
+  "https://www.rch.org.au/fracture-education/fracture_healing/",
+  "https://www.mcgill.ca/oss/node/7026"
+ ],
+ "proven_by": "Peekaboo Kidz: Broken Bone Healing Process | How Plaster Helps in Fracture? | Bone Fractures | Dr. Binocs Show (51rdY8554SU, 2,439,467 views, 3.5x; content/reference_signals.json, Dec 4 2026)",
+ "recipe": "5:37 body slot: plain 'Why don't <thing> <verb>?' 37 chars + one emoji, no number (title.py 94), question hook (hookscore 44), Zorbly body lane; first frame = finished cracked chibi bone mascot centred + NO TRACE?! / BONE MAGIC",
+ "first_frame": "finished chibi bone mascot with a zig-zag crack, big amber anime eyes and sweat drop, large and centred on sky-blue polka dots, with NO TRACE?! / BONE MAGIC hook text at full size",
+ "category": "27",
+ "storyboard": "none (unattended run)"
+}

@@ -2519,5 +2519,22 @@
   "first_frame": "dusky sage cell block: a finished anime inmate in a blue chambray shirt, large and centred, stern big eyes, raising a gleaming sharpened spoon, cell bars at left and a half-chipped air vent at right, a slit of lamplight; 'THE SPOON / ESCAPE' at full size; push-in, speed lines and spoon glint from frame 0",
   "storyboard": "none (unattended run)",
   "notes": "12:37 ET story-bank slot. Skipped 'Battle of Kohima's tennis court', 'Why the US used a 30,000-pound bomb on Fordow', 'The bin Laden raid's first minute', 'Operation Entebbe', 'The soldier who drove across the DMZ' and 'The Math Olympiad escape': could not confirm a 1M+ view video this run (YouTube pages rate-limited, Everygen out of credits, vidIQ connector needs reconnecting). Took 'Alcatraz 1962 spoons escape' (Mark Rober, 30.6M views). Serious muted dusk-bay palette (sage cell block, fog grey-blue, lamplight, rust), 9 scenes, fog-bank wipes, generic anime characters (no likenesses), deaths not shown, ending as an open question. No storyboard (unattended run)."
+ },
+ {
+  "date": "2026-12-05",
+  "id": "20261205-bone-heal",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why don't broken bones leave scars? (fracture healing: bone is one of few tissues that heals without a fibrous scar (Marsell & Einhorn, Injury 2011); torn vessels form a haematoma/clot, the first bridge; soft callus from ~1 week; hardens over 2-6 weeks (KidsHealth); remodelling removes excess callus over months to years (McGill OSS: 3 weeks to 5 years; RCH); young children can correct residual angulation (RCH))",
+  "title": "Why Don't Broken Bones Leave Scars? 🦴",
+  "seconds": 38.0,
+  "words": 110,
+  "voice": "am_fenrir",
+  "sheet_id": "S150",
+  "proven_by": "Peekaboo Kidz: Broken Bone Healing Process | How Plaster Helps in Fracture? | Bone Fractures | Dr. Binocs Show (51rdY8554SU, 2,439,467 views, 3.5x; content/reference_signals.json, Dec 4 2026)",
+  "recipe": "5:37 body slot: plain 'Why don't <thing> <verb>?' 37 chars + one emoji, no number (title.py 94), question hook (hookscore 44), Zorbly body lane; first frame = finished cracked chibi bone mascot centred + NO TRACE?! / BONE MAGIC",
+  "hook_score": 44,
+  "title_score": 94,
+  "storyboard": "none (unattended run)"
  }
 ]
