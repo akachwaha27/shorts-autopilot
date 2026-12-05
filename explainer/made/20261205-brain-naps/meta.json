@@ -1,0 +1,52 @@
+{
+ "kind": "short",
+ "title": "Why Does Your Brain Nap While You're Awake? 😴",
+ "description": "Why does your brain fall asleep while you're awake? When you're sleep deprived, tiny patches of brain cells switch off for a split second, even with your eyes open.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #science #sleep",
+ "hashtags": [
+  "#shorts",
+  "#humanbody",
+  "#science",
+  "#sleep"
+ ],
+ "tags": [
+  "sleep deprivation",
+  "local sleep",
+  "brain naps",
+  "microsleep",
+  "why do I feel tired",
+  "staying awake",
+  "all nighter",
+  "Randy Gardner",
+  "longest time awake",
+  "neurons",
+  "sleep science",
+  "human body facts",
+  "science shorts",
+  "zorbly"
+ ],
+ "pinned_comment": "What's the longest you've ever stayed awake? 😴👇",
+ "thumbnail_text": "EYES OPEN",
+ "style": "kawaii-anime",
+ "topic": "Why do parts of your brain fall asleep while you're awake? (local sleep: Vyazovskiy, Olcese, Hanlon, Nir, Cirelli & Tononi, Nature 2011: in awake but sleep-deprived rats, scattered groups of cortical neurons briefly go 'offline' like slow-wave sleep while EEG and behaviour show wakefulness; more with longer wakefulness; when motor-cortex neurons switched off just before a sugar-pellet reach, the chance of success dropped by 37.5% (NIMH); humans: Nir et al., Nature Medicine 2017, selective neuronal lapses before cognitive lapses after sleep deprivation (UCLA); Randy Gardner, 17, stayed awake 264 hours (11 days), Dec 28 1963 - Jan 8 1964 (NPR); Guinness stopped tracking sleep-deprivation records in 1996, citing harm (NPR))",
+ "script": "Why do parts of your brain fall asleep while you're awake?\nIn 2011, scientists kept rats up late\nand listened to single brain cells.\nThe rats were up and moving.\nBut little patches of neurons kept switching off,\ntiny naps, a split second each.\nTheir task: grab a sugar pellet.\nWhen the movement patch dozed off right before a reach,\nthe rat's chance of success dropped by 37.5 percent.\nPeople have pushed it way further.\nIn 1964, a seventeen-year-old stayed up 264 hours.\nEleven days!\nGuinness stopped tracking the record in 1996.\nSo on your longest night awake, how much of you was really awake?",
+ "voice": "af_bella",
+ "key_facts": [
+  "In sleep-deprived but awake rats, scattered groups of cortical neurons briefly switch off with slow-wave-sleep-like activity while the animal is awake (Vyazovskiy et al., Nature 2011; NIMH)",
+  "When motor-cortex neurons switched off just before a sugar-pellet reach, the chance of success dropped by 37.5% (NIMH summary of Vyazovskiy et al. 2011)",
+  "Similar neuronal lapses were recorded in sleep-deprived humans before cognitive lapses (Nir et al., Nature Medicine 2017; UCLA)",
+  "In 1963-64 a 17-year-old stayed awake 264 hours (11 days), a Guinness record at the time (NPR)",
+  "Guinness stopped tracking sleep-deprivation records in 1996, citing harmful effects (NPR)"
+ ],
+ "sources": [
+  "https://www.nimh.nih.gov/news/science-news/2011/tired-neurons-caught-nodding-off-in-sleep-deprived-rats",
+  "https://newsroom.ucla.edu/releases/spacing-out-after-staying-up-late",
+  "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record"
+ ],
+ "proven_by": "Kurzgesagt – In a Nutshell: What If You Never Slept? (hiIIGMeMEuE, 3,119,993 views, 2.4x; content/reference_signals.json, Dec 5 2026)",
+ "recipe": "5:37 body slot: plain 'Why does your <thing> <verb>?' 45 chars + one emoji (title.py 80 with thumb EYES OPEN), question hook (hookscore 46), Zorbly body lane; subject from Kurzgesagt Short 2.4x; first frame = finished sleepy anime girl + napping brain mascot + EYES OPEN, / BRAIN ZZZ?!",
+ "first_frame": "finished chibi anime girl in mint star pajamas with half-lidded glossy eyes and eye bags, holding a cocoa mug, large and centred, a pink brain mascot in a nightcap with dozing patches floating above her, on a lavender night star pattern with a crescent moon, with EYES OPEN, / BRAIN ZZZ?! hook text at full size",
+ "category": "27",
+ "storyboard": "none (unattended run)",
+ "hook_score": 46,
+ "title_score": 80
+}

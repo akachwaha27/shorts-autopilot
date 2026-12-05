@@ -1,0 +1,520 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.97,
+  "text": "Why do parts of your brain fall asleep while you're awake?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "do",
+    0.43
+   ],
+   [
+    "parts",
+    0.55
+   ],
+   [
+    "of",
+    0.84
+   ],
+   [
+    "your",
+    0.96
+   ],
+   [
+    "brain",
+    1.2
+   ],
+   [
+    "fall",
+    1.49
+   ],
+   [
+    "asleep",
+    1.73
+   ],
+   [
+    "while",
+    2.08
+   ],
+   [
+    "youre",
+    2.38
+   ],
+   [
+    "awake",
+    2.67
+   ]
+  ]
+ },
+ {
+  "s": 3.43,
+  "e": 6.27,
+  "text": "In 2011, scientists kept rats up late",
+  "words": [
+   [
+    "in",
+    3.43
+   ],
+   [
+    "2011",
+    3.62
+   ],
+   [
+    "scientists",
+    4.0
+   ],
+   [
+    "kept",
+    4.95
+   ],
+   [
+    "rats",
+    5.33
+   ],
+   [
+    "up",
+    5.71
+   ],
+   [
+    "late",
+    5.89
+   ]
+  ]
+ },
+ {
+  "s": 6.35,
+  "e": 8.69,
+  "text": "and listened to single brain cells.",
+  "words": [
+   [
+    "and",
+    6.35
+   ],
+   [
+    "listened",
+    6.59
+   ],
+   [
+    "to",
+    7.24
+   ],
+   [
+    "single",
+    7.4
+   ],
+   [
+    "brain",
+    7.88
+   ],
+   [
+    "cells",
+    8.28
+   ]
+  ]
+ },
+ {
+  "s": 9.07,
+  "e": 10.31,
+  "text": "The rats were up and moving.",
+  "words": [
+   [
+    "the",
+    9.07
+   ],
+   [
+    "rats",
+    9.24
+   ],
+   [
+    "were",
+    9.47
+   ],
+   [
+    "up",
+    9.69
+   ],
+   [
+    "and",
+    9.8
+   ],
+   [
+    "moving",
+    9.97
+   ]
+  ]
+ },
+ {
+  "s": 10.7,
+  "e": 13.87,
+  "text": "But little patches of neurons kept switching off,",
+  "words": [
+   [
+    "but",
+    10.7
+   ],
+   [
+    "little",
+    10.94
+   ],
+   [
+    "patches",
+    11.4
+   ],
+   [
+    "of",
+    11.94
+   ],
+   [
+    "neurons",
+    12.1
+   ],
+   [
+    "kept",
+    12.64
+   ],
+   [
+    "switching",
+    12.95
+   ],
+   [
+    "off",
+    13.64
+   ]
+  ]
+ },
+ {
+  "s": 13.93,
+  "e": 15.53,
+  "text": "tiny naps, a split second each.",
+  "words": [
+   [
+    "tiny",
+    13.93
+   ],
+   [
+    "naps",
+    14.2
+   ],
+   [
+    "a",
+    14.47
+   ],
+   [
+    "split",
+    14.53
+   ],
+   [
+    "second",
+    14.87
+   ],
+   [
+    "each",
+    15.27
+   ]
+  ]
+ },
+ {
+  "s": 15.97,
+  "e": 17.94,
+  "text": "Their task: grab a sugar pellet.",
+  "words": [
+   [
+    "their",
+    15.97
+   ],
+   [
+    "task",
+    16.37
+   ],
+   [
+    "grab",
+    16.68
+   ],
+   [
+    "a",
+    17.0
+   ],
+   [
+    "sugar",
+    17.08
+   ],
+   [
+    "pellet",
+    17.47
+   ]
+  ]
+ },
+ {
+  "s": 18.35,
+  "e": 22.1,
+  "text": "When the movement patch dozed off right before a reach,",
+  "words": [
+   [
+    "when",
+    18.35
+   ],
+   [
+    "the",
+    18.68
+   ],
+   [
+    "movement",
+    18.93
+   ],
+   [
+    "patch",
+    19.6
+   ],
+   [
+    "dozed",
+    20.01
+   ],
+   [
+    "off",
+    20.43
+   ],
+   [
+    "right",
+    20.68
+   ],
+   [
+    "before",
+    21.1
+   ],
+   [
+    "a",
+    21.6
+   ],
+   [
+    "reach",
+    21.68
+   ]
+  ]
+ },
+ {
+  "s": 22.1,
+  "e": 25.51,
+  "text": "the rat's chance of success dropped by 37.5 percent.",
+  "words": [
+   [
+    "the",
+    22.1
+   ],
+   [
+    "rats",
+    22.34
+   ],
+   [
+    "chance",
+    22.68
+   ],
+   [
+    "of",
+    23.18
+   ],
+   [
+    "success",
+    23.34
+   ],
+   [
+    "dropped",
+    23.93
+   ],
+   [
+    "by",
+    24.51
+   ],
+   [
+    "375",
+    24.68
+   ],
+   [
+    "percent",
+    24.92
+   ]
+  ]
+ },
+ {
+  "s": 25.86,
+  "e": 27.32,
+  "text": "People have pushed it way further.",
+  "words": [
+   [
+    "people",
+    25.86
+   ],
+   [
+    "have",
+    26.17
+   ],
+   [
+    "pushed",
+    26.38
+   ],
+   [
+    "it",
+    26.7
+   ],
+   [
+    "way",
+    26.8
+   ],
+   [
+    "further",
+    26.96
+   ]
+  ]
+ },
+ {
+  "s": 27.79,
+  "e": 33.0,
+  "text": "In 1964, a seventeen-year-old stayed up 264 hours.",
+  "words": [
+   [
+    "in",
+    27.79
+   ],
+   [
+    "1964",
+    28.05
+   ],
+   [
+    "a",
+    28.59
+   ],
+   [
+    "seventeenyearold",
+    28.72
+   ],
+   [
+    "stayed",
+    30.86
+   ],
+   [
+    "up",
+    31.66
+   ],
+   [
+    "264",
+    31.93
+   ],
+   [
+    "hours",
+    32.33
+   ]
+  ]
+ },
+ {
+  "s": 33.39,
+  "e": 34.28,
+  "text": "Eleven days!",
+  "words": [
+   [
+    "eleven",
+    33.39
+   ],
+   [
+    "days",
+    33.92
+   ]
+  ]
+ },
+ {
+  "s": 34.63,
+  "e": 37.79,
+  "text": "Guinness stopped tracking the record in 1996.",
+  "words": [
+   [
+    "guinness",
+    34.63
+   ],
+   [
+    "stopped",
+    35.29
+   ],
+   [
+    "tracking",
+    35.88
+   ],
+   [
+    "the",
+    36.54
+   ],
+   [
+    "record",
+    36.79
+   ],
+   [
+    "in",
+    37.29
+   ],
+   [
+    "1996",
+    37.46
+   ]
+  ]
+ },
+ {
+  "s": 38.23,
+  "e": 41.94,
+  "text": "So on your longest night awake, how much of you was really awake?",
+  "words": [
+   [
+    "so",
+    38.23
+   ],
+   [
+    "on",
+    38.38
+   ],
+   [
+    "your",
+    38.52
+   ],
+   [
+    "longest",
+    38.81
+   ],
+   [
+    "night",
+    39.32
+   ],
+   [
+    "awake",
+    39.69
+   ],
+   [
+    "how",
+    40.05
+   ],
+   [
+    "much",
+    40.27
+   ],
+   [
+    "of",
+    40.56
+   ],
+   [
+    "you",
+    40.71
+   ],
+   [
+    "was",
+    40.92
+   ],
+   [
+    "really",
+    41.14
+   ],
+   [
+    "awake",
+    41.58
+   ]
+  ]
+ }
+]
