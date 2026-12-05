@@ -2584,5 +2584,24 @@
   "title_score": 100,
   "drop": "drop/20261205-comp-animal-mysteries",
   "notes": "Saturday compilation, unattended run. 12 unused animal Shorts by views; each story.js re-laid out natively for 1920x1080 (3 parallel subagents, 13-20 test frames each), full render, muxed with the original Short's audio from its GitHub release, concatenated best-viewed first, encoded to 87.6 MB. Bats, hippo, anteater skipped (releases gone). No Synthwave Shorts."
+ },
+ {
+  "date": "2026-12-05",
+  "id": "20261205-chapo-shower",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "El Chapo's shower tunnel (Altiplano maximum-security prison, Mexico; last seen in the shower area of his cell late on 11 July 2015; the shower/toilet corner was one of the cell's surveillance blind spots (PBS NewsHour); a hole in the shower floor led to a ~10 m shaft with a ladder (Al Jazeera; CBS: three stories underground) and a tunnel of about 1.5 km (~1 mile), ~1.7 m high, with lighting and ventilation and a motorcycle on rails believed used to move tools and earth (Al Jazeera, CBS); ended in a building under construction; guards took 18 minutes to reach the cell (PBS); second escape (2001 laundry cart); recaptured 8 Jan 2016 in Los Mochis (Frontline); sentenced to life in US prison July 2019 (Jurist/CNN))",
+  "title": "How Did El Chapo Escape Cameras 24/7? 🚿",
+  "seconds": 43.3,
+  "words": 110,
+  "voice": "am_michael",
+  "sheet_id": null,
+  "proven_by": "Johnny Harris: The Prison Break That Embarrassed an Entire Country (dMMHSXn9pow, 1.9M views, published Nov 15 2025, per rosetta.to)",
+  "recipe": "12:37 story slot: 'How did <famous name> escape...' question with the name people search plus a number (24/7), 39 chars (title.py 100), one emoji; first frame = finished anime inmate under a ceiling camera beside a tiled shower + NO BLIND SPOT? at full size",
+  "hook_score": 59,
+  "title_score": 100,
+  "first_frame": "slate concrete cell in muted dusk light: a finished anime inmate in khaki, large and centred, stern big eyes, a ceiling CCTV camera with blinking red dot and soft view cone at left, a tiled shower corner behind a low wall at right; 'NO BLIND / SPOT?' at full size; slow push-in, speed lines, camera sweep from frame 0",
+  "storyboard": "none (unattended run)",
+  "notes": "12:37 ET story-bank slot (17:37 UTC). Earlier unconfirmed bank items (Kohima, Fordow, bin Laden raid, Entebbe, DMZ soldier, Math Olympiad) still unconfirmed for 1M+, so took the next one, 'El Chapo's shower tunnel' (Johnny Harris, 1.9M views). Serious muted highland-dusk palette (slate concrete, adobe ochre, terracotta, dusk violet, earth browns), 10 scenes incl. top-down monitor blind spot, underground cross-section pan, one-point tunnel dolly; falling-soil wipes; generic anime characters (no likeness); neutral, no glorifying; ends on an open question. No storyboard (unattended run)."
  }
 ]
