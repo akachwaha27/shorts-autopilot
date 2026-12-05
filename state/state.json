@@ -3108,6 +3108,75 @@
       },
       "uploaded_at": "2026-12-04T22:00:42.821934+00:00",
       "slot": "2026-12-05T15:15:00+00:00"
+    },
+    "2026-12-05-101": {
+      "topic": {
+        "title": "Why don't broken bones leave scars? (fracture healing: bone is one of few tissues that heals without a fibrous scar (Marsell & Einhorn, Injury 2011); torn vessels form a haematoma/clot, the first bridge; soft callus from ~1 week; hardens over 2-6 weeks (KidsHealth); remodelling removes excess callus over months to years (McGill OSS: 3 weeks to 5 years; RCH); young children can correct residual angulation (RCH))",
+        "format": "animated",
+        "angle": "kawaii-anime"
+      },
+      "package": {
+        "title": "Why Don't Broken Bones Leave Scars? \ud83e\uddb4",
+        "description": "Why don't broken bones leave scars? A broken bone heals by rebuilding itself, from a blood clot to a soft callus to new bone that gets reshaped for months.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #science #bones\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#humanbody",
+          "#science",
+          "#bones"
+        ],
+        "tags": [
+          "broken bone",
+          "bone healing",
+          "fracture healing",
+          "why don't broken bones scar",
+          "callus",
+          "cartilage",
+          "osteoblasts",
+          "osteoclasts",
+          "bone remodeling",
+          "human body facts",
+          "how bones heal",
+          "science shorts",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Have you ever broken a bone? Can you still tell where it broke? \ud83e\uddb4",
+        "thumbnail_text": "BONE MAGIC",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "Why does your broken bone heal with zero scars?\nYour skin can't do that.\nFirst, torn blood vessels flood the gap,\nand a blood clot forms the very first bridge.\nAbout a week later, cells swap that clot for a soft callus,\na rubbery patch of cartilage.\nOver the next few weeks, bone builders harden it\ninto a lumpy ring of new bone.\nAnd here's the weird part.\nBone eaters then chew that extra lump away,\nreshaping it for months, even years.\nIn little kids, it can even straighten a slightly crooked break.\nIt's not patched. It's rebuilt.\nSo if you've ever broken a bone, can you still tell where?",
+        "key_facts": [
+          "Bone is one of few tissues that can heal without forming a fibrous scar (Marsell & Einhorn, The Biology of Fracture Healing, Injury 2011)",
+          "Torn blood vessels form a blood clot (haematoma) that is the first bridge (KidsHealth, RCH)",
+          "About a week after the break a soft callus replaces the clot; it hardens over roughly 2-6 weeks (KidsHealth)",
+          "Remodelling removes excess callus and reshapes the bone over months to years (RCH; McGill OSS: 3 weeks to 5 years)",
+          "Young children have excellent remodelling potential; residual angulation may be slowly corrected (RCH)"
+        ],
+        "voice": "am_fenrir",
+        "format": "animated",
+        "style": "kawaii-anime"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261205-bone-heal",
+      "redos": 0,
+      "updated": "2026-12-05T01:03:50.252295+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-05",
+        "name": "2026-12-05-101.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-05",
+        "name": "2026-12-05-101-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,910\nWhy does your broken bone heal with zero scars?\n\n2\n00:00:03,480 --> 00:00:04,650\nYour skin can't do that.\n\n3\n00:00:05,090 --> 00:00:07,400\nFirst, torn blood vessels flood the gap,\n\n4\n00:00:07,550 --> 00:00:10,120\nand a blood clot forms the very first bridge.\n\n5\n00:00:10,530 --> 00:00:13,970\nAbout a week later, cells swap that clot for a soft callus,\n\n6\n00:00:14,160 --> 00:00:15,860\na rubbery patch of cartilage.\n\n7\n00:00:16,210 --> 00:00:19,300\nOver the next few weeks, bone builders harden it\n\n8\n00:00:19,360 --> 00:00:20,610\ninto a lumpy ring of new bone.\n\n9\n00:00:21,080 --> 00:00:22,290\nAnd here's the weird part.\n\n10\n00:00:22,740 --> 00:00:25,370\nBone eaters then chew that extra lump away,\n\n11\n00:00:25,450 --> 00:00:27,870\nreshaping it for months, even years.\n\n12\n00:00:28,320 --> 00:00:31,680\nIn little kids, it can even straighten a slightly crooked break.\n\n13\n00:00:32,120 --> 00:00:33,680\nIt's not patched. It's rebuilt.\n\n14\n00:00:34,130 --> 00:00:36,970\nSo if you've ever broken a bone, can you still tell where?\n\n",
+      "tg_msg": 1304
     }
   },
   "history": [
@@ -3186,7 +3255,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-12-04",
+  "cleanup_day": "2026-12-05",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -3385,8 +3454,9 @@
     "drop/20261203-north-korea-escape": "2026-12-03-104",
     "drop/20261204-puppy-eyes": "2026-12-04-101",
     "drop/20261204-alcatraz-spoons": "2026-12-04-102",
-    "drop/20261204-white-blood-cells": "2026-12-04-103"
+    "drop/20261204-white-blood-cells": "2026-12-04-103",
+    "drop/20261205-bone-heal": "2026-12-05-101"
   },
-  "refs_day": "2026-12-04",
+  "refs_day": "2026-12-05",
   "carousel_day": "2026-12-03"
 }
