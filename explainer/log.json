@@ -2709,5 +2709,33 @@
   "storyboard": "none (unattended run)",
   "style_sample": null,
   "slot": "05:37 animal/body"
+ },
+ {
+  "date": "2026-12-06",
+  "id": "20261206-cat-mouse-gift-v2",
+  "kind": "short",
+  "style": "Low-poly Retro 3D (Blender)",
+  "topic": "Why do cats bring you a mouse? (Live Science: main hypothesis is maternal behaviour, mother cats bring prey back to feed and teach kittens, and owners may be seen as 'not so efficient kittens' (Emmanuelle Baudry, Paris-Saclay); Vetstreet / Dr E'Lise Christensen Bell DACVB: mother cats bring prey to the home area to start educating kittens; another theory (Dr Stephanie Liff): home is simply a safe place to eat. Hedged in the script as 'scientists think ... may')",
+  "title": "Why Your Cat Thinks You Can't Hunt \ud83d\udc2d",
+  "seconds": 23.6,
+  "words": 71,
+  "voice": "am_fenrir (speed 1.1, tts.py tags; widest measured pitch range of am_michael / am_fenrir / af_heart)",
+  "model": "fable-5.2",
+  "version": 2,
+  "replaces": "20261206-cat-mouse-gift",
+  "proven_by": "ZawPolyShorts: When Your Cat Brings You a Mouse (gx0GuYsCYko, 11,722,218 views, 21 s; vidIQ YouTube search, Dec 5 2026)",
+  "recipe": "viral-recipes.md A: low-poly retro POV pet Short, 23 s, ~3.1 words/s, 22 hard cuts (one every ~1.06 s), yellow word-synced captions, deadpan gags on most cuts",
+  "first_frame": "dawn bedroom rendered in Blender: orange tabby with big glassy green eyes sitting on the plaid blanket with a grey mouse held crosswise in its mouth, the owner asleep on the pillow behind with Zzz, 'WHY THE / MOUSE?!' hook text at full size; slow push-in from frame 0",
+  "hook": "Your cat thinks you're a terrible hunter.",
+  "hookscore": 39,
+  "title_score": 94,
+  "qc": "QC PASS (short, 23.6s): loudness -16.2 LUFS; true peak -3.7 dBTP; frozen 0.0s of 24s (0.0%), 0 stretches >= 0.5 s; sentence pauses 0.09-0.99s, stdev 0.28",
+  "loudness": "-16.2 LUFS integrated, -3.7 dBTP true peak (measured, not heard)",
+  "engine": "Blender 5.3 Python module (bpy), Workbench, 360x640 upscaled x3 nearest-neighbour; every model built in code (build_3d.py)",
+  "shots": 22,
+  "drop": "drop/20261206-cat-mouse-gift-v2",
+  "sheet_id": null,
+  "storyboard": "none (unattended run)",
+  "style_sample": "explainer/style-samples/lowpoly-retro-3d"
  }
 ]
