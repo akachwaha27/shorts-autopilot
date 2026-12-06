@@ -1,0 +1,50 @@
+{
+ "kind": "short",
+ "title": "Why Do Mosquitoes Pick You Every Time? 🦟",
+ "description": "Why do mosquitoes bite some people more than others? A Rockefeller University study found mosquito magnets have far more carboxylic acids in the oily sebum on their skin.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #science #mosquitoes",
+ "hashtags": [
+  "#shorts",
+  "#animals",
+  "#science",
+  "#mosquitoes"
+ ],
+ "tags": [
+  "mosquito magnet",
+  "why do mosquitoes bite me",
+  "mosquitoes bite some people more",
+  "carboxylic acids",
+  "sebum",
+  "skin smell",
+  "Aedes aegypti",
+  "Leslie Vosshall",
+  "Rockefeller University",
+  "mosquito science",
+  "animal facts",
+  "science shorts",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: are you the one mosquitoes always go for, or your friend? 🦟",
+ "thumbnail_text": "BITE MAGNET",
+ "style": "kawaii-anime",
+ "topic": "Why are some people mosquito magnets? (De Obaldia, Vosshall et al., Cell 2022, Rockefeller University: 64 participants wore nylon stockings on their forearms for six hours; Aedes aegypti chose between pairs in a two-choice olfactometer; Subject 33 was over 100 times more attractive than the least attractive subject (Subject 19) and ~4x the next most attractive; magnets had much higher carboxylic acid levels in skin sebum; rankings stayed stable over time (three-year study per Rockefeller); diet and soap changes did not appear to matter (Scientific American); Orco-mutant mosquitoes (a key smell co-receptor gene) still told high from low attractors (Rockefeller))",
+ "script": "Why can mosquitoes love you a hundred times more than your friend?\nIt's the smell of your skin.\nScientists in New York had sixty-four people\nwear nylon stockings on their arms for six hours.\nThen they let hungry mosquitoes choose.\nOne volunteer, Subject 33,\nbeat the least popular one by over a hundred times.\nThe secret? Carboxylic acids,\nin the oily sebum on your skin.\nMagnets make way more.\nAnd here's the catch.\nChanging soap or food didn't seem to help,\nand the magnets stayed magnets for years.\nEven mosquitoes with a key smell gene switched off\nstill picked them out.\nSo, are you the one they always bite?",
+ "voice": "af_heart",
+ "key_facts": [
+  "64 people wore nylon stockings on their forearms for six hours to collect skin scent (Scientific American; Rockefeller)",
+  "Aedes aegypti mosquitoes chose between stockings in a two-choice olfactometer (Rockefeller)",
+  "Subject 33 was over 100 times more attractive than the least attractive subject (Scientific American; Rockefeller)",
+  "Mosquito magnets produced carboxylic acids in skin sebum at much higher levels (Rockefeller; NIH)",
+  "Magnets stayed magnets when retested over time; diet and soap changes did not appear to matter (Scientific American)",
+  "Mosquitoes with the Orco smell gene knocked out still told high attractors from low ones (Rockefeller)"
+ ],
+ "sources": [
+  "https://www.rockefeller.edu/news/33019-why-mosquitoes-bite-some-people-more/",
+  "https://www.scientificamerican.com/article/some-people-really-are-mosquito-magnets-and-theyre-stuck-that-way",
+  "https://nih.gov/news-events/nih-research-matters/skin-compounds-associated-attractiveness-mosquitoes"
+ ],
+ "proven_by": "MinuteEarth: Why Are Some People Mosquito Magnets? (bvKKHRCCkfI, 3,095,237 views, 8.3x; content/reference_signals.json, Dec 6 2026)",
+ "recipe": "19:37 animal/body slot: plain 'Why do <animal> <verb> you <twist>?' 40 chars + one emoji, no number (title.py 94), question hook with the 100x fact (hookscore 56); subject proven by MinuteEarth 8.3x outlier; first frame = finished heart-eyed chibi mosquito centred over YOU/FRIEND + BITE MAGNET?!",
+ "first_frame": "finished chibi Aedes mosquito with heart eyes and striped legs, large and centred over a dusk backyard, chibi YOU (sweating) and FRIEND below with name tags, BITE MAGNET?! hook text at full size",
+ "category": "27",
+ "storyboard": "none (unattended run)"
+}

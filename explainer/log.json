@@ -2603,5 +2603,24 @@
   "first_frame": "slate concrete cell in muted dusk light: a finished anime inmate in khaki, large and centred, stern big eyes, a ceiling CCTV camera with blinking red dot and soft view cone at left, a tiled shower corner behind a low wall at right; 'NO BLIND / SPOT?' at full size; slow push-in, speed lines, camera sweep from frame 0",
   "storyboard": "none (unattended run)",
   "notes": "12:37 ET story-bank slot (17:37 UTC). Earlier unconfirmed bank items (Kohima, Fordow, bin Laden raid, Entebbe, DMZ soldier, Math Olympiad) still unconfirmed for 1M+, so took the next one, 'El Chapo's shower tunnel' (Johnny Harris, 1.9M views). Serious muted highland-dusk palette (slate concrete, adobe ochre, terracotta, dusk violet, earth browns), 10 scenes incl. top-down monitor blind spot, underground cross-section pan, one-point tunnel dolly; falling-soil wipes; generic anime characters (no likeness); neutral, no glorifying; ends on an open question. No storyboard (unattended run)."
+ },
+ {
+  "date": "2026-12-05",
+  "id": "20261206-mosquito-magnets",
+  "kind": "short",
+  "style": "kawaii-anime",
+  "topic": "Why are some people mosquito magnets? (De Obaldia, Vosshall et al., Cell 2022, Rockefeller University: 64 participants wore nylon stockings on their forearms for six hours; Aedes aegypti chose between pairs in a two-choice olfactometer; Subject 33 was over 100 times more attractive than the least attractive subject (Subject 19) and ~4x the next most attractive; magnets had much higher carboxylic acid levels in skin sebum; rankings stayed stable over time (three-year study per Rockefeller); diet and soap changes did not appear to matter (Scientific American); Orco-mutant mosquitoes (a key smell co-receptor gene) still told high from low attractors (Rockefeller))",
+  "title": "Why Do Mosquitoes Pick You Every Time? 🦟",
+  "seconds": 40.0,
+  "words": 109,
+  "voice": "af_heart",
+  "proven_by": "MinuteEarth: Why Are Some People Mosquito Magnets? (bvKKHRCCkfI, 3,095,237 views, 8.3x; content/reference_signals.json, Dec 6 2026)",
+  "recipe": "19:37 animal/body slot: plain 'Why do <animal> <verb> you <twist>?' 40 chars + one emoji, no number (title.py 94), question hook with the 100x fact (hookscore 56); subject proven by MinuteEarth 8.3x outlier; first frame = finished heart-eyed chibi mosquito centred over YOU/FRIEND + BITE MAGNET?!",
+  "first_frame": "finished chibi Aedes mosquito with heart eyes and striped legs, large and centred over a dusk backyard, chibi YOU (sweating) and FRIEND below with name tags, BITE MAGNET?! hook text at full size",
+  "hook_score": 56,
+  "title_score": 94,
+  "storyboard": "none (unattended run)",
+  "sheet_id": null,
+  "drop": "drop/20261206-mosquito-magnets"
  }
 ]
