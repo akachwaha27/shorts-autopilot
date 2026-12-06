@@ -11,6 +11,11 @@ across commas like a person talking instead of reading a list. Phrase boundaries
 the pauses Kokoro leaves at commas (snapped to the nearest real pause, else estimated by character position), so
 phrases.json stays accurate to ~0.1 s. Sentence gaps vary a little, the speed drifts +-2 % per sentence, and the
 finished track gets light warmth, presence and room tone (--dry turns that off). Uses the full fp32 model.
+AK_ Dec 6 2026 PERFORMANCE pass (Ashu: "sounds like AI reading a book"; measured: every sentence gap was 0.35-0.46 s,
+a metronome). Sentence gaps now follow how people talk (linked sentences "And/But/So..." run on, questions and
+punchlines get room), speed moves per sentence, and script.txt lines may start with direction tags that apply to
+their sentence: [beat] (a dramatic pause before it), [quick] (faster, for lists and asides), [slow] (slower, for a
+reveal), [soft] (quieter aside), [up] (a little faster and louder: excitement). Tags never reach the voice or captions.
 --mode phrase: the old behaviour (every line spoken alone, fixed gaps, exact phrase times, int8 model).
 
 Model files download once from the kokoro-onnx GitHub release into ~/.cache/kokoro.
@@ -90,22 +95,51 @@ def pauses(audio):
     return out
 
 
+TAGS = {"beat", "quick", "slow", "soft", "up"}
+
+
+def split_tags(line):
+    tags = set()
+    while True:
+        m = re.match(r"\s*\[(\w+)\]\s*", line)
+        if not m or m.group(1).lower() not in TAGS:
+            return line.strip(), tags
+        tags.add(m.group(1).lower())
+        line = line[m.end():]
+
+
+def strip_tags(lines):
+    return [split_tags(ln)[0] for ln in lines]
+
+
 def natural(k, lines, voice, speed, rng):
-    # group lines into sentences (a line ending in . ! ? closes one)
-    sents, cur = [], []
-    for ln in lines:
+    # group lines into sentences (a line ending in . ! ? closes one); a sentence takes the tags of its lines
+    sents, cur, tags = [], [], set()
+    for raw in lines:
+        ln, tg = split_tags(raw)
         cur.append(ln)
+        tags |= tg
         if re.search(r"[.!?][\"')]?$", ln):
-            sents.append(cur)
-            cur = []
+            sents.append((cur, tags))
+            cur, tags = [], set()
     if cur:
-        sents.append(cur)
+        sents.append((cur, tags))
     t, chunks, rows = 0.25, [np.zeros(int(0.25 * SR), dtype=np.float32)], []
-    for si, group in enumerate(sents):
+    n = len(sents)
+    for si, (group, tags) in enumerate(sents):
         text = " ".join(group)
-        sp = speed * (1 + rng.uniform(-0.02, 0.02))
-        audio, _ = k.create(text, voice=voice, speed=sp, lang="en-us")
+        words = len(text.split())
+        # speed contour: a person speeds through filler and slows for the key line
+        mult = 1 + rng.uniform(-0.045, 0.045)
+        if "quick" in tags: mult *= 1.12
+        if "slow" in tags: mult *= 0.9
+        if "up" in tags: mult *= 1.06
+        if si == n - 1: mult *= 0.96
+        if words <= 4 and "quick" not in tags: mult *= 0.95  # short punchy lines land, not rush
+        audio, _ = k.create(text, voice=voice, speed=speed * mult, lang="en-us")
         audio = trim(np.asarray(audio, dtype=np.float32))
+        gain = (10 ** (-4 / 20) if "soft" in tags else 1.0) * (10 ** (2 / 20) if "up" in tags else 1.0)
+        audio = audio * gain
         dur = len(audio) / SR
         # phrase boundaries: estimate by characters, snap to the nearest real pause
         lens = [len(re.sub(r"\W", "", g)) or 1 for g in group]
@@ -123,13 +157,25 @@ def natural(k, lines, voice, speed, rng):
                 bounds.append((est, est))
         starts = [0.0] + [b[1] for b in bounds]
         ends = [b[0] for b in bounds] + [dur]
-        for g, s, e in zip(group, starts, ends):
-            rows.append({"s": round(t + s, 2), "e": round(t + e, 2), "text": g, "words": word_times(g, t + s, max(0.1, e - s))})
+        for g, s_, e in zip(group, starts, ends):
+            rows.append({"s": round(t + s_, 2), "e": round(t + e, 2), "text": g, "words": word_times(g, t + s_, max(0.1, e - s_))})
         chunks.append(audio)
         t += dur
-        if si < len(sents) - 1:
-            words = len(text.split())
-            gap = (0.5 if text.endswith("?") else 0.32 if words < 5 else 0.4) + rng.uniform(-0.06, 0.08)
+        if si < n - 1:
+            nxt_text = " ".join(sents[si + 1][0])
+            nxt_tags = sents[si + 1][1]
+            if "beat" in nxt_tags:
+                gap = rng.uniform(0.75, 1.0)                      # the pause before a punchline
+            elif text.endswith("?"):
+                gap = rng.uniform(0.45, 0.7)                      # let a question hang
+            elif re.match(r"(and|but|so|because|or|then|which)\b", nxt_text, re.I):
+                gap = rng.uniform(0.08, 0.2)                      # linked thought: run on
+            elif words <= 4:
+                gap = rng.uniform(0.18, 0.32)                     # punchy fragment
+            elif "quick" in tags:
+                gap = rng.uniform(0.1, 0.22)
+            else:
+                gap = rng.choice([rng.uniform(0.15, 0.3), rng.uniform(0.3, 0.5), rng.uniform(0.5, 0.7)])
             chunks.append(np.zeros(int(gap * SR), dtype=np.float32))
             t += gap
     return t, chunks, rows
@@ -167,6 +213,8 @@ def main():
     os.makedirs(out, exist_ok=True)
     k = Kokoro(*ensure_model(fp32=mode == "natural"))
     lines = [ln.strip() for ln in open(script, encoding="utf-8") if ln.strip()]
+    if mode != "natural":
+        lines = strip_tags(lines)
     rng = random.Random(script + voice)
     t, chunks, rows = natural(k, lines, voice, speed, rng) if mode == "natural" else phrase_mode(k, lines, voice, speed)
     chunks.append(np.zeros(int(0.6 * SR), dtype=np.float32))
@@ -184,7 +232,7 @@ def main():
     with open(os.path.join(out, "captions.srt"), "w", encoding="utf-8") as f:
         for i, r in enumerate(rows, 1):
             f.write(f"{i}\n{srt_time(r['s'])} --> {srt_time(r['e'])}\n{r['text']}\n\n")
-    print(f"voice {t:.1f}s, {len(rows)} phrases, {sum(len(p.split()) for p in lines)} words, mode {mode} -> {out}", file=sys.stderr)
+    print(f"voice {t:.1f}s, {len(rows)} phrases, {sum(len(p.split()) for p in strip_tags(lines))} words, mode {mode} -> {out}", file=sys.stderr)
 
 
 if __name__ == "__main__":

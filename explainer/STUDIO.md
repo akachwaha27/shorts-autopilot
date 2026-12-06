@@ -60,6 +60,36 @@ YouTube and Instagram. Judge every choice (topic, first frame, style, title, end
   OverSimplified-style documentary recipe, and how to turn real documentaries into animated long videos plus Shorts).
   Read it before choosing the topic and writing the script.
 
+## Editor's rules: sound human, never sit still (Ashu, Dec 6 2026)
+Ashu's review of the first Fable videos: "the audio sounds like AI reading a book" and "the animations are not up to
+the mark". Measured: every pause between sentences was 0.35-0.46 s (a metronome), there was no music under the voice,
+the audio was mono, and the WW2 film's picture was frozen 21% of the time. These rules fix that and are checked.
+**Voice and sound**
+- Write for the ear, like a funny friend telling you something, not an essay: contractions, fragments ("It's
+  dinner. And homework."), questions to the viewer, one reaction line now and then ("Yep.", "Seriously.", "Bad
+  idea."). Read every line out loud in your head; rewrite anything you would never say.
+- Direct the performance with tags at the start of script.txt lines (scripts/tts.py strips them): [beat] before every
+  punchline/reveal, [quick] for lists and throwaway lines, [slow] for the key fact, [soft] for asides, [up] for
+  excitement. Every Short needs at least 2 [beat] and 2 [quick]; a long video one [beat] every 30-45 s. Lines starting
+  with And/But/So run straight on.
+- Always a music bed: `python3 explainer/scripts/music_bed.py $W/bed.wav <seconds> --mood playful|curious|serious|tense`
+  then pass it as the 5th argument to mix.sh (ducked under the voice, stereo). War/crime: serious or tense; pets and
+  funny facts: playful; science/body: curious. Foley on every on-screen action (scoreSound).
+**Picture**
+- Nothing ever sits still: every shot has a camera move (slow push, drift or pan) AND motion in the subject
+  (characters blink every 2-4 s, breathe, shift weight; tails, ears and hands move; papers flutter; map arrows crawl;
+  counters tick). A held pose longer than 0.5 s is a bug.
+- Every spoken line gets a visible ACTION, not just a pose or a card: show the thing happening, with a visual gag
+  where it fits (the winners: cat paints at an easel, rides a scooter, hits the owner with a bowl).
+- Fill the frame: the subject or the main graphic covers at least 60% of it; no small card alone on an empty
+  background. One text system at a time: in Shorts the burned captions ARE the text (hook text only for the first
+  1.5 s, then gone); in long videos keep labels big and few.
+- No cropped or overlapping text: measure every label (ctx.measureText) and keep it inside the frame with a 40 px
+  margin; map labels must not collide with markers or each other.
+**Check before shipping** (both must pass; fix and re-render if not):
+`python3 explainer/scripts/qc.py $W/final.mp4 $W/phrases.json` (frozen picture, metronome pauses, loudness, stereo,
+decode). Put its PASS output in the log row (`qc`).
+
 ## Get better every run (Ashu, Dec 5 2026)
 - Before building, read `explainer/lessons.md` and apply every lesson that fits this video.
 - Check how the last videos did: in `archive/videos.json`, compare Zorbly's top 10 and bottom 10 public videos of your
