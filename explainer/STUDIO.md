@@ -15,6 +15,26 @@ The runs are unattended: no storyboard approval, no "ship it?" questions. Ashu's
 | Voice + tail | must end under 59 s | 3-4 min |
 | Beats / scenes | 7-10 | 20-35, a new scene every 6-12 s |
 
+## Working method: make-the-film (installed Dec 5 2026 at Ashu's request)
+Every run (Shorts, long videos, Tuesday story documentaries, Saturday compilations) also follows the
+**make-the-film** skill in `explainer/skills/make-the-film/` (`SKILL.md`, plus `TOOLING.md` for render, encode and
+sound facts; Apache-2.0, vendored unchanged; if the Skill tool lists `make-the-film`, loading it is the same thing).
+Read SKILL.md before building. How it fits with this file:
+- **This file and the scheduled task prompt still decide WHAT the film is**: topic and proven-topic rules, script
+  length, voice, styles (story documentaries in the anime look; never Synthwave/neon), canvas size, meta.json and the
+  drop. Where SKILL.md says the subject, look or sound are "yours to decide", those rules are the decision.
+- **make-the-film decides HOW to work**, and adds these steps:
+  1. *Find what happens*: before writing story.js, say the video in two sentences ("this happens, so that happens").
+  2. *Proof your biggest doubt*: test the riskiest shot or transition alone (a single `--test` frame or a short
+     render) before building the rest.
+  3. *Workprint*: for long videos and documentaries, render the whole film once at half size (`--w 960 --h 540`),
+     mix it with the voice and look at it before the full-size render. Keep it to compare against.
+  4. *Look, name, change*: check the first frame, the last frame, both sides of every scene change, the fastest
+     motion at full size and all small text. Name what a viewer would miss there, fix the cause, look again.
+  5. *Deliver what you saw*: on final.mp4 run the decode check, duration and A/V-length check, and loudness/true-peak
+     check from TOOLING.md ("Tested commands"); pull frames from the delivered file at the places checked in step 4.
+     Put the loudness numbers in the log row (`loudness`), and say in the reply that the sound was measured, not heard.
+
 ## 0. Setup
 ```bash
 cd /home/claude/shorts-autopilot && git pull --rebase   # or: git clone https://github.com/akachwaha27/shorts-autopilot
