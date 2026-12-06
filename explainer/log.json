@@ -2647,5 +2647,44 @@
   "shots": 21,
   "captions": "burned-in, 1-3 words, Fredoka 700 #FFE600 at 64% height",
   "drop": "drop/20261206-cat-mouse-gift"
+ },
+ {
+  "date": "2026-12-06",
+  "id": "20261206-ww2-part1",
+  "kind": "long",
+  "format": "story",
+  "model": "fable-5.2",
+  "style": "Flat Cartoon Documentary (muted wartime)",
+  "topic": "World War 2 Part 1: the road to war and the first four months (1919-1939)",
+  "title": "WW2 - Zorbly Explains (Part 1)",
+  "seconds": 535.3,
+  "words": 1302,
+  "voice": "bm_george",
+  "voice_speed": 1.07,
+  "scenes": 142,
+  "proven_by": "OverSimplified: WW2 - OverSimplified (Part 1) (_uk_6vfqwTA, 106M views)",
+  "recipe": "OverSimplified series shape: 'WW2 - <channel> Explains (Part 1)' title, cold open with the strangest true fact finished on screen at t=0 (first raid dropped 5.4 million leaflets), a promise, 6 chapter cards each ending on a twist or question, one witty narrator, flat cartoon leaders talking in speech bubbles, running gags (strongly worded letters counter, 'last' demands counter), old-paper maps with moving borders, arrows and counters, serious cards with no jokes for deaths and persecution, cliffhanger to Part 2; own script, jokes, characters and drawings",
+  "hook_score": 36,
+  "title_score": 100,
+  "chapters": [
+   "0:00 The war's first raid dropped paper",
+   "0:50 Chapter 1: Breaking the Rules (1935-1936)",
+   "1:54 Chapter 2: Friends and Neighbours (1936-1938)",
+   "2:44 Chapter 3: Peace for Our Time (1938-1939)",
+   "4:06 Chapter 4: The Deal Nobody Saw Coming (summer 1939)",
+   "5:21 Chapter 5: September 1939",
+   "6:38 Chapter 6: The War Where Nothing Happened (autumn 1939)",
+   "8:09 The board in December 1939, and what comes next"
+  ],
+  "loudness": {
+   "integrated_lufs": -16.0,
+   "lra_lu": 1.2,
+   "true_peak_dbfs": -1.4,
+   "note": "measured on final.mp4 with ebur128, not heard"
+  },
+  "first_frame": "finished night raid: RAF bomber silhouettes dropping leaflets over a German skyline, 'THE WAR'S FIRST RAID DROPPED PAPER.' at full size",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20261206-ww2-part1",
+  "note": "make-the-film: proofed the Europe 1939 polygon map first, ~140 scene frames checked at workprint size, 960x540 workprint mixed with voice, 35 workprint frames and 15 frames from final.mp4 checked; 1920x1080 render re-encoded crf 23 maxrate 1150k to 69 MB. Voice 8:55 at speed 1.07 after cutting the script from 1,385 to 1,302 words; 142 scenes (brief asked 70-110). No Nazi symbols drawn; flags are plain colour fields."
  }
 ]
