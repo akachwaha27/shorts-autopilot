@@ -1,0 +1,49 @@
+{
+ "kind": "short",
+ "title": "How Did a Sandwich Bust a $100M Heist? 🥪",
+ "description": "How did a half-eaten salami sandwich catch the thieves behind the 2003 Antwerp diamond heist, the biggest diamond heist ever?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #truecrime #heist #history",
+ "hashtags": [
+  "#shorts",
+  "#truecrime",
+  "#heist",
+  "#history"
+ ],
+ "tags": [
+  "antwerp diamond heist",
+  "biggest diamond heist",
+  "salami sandwich heist",
+  "notarbartolo",
+  "diamond heist 2003",
+  "heist of the century",
+  "how they got caught",
+  "true crime shorts",
+  "history shorts",
+  "antwerp diamond centre",
+  "famous heists",
+  "heist explained"
+ ],
+ "pinned_comment": "They beat heat sensors, radar and a magnetic lock, then left a half-eaten sandwich by the highway. Genius heist or dumbest mistake ever?",
+ "thumbnail_text": "BEATEN BY LUNCH?",
+ "style": "Flat-Vector Science (muted dusk crime palette)",
+ "topic": "Antwerp diamond heist (15-16 Feb 2003, Antwerp Diamond Centre: vault two floors below ground with infrared heat detectors, seismic sensor, Doppler radar, magnetic field and combination lock; Leonardo Notarbartolo rented an office in the building, preparation took over two years, a hidden camera filmed guards and the combination; sensors beaten with hairspray, a polystyrene shield and tape over the light sensor; 109 of 189 boxes opened; over $100 million taken; trash dumped near the E19 motorway, landowner August Van Camp found it and called police; DNA on a partially eaten salami sandwich linked to Notarbartolo; sentenced to 10 years (Wikipedia, Guinness World Records, National Geographic))",
+ "script": "You can steal a hundred million in diamonds and still get caught by a sandwich. Antwerp, 2003. Two floors down sat a diamond vault with heat sensors, radar, a magnetic field and a combination lock. Leonardo Notarbartolo rented an office upstairs and spent two years secretly filming the guards and the code. One weekend, his crew hairsprayed the sensors, taped over the light sensor, and cracked 109 of 189 boxes. Then they dumped their trash by a highway. A landowner found it. Inside, a half-eaten salami sandwich. With his DNA. Ten years in prison. So, genius heist, or dumbest mistake ever?",
+ "key_facts": [
+  "15-16 Feb 2003, Antwerp; largest diamond heist ever, more than $100M (Wikipedia; Guinness World Records)",
+  "Vault two floors underground: heat detectors, seismic sensor, Doppler radar, magnetic field detector, combination lock (Wikipedia)",
+  "Notarbartolo rented an office in the Diamond Centre; preparation over two years; hidden camera filmed guards and combination (Wikipedia)",
+  "Hairspray on sensors, tape over the light sensor; 109 of 189 boxes opened (Wikipedia)",
+  "Trash dumped near the E19; landowner August Van Camp found it; DNA on a partially eaten salami sandwich; Notarbartolo sentenced to 10 years (Wikipedia)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Antwerp_diamond_heist",
+  "https://www.guinnessworldrecords.com/world-records/112164-largest-diamond-heist",
+  "https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief"
+ ],
+ "category": "27",
+ "proven_by": "RealLifeLore: The $100 Million Belgian Diamond Heist Explained (about 2.5M views, uploaded Mar 16 2019, per rosetta.to); also Thoughty2: How the World's Smartest Criminals Were Caught By a Salami Sandwich",
+ "voice": "am_michael (speed 1.1)",
+ "recipe": "12:37 story slot: 'How did <small thing> <verb> a $100M <crime>?' question with a big number, 40 chars (title.py 100), one emoji; twist-first hook (huge crime, tiny cause); binary comment question looping to the hook",
+ "first_frame": "Finished steel vault door, large and centred in a muted slate vault room, diamonds piled at its base with sparkles, 'BEATEN BY / LUNCH?' at full size above; dial turning and camera push from frame 0",
+ "hook_score": 40,
+ "title_score": 100
+}

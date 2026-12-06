@@ -2765,5 +2765,30 @@
   "music": "9 code-made beds by chapter (serious x5, tense x3, curious for the Phoney War), 3 s crossfades, ducked under the voice; stereo",
   "notes": "v2 remake after Ashu's review. No storyboard step (unattended). Script rewritten for the ear with tts.py tags and 10 reaction lines (8 new gag scenes, 3 small-chart scenes restaged full-frame); v1 scenes re-timed through an old-line to new-line map; shared idle/pose system in person(), continuous camera drift, crawling arrows, hopping counters, cloud shadows, dust and light in rooms; labels measured and kept 40 px inside the frame; map labels avoid cities; counters moved off Warsaw/Munich. Workprint 960x540 QC PASS (frozen 0.6%). Final 1920x1080, 2-pass x264 1040k, 86.9 MB; decode clean; 20 frames pulled from final.mp4 and checked.",
   "drop": "drop/20261206-ww2-part1-v2"
+ },
+ {
+  "date": "2026-12-06",
+  "id": "20261206-antwerp-sandwich",
+  "kind": "short",
+  "style": "Flat-Vector Science (muted dusk crime palette)",
+  "topic": "Antwerp diamond heist (15-16 Feb 2003, Antwerp Diamond Centre: vault two floors below ground with infrared heat detectors, seismic sensor, Doppler radar, magnetic field and combination lock; Leonardo Notarbartolo rented an office in the building, preparation took over two years, a hidden camera filmed guards and the combination; sensors beaten with hairspray, a polystyrene shield and tape over the light sensor; 109 of 189 boxes opened; over $100 million taken; trash dumped near the E19 motorway, landowner August Van Camp found it and called police; DNA on a partially eaten salami sandwich linked to Notarbartolo; sentenced to 10 years (Wikipedia, Guinness World Records, National Geographic))",
+  "title": "How Did a Sandwich Bust a $100M Heist? \ud83e\udd6a",
+  "seconds": 44.5,
+  "words": 101,
+  "voice": "am_michael (speed 1.1)",
+  "proven_by": "RealLifeLore: The $100 Million Belgian Diamond Heist Explained (about 2.5M views, uploaded Mar 16 2019, per rosetta.to); also Thoughty2: How the World's Smartest Criminals Were Caught By a Salami Sandwich",
+  "recipe": "12:37 story slot: 'How did <small thing> <verb> a $100M <crime>?' question with a big number, 40 chars (title.py 100), one emoji; twist-first hook (huge crime, tiny cause); binary comment question looping to the hook",
+  "first_frame": "Finished steel vault door, large and centred in a muted slate vault room, diamonds piled at its base with sparkles, 'BEATEN BY / LUNCH?' at full size above; dial turning and camera push from frame 0",
+  "hook": "You can steal a hundred million in diamonds and still get caught by a sandwich.",
+  "hookscore": 40,
+  "title_score": 100,
+  "loudness": "-16.1 LUFS integrated, -3.1 dBTP true peak (measured, not heard)",
+  "qc": "QC PASS (short, 44.5s): frozen 0.5s (1.1%), pauses 0.14-0.98s stdev 0.31, stereo",
+  "drop": "drop/20261206-antwerp-sandwich",
+  "sheet_id": null,
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "slot": "12:37 ET story bank",
+  "notes": "12:37 ET story-bank slot (17:38 UTC). Kohima, Fordow, bin Laden raid, Entebbe, DMZ soldier and Math Olympiad still unconfirmed for 1M+ (per earlier runs); next bank item 'Antwerp diamond heist' proven by RealLifeLore (~2.5M views). Neutral, non-graphic; facts from Wikipedia/Guinness/NatGeo. Word-synced yellow captions drawn in story.js."
  }
 ]

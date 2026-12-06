@@ -1,0 +1,518 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.76,
+  "text": "You can steal a hundred million in diamonds",
+  "words": [
+   [
+    "you",
+    0.25
+   ],
+   [
+    "can",
+    0.46
+   ],
+   [
+    "steal",
+    0.67
+   ],
+   [
+    "a",
+    1.02
+   ],
+   [
+    "hundred",
+    1.09
+   ],
+   [
+    "million",
+    1.57
+   ],
+   [
+    "in",
+    2.06
+   ],
+   [
+    "diamonds",
+    2.2
+   ]
+  ]
+ },
+ {
+  "s": 3.14,
+  "e": 5.06,
+  "text": "and still get caught by a sandwich.",
+  "words": [
+   [
+    "and",
+    3.14
+   ],
+   [
+    "still",
+    3.35
+   ],
+   [
+    "get",
+    3.69
+   ],
+   [
+    "caught",
+    3.9
+   ],
+   [
+    "by",
+    4.31
+   ],
+   [
+    "a",
+    4.45
+   ],
+   [
+    "sandwich",
+    4.51
+   ]
+  ]
+ },
+ {
+  "s": 5.51,
+  "e": 7.13,
+  "text": "Antwerp, 2003.",
+  "words": [
+   [
+    "antwerp",
+    5.51
+   ],
+   [
+    "2003",
+    6.54
+   ]
+  ]
+ },
+ {
+  "s": 7.33,
+  "e": 9.53,
+  "text": "Two floors down sat a diamond vault",
+  "words": [
+   [
+    "two",
+    7.33
+   ],
+   [
+    "floors",
+    7.56
+   ],
+   [
+    "down",
+    8.02
+   ],
+   [
+    "sat",
+    8.32
+   ],
+   [
+    "a",
+    8.55
+   ],
+   [
+    "diamond",
+    8.62
+   ],
+   [
+    "vault",
+    9.15
+   ]
+  ]
+ },
+ {
+  "s": 9.61,
+  "e": 13.72,
+  "text": "with heat sensors, radar, a magnetic field and a combination lock.",
+  "words": [
+   [
+    "with",
+    9.61
+   ],
+   [
+    "heat",
+    9.92
+   ],
+   [
+    "sensors",
+    10.23
+   ],
+   [
+    "radar",
+    10.77
+   ],
+   [
+    "a",
+    11.16
+   ],
+   [
+    "magnetic",
+    11.24
+   ],
+   [
+    "field",
+    11.86
+   ],
+   [
+    "and",
+    12.25
+   ],
+   [
+    "a",
+    12.48
+   ],
+   [
+    "combination",
+    12.56
+   ],
+   [
+    "lock",
+    13.41
+   ]
+  ]
+ },
+ {
+  "s": 13.86,
+  "e": 16.61,
+  "text": "Leonardo Notarbartolo rented an office upstairs",
+  "words": [
+   [
+    "leonardo",
+    13.86
+   ],
+   [
+    "notarbartolo",
+    14.39
+   ],
+   [
+    "rented",
+    15.17
+   ],
+   [
+    "an",
+    15.57
+   ],
+   [
+    "office",
+    15.7
+   ],
+   [
+    "upstairs",
+    16.09
+   ]
+  ]
+ },
+ {
+  "s": 16.71,
+  "e": 20.09,
+  "text": "and spent two years secretly filming the guards and the code.",
+  "words": [
+   [
+    "and",
+    16.71
+   ],
+   [
+    "spent",
+    16.92
+   ],
+   [
+    "two",
+    17.25
+   ],
+   [
+    "years",
+    17.46
+   ],
+   [
+    "secretly",
+    17.79
+   ],
+   [
+    "filming",
+    18.33
+   ],
+   [
+    "the",
+    18.81
+   ],
+   [
+    "guards",
+    19.01
+   ],
+   [
+    "and",
+    19.41
+   ],
+   [
+    "the",
+    19.62
+   ],
+   [
+    "code",
+    19.82
+   ]
+  ]
+ },
+ {
+  "s": 20.3,
+  "e": 23.77,
+  "text": "One weekend, his crew hairsprayed the sensors,",
+  "words": [
+   [
+    "one",
+    20.3
+   ],
+   [
+    "weekend",
+    20.58
+   ],
+   [
+    "his",
+    21.22
+   ],
+   [
+    "crew",
+    21.49
+   ],
+   [
+    "hairsprayed",
+    21.86
+   ],
+   [
+    "the",
+    22.86
+   ],
+   [
+    "sensors",
+    23.13
+   ]
+  ]
+ },
+ {
+  "s": 23.85,
+  "e": 26.49,
+  "text": "taped over the light sensor,",
+  "words": [
+   [
+    "taped",
+    23.85
+   ],
+   [
+    "over",
+    24.43
+   ],
+   [
+    "the",
+    24.89
+   ],
+   [
+    "light",
+    25.23
+   ],
+   [
+    "sensor",
+    25.81
+   ]
+  ]
+ },
+ {
+  "s": 26.49,
+  "e": 28.83,
+  "text": "and cracked 109 of 189 boxes.",
+  "words": [
+   [
+    "and",
+    26.49
+   ],
+   [
+    "cracked",
+    26.8
+   ],
+   [
+    "109",
+    27.51
+   ],
+   [
+    "of",
+    27.81
+   ],
+   [
+    "189",
+    28.02
+   ],
+   [
+    "boxes",
+    28.32
+   ]
+  ]
+ },
+ {
+  "s": 29.62,
+  "e": 31.56,
+  "text": "Then they dumped their trash by a highway.",
+  "words": [
+   [
+    "then",
+    29.62
+   ],
+   [
+    "they",
+    29.85
+   ],
+   [
+    "dumped",
+    30.08
+   ],
+   [
+    "their",
+    30.42
+   ],
+   [
+    "trash",
+    30.71
+   ],
+   [
+    "by",
+    30.99
+   ],
+   [
+    "a",
+    31.11
+   ],
+   [
+    "highway",
+    31.16
+   ]
+  ]
+ },
+ {
+  "s": 32.03,
+  "e": 33.21,
+  "text": "A landowner found it.",
+  "words": [
+   [
+    "a",
+    32.03
+   ],
+   [
+    "landowner",
+    32.1
+   ],
+   [
+    "found",
+    32.73
+   ],
+   [
+    "it",
+    33.08
+   ]
+  ]
+ },
+ {
+  "s": 33.5,
+  "e": 36.07,
+  "text": "Inside, a half-eaten salami sandwich.",
+  "words": [
+   [
+    "inside",
+    33.5
+   ],
+   [
+    "a",
+    34.01
+   ],
+   [
+    "halfeaten",
+    34.1
+   ],
+   [
+    "salami",
+    34.87
+   ],
+   [
+    "sandwich",
+    35.39
+   ]
+  ]
+ },
+ {
+  "s": 37.05,
+  "e": 38.13,
+  "text": "With his DNA.",
+  "words": [
+   [
+    "with",
+    37.05
+   ],
+   [
+    "his",
+    37.48
+   ],
+   [
+    "dna",
+    37.81
+   ]
+  ]
+ },
+ {
+  "s": 38.42,
+  "e": 39.7,
+  "text": "Ten years in prison.",
+  "words": [
+   [
+    "ten",
+    38.42
+   ],
+   [
+    "years",
+    38.66
+   ],
+   [
+    "in",
+    39.06
+   ],
+   [
+    "prison",
+    39.22
+   ]
+  ]
+ },
+ {
+  "s": 40.68,
+  "e": 43.48,
+  "text": "So, genius heist, or dumbest mistake ever?",
+  "words": [
+   [
+    "so",
+    40.68
+   ],
+   [
+    "genius",
+    40.85
+   ],
+   [
+    "heist",
+    41.36
+   ],
+   [
+    "or",
+    41.78
+   ],
+   [
+    "dumbest",
+    41.95
+   ],
+   [
+    "mistake",
+    42.55
+   ],
+   [
+    "ever",
+    43.14
+   ]
+  ]
+ }
+]
