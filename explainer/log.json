@@ -2737,5 +2737,33 @@
   "sheet_id": null,
   "storyboard": "none (unattended run)",
   "style_sample": "explainer/style-samples/lowpoly-retro-3d"
+ },
+ {
+  "date": "2026-12-06",
+  "id": "20261206-ww2-part1-v2",
+  "kind": "long",
+  "style": "Flat Cartoon Documentary (muted wartime)",
+  "topic": "World War 2 Part 1: the road to war and the first four months (1919-1939)",
+  "title": "WW2 - Zorbly Explains (Part 1)",
+  "seconds": 573.2,
+  "words": 1335,
+  "voice": "bm_george",
+  "voice_speed": 1.03,
+  "model": "fable-5.2",
+  "version": 2,
+  "replaces": "20261206-ww2-part1",
+  "series": "Zorbly Explains",
+  "part": 1,
+  "proven_by": "OverSimplified: WW2 - OverSimplified (Part 1) (_uk_6vfqwTA, 106M views)",
+  "recipe": "OverSimplified series shape: 'WW2 - <channel> Explains (Part 1)' title, cold open with the strangest true fact finished on screen at t=0 (first raid dropped 5.4 million leaflets), a promise, 6 chapter cards each ending on a twist or question, one witty narrator, flat cartoon leaders talking in speech bubbles, running gags (strongly worded letters counter, 'last' demands counter), old-paper maps with moving borders, arrows and counters, serious cards with no jokes for deaths and persecution, cliffhanger to Part 2; own script, jokes, characters and drawings; v2: script rewritten for the ear with performance tags ([beat]/[quick]/[slow]/[soft]/[up]), reaction lines with their own gag scenes, shared idle motion, continuous camera drift, chapter music beds",
+  "title_score": 100,
+  "hookscore": 36,
+  "scenes": 150,
+  "qc": "QC PASS (long, 573.2s)\n  - loudness -16.0 LUFS\n  - true peak -3.7 dBTP\n  - frozen 3.4s of 573s (0.6%), 5 stretches >= 0.5 s\n  - sentence pauses 0.09-1.00s, stdev 0.27",
+  "qc_v1": "QC FAIL: frozen 114.3s of 535s (21.4%), 103 stretches, worst 3.6 s; sentence pauses 0.26-0.56s stdev 0.05; mono; no music bed",
+  "loudness": "-16.0 LUFS integrated, -3.7 dBTP true peak (measured, not heard)",
+  "music": "9 code-made beds by chapter (serious x5, tense x3, curious for the Phoney War), 3 s crossfades, ducked under the voice; stereo",
+  "notes": "v2 remake after Ashu's review. No storyboard step (unattended). Script rewritten for the ear with tts.py tags and 10 reaction lines (8 new gag scenes, 3 small-chart scenes restaged full-frame); v1 scenes re-timed through an old-line to new-line map; shared idle/pose system in person(), continuous camera drift, crawling arrows, hopping counters, cloud shadows, dust and light in rooms; labels measured and kept 40 px inside the frame; map labels avoid cities; counters moved off Warsaw/Munich. Workprint 960x540 QC PASS (frozen 0.6%). Final 1920x1080, 2-pass x264 1040k, 86.9 MB; decode clean; 20 frames pulled from final.mp4 and checked.",
+  "drop": "drop/20261206-ww2-part1-v2"
  }
 ]
