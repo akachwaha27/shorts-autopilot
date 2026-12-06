@@ -1,0 +1,547 @@
+[
+ {
+  "s": 0.25,
+  "e": 4.86,
+  "text": "Until 2018, nobody knew your cat's tongue was full of tiny scoops.",
+  "words": [
+   [
+    "until",
+    0.25
+   ],
+   [
+    "2018",
+    0.69
+   ],
+   [
+    "nobody",
+    1.05
+   ],
+   [
+    "knew",
+    1.58
+   ],
+   [
+    "your",
+    1.93
+   ],
+   [
+    "cats",
+    2.29
+   ],
+   [
+    "tongue",
+    2.64
+   ],
+   [
+    "was",
+    3.17
+   ],
+   [
+    "full",
+    3.44
+   ],
+   [
+    "of",
+    3.79
+   ],
+   [
+    "tiny",
+    3.97
+   ],
+   [
+    "scoops",
+    4.33
+   ]
+  ]
+ },
+ {
+  "s": 5.22,
+  "e": 8.86,
+  "text": "Scientists thought those spikes were solid, until a 3D scan.",
+  "words": [
+   [
+    "scientists",
+    5.22
+   ],
+   [
+    "thought",
+    5.96
+   ],
+   [
+    "those",
+    6.48
+   ],
+   [
+    "spikes",
+    6.85
+   ],
+   [
+    "were",
+    7.3
+   ],
+   [
+    "solid",
+    7.6
+   ],
+   [
+    "until",
+    7.97
+   ],
+   [
+    "a",
+    8.34
+   ],
+   [
+    "3d",
+    8.41
+   ],
+   [
+    "scan",
+    8.56
+   ]
+  ]
+ },
+ {
+  "s": 9.2,
+  "e": 11.63,
+  "text": "Each spine's about two millimeters tall,",
+  "words": [
+   [
+    "each",
+    9.2
+   ],
+   [
+    "spines",
+    9.5
+   ],
+   [
+    "about",
+    9.94
+   ],
+   [
+    "two",
+    10.31
+   ],
+   [
+    "millimeters",
+    10.53
+   ],
+   [
+    "tall",
+    11.34
+   ]
+  ]
+ },
+ {
+  "s": 11.83,
+  "e": 13.06,
+  "text": "curved back like a claw,",
+  "words": [
+   [
+    "curved",
+    11.83
+   ],
+   [
+    "back",
+    12.22
+   ],
+   [
+    "like",
+    12.48
+   ],
+   [
+    "a",
+    12.74
+   ],
+   [
+    "claw",
+    12.81
+   ]
+  ]
+ },
+ {
+  "s": 13.06,
+  "e": 15.22,
+  "text": "with a cup at the tip that holds spit.",
+  "words": [
+   [
+    "with",
+    13.06
+   ],
+   [
+    "a",
+    13.36
+   ],
+   [
+    "cup",
+    13.44
+   ],
+   [
+    "at",
+    13.66
+   ],
+   [
+    "the",
+    13.81
+   ],
+   [
+    "tip",
+    14.03
+   ],
+   [
+    "that",
+    14.25
+   ],
+   [
+    "holds",
+    14.55
+   ],
+   [
+    "spit",
+    14.92
+   ]
+  ]
+ },
+ {
+  "s": 15.68,
+  "e": 18.14,
+  "text": "One lick drags about three hundred through the fur.",
+  "words": [
+   [
+    "one",
+    15.68
+   ],
+   [
+    "lick",
+    15.85
+   ],
+   [
+    "drags",
+    16.09
+   ],
+   [
+    "about",
+    16.38
+   ],
+   [
+    "three",
+    16.67
+   ],
+   [
+    "hundred",
+    16.97
+   ],
+   [
+    "through",
+    17.38
+   ],
+   [
+    "the",
+    17.79
+   ],
+   [
+    "fur",
+    17.96
+   ]
+  ]
+ },
+ {
+  "s": 18.56,
+  "e": 19.95,
+  "text": "They pull out tangles",
+  "words": [
+   [
+    "they",
+    18.56
+   ],
+   [
+    "pull",
+    18.87
+   ],
+   [
+    "out",
+    19.17
+   ],
+   [
+    "tangles",
+    19.41
+   ]
+  ]
+ },
+ {
+  "s": 19.95,
+  "e": 21.72,
+  "text": "and pour saliva down to the skin,",
+  "words": [
+   [
+    "and",
+    19.95
+   ],
+   [
+    "pour",
+    20.15
+   ],
+   [
+    "saliva",
+    20.42
+   ],
+   [
+    "down",
+    20.83
+   ],
+   [
+    "to",
+    21.1
+   ],
+   [
+    "the",
+    21.24
+   ],
+   [
+    "skin",
+    21.44
+   ]
+  ]
+ },
+ {
+  "s": 21.93,
+  "e": 23.96,
+  "text": "which cools your cat as it dries.",
+  "words": [
+   [
+    "which",
+    21.93
+   ],
+   [
+    "cools",
+    22.32
+   ],
+   [
+    "your",
+    22.71
+   ],
+   [
+    "cat",
+    23.02
+   ],
+   [
+    "as",
+    23.25
+   ],
+   [
+    "it",
+    23.41
+   ],
+   [
+    "dries",
+    23.57
+   ]
+  ]
+ },
+ {
+  "s": 24.39,
+  "e": 26.28,
+  "text": "Cats groom like this for hours a day.",
+  "words": [
+   [
+    "cats",
+    24.39
+   ],
+   [
+    "groom",
+    24.65
+   ],
+   [
+    "like",
+    24.98
+   ],
+   [
+    "this",
+    25.24
+   ],
+   [
+    "for",
+    25.5
+   ],
+   [
+    "hours",
+    25.69
+   ],
+   [
+    "a",
+    26.02
+   ],
+   [
+    "day",
+    26.08
+   ]
+  ]
+ },
+ {
+  "s": 26.76,
+  "e": 28.89,
+  "text": "Even a tiger's spines are the same size.",
+  "words": [
+   [
+    "even",
+    26.76
+   ],
+   [
+    "a",
+    27.03
+   ],
+   [
+    "tigers",
+    27.1
+   ],
+   [
+    "spines",
+    27.52
+   ],
+   [
+    "are",
+    27.93
+   ],
+   [
+    "the",
+    28.13
+   ],
+   [
+    "same",
+    28.34
+   ],
+   [
+    "size",
+    28.62
+   ]
+  ]
+ },
+ {
+  "s": 29.35,
+  "e": 31.46,
+  "text": "But one cat's fur is too thick to reach:",
+  "words": [
+   [
+    "but",
+    29.35
+   ],
+   [
+    "one",
+    29.56
+   ],
+   [
+    "cats",
+    29.77
+   ],
+   [
+    "fur",
+    30.05
+   ],
+   [
+    "is",
+    30.26
+   ],
+   [
+    "too",
+    30.4
+   ],
+   [
+    "thick",
+    30.61
+   ],
+   [
+    "to",
+    30.96
+   ],
+   [
+    "reach",
+    31.1
+   ]
+  ]
+ },
+ {
+  "s": 31.61,
+  "e": 32.26,
+  "text": "the Persian.",
+  "words": [
+   [
+    "the",
+    31.61
+   ],
+   [
+    "persian",
+    31.8
+   ]
+  ]
+ },
+ {
+  "s": 32.73,
+  "e": 33.98,
+  "text": "So when your cat licks you,",
+  "words": [
+   [
+    "so",
+    32.73
+   ],
+   [
+    "when",
+    32.84
+   ],
+   [
+    "your",
+    33.08
+   ],
+   [
+    "cat",
+    33.32
+   ],
+   [
+    "licks",
+    33.5
+   ],
+   [
+    "you",
+    33.8
+   ]
+  ]
+ },
+ {
+  "s": 34.06,
+  "e": 36.2,
+  "text": "is it cleaning you, or saying you're dirty?",
+  "words": [
+   [
+    "is",
+    34.06
+   ],
+   [
+    "it",
+    34.19
+   ],
+   [
+    "cleaning",
+    34.32
+   ],
+   [
+    "you",
+    34.83
+   ],
+   [
+    "or",
+    35.03
+   ],
+   [
+    "saying",
+    35.16
+   ],
+   [
+    "youre",
+    35.55
+   ],
+   [
+    "dirty",
+    35.87
+   ]
+  ]
+ }
+]

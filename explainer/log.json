@@ -2686,5 +2686,28 @@
   "storyboard": "none (unattended run)",
   "drop": "drop/20261206-ww2-part1",
   "note": "make-the-film: proofed the Europe 1939 polygon map first, ~140 scene frames checked at workprint size, 960x540 workprint mixed with voice, 35 workprint frames and 15 frames from final.mp4 checked; 1920x1080 render re-encoded crf 23 maxrate 1150k to 69 MB. Voice 8:55 at speed 1.07 after cutting the script from 1,385 to 1,302 words; 142 scenes (brief asked 70-110). No Nazi symbols drawn; flags are plain colour fields."
+ },
+ {
+  "date": "2026-12-06",
+  "id": "20261206-cat-tongue",
+  "kind": "short",
+  "style": "16-Bit Pixel Odyssey",
+  "topic": "Why does your cat's tongue feel like sandpaper? (Noel & Hu, Georgia Tech, PNAS Nov 2018: papillae are hollow, scoop-shaped spines (U-shaped cavity, like a quill nib), previously thought cone-shaped and solid; ~2 mm tall, face backward; about 300 contact the fur per lick; deliver ~4.1 microlitres of saliva per sweep to the skin; detangle fur; saliva evaporation helps cooling; cats groom ~2.5 h a day; papillae the same size and shape across cats incl. tigers, bobcats, snow leopards; Persian fur too dense for papillae to reach the skin)",
+  "title": "How Do 300 Tiny Hooks Clean Your Cat? \ud83d\udc45",
+  "seconds": 37.2,
+  "words": 110,
+  "voice": "am_fenrir",
+  "proven_by": "Zack D. Films: How A Cat's Tongue Cleans Its Fur \ud83d\ude2e (6,955,556 views, 1.4x channel median; content/reference_signals.json 2026-12-06)",
+  "recipe": "Zorbly's own top 10 (cat eyes glow 1,148, cats purr 1,060): cat + 'How/Why ... your' question with a number; Zack D Films cat-tongue Short 7M views proves the subject",
+  "first_frame": "Finished pixel-art orange tabby cat, big and centered in a sunny living room, tongue out licking its raised paw, with 'NOT SANDPAPER' at full size above it",
+  "hook": "Until 2018, nobody knew your cat's tongue was full of tiny scoops.",
+  "hookscore": 54,
+  "title_score": 100,
+  "loudness": "-16.2 LUFS integrated, -1.2 dBTP true peak (measured, not heard)",
+  "drop": "drop/20261206-cat-tongue",
+  "sheet_id": null,
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "slot": "05:37 animal/body"
  }
 ]
