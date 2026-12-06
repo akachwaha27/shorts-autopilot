@@ -56,6 +56,10 @@ YouTube and Instagram. Judge every choice (topic, first frame, style, title, end
   colours, character design, camera, pacing, transitions, text treatment. Match its LOOK in your own code; never copy
   its characters, story, logos or exact shots. Note the sample folder in the log row (`style_sample`).
 
+- **Viral recipes**: `explainer/viral-recipes.md` holds the researched recipes (Shorts that hit 10-21M views, the
+  OverSimplified-style documentary recipe, and how to turn real documentaries into animated long videos plus Shorts).
+  Read it before choosing the topic and writing the script.
+
 ## Get better every run (Ashu, Dec 5 2026)
 - Before building, read `explainer/lessons.md` and apply every lesson that fits this video.
 - Check how the last videos did: in `archive/videos.json`, compare Zorbly's top 10 and bottom 10 public videos of your

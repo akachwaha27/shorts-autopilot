@@ -7,3 +7,4 @@ Keep each lesson to one line: date, video id, what to do. Merge repeats; delete 
 - 2026-11-24 (Studio): 49% of viewers swipe away in the first seconds. Frame 0 must show the finished subject plus a 2-4 word hook; nothing drawn on from blank.
 - 2026-12-05 (style data): by median views + likes, Flat-Vector Science, Mid-century Cartoon, Ukiyo-e Woodblock, Rubber Hose and Cut-Paper Diorama lead; Chalkboard Lesson, Claymation Set, Pictogram Motion and Synthwave trail.
 - 2026-12-05 20261205-comp-animal-mysteries: when re-laying out a vertical Short for 16:9, check camera moves that start off-frame (koala) and objects falling in from the top edge (egg weights).
+- 2026-12-05 (vidIQ research): 10-21M-view Shorts are 17-36 s, ~3.2 words/s, a cut every 1-1.5 s, yellow word-synced captions, relatable pet behaviour from the animal's view. See explainer/viral-recipes.md.
