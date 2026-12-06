@@ -1,0 +1,351 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.1,
+  "text": "Your cat thinks you're a terrible hunter.",
+  "words": [
+   [
+    "your",
+    0.25
+   ],
+   [
+    "cat",
+    0.47
+   ],
+   [
+    "thinks",
+    0.64
+   ],
+   [
+    "youre",
+    0.98
+   ],
+   [
+    "a",
+    1.26
+   ],
+   [
+    "terrible",
+    1.31
+   ],
+   [
+    "hunter",
+    1.76
+   ]
+  ]
+ },
+ {
+  "s": 2.48,
+  "e": 3.86,
+  "text": "It's watched you for years.",
+  "words": [
+   [
+    "its",
+    2.48
+   ],
+   [
+    "watched",
+    2.68
+   ],
+   [
+    "you",
+    3.14
+   ],
+   [
+    "for",
+    3.34
+   ],
+   [
+    "years",
+    3.53
+   ]
+  ]
+ },
+ {
+  "s": 4.3,
+  "e": 6.06,
+  "text": "You've never caught a single mouse.",
+  "words": [
+   [
+    "youve",
+    4.3
+   ],
+   [
+    "never",
+    4.62
+   ],
+   [
+    "caught",
+    4.93
+   ],
+   [
+    "a",
+    5.31
+   ],
+   [
+    "single",
+    5.37
+   ],
+   [
+    "mouse",
+    5.75
+   ]
+  ]
+ },
+ {
+  "s": 6.47,
+  "e": 8.46,
+  "text": "You just open a cold box and eat.",
+  "words": [
+   [
+    "you",
+    6.47
+   ],
+   [
+    "just",
+    6.71
+   ],
+   [
+    "open",
+    7.03
+   ],
+   [
+    "a",
+    7.34
+   ],
+   [
+    "cold",
+    7.42
+   ],
+   [
+    "box",
+    7.74
+   ],
+   [
+    "and",
+    7.98
+   ],
+   [
+    "eat",
+    8.22
+   ]
+  ]
+ },
+ {
+  "s": 8.81,
+  "e": 11.06,
+  "text": "In the wild, mother cats carry prey home",
+  "words": [
+   [
+    "in",
+    8.81
+   ],
+   [
+    "the",
+    8.95
+   ],
+   [
+    "wild",
+    9.16
+   ],
+   [
+    "mother",
+    9.44
+   ],
+   [
+    "cats",
+    9.86
+   ],
+   [
+    "carry",
+    10.14
+   ],
+   [
+    "prey",
+    10.49
+   ],
+   [
+    "home",
+    10.78
+   ]
+  ]
+ },
+ {
+  "s": 11.06,
+  "e": 12.81,
+  "text": "to teach their kittens to hunt.",
+  "words": [
+   [
+    "to",
+    11.06
+   ],
+   [
+    "teach",
+    11.2
+   ],
+   [
+    "their",
+    11.55
+   ],
+   [
+    "kittens",
+    11.9
+   ],
+   [
+    "to",
+    12.39
+   ],
+   [
+    "hunt",
+    12.53
+   ]
+  ]
+ },
+ {
+  "s": 13.2,
+  "e": 15.75,
+  "text": "So scientists think your cat may see you",
+  "words": [
+   [
+    "so",
+    13.2
+   ],
+   [
+    "scientists",
+    13.36
+   ],
+   [
+    "think",
+    14.13
+   ],
+   [
+    "your",
+    14.52
+   ],
+   [
+    "cat",
+    14.82
+   ],
+   [
+    "may",
+    15.06
+   ],
+   [
+    "see",
+    15.29
+   ],
+   [
+    "you",
+    15.52
+   ]
+  ]
+ },
+ {
+  "s": 16.11,
+  "e": 17.6,
+  "text": "as one big, slow, hopeless kitten.",
+  "words": [
+   [
+    "as",
+    16.11
+   ],
+   [
+    "one",
+    16.23
+   ],
+   [
+    "big",
+    16.4
+   ],
+   [
+    "slow",
+    16.57
+   ],
+   [
+    "hopeless",
+    16.8
+   ],
+   [
+    "kitten",
+    17.26
+   ]
+  ]
+ },
+ {
+  "s": 18.05,
+  "e": 20.23,
+  "text": "That mouse on your pillow isn't a prank.",
+  "words": [
+   [
+    "that",
+    18.05
+   ],
+   [
+    "mouse",
+    18.33
+   ],
+   [
+    "on",
+    18.68
+   ],
+   [
+    "your",
+    18.82
+   ],
+   [
+    "pillow",
+    19.11
+   ],
+   [
+    "isnt",
+    19.53
+   ],
+   [
+    "a",
+    19.81
+   ],
+   [
+    "prank",
+    19.88
+   ]
+  ]
+ },
+ {
+  "s": 20.69,
+  "e": 22.04,
+  "text": "It's dinner. And homework.",
+  "words": [
+   [
+    "its",
+    20.69
+   ],
+   [
+    "dinner",
+    20.89
+   ],
+   [
+    "and",
+    21.3
+   ],
+   [
+    "homework",
+    21.5
+   ]
+  ]
+ },
+ {
+  "s": 22.4,
+  "e": 23.3,
+  "text": "All because...",
+  "words": [
+   [
+    "all",
+    22.4
+   ],
+   [
+    "because",
+    22.67
+   ]
+  ]
+ }
+]
