@@ -53,6 +53,6 @@ Zack D Films Shorts work because each one answers a single, slightly uncomfortab
 
 ## Style pairing suggestions
 - Ancient tech → Voxel Diorama, Ukiyo-e Woodblock, Cut-Paper Diorama, Claymation Set
-- Body → Flat-Vector Science, Kawaii Anime, Chalkboard Lesson
+- Body → Flat-Vector Science, Cut-Paper Diorama, Mid-century Cartoon
 - Nature → Low-Poly Faceted, Cut-Paper Diorama, Napkin Sketch
-- Machines → Flat-Vector Science, Synthwave Outrun, 16-Bit Pixel Odyssey
+- Machines → Flat-Vector Science, Isometric Infographic, 16-Bit Pixel Odyssey

@@ -15,12 +15,10 @@ import sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STYLES = {  # style -> template file (templates/*.txt live in the Explainer Toolkit artifact, not in git)
     "Claymation Set": "claymation-set.txt",
-    "Kawaii Anime": "kawaii-anime.txt",
     "Ukiyo-e Woodblock": "ukiyo-e-woodblock.txt",
     "16-Bit Pixel Odyssey": "16-bit-pixel-odyssey.txt",
     "Chalkboard Lesson": "chalkboard-lesson.txt",
     "Cut-Paper Diorama": "cut-paper-diorama.txt",
-    "Synthwave Outrun": "synthwave-outrun.txt",
     "Low-Poly Faceted": "low-poly-faceted.txt",
     "Napkin Sketch": "napkin-sketch.txt",
     "Flat-Vector Science": "flat-vector-science-vertical.md",
@@ -30,7 +28,37 @@ LEMO_FILE = os.path.join(HERE, "lemo_styles.json")
 LEMO_CFG = json.load(open(LEMO_FILE)) if os.path.exists(LEMO_FILE) else {"share": 0, "styles": {}}
 LEMO = LEMO_CFG.get("styles", {})
 LEMO_SHARE = float(LEMO_CFG.get("share", 0.5))
+# AK_ Removed by Ashu (Dec 5 2026): Kawaii Anime, Synthwave Outrun and every neon look (neon signs at night included).
+BANNED = {"Kawaii Anime", "kawaii-anime", "Synthwave Outrun", "Neon Sign at Night"}
+for _b in BANNED:
+    STYLES.pop(_b, None)
+    LEMO.pop(_b, None)
 ALL_STYLES = list(STYLES) + list(LEMO)
+
+
+def style_scores():
+    """AK_ Growth goal (Ashu, Dec 5 2026): more followers, subscribers and likes. Score each style by how its public
+    Zorbly Shorts did on YouTube: per video views + 25*likes + 50*comments, median per style, shrunk toward the
+    channel median (prior of 3 videos) so a style with one lucky or unlucky video isn't over-trusted, and untried
+    styles get the channel median (exploration). Returns {style: score}."""
+    import statistics
+    path = os.path.join(os.path.dirname(HERE), "archive", "videos.json")
+    try:
+        arch = json.load(open(path))
+    except Exception:
+        return {}
+    per = {}
+    for v in (arch.values() if isinstance(arch, dict) else arch):
+        st = v.get("youtube_stats") or {}
+        if st.get("privacy") != "public" or v.get("format") != "animated":
+            continue
+        per.setdefault(v.get("angle"), []).append(st.get("views", 0) + 25 * st.get("likes", 0) + 50 * st.get("comments", 0))
+    allv = [x for l in per.values() for x in l]
+    if not allv:
+        return {}
+    mid, k = statistics.median(allv), 3
+    return {s: (statistics.median(per[s]) * len(per[s]) + mid * k) / (len(per[s]) + k) if per.get(s) else mid
+            for s in ALL_STYLES}
 
 
 QUEUE = os.path.join(HERE, "topics", "queue.csv")
@@ -70,12 +98,16 @@ def main():
     wanted = [s for s in (row["styles"].split("|") if row and row.get("styles") else []) if s in ALL_STYLES]
     # AK_ pick the source first (Lemo with probability LEMO_SHARE), then a style from it; the row's own styles
     # narrow the choice only within that source, so older rows that list Atlas styles still get Lemo turns
-    source_pool = list(LEMO) if (LEMO and rng.random() < LEMO_SHARE) else list(STYLES)
+    # AK_ Dec 5 2026: one pool of all allowed styles, weighted by style_scores() (styles that earn more views, likes
+    # and comments are picked more often; untried ones still get turns). --lemo / --atlas still force a source.
+    source_pool = list(ALL_STYLES)
     if len(sys.argv) > 2 and sys.argv[2] in ("--lemo", "--atlas"):  # AK_ force a source (for tests)
         source_pool = list(LEMO) if sys.argv[2] == "--lemo" else list(STYLES)
     wanted = [s for s in wanted if s in source_pool]
     pool = [s for s in wanted if s not in recent] or [s for s in source_pool if s not in recent] or source_pool
-    style = rng.choice(pool)
+    scores = style_scores()
+    weights = [max(scores.get(s, 1.0), 1.0) for s in pool]
+    style = rng.choices(pool, weights=weights, k=1)[0]
     lemo = LEMO.get(style)
     vertical = kind != "long"
     print(json.dumps({
@@ -87,6 +119,7 @@ def main():
         "shell": "examples/ice-in-the-desert/shell-9x16.html" if vertical else "examples/ice-in-the-desert/shell-16x9.html",
         "size": [1080, 1920] if vertical else [1280, 720],
         "recent_topics": [r.get("topic") for r in log[-60:]],
+        "style_scores": {k: round(v) for k, v in sorted(style_scores().items(), key=lambda x: -x[1])},
     }, indent=1))
 
 

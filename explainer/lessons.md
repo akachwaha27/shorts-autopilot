@@ -1,0 +1,9 @@
+# Lessons (read before every run; add one after every run)
+
+Goal: viral videos that grow followers/subscribers, likes and comments on YouTube and Instagram.
+Keep each lesson to one line: date, video id, what to do. Merge repeats; delete what is no longer true.
+
+- 2026-11-23 (channel data): titles starting "Why" got a median 574 views vs 66 for others; question titles 259 vs 78; "you/your" 416 vs 86. Use a Why/How question with "you/your" when natural.
+- 2026-11-24 (Studio): 49% of viewers swipe away in the first seconds. Frame 0 must show the finished subject plus a 2-4 word hook; nothing drawn on from blank.
+- 2026-12-05 (style data): by median views + likes, Flat-Vector Science, Mid-century Cartoon, Ukiyo-e Woodblock, Rubber Hose and Cut-Paper Diorama lead; Chalkboard Lesson, Claymation Set, Pictogram Motion and Synthwave trail.
+- 2026-12-05 20261205-comp-animal-mysteries: when re-laying out a vertical Short for 16:9, check camera moves that start off-frame (koala) and objects falling in from the top edge (egg weights).

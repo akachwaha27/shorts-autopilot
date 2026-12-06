@@ -21,7 +21,7 @@ Every run (Shorts, long videos, Tuesday story documentaries, Saturday compilatio
 sound facts; Apache-2.0, vendored unchanged; if the Skill tool lists `make-the-film`, loading it is the same thing).
 Read SKILL.md before building. How it fits with this file:
 - **This file and the scheduled task prompt still decide WHAT the film is**: topic and proven-topic rules, script
-  length, voice, styles (story documentaries in the anime look; never Synthwave/neon), canvas size, meta.json and the
+  length, voice, styles (see "Styles and the growth goal" below), canvas size, meta.json and the
   drop. Where SKILL.md says the subject, look or sound are "yours to decide", those rules are the decision.
 - **make-the-film decides HOW to work**, and adds these steps:
   1. *Find what happens*: before writing story.js, say the video in two sentences ("this happens, so that happens").
@@ -34,6 +34,35 @@ Read SKILL.md before building. How it fits with this file:
   5. *Deliver what you saw*: on final.mp4 run the decode check, duration and A/V-length check, and loudness/true-peak
      check from TOOLING.md ("Tested commands"); pull frames from the delivered file at the places checked in step 4.
      Put the loudness numbers in the log row (`loudness`), and say in the reply that the sound was measured, not heard.
+
+## Styles and the growth goal (Ashu, Dec 5 2026)
+**Goal of every video: go viral and grow the channel**: more views, followers/subscribers, likes and comments on
+YouTube and Instagram. Judge every choice (topic, first frame, style, title, ending question) by that.
+- **Removed styles, never use**: Kawaii Anime (and any chibi/pastel kawaii look), Synthwave Outrun, and every neon look
+  (neon signs at night, glowing neon lines, magenta/cyan glow on black, grid horizons, heavy bloom). This replaces the
+  Nov 24 "anime look for everything" rule.
+- **Shorts**: use the style `pick.py` returns. It now picks from all allowed styles, weighted by `style_scores`
+  (each style's public Shorts on YouTube: views + 25 x likes + 50 x comments, median, smoothed), so styles that earn
+  more engagement come up more often and untried ones still get turns. Vary palettes, settings and character designs.
+- **Story documentaries**: one consistent non-anime look per film that fits the story and its tone: e.g. Copperplate
+  Engraving or Halftone Dossier for war, crime and history (serious, muted palette, no jokes about deaths or
+  victims), Mid-century Cartoon or Cut-Paper Diorama for lighter stories (backfired plans, "what if you were born
+  as..."). Prefer styles with high `style_scores`; record the style in meta.json and the log.
+- **Compilations**: each Short keeps its own look, but leave out Shorts made in a removed style (Kawaii Anime,
+  Synthwave Outrun, neon).
+- **Style samples from Ashu**: reference clips or stills of the animation styles he wants go in
+  `explainer/style-samples/<style-name>/` (see its README). When a sample folder exists for the style you are using,
+  or Ashu's sample fits the topic better than the picked style, study it before writing story.js: line weight,
+  colours, character design, camera, pacing, transitions, text treatment. Match its LOOK in your own code; never copy
+  its characters, story, logos or exact shots. Note the sample folder in the log row (`style_sample`).
+
+## Get better every run (Ashu, Dec 5 2026)
+- Before building, read `explainer/lessons.md` and apply every lesson that fits this video.
+- Check how the last videos did: in `archive/videos.json`, compare Zorbly's top 10 and bottom 10 public videos of your
+  kind by views and likes from the last 30 days (title shape, first frame, style, length). Copy what the winners share.
+- After the drop, add ONE short, specific lesson to `explainer/lessons.md` (what you found and fixed in step 4, or a
+  pattern the numbers showed), dated, with the video id. Keep the file under ~80 lines: merge or delete lessons that are
+  repeated or no longer true. Commit it with the log.
 
 ## 0. Setup
 ```bash
@@ -127,8 +156,8 @@ payoff. Ashu can edit it on GitHub (add rows, reorder, set `status` to `skip`). 
   fitting styles joined with `|`; inspired_by; notes "idea only: verify every fact with a web search when making it").
 
 Topic rules (for new rows and fallback picks): match the style (ancient tech → ukiyo-e / cut-paper / claymation /
-low-poly; machines → synthwave / pixel / flat-vector; nature → low-poly / cut-paper / napkin; body → flat-vector /
-kawaii / chalkboard). Never repeat a topic from pick.py's `recent_topics`, the sheet, explainer/log.json or
+low-poly; machines → isometric / pixel / flat-vector; nature → low-poly / cut-paper / napkin; body → flat-vector /
+cut-paper / mid-century cartoon). Never repeat a topic from pick.py's `recent_topics`, the sheet, explainer/log.json or
 archive/videos.json (titles), even reworded. Never reuse a Zack D Films subject, script, character or scene. Content
 rules (content/voice.md): 13+, nothing gory, medical-advice, violent, tragic, political, religious, or about real
 living people. More ideas: `explainer/topics/zack-d-films-style-explainers.md`.
