@@ -1,0 +1,533 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.61,
+  "text": "This man jumped out of a jet with two hundred thousand dollars.",
+  "words": [
+   [
+    "this",
+    0.25
+   ],
+   [
+    "man",
+    0.51
+   ],
+   [
+    "jumped",
+    0.71
+   ],
+   [
+    "out",
+    1.11
+   ],
+   [
+    "of",
+    1.3
+   ],
+   [
+    "a",
+    1.44
+   ],
+   [
+    "jet",
+    1.5
+   ],
+   [
+    "with",
+    1.7
+   ],
+   [
+    "two",
+    1.96
+   ],
+   [
+    "hundred",
+    2.16
+   ],
+   [
+    "thousand",
+    2.62
+   ],
+   [
+    "dollars",
+    3.15
+   ]
+  ]
+ },
+ {
+  "s": 4.45,
+  "e": 5.68,
+  "text": "Nobody ever found him.",
+  "words": [
+   [
+    "nobody",
+    4.45
+   ],
+   [
+    "ever",
+    4.86
+   ],
+   [
+    "found",
+    5.14
+   ],
+   [
+    "him",
+    5.48
+   ]
+  ]
+ },
+ {
+  "s": 5.87,
+  "e": 10.52,
+  "text": "November 1971, a guy in sunglasses buys a twenty-dollar ticket.",
+  "words": [
+   [
+    "november",
+    5.87
+   ],
+   [
+    "1971",
+    6.6
+   ],
+   [
+    "a",
+    6.96
+   ],
+   [
+    "guy",
+    7.05
+   ],
+   [
+    "in",
+    7.33
+   ],
+   [
+    "sunglasses",
+    7.51
+   ],
+   [
+    "buys",
+    8.42
+   ],
+   [
+    "a",
+    8.79
+   ],
+   [
+    "twentydollar",
+    8.88
+   ],
+   [
+    "ticket",
+    9.97
+   ]
+  ]
+ },
+ {
+  "s": 10.7,
+  "e": 12.32,
+  "text": "He hands the flight attendant a note.",
+  "words": [
+   [
+    "he",
+    10.7
+   ],
+   [
+    "hands",
+    10.81
+   ],
+   [
+    "the",
+    11.08
+   ],
+   [
+    "flight",
+    11.24
+   ],
+   [
+    "attendant",
+    11.56
+   ],
+   [
+    "a",
+    12.05
+   ],
+   [
+    "note",
+    12.11
+   ]
+  ]
+ },
+ {
+  "s": 12.51,
+  "e": 13.32,
+  "text": "I have a bomb.",
+  "words": [
+   [
+    "i",
+    12.51
+   ],
+   [
+    "have",
+    12.59
+   ],
+   [
+    "a",
+    12.91
+   ],
+   [
+    "bomb",
+    12.99
+   ]
+  ]
+ },
+ {
+  "s": 13.51,
+  "e": 16.84,
+  "text": "He wants two hundred thousand in twenties, and four parachutes.",
+  "words": [
+   [
+    "he",
+    13.51
+   ],
+   [
+    "wants",
+    13.64
+   ],
+   [
+    "two",
+    13.96
+   ],
+   [
+    "hundred",
+    14.15
+   ],
+   [
+    "thousand",
+    14.6
+   ],
+   [
+    "in",
+    15.11
+   ],
+   [
+    "twenties",
+    15.24
+   ],
+   [
+    "and",
+    15.75
+   ],
+   [
+    "four",
+    15.95
+   ],
+   [
+    "parachutes",
+    16.2
+   ]
+  ]
+ },
+ {
+  "s": 17.0,
+  "e": 19.23,
+  "text": "In Seattle, passengers out, cash in.",
+  "words": [
+   [
+    "in",
+    17.0
+   ],
+   [
+    "seattle",
+    17.16
+   ],
+   [
+    "passengers",
+    17.72
+   ],
+   [
+    "out",
+    18.51
+   ],
+   [
+    "cash",
+    18.75
+   ],
+   [
+    "in",
+    19.07
+   ]
+  ]
+ },
+ {
+  "s": 19.33,
+  "e": 21.38,
+  "text": "Then, fly south. Low and slow.",
+  "words": [
+   [
+    "then",
+    19.33
+   ],
+   [
+    "fly",
+    19.71
+   ],
+   [
+    "south",
+    19.99
+   ],
+   [
+    "low",
+    20.45
+   ],
+   [
+    "and",
+    20.73
+   ],
+   [
+    "slow",
+    21.01
+   ]
+  ]
+ },
+ {
+  "s": 22.21,
+  "e": 25.86,
+  "text": "Just after eight, he lowers the back stairs, and jumps into the dark.",
+  "words": [
+   [
+    "just",
+    22.21
+   ],
+   [
+    "after",
+    22.48
+   ],
+   [
+    "eight",
+    22.82
+   ],
+   [
+    "he",
+    23.15
+   ],
+   [
+    "lowers",
+    23.29
+   ],
+   [
+    "the",
+    23.7
+   ],
+   [
+    "back",
+    23.9
+   ],
+   [
+    "stairs",
+    24.17
+   ],
+   [
+    "and",
+    24.57
+   ],
+   [
+    "jumps",
+    24.78
+   ],
+   [
+    "into",
+    25.12
+   ],
+   [
+    "the",
+    25.39
+   ],
+   [
+    "dark",
+    25.59
+   ]
+  ]
+ },
+ {
+  "s": 26.38,
+  "e": 29.25,
+  "text": "No body. No parachute. Not even his real name.",
+  "words": [
+   [
+    "no",
+    26.38
+   ],
+   [
+    "body",
+    26.54
+   ],
+   [
+    "no",
+    26.87
+   ],
+   [
+    "parachute",
+    27.03
+   ],
+   [
+    "not",
+    27.77
+   ],
+   [
+    "even",
+    28.02
+   ],
+   [
+    "his",
+    28.35
+   ],
+   [
+    "real",
+    28.59
+   ],
+   [
+    "name",
+    28.92
+   ]
+  ]
+ },
+ {
+  "s": 29.4,
+  "e": 32.8,
+  "text": "D.B. was a newspaper typo. His ticket said Dan.",
+  "words": [
+   [
+    "db",
+    29.4
+   ],
+   [
+    "was",
+    29.6
+   ],
+   [
+    "a",
+    29.89
+   ],
+   [
+    "newspaper",
+    29.99
+   ],
+   [
+    "typo",
+    30.86
+   ],
+   [
+    "his",
+    31.25
+   ],
+   [
+    "ticket",
+    31.54
+   ],
+   [
+    "said",
+    32.12
+   ],
+   [
+    "dan",
+    32.51
+   ]
+  ]
+ },
+ {
+  "s": 33.28,
+  "e": 38.03,
+  "text": "Nine years later, a kid found 5,800 of those dollars by a river.",
+  "words": [
+   [
+    "nine",
+    33.28
+   ],
+   [
+    "years",
+    33.67
+   ],
+   [
+    "later",
+    34.15
+   ],
+   [
+    "a",
+    34.64
+   ],
+   [
+    "kid",
+    34.74
+   ],
+   [
+    "found",
+    35.03
+   ],
+   [
+    "5800",
+    35.51
+   ],
+   [
+    "of",
+    35.9
+   ],
+   [
+    "those",
+    36.09
+   ],
+   [
+    "dollars",
+    36.58
+   ],
+   [
+    "by",
+    37.26
+   ],
+   [
+    "a",
+    37.45
+   ],
+   [
+    "river",
+    37.55
+   ]
+  ]
+ },
+ {
+  "s": 38.82,
+  "e": 40.94,
+  "text": "So, did Dan Cooper survive that jump?",
+  "words": [
+   [
+    "so",
+    38.82
+   ],
+   [
+    "did",
+    38.96
+   ],
+   [
+    "dan",
+    39.18
+   ],
+   [
+    "cooper",
+    39.4
+   ],
+   [
+    "survive",
+    39.84
+   ],
+   [
+    "that",
+    40.35
+   ],
+   [
+    "jump",
+    40.65
+   ]
+  ]
+ }
+]
