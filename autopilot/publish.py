@@ -185,10 +185,16 @@ def social_caption(title, description, hashtags, platform):
     limit = 2150
     tail = "\n\nCredits & AI disclosure:\n" + "\n".join(credit_lines) if credit_lines else ""
     tag_line = "\n\n" + " ".join(tags)
-    room = limit - len(title) - len(tail) - len(tag_line) - 4
+    # AK_ Dec 7 2026 (Ashu): point every Reel to the YouTube channel (clickable on Facebook; on Instagram it is text,
+    # so the channel link also belongs in the Instagram bio)
+    yt = ""
+    if config.YT_CHANNEL_URL and platform in ("instagram", "facebook", "tiktok"):
+        shown = config.YT_CHANNEL_URL if platform == "facebook" else config.YT_CHANNEL_URL.replace("https://www.", "")
+        yt = f"\n\n▶️ More mysteries every day on YouTube: {shown}"
+    room = limit - len(title) - len(tail) - len(tag_line) - len(yt) - 4
     if len(first) > room:
         first = first[:max(room - 1, 0)].rstrip() + "…"
-    return f"{title}\n\n{first}{tail}{tag_line}"[:limit]
+    return f"{title}\n\n{first}{yt}{tail}{tag_line}"[:limit]
 
 
 # ---------------- TikTok ----------------

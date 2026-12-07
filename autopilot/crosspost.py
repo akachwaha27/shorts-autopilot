@@ -192,19 +192,18 @@ def run_archive(st):
                 posted += 1
                 _notify(lines)
     per_day = config.CROSSPOST_BACKLOG_PER_DAY
-    if per_day > 0 and backlog:
-        last = st.get("xpost_backlog_last")
-        gap = dt.timedelta(hours=24 / per_day)
-        if not last or state.now() - state.parse(last) >= gap:
-            for _, k, _ in backlog:
-                lines = _post_archived(st, vids, k)
-                if lines:
-                    st["xpost_backlog_last"] = state.iso()
-                    left = sum(1 for _, kk, _ in backlog if kk not in st.get("xpost_archive", {})) 
-                    lines.append(f"(backlog: about {left} more to go, {per_day} a day)")
-                    posted += 1
-                    _notify(lines)
-                    break
+    slot = _due_slot(st, per_day) if per_day > 0 and backlog else None
+    if slot:
+        for _, k, _ in backlog:
+            lines = _post_archived(st, vids, k)
+            if lines:
+                st["xpost_backlog_last"] = state.iso()
+                st.setdefault("xpost_slots", {}).setdefault(slot[0], []).append(slot[1])
+                left = sum(1 for _, kk, _ in backlog if kk not in st.get("xpost_archive", {}))
+                lines.append(f"(backlog: about {left} more to go, {per_day} a day at peak times)")
+                posted += 1
+                _notify(lines)
+                break
     # keep the done-list bounded
     xa = st.get("xpost_archive", {})
     if len(xa) > 800:
@@ -218,3 +217,23 @@ def _notify(lines):
         telegram.send("\n".join(lines))
     except Exception as e:  # noqa: BLE001
         print("telegram notify failed:", e)
+
+
+def _due_slot(st, per_day):
+    """(date, 'HH:MM') of a backlog slot that is due now and not used yet, else None."""
+    now = state.now()
+    slots = [x.strip() for x in config.CROSSPOST_BACKLOG_SLOTS_UTC.split(",") if x.strip()][:per_day]
+    used = st.setdefault("xpost_slots", {})
+    for day in sorted(used)[:-3]:
+        used.pop(day, None)
+    last = st.get("xpost_backlog_last")
+    if last and now - state.parse(last) < dt.timedelta(minutes=90):
+        return None  # never two backlog Reels close together
+    for day_off in (0, -1):  # a slot just after midnight UTC may belong to yesterday's list
+        d = (now + dt.timedelta(days=day_off)).date()
+        for hm in slots:
+            h, m = map(int, hm.split(":"))
+            at = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=dt.timezone.utc)
+            if at <= now < at + dt.timedelta(hours=2) and hm not in used.get(d.isoformat(), []):
+                return d.isoformat(), hm
+    return None

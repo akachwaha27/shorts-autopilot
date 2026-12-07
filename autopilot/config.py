@@ -37,6 +37,13 @@ CROSSPOST_MAX_AGE_HOURS = env("CROSSPOST_MAX_AGE_HOURS", 48, int)  # skip videos
 # that the trimmed state forgot): best YouTube views first, spread out (the IG API can't schedule Reels, and dumping
 # dozens at once hurts reach and can trip spam limits). 0 turns the backlog off.
 CROSSPOST_BACKLOG_PER_DAY = env("CROSSPOST_BACKLOG_PER_DAY", 6, int)
+# AK_ Dec 7 (Ashu: "best timing"): backlog Reels go out at these UTC times (evening/lunch peaks for Zorbly's three
+# audiences, matching the YouTube slots): 00:00 = 7 PM New York, 03:30 = 9 AM India / 11:30 AM Singapore,
+# 06:30 = noon India, 12:30 = 8:30 PM Singapore, 14:30 = 8 PM India, 17:00 = noon New York. The first
+# CROSSPOST_BACKLOG_PER_DAY slots are used; a slot is caught up to 2 h late (the bot runs every 20 min).
+CROSSPOST_BACKLOG_SLOTS_UTC = env("CROSSPOST_BACKLOG_SLOTS_UTC", "00:00,03:30,06:30,12:30,14:30,17:00")
+# AK_ Dec 7 (Ashu): every Reel caption points to the YouTube channel
+YT_CHANNEL_URL = env("YT_CHANNEL_URL", "https://www.youtube.com/@ZorblyAI")
 CAROUSEL_DAILY = env("CAROUSEL_DAILY", True, bool)  # one IG/FB carousel a day from a Short that just went public
 
 TIKTOK_ACCESS_TOKEN = env("TIKTOK_ACCESS_TOKEN")
