@@ -33,6 +33,10 @@ IG_GRAPH_HOST = env("IG_GRAPH_HOST", "graph.facebook.com")
 IG_API_VERSION = env("IG_API_VERSION", "v23.0")
 CROSSPOST_ON_PUBLIC = env("CROSSPOST_ON_PUBLIC", True, bool)  # Reels go out when the Short turns public on YouTube
 CROSSPOST_MAX_AGE_HOURS = env("CROSSPOST_MAX_AGE_HOURS", 48, int)  # skip videos that went public before this
+# AK_ Dec 7 2026 (Ashu): also post the backlog of Shorts that went public before Instagram/Facebook were connected (or
+# that the trimmed state forgot): best YouTube views first, spread out (the IG API can't schedule Reels, and dumping
+# dozens at once hurts reach and can trip spam limits). 0 turns the backlog off.
+CROSSPOST_BACKLOG_PER_DAY = env("CROSSPOST_BACKLOG_PER_DAY", 6, int)
 CAROUSEL_DAILY = env("CAROUSEL_DAILY", True, bool)  # one IG/FB carousel a day from a Short that just went public
 
 TIKTOK_ACCESS_TOKEN = env("TIKTOK_ACCESS_TOKEN")
@@ -93,7 +97,7 @@ PUBLISH_SLOTS_WEEKEND = env("PUBLISH_SLOTS_WEEKEND", "10:15,14:15,19:15,21:15")
 OWN_VIDEOS = env("OWN_VIDEOS", False, bool)        # bot makes its own daily videos too (off: Claude makes them all)
 CLAUDE_DAILY_UPLOADS = env("CLAUDE_DAILY_UPLOADS", 6, int)  # Claude-made: Shorts = 1,600 units (no captions/comment), long = 1,650
 YT_DAILY_UPLOADS = env("YT_DAILY_UPLOADS", 4, int)   # ~2,100 quota units each; free quota is 10,000/day
-KEEP_VIDEOS_DAYS = env("KEEP_VIDEOS_DAYS", 30, int)  # delete stored video files older than this (your PC sync keeps copies)
+KEEP_VIDEOS_DAYS = env("KEEP_VIDEOS_DAYS", 60, int)  # AK_ Dec 7: 60 so the Reels backlog keeps its files  # delete stored video files older than this (your PC sync keeps copies)
 STATS_EVERY_HOURS = env("STATS_EVERY_HOURS", 2, float)  # refresh YouTube views/likes/comments for the dashboard
 LIBRARY_DIR = env("LIBRARY_DIR", "archive")  # permanent archive of every video + every daily idea list
 

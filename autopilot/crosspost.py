@@ -104,3 +104,117 @@ def run(st):
         except Exception as e:  # noqa: BLE001
             print("telegram notify failed:", e)
     return posted
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# AK_ Dec 7 2026 (Ashu: "why isn't it posting on Instagram? / post the existing videos"). Two gaps fixed here:
+# 1) Shorts that state.json no longer holds (made before IG/FB were connected, or trimmed) are read from the
+#    permanent archive (archive/videos.json) and posted when they go public on YouTube, like new ones.
+# 2) A backlog drip: Shorts that are already public but never went to IG/FB are posted best-views-first,
+#    CROSSPOST_BACKLOG_PER_DAY a day, evenly spaced. Results are written back into the archive record.
+
+def _archive_candidates(st, exclude):
+    from . import library
+    vids = library.load("videos")
+    done = st.get("xpost_archive", {})
+    fresh, backlog = {}, []
+    cutoff = state.now() - dt.timedelta(hours=config.CROSSPOST_MAX_AGE_HOURS)
+    for k, r in vids.items():
+        yid = r.get("youtube_id")
+        if not yid or yid in exclude or k in st.get("videos", {}) or k in done:
+            continue
+        if r.get("format") == "long" or not r.get("file"):
+            continue
+        plat = r.get("platforms") or {}
+        if all((plat.get(p) or {}).get("link") for p in PLATFORMS):
+            continue
+        s = r.get("youtube_stats") or {}
+        priv = s.get("privacy")
+        if priv == "removed":
+            continue
+        pub = s.get("published_at")
+        recent_public = priv == "public" and pub and state.parse(pub.replace("Z", "+00:00")) >= cutoff
+        if priv in (None, "private", "unlisted") or recent_public:
+            fresh[yid] = k                      # check with the API whether it just went public
+        elif priv == "public":
+            backlog.append((s.get("views") or 0, k, yid))
+    backlog.sort(reverse=True)
+    return vids, fresh, backlog
+
+
+def _post_archived(st, vids, k):
+    """Post one archived Short to IG/FB. Returns the Telegram lines, or None if nothing was tried."""
+    from . import library
+    r = vids[k]
+    plat = r.setdefault("platforms", {})
+    tries = st.setdefault("xpost_tries", {}).setdefault(k, {})
+    try:
+        path = storage.fetch(r["file"], os.path.join(config.WORK_DIR, "dl"))
+    except Exception as e:  # noqa: BLE001  (release already cleaned up)
+        st.setdefault("xpost_archive", {})[k] = f"file missing: {str(e)[:80]}"
+        return None
+    desc = r.get("description") or ""
+    tags = list(dict.fromkeys(_tags(r.get("hashtags") or [])))
+    title = r.get("title") or ""
+    lines = [f"📲 <b>Posted as Reels:</b> {html.escape(title)}"]
+    for name, fn in (("Instagram", lambda: publish.instagram(path, publish.social_caption(title, desc, tags, "instagram"))),
+                     ("Facebook", lambda: publish.facebook(path, publish.social_caption(title, desc, tags, "facebook"), title))):
+        if (plat.get(name) or {}).get("link") or tries.get(name, 0) >= 3:
+            continue
+        tries[name] = tries.get(name, 0) + 1
+        try:
+            link, status = fn()
+        except Exception as e:  # noqa: BLE001
+            link, status = None, f"FAILED: {str(e)[:300]}"
+        plat[name] = {"link": link, "status": status}
+        lines.append(f"{'✅' if link else '⚠️'} {name}: {html.escape(link or '')} {html.escape(status)}")
+    if all((plat.get(p) or {}).get("link") or tries.get(p, 0) >= 3 or "not configured" in str((plat.get(p) or {}).get("status")) for p in PLATFORMS):
+        st.setdefault("xpost_archive", {})[k] = state.iso()
+        st["xpost_tries"].pop(k, None)
+    library._save("videos", vids)
+    return lines
+
+
+def run_archive(st):
+    """Archived Shorts: post the ones that just went public, then at most one backlog Reel per interval."""
+    if not enabled():
+        return 0
+    vids, fresh, backlog = _archive_candidates(st, set(_pending(st)))
+    posted = 0
+    if fresh:
+        cutoff = state.now() - dt.timedelta(hours=config.CROSSPOST_MAX_AGE_HOURS)
+        for yid, published_at in _public(fresh).items():
+            k = fresh[yid]
+            if dt.datetime.fromisoformat(published_at.replace("Z", "+00:00")) < cutoff:
+                continue  # older public videos go through the backlog drip instead
+            lines = _post_archived(st, vids, k)
+            if lines:
+                posted += 1
+                _notify(lines)
+    per_day = config.CROSSPOST_BACKLOG_PER_DAY
+    if per_day > 0 and backlog:
+        last = st.get("xpost_backlog_last")
+        gap = dt.timedelta(hours=24 / per_day)
+        if not last or state.now() - state.parse(last) >= gap:
+            for _, k, _ in backlog:
+                lines = _post_archived(st, vids, k)
+                if lines:
+                    st["xpost_backlog_last"] = state.iso()
+                    left = sum(1 for _, kk, _ in backlog if kk not in st.get("xpost_archive", {})) 
+                    lines.append(f"(backlog: about {left} more to go, {per_day} a day)")
+                    posted += 1
+                    _notify(lines)
+                    break
+    # keep the done-list bounded
+    xa = st.get("xpost_archive", {})
+    if len(xa) > 800:
+        for kk in sorted(xa)[:-800]:
+            xa.pop(kk, None)
+    return posted
+
+
+def _notify(lines):
+    try:
+        telegram.send("\n".join(lines))
+    except Exception as e:  # noqa: BLE001
+        print("telegram notify failed:", e)

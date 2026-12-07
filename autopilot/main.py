@@ -566,7 +566,7 @@ def poll_once(st, wait=0):
         print("drop intake failed:", e)
     try:  # Reels for Shorts that just went public on YouTube
         from . import crosspost
-        if crosspost.run(st):
+        if crosspost.run(st) + crosspost.run_archive(st):
             state.save(st)
     except Exception as e:  # noqa: BLE001
         print("crosspost failed:", e)
