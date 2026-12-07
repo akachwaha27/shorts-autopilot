@@ -38,6 +38,16 @@ Read SKILL.md before building. How it fits with this file:
 ## Styles and the growth goal (Ashu, Dec 5 2026)
 **Goal of every video: go viral and grow the channel**: more views, followers/subscribers, likes and comments on
 YouTube and Instagram. Judge every choice (topic, first frame, style, title, ending question) by that.
+**Business target (Ashu, Dec 7 2026): get the YouTube channel monetized and start income on Instagram/Facebook.**
+- YouTube fan-funding tier first: 500 subs (done), 3 uploads in 90 days (done), and 3M Shorts views in 90 days OR 3,000
+  long-form watch hours in 12 months. Then ads: 1,000 subs + 4,000 watch hours or 10M Shorts views (from Feb 1 2027
+  new applicants need 8,000 h or 20M). Long videos exist to earn WATCH HOURS: optimise them for retention.
+- YouTube's "inauthentic content" rule refuses or removes monetization for mass-produced, repetitive, template-like
+  videos. Every video must be clearly different from the last (topic, look, structure, script wording), with real
+  value and a voice that does not sound like a robot reading. Never reuse a script shape or phrase; never upload
+  near-duplicates.
+- Meta: Reels go to Instagram and Facebook automatically; Facebook Stars needs 500 Page followers for 30 days;
+  Facebook Content Monetization is invite-only and pays more for original content.
 - **Removed styles, never use**: Kawaii Anime (and any chibi/pastel kawaii look), Synthwave Outrun, and every neon look
   (neon signs at night, glowing neon lines, magenta/cyan glow on black, grid horizons, heavy bloom). This replaces the
   Nov 24 "anime look for everything" rule.
