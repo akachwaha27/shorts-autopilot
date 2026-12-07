@@ -2790,5 +2790,31 @@
   "style_sample": null,
   "slot": "12:37 ET story bank",
   "notes": "12:37 ET story-bank slot (17:38 UTC). Kohima, Fordow, bin Laden raid, Entebbe, DMZ soldier and Math Olympiad still unconfirmed for 1M+ (per earlier runs); next bank item 'Antwerp diamond heist' proven by RealLifeLore (~2.5M views). Neutral, non-graphic; facts from Wikipedia/Guinness/NatGeo. Word-synced yellow captions drawn in story.js."
+ },
+ {
+  "date": "2026-12-07",
+  "id": "20261207-fly-swat",
+  "kind": "short",
+  "style": "Flat-Vector Science (warm kitchen palette)",
+  "topic": "Why is it so hard to swat a fly? (Healy et al., Animal Behaviour 2013, Trinity College Dublin: flies perceive light flickering up to four times faster than humans (Andrew Jackson via SBS/AAP), so motion looks slower to them; Card & Dickinson, Current Biology 28 Aug 2008, Caltech: high-speed video of Drosophila, the whole escape from spotting the swatter to the jump takes about 100 ms; flies plan before take-off, repositioning the middle legs and leaning by threat direction, then jump away; Dickinson: aim a bit forward of the fly to anticipate where it will jump)",
+  "title": "How Does a Fly Dodge You in 0.1 Seconds? \ud83e\udeb0",
+  "seconds": 36.5,
+  "words": 110,
+  "voice": "af_heart (speed 1.08)",
+  "proven_by": "Zack D. Films: Why It's So Hard To Swat A Fly (gjN3Y6msaCg, 15.6M views, 27 s Short, vidIQ search Dec 7 2026); also Deep Look/KQED: Here's How That Annoying Fly Dodges Your Swatter (5.8M) and In Plain Motion: How to ACTUALLY End a Fly (8.6M, Oct 2026)",
+  "recipe": "19:37 animal/body slot: 'How does a <animal> <verb> you in <number>?' 42 chars (title.py 98), you + concrete figure + one emoji, from Zorbly's Why/How + you winners and the swat-a-fly Shorts (15.6M Zack D, 4.1M Nature Lens); POV hook text from the animal ('NOT TODAY, HUMAN.'), visual gag on every line (sloth hand, plan bubble, boop), comment question looping to the hook",
+  "first_frame": "Finished cartoon housefly, large and centred on a wooden kitchen table against mint tiles, rubbing its front legs, wings buzzing; a coral fly swatter already looming top right; 'NOT TODAY, / HUMAN.' at full size on a yellow card above; camera drift from frame 0",
+  "hook": "Why do you always miss the fly? It sees your swat in slow motion.",
+  "hookscore": 45,
+  "title_score": 98,
+  "loudness": "-16.1 LUFS integrated, -3.2 dBTP true peak (measured, not heard)",
+  "qc": "QC PASS (short, 36.5s): frozen 0.0s (0.0%), pauses 0.09-0.91s stdev 0.30, stereo",
+  "drop": "drop/20261207-fly-swat",
+  "sheet_id": "S152",
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "slot": "19:37 ET animal/body explainer",
+  "music": "music_bed.py playful",
+  "notes": "Sheet row S001 (train tracks) skipped for this slot because the monetization rules put animals/body at 19:37; S001 stays ready. Hook text 'NOT TODAY, HUMAN.' (fly POV, different words from the spoken hook)."
  }
 ]

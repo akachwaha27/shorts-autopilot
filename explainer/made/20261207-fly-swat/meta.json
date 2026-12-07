@@ -1,0 +1,47 @@
+{
+ "kind": "short",
+ "title": "How Does a Fly Dodge You in 0.1 Seconds? 🪰",
+ "description": "Why is it so hard to swat a fly? Flies see your swat in slow motion and plan their escape jump in about a tenth of a second.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animalfacts #insects #science",
+ "hashtags": [
+  "#shorts",
+  "#animalfacts",
+  "#insects",
+  "#science"
+ ],
+ "tags": [
+  "why is it so hard to swat a fly",
+  "how flies dodge swatters",
+  "fly swatter",
+  "flies see in slow motion",
+  "fly escape",
+  "housefly",
+  "fruit fly escape 100 milliseconds",
+  "caltech fly study",
+  "how to swat a fly",
+  "animal facts shorts",
+  "insect facts",
+  "science shorts",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: how many swings does it take you to get one fly? 🪰",
+ "thumbnail_text": "NOT TODAY, HUMAN",
+ "style": "Flat-Vector Science (warm kitchen palette)",
+ "topic": "Why is it so hard to swat a fly? (Healy et al., Animal Behaviour 2013, Trinity College Dublin: flies perceive light flickering up to four times faster than humans (Andrew Jackson via SBS/AAP), so motion looks slower to them; Card & Dickinson, Current Biology 28 Aug 2008, Caltech: high-speed video of Drosophila, the whole escape from spotting the swatter to the jump takes about 100 ms; flies plan before take-off, repositioning the middle legs and leaning by threat direction, then jump away; Dickinson: aim a bit forward of the fly to anticipate where it will jump)",
+ "script": "Why do you always miss the fly? It sees your swat in slow motion. Its eyes take in flicker up to four times faster than yours. So your lightning-fast hand? Basically a sloth. And the fly's already got a plan. Caltech filmed flies with high-speed cameras. In about a tenth of a second, a fly spots the swatter, shifts its legs, leans away, and launches the other way. Before your hand even lands. So what's the trick? Don't aim at the fly. Aim a little ahead of it, right where it's about to jump. Or just open a window. Seriously. So be honest, how many swings does it take you?",
+ "key_facts": [
+  "Flies can perceive light flickering up to four times faster than humans (Healy et al. 2013, Animal Behaviour; Trinity College Dublin; Andrew Jackson quoted by SBS/AAP)",
+  "Card & Dickinson (Caltech), Current Biology, 28 Aug 2008: high-speed video of fruit flies; escape from first sighting of the swatter to the jump takes about 100 ms",
+  "Before take-off flies move their middle legs and lean depending on where the threat comes from, then jump away (ScienceDaily/Caltech)",
+  "Dickinson's advice: aim a bit forward of the fly to anticipate where it will jump (ScienceDaily/Caltech)"
+ ],
+ "sources": [
+  "https://www.sciencedaily.com/releases/2008/08/080828135901.htm",
+  "https://www.tcd.ie/news_events/articles/time-is-in-the-eye-of-the-beholder/",
+  "https://www.sbs.com.au/news/article/flies-rely-on-slow-motion-vision/xfe9hlbpa"
+ ],
+ "category": "27",
+ "proven_by": "Zack D. Films: Why It's So Hard To Swat A Fly (gjN3Y6msaCg, 15.6M views, 27 s Short, vidIQ search Dec 7 2026); also Deep Look/KQED: Here's How That Annoying Fly Dodges Your Swatter (5.8M) and In Plain Motion: How to ACTUALLY End a Fly (8.6M, Oct 2026)",
+ "voice": "af_heart (speed 1.08)",
+ "recipe": "19:37 animal/body slot: 'How does a <animal> <verb> you in <number>?' 42 chars (title.py 98), you + concrete figure + one emoji, from Zorbly's Why/How + you winners and the swat-a-fly Shorts (15.6M Zack D, 4.1M Nature Lens); POV hook text from the animal ('NOT TODAY, HUMAN.'), visual gag on every line (sloth hand, plan bubble, boop), comment question looping to the hook",
+ "first_frame": "Finished cartoon housefly, large and centred on a wooden kitchen table against mint tiles, rubbing its front legs, wings buzzing; a coral fly swatter already looming top right; 'NOT TODAY, / HUMAN.' at full size on a yellow card above; camera drift from frame 0"
+}
