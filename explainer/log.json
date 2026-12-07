@@ -2816,5 +2816,31 @@
   "slot": "19:37 ET animal/body explainer",
   "music": "music_bed.py playful",
   "notes": "Sheet row S001 (train tracks) skipped for this slot because the monetization rules put animals/body at 19:37; S001 stays ready. Hook text 'NOT TODAY, HUMAN.' (fly POV, different words from the spoken hook)."
+ },
+ {
+  "date": "2026-12-07",
+  "id": "20261207-elephant-trunk",
+  "kind": "short",
+  "style": "16-Bit Pixel Odyssey (warm savanna palette)",
+  "topic": "How does an elephant trunk work? (no bones; an estimated 90,000 muscle fascicles, muscles push against each other for rigidity and form joints (Longren, Eigen, Brecht et al., Current Biology, 26 Sep 2023, via Phys.org); Georgia Tech, Schulz et al., 'Suction feeding by elephants', J. R. Soc. Interface 2021: Kelly, a 34-year-old African savanna elephant at Zoo Atlanta, sucked up about 3 litres of water a second (~24 shower heads, Smithsonian); nostrils dilate up to 30%, nasal volume up to +64%; elephants were given a tortilla chip and the applied force measured (Georgia Tech))",
+  "title": "How Does a Nose With 90,000 Muscles Work? \ud83d\udc18",
+  "seconds": 37.2,
+  "words": 113,
+  "voice": "am_fenrir (speed 1.08)",
+  "proven_by": "Zack D. Films: How An Elephant Trunk Works \ud83e\udd14 (oiU8ZD-gs-o, 2.46M views in its first 0.6 days, 26 s Short; content/reference_signals.json Dec 7 2026)",
+  "recipe": "05:37 animal/body slot: 'How does a <thing> with <big number> <verb>?' 43 chars (title.py 98) from Zorbly's Why/How winners + the viral Zack D trunk Short; hook text names the twist ('THIS IS A NOSE'), visual gag on every line (24 shower heads in reverse, sneeze), RPG question menu for comments looping back to the hook frame",
+  "first_frame": "Finished pixel-art elephant head (ears, tusks, swaying trunk), large and centred on a warm sunset savanna; 'THIS IS / A NOSE' at full size at the top; trunk swaying and camera drift from frame 0",
+  "hook": "Imagine your nose had ninety thousand muscle bundles, and no bones.",
+  "hookscore": 40,
+  "title_score": 98,
+  "loudness": "-16.1 LUFS integrated, -3.0 dBTP true peak (measured, not heard)",
+  "qc": "QC PASS (short, 37.2s): frozen 0.0s (0.0%), pauses 0.17-0.97s stdev 0.31, stereo",
+  "drop": "drop/20261207-elephant-trunk",
+  "sheet_id": null,
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "slot": "05:37 ET animal/body explainer",
+  "music": "music_bed.py playful",
+  "notes": "Sheet row S001 (train tracks) skipped for this slot: monetization rules put animals/body at 05:37 and S001 is not a proven topic; S001 stays ready. Topic taken from content/reference_signals.json (Zack D trunk Short, 2.46M in 0.6 days). Script 113 words, 3 over the 110 target; length 37.2 s is inside 30-45 s."
  }
 ]
