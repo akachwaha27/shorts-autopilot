@@ -1,0 +1,498 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.56,
+  "text": "Why can your handshake pass ten times the germs of a fist bump?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "can",
+    0.45
+   ],
+   [
+    "your",
+    0.65
+   ],
+   [
+    "handshake",
+    0.91
+   ],
+   [
+    "pass",
+    1.51
+   ],
+   [
+    "ten",
+    1.77
+   ],
+   [
+    "times",
+    1.97
+   ],
+   [
+    "the",
+    2.3
+   ],
+   [
+    "germs",
+    2.5
+   ],
+   [
+    "of",
+    2.83
+   ],
+   [
+    "a",
+    2.97
+   ],
+   [
+    "fist",
+    3.03
+   ],
+   [
+    "bump",
+    3.3
+   ]
+  ]
+ },
+ {
+  "s": 4.11,
+  "e": 6.22,
+  "text": "Scientists in Wales actually tested it.",
+  "words": [
+   [
+    "scientists",
+    4.11
+   ],
+   [
+    "in",
+    4.75
+   ],
+   [
+    "wales",
+    4.88
+   ],
+   [
+    "actually",
+    5.2
+   ],
+   [
+    "tested",
+    5.71
+   ],
+   [
+    "it",
+    6.09
+   ]
+  ]
+ },
+ {
+  "s": 6.36,
+  "e": 9.62,
+  "text": "Volunteers dipped a gloved hand in harmless bacteria.",
+  "words": [
+   [
+    "volunteers",
+    6.36
+   ],
+   [
+    "dipped",
+    7.08
+   ],
+   [
+    "a",
+    7.52
+   ],
+   [
+    "gloved",
+    7.59
+   ],
+   [
+    "hand",
+    8.02
+   ],
+   [
+    "in",
+    8.31
+   ],
+   [
+    "harmless",
+    8.46
+   ],
+   [
+    "bacteria",
+    9.04
+   ]
+  ]
+ },
+ {
+  "s": 9.77,
+  "e": 13.28,
+  "text": "Then they shook, high-fived, or fist-bumped someone in a clean glove.",
+  "words": [
+   [
+    "then",
+    9.77
+   ],
+   [
+    "they",
+    10.03
+   ],
+   [
+    "shook",
+    10.29
+   ],
+   [
+    "highfived",
+    10.61
+   ],
+   [
+    "or",
+    11.2
+   ],
+   [
+    "fistbumped",
+    11.33
+   ],
+   [
+    "someone",
+    11.98
+   ],
+   [
+    "in",
+    12.43
+   ],
+   [
+    "a",
+    12.56
+   ],
+   [
+    "clean",
+    12.63
+   ],
+   [
+    "glove",
+    12.95
+   ]
+  ]
+ },
+ {
+  "s": 14.23,
+  "e": 16.07,
+  "text": "The handshake won. Easily.",
+  "words": [
+   [
+    "the",
+    14.23
+   ],
+   [
+    "handshake",
+    14.49
+   ],
+   [
+    "won",
+    15.28
+   ],
+   [
+    "easily",
+    15.54
+   ]
+  ]
+ },
+ {
+  "s": 16.33,
+  "e": 18.38,
+  "text": "Longer grip. Tighter squeeze. More palm.",
+  "words": [
+   [
+    "longer",
+    16.33
+   ],
+   [
+    "grip",
+    16.71
+   ],
+   [
+    "tighter",
+    16.97
+   ],
+   [
+    "squeeze",
+    17.42
+   ],
+   [
+    "more",
+    17.87
+   ],
+   [
+    "palm",
+    18.12
+   ]
+  ]
+ },
+ {
+  "s": 18.56,
+  "e": 22.22,
+  "text": "And one palm carries around a hundred and fifty kinds of bacteria.",
+  "words": [
+   [
+    "and",
+    18.56
+   ],
+   [
+    "one",
+    18.76
+   ],
+   [
+    "palm",
+    18.97
+   ],
+   [
+    "carries",
+    19.24
+   ],
+   [
+    "around",
+    19.71
+   ],
+   [
+    "a",
+    20.12
+   ],
+   [
+    "hundred",
+    20.19
+   ],
+   [
+    "and",
+    20.66
+   ],
+   [
+    "fifty",
+    20.87
+   ],
+   [
+    "kinds",
+    21.21
+   ],
+   [
+    "of",
+    21.55
+   ],
+   [
+    "bacteria",
+    21.68
+   ]
+  ]
+ },
+ {
+  "s": 22.84,
+  "e": 24.82,
+  "text": "A high-five passed less than half as much.",
+  "words": [
+   [
+    "a",
+    22.84
+   ],
+   [
+    "highfive",
+    22.9
+   ],
+   [
+    "passed",
+    23.38
+   ],
+   [
+    "less",
+    23.74
+   ],
+   [
+    "than",
+    23.98
+   ],
+   [
+    "half",
+    24.22
+   ],
+   [
+    "as",
+    24.46
+   ],
+   [
+    "much",
+    24.58
+   ]
+  ]
+ },
+ {
+  "s": 24.98,
+  "e": 26.82,
+  "text": "A fist bump? About a tenth.",
+  "words": [
+   [
+    "a",
+    24.98
+   ],
+   [
+    "fist",
+    25.07
+   ],
+   [
+    "bump",
+    25.44
+   ],
+   [
+    "about",
+    25.8
+   ],
+   [
+    "a",
+    26.26
+   ],
+   [
+    "tenth",
+    26.36
+   ]
+  ]
+ },
+ {
+  "s": 27.78,
+  "e": 32.84,
+  "text": "The weird part? Your left and right hands share only seventeen percent of their bacteria.",
+  "words": [
+   [
+    "the",
+    27.78
+   ],
+   [
+    "weird",
+    27.99
+   ],
+   [
+    "part",
+    28.33
+   ],
+   [
+    "your",
+    28.61
+   ],
+   [
+    "left",
+    28.89
+   ],
+   [
+    "and",
+    29.16
+   ],
+   [
+    "right",
+    29.37
+   ],
+   [
+    "hands",
+    29.72
+   ],
+   [
+    "share",
+    30.07
+   ],
+   [
+    "only",
+    30.41
+   ],
+   [
+    "seventeen",
+    30.69
+   ],
+   [
+    "percent",
+    31.31
+   ],
+   [
+    "of",
+    31.8
+   ],
+   [
+    "their",
+    31.94
+   ],
+   [
+    "bacteria",
+    32.28
+   ]
+  ]
+ },
+ {
+  "s": 33.0,
+  "e": 35.22,
+  "text": "So every handshake swaps two whole worlds.",
+  "words": [
+   [
+    "so",
+    33.0
+   ],
+   [
+    "every",
+    33.13
+   ],
+   [
+    "handshake",
+    33.45
+   ],
+   [
+    "swaps",
+    34.02
+   ],
+   [
+    "two",
+    34.33
+   ],
+   [
+    "whole",
+    34.52
+   ],
+   [
+    "worlds",
+    34.84
+   ]
+  ]
+ },
+ {
+  "s": 35.47,
+  "e": 38.28,
+  "text": "Be honest. Handshake, high-five, or fist bump?",
+  "words": [
+   [
+    "be",
+    35.47
+   ],
+   [
+    "honest",
+    35.63
+   ],
+   [
+    "handshake",
+    36.11
+   ],
+   [
+    "highfive",
+    36.84
+   ],
+   [
+    "or",
+    37.48
+   ],
+   [
+    "fist",
+    37.64
+   ],
+   [
+    "bump",
+    37.96
+   ]
+  ]
+ }
+]

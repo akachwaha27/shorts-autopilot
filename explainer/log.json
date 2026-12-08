@@ -2894,5 +2894,31 @@
   "slot": "19:37 ET (animals/body explainer)",
   "music": "music_bed.py curious",
   "notes": "Own proven topic (queue's next row S001 is not animal/body). pick.py style bug fixed this run (palette suffixes hid recent styles). Video re-encoded CRF 21 veryfast: 82 MB -> 30 MB."
+ },
+ {
+  "date": "2026-12-08",
+  "id": "20261208-handshake-germs",
+  "kind": "short",
+  "style": "Copperplate Engraving",
+  "topic": "Why can a handshake pass ten times the germs of a fist bump? (Mela & Whitworth, Aberystwyth University, American Journal of Infection Control Aug 2014 (42:8): volunteers wore a sterile glove dipped in harmless E. coli and shook hands, high-fived or fist-bumped a person in a clean glove; high-five transferred less than half (over 50% less) than a handshake, fist bump ~90% less; a strong handshake passed nearly 10x the E. coli of a fist bump (NPR); transfer rose with longer contact, stronger grip and more contact area (Aberystwyth press release, NPR); Fierer et al., PNAS 2008 (CU Boulder): ~150 bacterial species on a typical hand, >4,700 across 102 hands of 51 students, left and right palms of the same person shared on average 17% of bacteria types, different people 13%)",
+  "title": "How Dirty Is Your Handshake, Really? 🤝",
+  "seconds": 39.3,
+  "words": 103,
+  "voice": "af_heart",
+  "proven_by": "Zack D. Films: How Handshakes Transfer Bacteria 😨 (8,700,564 views in 3.4 days, Short, Dec 4 2026, content/reference_signals.json)",
+  "recipe": "5:37 body slot: 'How <adjective> is your <everyday thing>, really?' 38 chars, title.py 94 (How + your + emoji, like Zorbly's 1,000+ view Shorts); question hook with the key number (10x) by 2 s; surprising detail (your two hands share only 17% of their bacteria); 3-option comment question that loops back to the hook",
+  "first_frame": "Finished engraved handshake (two cuffed sleeves, clasped hands, sea-green bacteria on the dipped hand) large and centred, a 'magnified' roundel below with big bacteria leaping palm to palm, '10× THE GERMS / by shaking hands' at full size above; hands pump and bacteria hop from frame 0",
+  "hook": "Why can your handshake pass ten times the germs of a fist bump?",
+  "hookscore": 44,
+  "title_score": 94,
+  "loudness": "-16.0 LUFS integrated, -3.1 dBTP true peak (measured, not heard)",
+  "qc": "QC PASS (short, 39.3s): frozen 0.0s (0.0%), pauses 0.14-0.96s stdev 0.30, stereo",
+  "drop": "drop/20261208-handshake-germs",
+  "sheet_id": "S153",
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "slot": "5:37 ET (animals/body explainer)",
+  "music": "music_bed.py curious",
+  "notes": "Own proven topic (queue's next row S001 is not animal/body); appended as S153. Lemo engraving engine bundled via lemo_engine.sh; hands drawn from original SVG paths."
  }
 ]
