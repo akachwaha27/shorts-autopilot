@@ -2943,5 +2943,31 @@
   "music": "music_bed.py serious",
   "notes": "Unattended run, no storyboard. 3 test-frame rounds (92 frames) at 960x540; workprint = full 1920x1080 render in two parallel halves, checked frames from the delivered file; no fixes needed after it. Original audio not used (Yle archive linked).",
   "drop": "drop/20261208-hitler-tape-doc"
+ },
+ {
+  "date": "2026-12-08",
+  "id": "20261208-fordow-bomb",
+  "kind": "short",
+  "style": "16-Bit Pixel Odyssey (muted dusk war palette)",
+  "topic": "Why the US used a 30,000-pound bomb on Fordow (Operation Midnight Hammer, 21-22 June 2025: Fordo enrichment plant near Qom, an estimated 80 m (260 ft) under rock and soil (AP); GBU-57 Massive Ordnance Penetrator ~30,000 lb (13,600 kg), believed to penetrate about 61 m (200 ft) before exploding, carried by B-2 bombers (AP); Gen. Dan Caine briefing 26 Jun 2025: 12 MOPs on Fordow aimed at two ventilation shafts, 6 per shaft, weapon 1 removed the concrete cap, weapons 2-5 went down the main shaft at more than 1,000 ft/s, weapon 6 a backup; 14 MOPs total incl. 2 on Natanz (DefenseScoop); US stated aim: Iran must not get a nuclear weapon; Iran says its programme is peaceful; extent of damage disputed (NPR))",
+  "title": "Why Wasn't a 30,000-Pound Bomb Enough? 💣",
+  "seconds": 41.7,
+  "words": 107,
+  "voice": "bm_george (speed 1.12)",
+  "proven_by": "Military Mind: How Deep Can Bunker Buster Bombs Actually Go? (27.5M views, Jun 2025, vidIQ search); WSJ: The 30,000-lb Bomb Trump Struck Iran's Nuclear Sites With: GBU-57 MOP (1.94M)",
+  "recipe": "12:37 story slot: 'Why wasn't a <big number> <thing> enough?' 39 chars (title.py 100), echoes the proven WSJ '30,000-lb Bomb' wording; question hook with two numbers in the first 3 s, turn (biggest bomb is 20 m short), one surprising detail (bombs stacked down the same air vent), comment question looping back to the mountain",
+  "first_frame": "Finished dusk mountain cross-section filling the frame: hidden centrifuge hall at the bottom, two ventilation shafts, a B-2 overhead and a bomb mid-fall above a shaft; 'UNDER 80 M / OF ROCK' at full size on top; bomber drifts, bombs fall and clouds move from frame 0",
+  "hook": "Why would the US drop twelve bombs into just two air vents?",
+  "hookscore": 46,
+  "title_score": 100,
+  "loudness": "-15.9 LUFS integrated, -3.5 dBTP true peak (measured, not heard)",
+  "qc": "QC PASS (short, 41.7s): frozen 0.0s (0.0%), pauses 0.12-0.95s stdev 0.31, stereo",
+  "drop": "drop/20261208-fordow-bomb",
+  "sheet_id": null,
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "slot": "12:37 ET story bank",
+  "music": "music_bed.py tense",
+  "notes": "12:37 ET story-bank slot (17:37 UTC). Kohima still unproven (top YouTube result 437K, vidIQ search), so took the next bank item 'Why the US used a 30,000-pound bomb on Fordow', now proven (Military Mind 27.5M, WSJ 1.94M). Neutral: each side's stated position (US: no nuclear weapon for Iran; Iran: peaceful programme), damage shown as disputed, no people or casualties on screen, dust instead of fire. Pixel style from pick.py in a muted dusk slate/earth palette (no neon). Voice rotated af_heart -> bm_george."
  }
 ]
