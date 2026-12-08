@@ -2920,5 +2920,28 @@
   "slot": "5:37 ET (animals/body explainer)",
   "music": "music_bed.py curious",
   "notes": "Own proven topic (queue's next row S001 is not animal/body); appended as S153. Lemo engraving engine bundled via lemo_engine.sh; hands drawn from original SVG paths."
+ },
+ {
+  "date": "2026-12-08",
+  "id": "20261208-hitler-tape-doc",
+  "kind": "long",
+  "run": "tuesday-story",
+  "style": "Halftone Dossier (serious muted palette)",
+  "topic": "The only secret recording of Hitler's normal voice (1942 Hitler–Mannerheim recording), story documentary",
+  "title": "The 11 Minutes Hitler Didn't Know Were Recorded",
+  "seconds": 498.9,
+  "words": 1126,
+  "voice": "bm_george",
+  "voice_speed": 1.0,
+  "proven_by": "House of History: The Only Secret Recording of Hitler's Normal Voice | The Hitler-Mannerheim Recording (WE6mnPmztoQ, 16,686,752 views)",
+  "recipe": "strangest fact finished at t=0, promise of 3 payoffs, 6 file-folder chapter cards ending on twists, bureaucracy humour only, payoff answers the hook, end card to Rise to Power film + subscribe",
+  "title_score": 94,
+  "hookscore": 39,
+  "scenes": 93,
+  "qc": "QC PASS (long, 498.9s): -16.0 LUFS, true peak -3.8 dBTP, frozen 0.0%, sentence pauses 0.08-0.99s stdev 0.22",
+  "loudness": "-16.0 LUFS integrated, -3.8 dBTP true peak, LRA 1.6 LU (measured, not heard)",
+  "music": "music_bed.py serious",
+  "notes": "Unattended run, no storyboard. 3 test-frame rounds (92 frames) at 960x540; workprint = full 1920x1080 render in two parallel halves, checked frames from the delivered file; no fixes needed after it. Original audio not used (Yle archive linked).",
+  "drop": "drop/20261208-hitler-tape-doc"
  }
 ]
