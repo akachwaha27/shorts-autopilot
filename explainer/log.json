@@ -2868,5 +2868,31 @@
   "slot": "12:37 ET story bank",
   "music": "music_bed.py tense",
   "notes": "12:37 ET story-bank slot (17:38 UTC). Kohima, Fordow, bin Laden raid, Entebbe, DMZ soldier and Math Olympiad still unconfirmed for 1M+ (Entebbe search found no view counts this run); Alcatraz, El Chapo, Antwerp already made, so took 'D.B. Cooper' (LEMMiNO 23.5M). Serious muted storm-night palette (rain grey-blue, slate, cabin amber, wet earth), 12 scenes with storm-cloud wipes, generic characters (no likenesses; the boy who found the money is not named), non-graphic briefcase, neutral ending as an open question. Voice rotated am_fenrir -> af_bella."
+ },
+ {
+  "date": "2026-12-08",
+  "id": "20261208-brain-freeze",
+  "kind": "short",
+  "style": "Claymation Set",
+  "topic": "Why does ice cream give you brain freeze? (brain tissue has no pain receptors; cold on the roof of the mouth (palate) triggers it; Serrador et al., Experimental Biology 2012: 13 healthy adults sipped ice water with the straw against the upper palate, transcranial Doppler showed the anterior cerebral artery dilated rapidly as pain began and constricted as it faded; pain signals travel via the trigeminal nerve and are referred to the forehead (Wikipedia, cold-stimulus headache); Kaczorowski & Kaczorowski, BMJ 21 Dec 2002 (Hamilton, Ontario): 145 students (mean age 12.7) ate 100 ml ice cream in under 5 s vs over 30 s; 27% (20/73) vs 13% (9/72) got ice-cream headache; fix: press the tongue to the roof of the mouth / warm the palate (BrainFacts.org))",
+  "title": "Why Does Ice Cream Stab Your Forehead? 🍦",
+  "seconds": 42.7,
+  "words": 105,
+  "voice": "am_michael",
+  "proven_by": "Zack D. Films: Why You Get Brain Freeze 🥶 (and how to fix it) (24.9M views, Short, Jun 2023, per vidIQ search)",
+  "recipe": "19:37 body slot: 'Why does <everyday thing> <vivid verb> your <body part>?' 40 chars, title.py 94, Why + your + emoji like the channel's 1,000+ view Shorts; paradox hook (brain can't feel pain), surprising detail (2002 BMJ ice cream trial: 27% vs 13%), 3-option comment question looping back to the forehead",
+  "first_frame": "Finished clay kid with brain freeze, large and centred (eyes squeezed shut, grimace, hand on forehead, two-scoop cone in the other hand), two red clay pain bolts over his head, 'IT'S NOT / YOUR BRAIN' pressed clay letters at full size above; bolts pulse, clay boils and camera pushes from frame 0",
+  "hook": "Your brain can't feel pain. So why does ice cream stab your forehead?",
+  "hookscore": 46,
+  "title_score": 94,
+  "loudness": "-16.1 LUFS integrated, -2.9 dBTP true peak (measured, not heard)",
+  "qc": "QC PASS (short, 42.7s): frozen 0.0s (0.0%), pauses 0.12-0.91s stdev 0.28, stereo",
+  "drop": "drop/20261208-brain-freeze",
+  "sheet_id": null,
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "slot": "19:37 ET (animals/body explainer)",
+  "music": "music_bed.py curious",
+  "notes": "Own proven topic (queue's next row S001 is not animal/body). pick.py style bug fixed this run (palette suffixes hid recent styles). Video re-encoded CRF 21 veryfast: 82 MB -> 30 MB."
  }
 ]
