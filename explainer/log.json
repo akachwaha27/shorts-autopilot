@@ -2969,5 +2969,31 @@
   "slot": "12:37 ET story bank",
   "music": "music_bed.py tense",
   "notes": "12:37 ET story-bank slot (17:37 UTC). Kohima still unproven (top YouTube result 437K, vidIQ search), so took the next bank item 'Why the US used a 30,000-pound bomb on Fordow', now proven (Military Mind 27.5M, WSJ 1.94M). Neutral: each side's stated position (US: no nuclear weapon for Iran; Iran: peaceful programme), damage shown as disputed, no people or casualties on screen, dust instead of fire. Pixel style from pick.py in a muted dusk slate/earth palette (no neon). Voice rotated af_heart -> bm_george."
+ },
+ {
+  "date": "2026-12-08",
+  "id": "20261208-pistol-shrimp",
+  "kind": "short",
+  "style": "Flat-Vector Science (reef morning palette)",
+  "topic": "How does a pistol shrimp fire a 4,700-degree bubble? (Versluis, Schmitz, von der Heydt & Lohse, Science 289:2114, 2000: the snap sound comes from a collapsing cavitation bubble, not the claw closing; the jet reaches ~25 m/s (90 km/h); Lohse, Schmitz & Versluis, Nature 413:477, 2001 'Snapping shrimp make flashing bubbles': the collapse emits a short light flash, implying over ~5,000 K (~4,700 °C), near the Sun's ~5,500 °C surface; peak ~218 dB re 1 µPa; the snap stuns or kills small prey; snapping-shrimp noise can interfere with sonar; if the snapping claw is lost, the small claw develops into a new snapping claw (Wikipedia: Alpheidae))",
+  "title": "How Does a Shrimp Fire a 4,700°C Bubble? 🦐",
+  "seconds": 34.8,
+  "words": 108,
+  "voice": "am_fenrir (speed 1.08)",
+  "proven_by": "Natural Habitat Shorts: Pistol shrimp claw snaps create bubbles that stun prey with shockwaves, flashes, and extreme heat (61.4M views, Jan 2025); FactTechz: This Creature's CHUTKI Produces 4,700 Degree Celsius (35.4M); Hoodie Guy: Interviewing a Pistol Shrimp (28.2M, Jun 2026) - vidIQ YouTube search",
+  "recipe": "Zorbly animal 'How does a <animal> <do impossible number>?' 40-char question with the key number (title.py 100), echoing the 35M FactTechz '4,700 Degree' angle; question hook with the number in it, turn (the bubble, not the claw, does the damage), surprising detail (lost claw: small one becomes the new gun), comment question looping back to the snap",
+  "first_frame": "Finished coral-orange pistol shrimp on a reef, large and diagonal across the middle of the frame with its giant claw raised to the upper right; 'HOTTER THAN / LAVA?!' at full size on top; antennae, legs, kelp and bubbles moving and the camera pushing from frame 0",
+  "hook": "How does a shrimp your thumb's size fire a 4,700-degree bubble?",
+  "hookscore": 54,
+  "title_score": 100,
+  "loudness": "-16.1 LUFS integrated, -2.5 dBTP true peak (measured, not heard)",
+  "qc": "QC PASS (short, 34.8s): frozen 0.5s (1.4%), pauses 0.12-0.96s stdev 0.27, stereo",
+  "drop": "drop/20261208-pistol-shrimp",
+  "sheet_id": null,
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "slot": "19:37 animal/body explainer",
+  "music": "music_bed.py curious",
+  "notes": "19:37 slot needs animals/body; sheet's ready animal row S012 (birds sleeping in flight) was too close to the duck one-eye-sleep Short, so took a fresh proven subject (pistol shrimp, 61M Natural Habitat Short). Facts from Wikipedia Alpheidae (citing Versluis 2000 Science, Lohse 2001 Nature) and Physics World; 4,700 C stated as the commonly cited minimum. Two test rounds: hook shrimp re-posed diagonally (claw was off-frame), close-up and fish re-framed."
  }
 ]
