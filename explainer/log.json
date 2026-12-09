@@ -2995,5 +2995,32 @@
   "slot": "19:37 animal/body explainer",
   "music": "music_bed.py curious",
   "notes": "19:37 slot needs animals/body; sheet's ready animal row S012 (birds sleeping in flight) was too close to the duck one-eye-sleep Short, so took a fresh proven subject (pistol shrimp, 61M Natural Habitat Short). Facts from Wikipedia Alpheidae (citing Versluis 2000 Science, Lohse 2001 Nature) and Physics World; 4,700 C stated as the commonly cited minimum. Two test rounds: hook shrimp re-posed diagonally (claw was off-frame), close-up and fish re-framed."
+ },
+ {
+  "date": "2026-12-09",
+  "id": "20261209-hornbill-headbutt",
+  "kind": "short",
+  "style": "Watercolor Brush (rainforest field-journal palette)",
+  "topic": "How does a 3 kg bird take car-crash headbutts? Helmeted hornbill (Rhinoplax vigil): most hornbill casques are hollow and in some species act as a resonator for calls (Wikipedia: Hornbill); the helmeted hornbill's casque is almost solid, filled with keratin 'hornbill ivory' and dense bone, used as a battering ram in aerial jousts; casque ~11% of a ~3 kg body weight (Wikipedia: Helmeted hornbill); males butt heads 'at the speed of automobile collisions'; casque trabeculae on average as thick as or thicker than in an elephant femur, channelling force back to a reinforced braincase platform (Mason Dean, HKU, SEB Annual Conference, Prague, July 2024, via Phys.org/EurekAlert); calls end in a laughter-like cackle and carry 2-3 km (Wikipedia); Critically Endangered since 2015 because of the casque trade",
+  "title": "How Can a 3 kg Bird Take Car-Crash Headbutts? 🐦",
+  "seconds": 36.1,
+  "words": 108,
+  "voice": "af_bella (speed 1.06)",
+  "proven_by": "Zack D. Films: Hornbill Gets A Custom 3D-Printed Casque (11,600,930 views since 2026-12-04, 2.5x channel median, ~2.6M views/day; going viral now) - content/reference_signals.json, https://www.youtube.com/watch?v=PBNaDVsJzbI. Different angle: Zorbly covers the helmeted hornbill's solid casque and mid-air jousting, not the 3D-printed prosthetic.",
+  "recipe": "Zorbly animal 'How can a <animal> <impossible number>?' 47-char question with the key number (title.py 98), riding the 11.6M Zack D. Films hornbill casque breakout with a different angle; question hook with a number and 'you', turn (most casques are hollow speakers, this one is solid), surprising detail (it laughs; call carries 2 km), comment question looping back to the headbutt",
+  "first_frame": "Finished helmeted hornbill close-up on a branch: dark feathered head, red-orange/yellow casque and long ivory bill crossing the middle of the frame, red throat skin; 'BUILT-IN / HELMET' in big serif type at full size on top; eye blinks, body breathes, leaves sway and the camera pushes from frame 0",
+  "hook": "How does a three-kilo bird take car-crash headbutts you couldn't survive?",
+  "hookscore": 50,
+  "title_score": 98,
+  "loudness": "-16.1 LUFS integrated, -3.5 dBTP true peak (measured, not heard)",
+  "qc": "QC PASS (short, 36.1s): frozen 0.0s (0.0%), pauses 0.13-0.88s stdev 0.27, stereo",
+  "drop": "drop/20261209-hornbill-headbutt",
+  "sheet_id": "S154",
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "music": "music_bed.py curious",
+  "source": "lemo",
+  "lemo_slug": "watercolor",
+  "notes": "5:37 run (animal Why/How lane). Watercolor stroke engine ported from Lemo-Opuscar demo/engine.js (MIT) into story.js; bird drawn as cached brush-stroke sprites (head, lower bill, perched body, flying body, wing). vidIQ credits ran out (2 left), proven_by from content/reference_signals.json."
  }
 ]
