@@ -1,0 +1,53 @@
+{
+ "kind": "short",
+ "title": "How Did 20,000 Emus Win a War? 🪶",
+ "description": "How did 20,000 emus beat the Australian army in the Great Emu War of 1932, when soldiers came with two machine guns and 10,000 bullets?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #history #emuwar #australia",
+ "hashtags": [
+  "#shorts",
+  "#history",
+  "#emuwar",
+  "#australia"
+ ],
+ "tags": [
+  "great emu war",
+  "emu war 1932",
+  "emu war explained",
+  "australia emu war",
+  "emus beat army",
+  "why did australia lose to emus",
+  "major meredith emus",
+  "lewis gun emus",
+  "western australia wheat emus",
+  "history shorts",
+  "weird history",
+  "animal history",
+  "zorbly"
+ ],
+ "pinned_comment": "Army: 2 machine guns, 10,000 bullets. Emus: legs. So who really won the Great Emu War? 🪶",
+ "thumbnail_text": "10 BULLETS EACH",
+ "style": "Data Storytelling (muted dusk-paper palette)",
+ "topic": "The Great Emu War (Australia, Nov-Dec 1932): roughly 20,000 emus moved into the wheat-growing areas around Campion and Walgoolan, Western Australia (Britannica, History Hit); the government had settled thousands of ex-soldiers as farmers there (NatGeo); Maj. G.P.W. Meredith, Sgt. S. McMurray and Gunner J. O'Halloran of the Royal Australian Artillery with two Lewis guns and 10,000 rounds (Britannica, History Hit); 4 Nov ambush at a water source on about 1,000 birds foiled when a gun jammed after a few rounds (Britannica, History Hit); emus split into small groups; withdrawn 8 Nov, back 13 Nov; Meredith reported 986 killed from 12 Nov to 10 Dec (Britannica), claimed exactly 10 rounds per confirmed kill (History Hit); Meredith said emus 'could face machine guns with the invulnerability of tanks'; bounties from 1934: 57,034 claimed in six months (History Hit, Britannica)",
+ "script": "How do you lose a war to emus? Australia did, in 1932. About twenty thousand of them had stormed the wheat fields. Farmers, many of them ex-soldiers, asked for help. So the army sent three men, two machine guns and ten thousand bullets. First ambush? A thousand emus walked right into range. Then a gun jammed. The birds split into tiny groups and ran. After a month, the major counted nine hundred and eighty-six birds. Ten bullets for every single one. The major said emus could face machine guns like tanks. The army went home. Farmers got bounties instead. So did the emus really win? Tell me below.",
+ "key_facts": [
+  "About 20,000 emus moved into Western Australia's wheat belt in 1932 (Britannica; History Hit)",
+  "Many farmers there were ex-soldiers settled on the land after WWI (National Geographic)",
+  "Maj. G.P.W. Meredith led two other soldiers with two Lewis guns and 10,000 rounds (Britannica)",
+  "At the 4 Nov 1932 ambush on about 1,000 emus, a gun jammed after a few rounds (Britannica; History Hit)",
+  "Meredith reported 986 emus killed between 12 Nov and 10 Dec, at exactly 10 rounds per kill (Britannica; History Hit)",
+  "Meredith said emus could 'face machine guns with the invulnerability of tanks' (Britannica; History Hit)",
+  "Farmers got bounties instead: 57,034 claimed over six months in 1934 (History Hit)"
+ ],
+ "sources": [
+  "https://www.britannica.com/topic/Emu-War",
+  "https://www.historyhit.com/the-great-emu-war/",
+  "https://www.nationalgeographic.com/history/article/australian-emu-war-history"
+ ],
+ "category": "27",
+ "proven_by": "Zem TV: How Australia Lost War Against Birds | The Great EMU War (video -4xIm2l4KCw, 2,895,348 views per socialcounts.org); also Thoughty2: Australia Had a Full-Blown War Against Emus and Lost (969K, rosetta.to). Story bank items before it (Kohima, bin Laden raid, Entebbe, DMZ soldier, Math Olympiad) still could not be confirmed at 1M+ this run (vidIQ out of credits).",
+ "voice": "bm_george (speed 1.12)",
+ "recipe": "Zorbly best-title shape 'How did <number> <animal> ...?' with the key number and one emoji (title.py 100, 32 chars); story-bank one-liner: question hook with 'you' (hookscore 57), turn (army with machine guns vs birds), specific detail (exactly 10 bullets per bird; 'invulnerability of tanks'), ending question looping back to the hook",
+ "first_frame": "Finished pencil-and-wash emu, large and centred, standing in a wheat field on dot-grid paper; 'THE EMUS WON' in big Newsreader serif with a red pencil underline at full size on top; wheat sways, the emu breathes and looks around, camera pushes in from frame 0",
+ "hook": "How do you lose a war to emus? Australia did, in 1932.",
+ "hook_score": 57,
+ "title_score": 100
+}
