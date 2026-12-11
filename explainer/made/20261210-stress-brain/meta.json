@@ -1,0 +1,52 @@
+{
+ "kind": "short",
+ "title": "How Does Stress Shrink Your Memory Wiring 29%? 🧠",
+ "description": "How does stress change your brain? In rats stressed 10 days, memory-center nerve branches shrank almost a third while fear-center branches grew 25% and stayed big after 3 weeks of rest.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #brain #science #stress",
+ "hashtags": [
+  "#shorts",
+  "#brain",
+  "#science",
+  "#stress"
+ ],
+ "tags": [
+  "stress",
+  "brain",
+  "stress and the brain",
+  "how stress changes your brain",
+  "hippocampus",
+  "amygdala",
+  "cortisol",
+  "fear",
+  "memory",
+  "neuroscience",
+  "brain facts",
+  "science shorts",
+  "chronic stress",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: which one is winning in your head right now, memory or fear? 🧠",
+ "thumbnail_text": "FEAR +25%",
+ "style": "Chalkboard Lesson (classic green slate, white/yellow/pink chalk)",
+ "topic": "How does stress rewire your brain? (Vyas, Mitra, Shankaranarayana Rao & Chattarji, J Neurosci 2002 22(15):6810, NCBS Bangalore: rats, chronic immobilization stress 2 h/day for 10 days; hippocampal CA3 apical dendritic length -29% in long-shaft neurons; basolateral amygdala pyramidal neurons' total dendritic length +25% (median 1330->1666 um); open-arm entries fell 40.9%->24.9% (more anxiety). Vyas, Pillai & Chattarji, Neuroscience 2004 128(4):667: after 21 days stress-free recovery CA3 atrophy reversed, BLA hypertrophy and anxiety persisted)",
+ "script": "Stress can shrink your memory wiring by almost a third, and grow your fear center. Scared? Your body dumps cortisol. Heart racing. Muscles tight. Great for a minute. But what if it never switches off? Scientists in India stressed rats two hours a day, for ten days. In the hippocampus, the memory hub, nerve branches shrank. But in the amygdala, your fear alarm, the branches grew. A quarter longer. And the rats got jumpier. Then, three weeks off. Zero stress. The memory branches grew back. The fear branches? Still big. So the memory heals, but the fear stays. Which one's winning in your head right now? Memory, or fear?",
+ "key_facts": [
+  "Rats under chronic immobilization stress, 2 h/day for 10 days (Vyas et al. 2002)",
+  "Hippocampal CA3 apical dendrite length fell 29%",
+  "Basolateral amygdala pyramidal dendrite length rose ~25%",
+  "Anxiety rose (fewer open-arm entries)",
+  "After 21 stress-free days the hippocampal shrinkage reversed; amygdala growth and anxiety did not (Vyas, Pillai & Chattarji 2004)"
+ ],
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6758130",
+  "https://repository.ias.ac.in/100584"
+ ],
+ "category": "27",
+ "proven_by": "Kurzgesagt – In a Nutshell: How Stress Changes Your Brain (Short, 2,146,233 views, 1.6x channel median, published 2026-08-22) - content/reference_signals.json, https://www.youtube.com/watch?v=IvtsVHzMLwY. Different angle: Zorbly covers the Vyas/Chattarji rat study (memory branches shrink and regrow, fear branches grow and stay); script, visuals and title are its own.",
+ "voice": "af_heart",
+ "recipe": "Zorbly winners' 'How does X <verb> your Y <number>?' 48-char question with 'your' and the key number (title.py 98); hook states the strange fact (shrink one part, grow another), turn (rest heals memory but not fear), comment question loops back to the brain frame",
+ "first_frame": "Finished chalk brain (side view) filling the middle of a green slate, hippocampus in yellow and amygdala in pink, with 'YOUR BRAIN / ON STRESS' chalk title at full opacity; camera already pushing in",
+ "hook": "Stress can shrink your memory wiring by almost a third, and grow your fear center.",
+ "hook_score": 47,
+ "title_score": 98,
+ "sheet_id": null
+}

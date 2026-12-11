@@ -1,0 +1,536 @@
+[
+ {
+  "s": 0.25,
+  "e": 5.16,
+  "text": "Stress can shrink your memory wiring by almost a third, and grow your fear center.",
+  "words": [
+   [
+    "stress",
+    0.25
+   ],
+   [
+    "can",
+    0.7
+   ],
+   [
+    "shrink",
+    0.92
+   ],
+   [
+    "your",
+    1.37
+   ],
+   [
+    "memory",
+    1.66
+   ],
+   [
+    "wiring",
+    2.11
+   ],
+   [
+    "by",
+    2.56
+   ],
+   [
+    "almost",
+    2.71
+   ],
+   [
+    "a",
+    3.15
+   ],
+   [
+    "third",
+    3.23
+   ],
+   [
+    "and",
+    3.6
+   ],
+   [
+    "grow",
+    3.82
+   ],
+   [
+    "your",
+    4.12
+   ],
+   [
+    "fear",
+    4.42
+   ],
+   [
+    "center",
+    4.72
+   ]
+  ]
+ },
+ {
+  "s": 5.8,
+  "e": 7.75,
+  "text": "Scared? Your body dumps cortisol.",
+  "words": [
+   [
+    "scared",
+    5.8
+   ],
+   [
+    "your",
+    6.23
+   ],
+   [
+    "body",
+    6.52
+   ],
+   [
+    "dumps",
+    6.81
+   ],
+   [
+    "cortisol",
+    7.17
+   ]
+  ]
+ },
+ {
+  "s": 8.4,
+  "e": 11.02,
+  "text": "Heart racing. Muscles tight. Great for a minute.",
+  "words": [
+   [
+    "heart",
+    8.4
+   ],
+   [
+    "racing",
+    8.74
+   ],
+   [
+    "muscles",
+    9.16
+   ],
+   [
+    "tight",
+    9.64
+   ],
+   [
+    "great",
+    9.98
+   ],
+   [
+    "for",
+    10.33
+   ],
+   [
+    "a",
+    10.54
+   ],
+   [
+    "minute",
+    10.61
+   ]
+  ]
+ },
+ {
+  "s": 11.14,
+  "e": 12.79,
+  "text": "But what if it never switches off?",
+  "words": [
+   [
+    "but",
+    11.14
+   ],
+   [
+    "what",
+    11.32
+   ],
+   [
+    "if",
+    11.56
+   ],
+   [
+    "it",
+    11.69
+   ],
+   [
+    "never",
+    11.81
+   ],
+   [
+    "switches",
+    12.11
+   ],
+   [
+    "off",
+    12.6
+   ]
+  ]
+ },
+ {
+  "s": 13.34,
+  "e": 17.04,
+  "text": "Scientists in India stressed rats two hours a day, for ten days.",
+  "words": [
+   [
+    "scientists",
+    13.34
+   ],
+   [
+    "in",
+    14.06
+   ],
+   [
+    "india",
+    14.21
+   ],
+   [
+    "stressed",
+    14.57
+   ],
+   [
+    "rats",
+    15.15
+   ],
+   [
+    "two",
+    15.44
+   ],
+   [
+    "hours",
+    15.66
+   ],
+   [
+    "a",
+    16.02
+   ],
+   [
+    "day",
+    16.09
+   ],
+   [
+    "for",
+    16.31
+   ],
+   [
+    "ten",
+    16.53
+   ],
+   [
+    "days",
+    16.75
+   ]
+  ]
+ },
+ {
+  "s": 17.89,
+  "e": 21.1,
+  "text": "In the hippocampus, the memory hub, nerve branches shrank.",
+  "words": [
+   [
+    "in",
+    17.89
+   ],
+   [
+    "the",
+    18.03
+   ],
+   [
+    "hippocampus",
+    18.23
+   ],
+   [
+    "the",
+    18.98
+   ],
+   [
+    "memory",
+    19.19
+   ],
+   [
+    "hub",
+    19.6
+   ],
+   [
+    "nerve",
+    19.8
+   ],
+   [
+    "branches",
+    20.15
+   ],
+   [
+    "shrank",
+    20.69
+   ]
+  ]
+ },
+ {
+  "s": 22.1,
+  "e": 24.19,
+  "text": "But in the amygdala, your fear alarm,",
+  "words": [
+   [
+    "but",
+    22.1
+   ],
+   [
+    "in",
+    22.31
+   ],
+   [
+    "the",
+    22.46
+   ],
+   [
+    "amygdala",
+    22.67
+   ],
+   [
+    "your",
+    23.25
+   ],
+   [
+    "fear",
+    23.54
+   ],
+   [
+    "alarm",
+    23.83
+   ]
+  ]
+ },
+ {
+  "s": 24.19,
+  "e": 26.28,
+  "text": "the branches grew. A quarter longer.",
+  "words": [
+   [
+    "the",
+    24.19
+   ],
+   [
+    "branches",
+    24.41
+   ],
+   [
+    "grew",
+    24.98
+   ],
+   [
+    "a",
+    25.27
+   ],
+   [
+    "quarter",
+    25.35
+   ],
+   [
+    "longer",
+    25.85
+   ]
+  ]
+ },
+ {
+  "s": 26.38,
+  "e": 27.71,
+  "text": "And the rats got jumpier.",
+  "words": [
+   [
+    "and",
+    26.38
+   ],
+   [
+    "the",
+    26.58
+   ],
+   [
+    "rats",
+    26.78
+   ],
+   [
+    "got",
+    27.04
+   ],
+   [
+    "jumpier",
+    27.24
+   ]
+  ]
+ },
+ {
+  "s": 27.9,
+  "e": 29.97,
+  "text": "Then, three weeks off. Zero stress.",
+  "words": [
+   [
+    "then",
+    27.9
+   ],
+   [
+    "three",
+    28.2
+   ],
+   [
+    "weeks",
+    28.59
+   ],
+   [
+    "off",
+    28.97
+   ],
+   [
+    "zero",
+    29.2
+   ],
+   [
+    "stress",
+    29.51
+   ]
+  ]
+ },
+ {
+  "s": 30.17,
+  "e": 31.88,
+  "text": "The memory branches grew back.",
+  "words": [
+   [
+    "the",
+    30.17
+   ],
+   [
+    "memory",
+    30.38
+   ],
+   [
+    "branches",
+    30.79
+   ],
+   [
+    "grew",
+    31.33
+   ],
+   [
+    "back",
+    31.61
+   ]
+  ]
+ },
+ {
+  "s": 32.8,
+  "e": 34.69,
+  "text": "The fear branches? Still big.",
+  "words": [
+   [
+    "the",
+    32.8
+   ],
+   [
+    "fear",
+    33.05
+   ],
+   [
+    "branches",
+    33.38
+   ],
+   [
+    "still",
+    34.03
+   ],
+   [
+    "big",
+    34.44
+   ]
+  ]
+ },
+ {
+  "s": 34.83,
+  "e": 37.03,
+  "text": "So the memory heals, but the fear stays.",
+  "words": [
+   [
+    "so",
+    34.83
+   ],
+   [
+    "the",
+    34.97
+   ],
+   [
+    "memory",
+    35.18
+   ],
+   [
+    "heals",
+    35.61
+   ],
+   [
+    "but",
+    35.96
+   ],
+   [
+    "the",
+    36.18
+   ],
+   [
+    "fear",
+    36.39
+   ],
+   [
+    "stays",
+    36.67
+   ]
+  ]
+ },
+ {
+  "s": 37.15,
+  "e": 40.3,
+  "text": "Which one's winning in your head right now? Memory, or fear?",
+  "words": [
+   [
+    "which",
+    37.15
+   ],
+   [
+    "ones",
+    37.5
+   ],
+   [
+    "winning",
+    37.77
+   ],
+   [
+    "in",
+    38.25
+   ],
+   [
+    "your",
+    38.38
+   ],
+   [
+    "head",
+    38.66
+   ],
+   [
+    "right",
+    38.93
+   ],
+   [
+    "now",
+    39.27
+   ],
+   [
+    "memory",
+    39.48
+   ],
+   [
+    "or",
+    39.89
+   ],
+   [
+    "fear",
+    40.02
+   ]
+  ]
+ }
+]

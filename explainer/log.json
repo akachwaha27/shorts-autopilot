@@ -3049,5 +3049,27 @@
   "source": "lemo",
   "lemo_slug": "dataviz",
   "notes": "12:37 ET story-bank slot. Kohima, bin Laden raid, Entebbe, DMZ soldier and Math Olympiad still unconfirmed for 1M+ (vidIQ out of credits; web search found no counts), so took the next bank item 'The Great Emu War' (Zem TV 2.9M). Data Storytelling from pick.py in a muted dusk-paper palette: unit charts (20,000 emus, 10,000 bullets, 986 count), top-down ambush map, pans across one sheet as transitions. Deaths stated factually, no jokes about them; humour comes from the army's plan failing. Voice rotated af_bella -> bm_george. No storyboard (unattended run)."
+ },
+ {
+  "date": "2026-12-10",
+  "id": "20261210-stress-brain",
+  "kind": "short",
+  "style": "Chalkboard Lesson (classic green slate palette)",
+  "topic": "How does stress rewire your brain? (Vyas, Mitra, Shankaranarayana Rao & Chattarji, J Neurosci 2002 22(15):6810, NCBS Bangalore: rats, chronic immobilization stress 2 h/day for 10 days; hippocampal CA3 apical dendritic length -29% in long-shaft neurons; basolateral amygdala pyramidal neurons' total dendritic length +25% (median 1330->1666 um); open-arm entries fell 40.9%->24.9% (more anxiety). Vyas, Pillai & Chattarji, Neuroscience 2004 128(4):667: after 21 days stress-free recovery CA3 atrophy reversed, BLA hypertrophy and anxiety persisted)",
+  "title": "How Does Stress Shrink Your Memory Wiring 29%? 🧠",
+  "seconds": 41.3,
+  "words": 109,
+  "voice": "af_heart",
+  "proven_by": "Kurzgesagt – In a Nutshell: How Stress Changes Your Brain (Short, 2,146,233 views, 1.6x channel median, published 2026-08-22) - content/reference_signals.json, https://www.youtube.com/watch?v=IvtsVHzMLwY. Different angle: Zorbly covers the Vyas/Chattarji rat study (memory branches shrink and regrow, fear branches grow and stay); script, visuals and title are its own.",
+  "recipe": "Zorbly winners' 'How does X <verb> your Y <number>?' 48-char question with 'your' and the key number (title.py 98); hook states the strange fact (shrink one part, grow another), turn (rest heals memory but not fear), comment question loops back to the brain frame",
+  "first_frame": "Finished chalk brain (side view) filling the middle of a green slate, hippocampus in yellow and amygdala in pink, with 'YOUR BRAIN / ON STRESS' chalk title at full opacity; camera already pushing in",
+  "hook_score": 47,
+  "title_score": 98,
+  "sheet_id": "S155",
+  "style_sample": null,
+  "storyboard": "none (unattended run)",
+  "qc": "QC PASS (short, 41.3s): -16.0 LUFS, true peak -3.4 dBTP, frozen 0.0%, pauses 0.10-1.00s stdev 0.33",
+  "loudness": "-16.0 LUFS integrated, -3.4 dBTP true peak (measured, not heard)",
+  "drop": "drop/20261210-stress-brain"
  }
 ]
