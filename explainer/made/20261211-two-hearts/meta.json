@@ -1,0 +1,52 @@
+{
+ "kind": "short",
+ "title": "How Can You Live 10 Years With 2 Hearts? ❤️",
+ "description": "How can you live with two hearts? Doctors once stitched a donor heart in beside a toddler's failing heart, and ten years later her own heart had healed.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #heart #science #humanbody",
+ "hashtags": [
+  "#shorts",
+  "#heart",
+  "#science",
+  "#humanbody"
+ ],
+ "tags": [
+  "two hearts",
+  "piggyback heart transplant",
+  "heterotopic heart transplant",
+  "heart transplant",
+  "human heart",
+  "heart facts",
+  "human body",
+  "medical miracle",
+  "heart healed itself",
+  "girl with two hearts",
+  "science shorts",
+  "body facts",
+  "zorbly"
+ ],
+ "pinned_comment": "If you had two hearts, would you keep the spare or give it back? ❤️",
+ "thumbnail_text": "DOUBLE HEARTBEAT",
+ "style": "16-Bit Pixel Odyssey (warm clinic palette: cream walls, dusty teal tiles and RPG windows, brick-red hearts)",
+ "topic": "How can you live with two hearts? (heterotopic 'piggyback' heart transplant: a donor heart is attached beside the patient's own instead of replacing it; Hannah Clark, UK, got one from Sir Magdi Yacoub aged about two (1995/96, reports differ) for heart failure; lived about ten years with both hearts beating; anti-rejection drugs led to a lymphoproliferative cancer, so in Feb 2006 Victor Tsang and Magdi Yacoub's team removed the donor heart (Great Ormond Street) and her own heart, which had recovered, took over; reported in The Lancet 2009 (Scientific American, RNZ, CORDIS))",
+ "script": "You can live with two hearts. One girl did, for ten years. At two years old, her own heart was failing. So surgeons didn't take it out. They stitched a donor heart in, right beside it. Doctors call it a piggyback transplant. The new heart did the hard pumping, so the old one could rest. Two hearts, each keeping its own beat. Then came the twist. Her anti-rejection drugs were making her seriously ill. So doctors checked her old heart. It had healed. They took the spare out, and her own heart took over. So if you had two hearts, would you keep the spare?",
+ "key_facts": [
+  "A heterotopic ('piggyback') heart transplant adds a donor heart beside the patient's own instead of replacing it",
+  "A British girl got one at about age two for heart failure (Sir Magdi Yacoub; 1995/96, reports differ)",
+  "She lived about ten years with two hearts",
+  "Anti-rejection drugs caused a serious illness (a lymphoproliferative cancer), so the donor heart was removed in Feb 2006",
+  "Her own heart had recovered and took over; reported in The Lancet in 2009"
+ ],
+ "sources": [
+  "https://www.scientificamerican.com/blog/news-blog/teens-broken-heart-mends-literally-2009-07-14/",
+  "https://cordis.europa.eu/article/id/25515-reversed-heart-transplant-is-success",
+  "https://www.rnz.co.nz/news/world/7512/'piggy-back'-heart-helps-welsh-girl-to-full-recovery"
+ ],
+ "category": "27",
+ "proven_by": "Kurzgesagt – In a Nutshell: Could You Have Two Hearts? (Short, 1,084,403 views in 3.7 days, ~295K views/day, published 2026-12-07) - content/reference_signals.json, https://www.youtube.com/watch?v=_ak28Nr7JAU. Zorbly tells it through one real case (the piggyback transplant whose original heart healed); script, visuals and title are its own.",
+ "voice": "am_fenrir",
+ "recipe": "Zorbly winners' 'How can you <verb> <number> ...?' question with 'you' and two numbers (title.py 98, 43 chars); hook states the strange fact in 3 s, turn (the drugs saving her were hurting her; the old heart had healed), RPG yes/no comment question loops back to the hook's two-heart x-ray",
+ "first_frame": "Finished pixel girl in a hospital gown with an x-ray chest window showing two hearts beating out of step (bright donor heart and her smaller dull one), 'DOUBLE / HEARTBEAT' in a teal RPG window at full size; camera drifting from frame 0",
+ "hook": "You can live with two hearts. One girl did, for ten years.",
+ "hook_score": 40,
+ "title_score": 98,
+ "sheet_id": null
+}

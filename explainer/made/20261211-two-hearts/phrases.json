@@ -1,0 +1,513 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.29,
+  "text": "You can live with two hearts. One girl did, for ten years.",
+  "words": [
+   [
+    "you",
+    0.25
+   ],
+   [
+    "can",
+    0.46
+   ],
+   [
+    "live",
+    0.66
+   ],
+   [
+    "with",
+    0.94
+   ],
+   [
+    "two",
+    1.22
+   ],
+   [
+    "hearts",
+    1.42
+   ],
+   [
+    "one",
+    1.84
+   ],
+   [
+    "girl",
+    2.05
+   ],
+   [
+    "did",
+    2.32
+   ],
+   [
+    "for",
+    2.53
+   ],
+   [
+    "ten",
+    2.74
+   ],
+   [
+    "years",
+    2.95
+   ]
+  ]
+ },
+ {
+  "s": 3.73,
+  "e": 5.83,
+  "text": "At two years old, her own heart was failing.",
+  "words": [
+   [
+    "at",
+    3.73
+   ],
+   [
+    "two",
+    3.86
+   ],
+   [
+    "years",
+    4.04
+   ],
+   [
+    "old",
+    4.35
+   ],
+   [
+    "her",
+    4.53
+   ],
+   [
+    "own",
+    4.72
+   ],
+   [
+    "heart",
+    4.9
+   ],
+   [
+    "was",
+    5.21
+   ],
+   [
+    "failing",
+    5.4
+   ]
+  ]
+ },
+ {
+  "s": 5.98,
+  "e": 7.45,
+  "text": "So surgeons didn't take it out.",
+  "words": [
+   [
+    "so",
+    5.98
+   ],
+   [
+    "surgeons",
+    6.1
+   ],
+   [
+    "didnt",
+    6.59
+   ],
+   [
+    "take",
+    6.9
+   ],
+   [
+    "it",
+    7.14
+   ],
+   [
+    "out",
+    7.27
+   ]
+  ]
+ },
+ {
+  "s": 8.4,
+  "e": 10.63,
+  "text": "They stitched a donor heart in, right beside it.",
+  "words": [
+   [
+    "they",
+    8.4
+   ],
+   [
+    "stitched",
+    8.64
+   ],
+   [
+    "a",
+    9.11
+   ],
+   [
+    "donor",
+    9.16
+   ],
+   [
+    "heart",
+    9.46
+   ],
+   [
+    "in",
+    9.75
+   ],
+   [
+    "right",
+    9.87
+   ],
+   [
+    "beside",
+    10.16
+   ],
+   [
+    "it",
+    10.52
+   ]
+  ]
+ },
+ {
+  "s": 10.83,
+  "e": 12.73,
+  "text": "Doctors call it a piggyback transplant.",
+  "words": [
+   [
+    "doctors",
+    10.83
+   ],
+   [
+    "call",
+    11.23
+   ],
+   [
+    "it",
+    11.46
+   ],
+   [
+    "a",
+    11.58
+   ],
+   [
+    "piggyback",
+    11.64
+   ],
+   [
+    "transplant",
+    12.15
+   ]
+  ]
+ },
+ {
+  "s": 12.88,
+  "e": 14.6,
+  "text": "The new heart did the hard pumping,",
+  "words": [
+   [
+    "the",
+    12.88
+   ],
+   [
+    "new",
+    13.06
+   ],
+   [
+    "heart",
+    13.25
+   ],
+   [
+    "did",
+    13.55
+   ],
+   [
+    "the",
+    13.74
+   ],
+   [
+    "hard",
+    13.92
+   ],
+   [
+    "pumping",
+    14.17
+   ]
+  ]
+ },
+ {
+  "s": 14.71,
+  "e": 16.1,
+  "text": "so the old one could rest.",
+  "words": [
+   [
+    "so",
+    14.71
+   ],
+   [
+    "the",
+    14.85
+   ],
+   [
+    "old",
+    15.06
+   ],
+   [
+    "one",
+    15.26
+   ],
+   [
+    "could",
+    15.47
+   ],
+   [
+    "rest",
+    15.82
+   ]
+  ]
+ },
+ {
+  "s": 16.4,
+  "e": 18.34,
+  "text": "Two hearts, each keeping its own beat.",
+  "words": [
+   [
+    "two",
+    16.4
+   ],
+   [
+    "hearts",
+    16.59
+   ],
+   [
+    "each",
+    16.98
+   ],
+   [
+    "keeping",
+    17.24
+   ],
+   [
+    "its",
+    17.69
+   ],
+   [
+    "own",
+    17.89
+   ],
+   [
+    "beat",
+    18.08
+   ]
+  ]
+ },
+ {
+  "s": 19.29,
+  "e": 20.38,
+  "text": "Then came the twist.",
+  "words": [
+   [
+    "then",
+    19.29
+   ],
+   [
+    "came",
+    19.56
+   ],
+   [
+    "the",
+    19.84
+   ],
+   [
+    "twist",
+    20.04
+   ]
+  ]
+ },
+ {
+  "s": 20.58,
+  "e": 23.68,
+  "text": "Her anti-rejection drugs were making her seriously ill.",
+  "words": [
+   [
+    "her",
+    20.58
+   ],
+   [
+    "antirejection",
+    20.78
+   ],
+   [
+    "drugs",
+    21.66
+   ],
+   [
+    "were",
+    21.99
+   ],
+   [
+    "making",
+    22.26
+   ],
+   [
+    "her",
+    22.67
+   ],
+   [
+    "seriously",
+    22.87
+   ],
+   [
+    "ill",
+    23.48
+   ]
+  ]
+ },
+ {
+  "s": 23.76,
+  "e": 26.6,
+  "text": "So doctors checked her old heart. It had healed.",
+  "words": [
+   [
+    "so",
+    23.76
+   ],
+   [
+    "doctors",
+    23.91
+   ],
+   [
+    "checked",
+    24.43
+   ],
+   [
+    "her",
+    24.95
+   ],
+   [
+    "old",
+    25.18
+   ],
+   [
+    "heart",
+    25.4
+   ],
+   [
+    "it",
+    25.78
+   ],
+   [
+    "had",
+    25.93
+   ],
+   [
+    "healed",
+    26.15
+   ]
+  ]
+ },
+ {
+  "s": 26.91,
+  "e": 29.43,
+  "text": "They took the spare out, and her own heart took over.",
+  "words": [
+   [
+    "they",
+    26.91
+   ],
+   [
+    "took",
+    27.16
+   ],
+   [
+    "the",
+    27.41
+   ],
+   [
+    "spare",
+    27.59
+   ],
+   [
+    "out",
+    27.9
+   ],
+   [
+    "and",
+    28.08
+   ],
+   [
+    "her",
+    28.26
+   ],
+   [
+    "own",
+    28.45
+   ],
+   [
+    "heart",
+    28.63
+   ],
+   [
+    "took",
+    28.94
+   ],
+   [
+    "over",
+    29.18
+   ]
+  ]
+ },
+ {
+  "s": 30.36,
+  "e": 32.77,
+  "text": "So if you had two hearts, would you keep the spare?",
+  "words": [
+   [
+    "so",
+    30.36
+   ],
+   [
+    "if",
+    30.49
+   ],
+   [
+    "you",
+    30.61
+   ],
+   [
+    "had",
+    30.8
+   ],
+   [
+    "two",
+    30.98
+   ],
+   [
+    "hearts",
+    31.17
+   ],
+   [
+    "would",
+    31.53
+   ],
+   [
+    "you",
+    31.84
+   ],
+   [
+    "keep",
+    32.03
+   ],
+   [
+    "the",
+    32.27
+   ],
+   [
+    "spare",
+    32.46
+   ]
+  ]
+ }
+]

@@ -3071,5 +3071,30 @@
   "qc": "QC PASS (short, 41.3s): -16.0 LUFS, true peak -3.4 dBTP, frozen 0.0%, pauses 0.10-1.00s stdev 0.33",
   "loudness": "-16.0 LUFS integrated, -3.4 dBTP true peak (measured, not heard)",
   "drop": "drop/20261210-stress-brain"
+ },
+ {
+  "date": "2026-12-11",
+  "id": "20261211-two-hearts",
+  "kind": "short",
+  "style": "16-Bit Pixel Odyssey (warm clinic palette: cream walls, dusty teal tiles and RPG windows, brick-red hearts)",
+  "topic": "How can you live with two hearts? (heterotopic 'piggyback' heart transplant: a donor heart is attached beside the patient's own instead of replacing it; Hannah Clark, UK, got one from Sir Magdi Yacoub aged about two (1995/96, reports differ) for heart failure; lived about ten years with both hearts beating; anti-rejection drugs led to a lymphoproliferative cancer, so in Feb 2006 Victor Tsang and Magdi Yacoub's team removed the donor heart (Great Ormond Street) and her own heart, which had recovered, took over; reported in The Lancet 2009 (Scientific American, RNZ, CORDIS))",
+  "title": "How Can You Live 10 Years With 2 Hearts? ❤️",
+  "seconds": 33.8,
+  "words": 105,
+  "voice": "am_fenrir",
+  "proven_by": "Kurzgesagt – In a Nutshell: Could You Have Two Hearts? (Short, 1,084,403 views in 3.7 days, ~295K views/day, published 2026-12-07) - content/reference_signals.json, https://www.youtube.com/watch?v=_ak28Nr7JAU. Zorbly tells it through one real case (the piggyback transplant whose original heart healed); script, visuals and title are its own.",
+  "recipe": "Zorbly winners' 'How can you <verb> <number> ...?' question with 'you' and two numbers (title.py 98, 43 chars); hook states the strange fact in 3 s, turn (the drugs saving her were hurting her; the old heart had healed), RPG yes/no comment question loops back to the hook's two-heart x-ray",
+  "first_frame": "Finished pixel girl in a hospital gown with an x-ray chest window showing two hearts beating out of step (bright donor heart and her smaller dull one), 'DOUBLE / HEARTBEAT' in a teal RPG window at full size; camera drifting from frame 0",
+  "hook_score": 40,
+  "title_score": 98,
+  "sheet_id": null,
+  "style_sample": null,
+  "storyboard": "none (unattended run)",
+  "qc": "QC PASS (short, 33.8s): -16.1 LUFS, true peak -3.0 dBTP, frozen 0.0%, pauses 0.08-0.95s stdev 0.33",
+  "loudness": "-16.1 LUFS integrated, -3.0 dBTP true peak (measured, not heard)",
+  "drop": "drop/20261211-two-hearts",
+  "music": "music_bed.py curious",
+  "source": "atlas",
+  "notes": "05:37 ET body slot. No ready animal/body rows on the sheet (S001 train tracks is machines), so took a proven subject from content/reference_signals.json (Kurzgesagt 'Could You Have Two Hearts?', 1.08M in 3.7 days). Pixel style from pick.py in a new warm clinic/teal palette; hearts as game sprites with HP bars, an RPG surgery menu, a piggyback gag, a two-trace monitor and a YES/NO comment menu. The girl is not named (living private person). Voice rotated af_heart -> am_fenrir. vidIQ out of credits. No storyboard (unattended run)."
  }
 ]
