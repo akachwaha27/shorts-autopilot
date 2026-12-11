@@ -3096,5 +3096,30 @@
   "music": "music_bed.py curious",
   "source": "atlas",
   "notes": "05:37 ET body slot. No ready animal/body rows on the sheet (S001 train tracks is machines), so took a proven subject from content/reference_signals.json (Kurzgesagt 'Could You Have Two Hearts?', 1.08M in 3.7 days). Pixel style from pick.py in a new warm clinic/teal palette; hearts as game sprites with HP bars, an RPG surgery menu, a piggyback gag, a two-trace monitor and a YES/NO comment menu. The girl is not named (living private person). Voice rotated af_heart -> am_fenrir. vidIQ out of credits. No storyboard (unattended run)."
+ },
+ {
+  "date": "2026-12-11",
+  "id": "20261211-pepsi-jet",
+  "kind": "short",
+  "style": "Flat-Vector Science (90s TV-ad palette: peach sky, mustard ground, teal and wood, slate-grey jet)",
+  "topic": "Pepsi's Harrier jet (Leonard v. PepsiCo): 1996 Pepsi Stuff TV ad showed a teen landing a Harrier jet at school, priced at 7,000,000 Pepsi Points; catalog rules needed only 15 real points, the rest could be bought at 10 cents each; John Leonard, a 21-year-old business student, raised money from investors and on 28 Mar 1996 mailed a check for $700,008.50 (incl. $10 shipping); Pepsi returned it, called the jet 'fanciful' and sent coupons; jet worth ~$33M (The Hustle) / $37.4M (Wikipedia); Judge Kimba Wood (S.D.N.Y., 5 Aug 1999) ruled for PepsiCo: an ad is not an offer, no reasonable person would think Pepsi seriously offered a jet, no signed writing; affirmed 2000; Pepsi re-aired the ad at 700,000,000 points with 'just kidding'",
+  "title": "How Could You Buy a $33M Jet With Pepsi? ✈️",
+  "seconds": 41.2,
+  "words": 110,
+  "voice": "af_bella (speed 1.06)",
+  "proven_by": "Pepsi Harrier jet story: Netflix docuseries 'Pepsi, Where's My Jet?' (2022) and many YouTube videos/Shorts on it (e.g. Netflix trailer youtube.com/watch?v=Lf29DQecx7U; 'A Man Bought $700,000 Worth of Pepsi Points For a Harrier Jet...' youtube.com/watch?v=WQjODQmEno8). 1M+ view count NOT confirmed this run: YouTube pages were rate-limited for the fetch tool and vidIQ had 1 credit left. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly winners' 'How could you ...?' question with 'you' and a money number (title.py 84, 43 chars); one-liner story with a turn (fine print makes it cheap -> Pepsi says no -> judge -> 700M points), yes/no comment question loops back to the hook's jet over the can",
+  "first_frame": "Finished slate-grey jump-jet hovering with nozzles down over a giant plain blue 'COLA' can on a mustard ground, 'A JET FOR SODA?' in a yellow pill at full size; hot-air plumes, fizz and camera drift moving from frame 0",
+  "hook_score": 44,
+  "title_score": 84,
+  "sheet_id": null,
+  "style_sample": null,
+  "storyboard": "none (unattended run)",
+  "qc": "QC PASS (short, 41.2s): -16.1 LUFS, true peak -3.6 dBTP, frozen 0.0%, pauses 0.10-0.91s stdev 0.26",
+  "loudness": "-16.1 LUFS integrated, -3.6 dBTP true peak (measured, not heard)",
+  "drop": "drop/20261211-pepsi-jet",
+  "music": "music_bed.py playful",
+  "source": "atlas",
+  "notes": "12:37 ET story-bank slot. Kohima, bin Laden raid, Entebbe, DMZ soldier and Math Olympiad still unconfirmed for 1M+ (per earlier runs); Emu War made, so took the next bank item 'Pepsi's Harrier jet'. Its 1M+ view count could not be confirmed this run either (YouTube fetches rate-limited, vidIQ 1 credit left) - flagged for Ashu. Flat-Vector from pick.py in a new 90s TV-ad palette; generic 'COLA' can and generic jump-jet, no Pepsi logo. Final re-encoded CRF 22 veryfast (48 MB -> 13 MB, QC unchanged)."
  }
 ]
