@@ -378,97 +378,6 @@
     }
   },
   "videos": {
-    "2026-12-02-101": {
-      "topic": {
-        "title": "How do bats not crash into each other in the dark? (Goldshtein, Mazar & Yovel, PNAS 31 Mar 2025: greater mouse-tailed bats, Hula Valley, Israel; trackers logging position every second, some with ultrasonic microphones; ~94% of calls jammed on leaving the cave; within 5 s bats fanned out from the dense core and emitted shorter, weaker, higher-frequency calls, focusing on the bat ahead)",
-        "format": "animated",
-        "angle": "kawaii-anime"
-      },
-      "package": {
-        "title": "How Do Bats Beat 94% Sonar Jamming? \ud83e\udd87",
-        "description": "How do bats not crash into each other in the dark when 94% of their echolocation calls get jammed? Leaving the cave, they spread out and switch to shorter, quieter, higher-pitched calls that focus on the bat right in front.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #bats #science\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#animals",
-          "#bats",
-          "#science"
-        ],
-        "tags": [
-          "how do bats not crash",
-          "bat echolocation",
-          "echolocation jamming",
-          "bats in the dark",
-          "bat swarm",
-          "greater mouse-tailed bat",
-          "how bats see with sound",
-          "animal facts",
-          "bat facts",
-          "science shorts",
-          "kawaii animation",
-          "why don't bats collide",
-          "cocktail party problem bats"
-        ],
-        "category": "27",
-        "pinned_comment": "If you had to fly blind in a crowd, who would you follow? \ud83e\udd87",
-        "thumbnail_text": "BLIND RUSH HOUR",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Your sonar would fail here. Ninety-four percent of these bats' calls get jammed. So why don't they crash? A bat sees by shouting. It squeaks, then listens for the echo. Picture thousands leaving one cave, all shouting at once. Scientists in Israel put tiny trackers and microphones on greater mouse-tailed bats to find out. Within five seconds of leaving the cave, the bats spread out from the packed middle. And they changed their calls: shorter, quieter, and higher pitched. Each bat mostly hears the one in front. It's like driving by watching just the car ahead. So if you flew blind in a crowd, who would you follow?",
-        "key_facts": [
-          "Greater mouse-tailed bats (Rhinopoma microphyllum) were tracked emerging from a cave in Israel's Hula Valley (PNAS, 31 March 2025; Goldshtein, Mazar, Yovel)",
-          "Trackers logged each bat's position every second; some carried ultrasonic microphones recording the bat's soundscape",
-          "About 94% of echolocation calls were jammed as bats left the cave",
-          "Within about five seconds of leaving the cave, jamming dropped significantly as bats fanned out from the dense core while keeping the group structure",
-          "Bats emitted shorter, weaker, higher-frequency calls, interpreted as focusing on the nearest bat ahead to avoid collisions"
-        ],
-        "voice": "af_bella",
-        "format": "animated",
-        "style": "kawaii-anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261201-bat-crowd",
-      "redos": 0,
-      "updated": "2026-12-02T14:37:42.112652+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-02",
-        "name": "2026-12-02-101.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-02",
-        "name": "2026-12-02-101-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:01,570\nYour sonar would fail here.\n\n2\n00:00:01,920 --> 00:00:04,700\nNinety-four percent of these bats' calls get jammed.\n\n3\n00:00:05,130 --> 00:00:06,300\nSo why don't they crash?\n\n4\n00:00:06,780 --> 00:00:08,160\nA bat sees by shouting.\n\n5\n00:00:08,580 --> 00:00:10,760\nIt squeaks, then listens for the echo.\n\n6\n00:00:11,190 --> 00:00:12,980\nPicture thousands leaving one cave,\n\n7\n00:00:13,370 --> 00:00:14,590\nall shouting at once.\n\n8\n00:00:14,940 --> 00:00:18,570\nScientists in Israel put tiny trackers and microphones\n\n9\n00:00:18,840 --> 00:00:21,240\non greater mouse-tailed bats to find out.\n\n10\n00:00:21,660 --> 00:00:23,620\nWithin five seconds of leaving the cave,\n\n11\n00:00:24,030 --> 00:00:26,010\nthe bats spread out from the packed middle.\n\n12\n00:00:26,360 --> 00:00:27,510\nAnd they changed their calls:\n\n13\n00:00:27,900 --> 00:00:29,900\nshorter, quieter, and higher pitched.\n\n14\n00:00:30,280 --> 00:00:32,290\nEach bat mostly hears the one in front.\n\n15\n00:00:32,740 --> 00:00:35,500\nIt's like driving by watching just the car ahead.\n\n16\n00:00:35,890 --> 00:00:37,630\nSo if you flew blind in a crowd,\n\n17\n00:00:38,060 --> 00:00:38,890\nwho would you follow?\n\n",
-      "tg_msg": 1272,
-      "approved_by": "auto",
-      "description_full": "How do bats not crash into each other in the dark when 94% of their echolocation calls get jammed? Leaving the cave, they spread out and switch to shorter, quieter, higher-pitched calls that focus on the bat right in front.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #bats #science\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #animals #bats #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/TlVPVJfD-vw",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "skipped (not configured)"
-        ],
-        "Facebook": [
-          null,
-          "skipped (not configured)"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-02T14:37:42.112667+00:00",
-      "slot": "2026-12-03T02:15:00+00:00"
-    },
     "2026-12-02-102": {
       "topic": {
         "title": "Why Britain declared war in 1939 but didn't fight for 8 months (Phoney War: Germany invaded Poland 1 Sep 1939; UK declared war 3 Sep, France hours later; Saar Offensive from 7 Sep: French advanced up to 8 km, took ~12 villages, Gamelin ordered withdrawal 21 Sep, last troops out 17 Oct; RAF propaganda leaflet flights jokingly called 'pamphlet raids' / 'Confetti War' by the British press; Allies chose a defensive posture, were building up forces, and feared retaliation bombing of cities; Leo Amery suggested burning the Black Forest's ammunition dumps, Air Secretary Kingsley Wood reportedly said it was 'private property'; ended 10 May 1940 with the German offensive in the west)",
@@ -2353,7 +2262,7 @@
       "source": "claude",
       "branch": "drop/20261207-fly-swat",
       "redos": 0,
-      "updated": "2026-12-07T14:11:13.600942+00:00",
+      "updated": "2026-12-11T07:14:27.025349+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Flat-Vector Science (warm kitchen palette) style). Voice: Kokoro text-to-speech."
       ],
@@ -2377,12 +2286,12 @@
           "private"
         ],
         "Instagram": [
-          null,
-          "waits until public on YouTube"
+          "https://www.instagram.com/reel/DgzKrvOIM6p/",
+          "published"
         ],
         "Facebook": [
-          null,
-          "waits until public on YouTube"
+          "https://www.facebook.com/reel/1025660959978048",
+          "published"
         ],
         "TikTok": [
           null,
@@ -2390,7 +2299,12 @@
         ]
       },
       "uploaded_at": "2026-12-07T14:11:13.600958+00:00",
-      "slot": "2026-12-08T17:15:00+00:00"
+      "slot": "2026-12-08T17:15:00+00:00",
+      "crosspost_tries": {
+        "Instagram": 2,
+        "Facebook": 1
+      },
+      "crosspost_done": "2026-12-11T07:14:27.025333+00:00"
     },
     "2026-12-07-102": {
       "topic": {
@@ -3194,12 +3108,12 @@
         "format": "animated",
         "style": "Data Storytelling (muted dusk-paper palette)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261210-emu-war",
       "redos": 0,
-      "updated": "2026-12-10T19:15:32.719507+00:00",
+      "updated": "2026-12-11T07:13:22.945975+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Data Storytelling (muted dusk-paper palette) style). Voice: Kokoro text-to-speech."
       ],
@@ -3214,7 +3128,99 @@
         "name": "2026-12-10-101-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:04,700\nHow do you lose a war to emus? Australia did, in 1932.\n\n2\n00:00:05,130 --> 00:00:08,340\nAbout twenty thousand of them had stormed the wheat fields.\n\n3\n00:00:08,600 --> 00:00:11,760\nFarmers, many of them ex-soldiers, asked for help.\n\n4\n00:00:11,950 --> 00:00:15,870\nSo the army sent three men, two machine guns and ten thousand bullets.\n\n5\n00:00:16,030 --> 00:00:19,670\nFirst ambush? A thousand emus walked right into range.\n\n6\n00:00:20,450 --> 00:00:21,890\nThen a gun jammed.\n\n7\n00:00:22,160 --> 00:00:24,510\nThe birds split into tiny groups and ran.\n\n8\n00:00:24,680 --> 00:00:29,130\nAfter a month, the major counted nine hundred and eighty-six birds.\n\n9\n00:00:29,440 --> 00:00:31,800\nTen bullets for every single one.\n\n10\n00:00:32,470 --> 00:00:36,020\nThe major said emus could face machine guns like tanks.\n\n11\n00:00:36,940 --> 00:00:40,000\nThe army went home. Farmers got bounties instead.\n\n12\n00:00:40,130 --> 00:00:43,000\nSo did the emus really win? Tell me below.\n\n",
-      "tg_msg": 1400
+      "tg_msg": 1400,
+      "approved_by": "auto",
+      "description_full": "How did 20,000 emus beat the Australian army in the Great Emu War of 1932, when soldiers came with two machine guns and 10,000 bullets?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #history #emuwar #australia\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #history #emuwar #australia\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Data Storytelling (muted dusk-paper palette) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/A1d_eWGEM_8",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-11T07:13:22.945993+00:00",
+      "slot": "2026-12-11T17:15:00+00:00"
+    },
+    "2026-12-11-101": {
+      "topic": {
+        "title": "How does stress rewire your brain? (Vyas, Mitra, Shankaranarayana Rao & Chattarji, J Neurosci 2002 22(15):6810, NCBS Bangalore: rats, chronic immobilization stress 2 h/day for 10 days; hippocampal CA3 apical dendritic length -29% in long-shaft neurons; basolateral amygdala pyramidal neurons' total dendritic length +25% (median 1330->1666 um); open-arm entries fell 40.9%->24.9% (more anxiety). Vyas, Pillai & Chattarji, Neuroscience 2004 128(4):667: after 21 days stress-free recovery CA3 atrophy reversed, BLA hypertrophy and anxiety persisted)",
+        "format": "animated",
+        "angle": "Chalkboard Lesson (classic green slate, white/yellow/pink chalk)"
+      },
+      "package": {
+        "title": "How Does Stress Shrink Your Memory Wiring 29%? \ud83e\udde0",
+        "description": "How does stress change your brain? In rats stressed 10 days, memory-center nerve branches shrank almost a third while fear-center branches grew 25% and stayed big after 3 weeks of rest.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #brain #science #stress\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#brain",
+          "#science",
+          "#stress"
+        ],
+        "tags": [
+          "stress",
+          "brain",
+          "stress and the brain",
+          "how stress changes your brain",
+          "hippocampus",
+          "amygdala",
+          "cortisol",
+          "fear",
+          "memory",
+          "neuroscience",
+          "brain facts",
+          "science shorts",
+          "chronic stress",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Be honest: which one is winning in your head right now, memory or fear? \ud83e\udde0",
+        "thumbnail_text": "FEAR +25%",
+        "hook_text": "Stress can shrink your memory wiring by almost a third, and grow your fear center.",
+        "primary_keyword": "",
+        "script": "Stress can shrink your memory wiring by almost a third, and grow your fear center. Scared? Your body dumps cortisol. Heart racing. Muscles tight. Great for a minute. But what if it never switches off? Scientists in India stressed rats two hours a day, for ten days. In the hippocampus, the memory hub, nerve branches shrank. But in the amygdala, your fear alarm, the branches grew. A quarter longer. And the rats got jumpier. Then, three weeks off. Zero stress. The memory branches grew back. The fear branches? Still big. So the memory heals, but the fear stays. Which one's winning in your head right now? Memory, or fear?",
+        "key_facts": [
+          "Rats under chronic immobilization stress, 2 h/day for 10 days (Vyas et al. 2002)",
+          "Hippocampal CA3 apical dendrite length fell 29%",
+          "Basolateral amygdala pyramidal dendrite length rose ~25%",
+          "Anxiety rose (fewer open-arm entries)",
+          "After 21 stress-free days the hippocampal shrinkage reversed; amygdala growth and anxiety did not (Vyas, Pillai & Chattarji 2004)"
+        ],
+        "voice": "af_heart",
+        "format": "animated",
+        "style": "Chalkboard Lesson (classic green slate, white/yellow/pink chalk)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261210-stress-brain",
+      "redos": 0,
+      "updated": "2026-12-11T07:08:56.897545+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Chalkboard Lesson (classic green slate, white/yellow/pink chalk) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-11",
+        "name": "2026-12-11-101.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-11",
+        "name": "2026-12-11-101-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:05,160\nStress can shrink your memory wiring by almost a third, and grow your fear center.\n\n2\n00:00:05,800 --> 00:00:07,750\nScared? Your body dumps cortisol.\n\n3\n00:00:08,400 --> 00:00:11,020\nHeart racing. Muscles tight. Great for a minute.\n\n4\n00:00:11,140 --> 00:00:12,790\nBut what if it never switches off?\n\n5\n00:00:13,340 --> 00:00:17,040\nScientists in India stressed rats two hours a day, for ten days.\n\n6\n00:00:17,890 --> 00:00:21,100\nIn the hippocampus, the memory hub, nerve branches shrank.\n\n7\n00:00:22,100 --> 00:00:24,190\nBut in the amygdala, your fear alarm,\n\n8\n00:00:24,190 --> 00:00:26,280\nthe branches grew. A quarter longer.\n\n9\n00:00:26,380 --> 00:00:27,710\nAnd the rats got jumpier.\n\n10\n00:00:27,900 --> 00:00:29,970\nThen, three weeks off. Zero stress.\n\n11\n00:00:30,170 --> 00:00:31,880\nThe memory branches grew back.\n\n12\n00:00:32,800 --> 00:00:34,690\nThe fear branches? Still big.\n\n13\n00:00:34,830 --> 00:00:37,030\nSo the memory heals, but the fear stays.\n\n14\n00:00:37,150 --> 00:00:40,300\nWhich one's winning in your head right now? Memory, or fear?\n\n",
+      "tg_msg": 1402
     }
   },
   "history": [
@@ -3293,7 +3299,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-12-10",
+  "cleanup_day": "2026-12-11",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -3513,10 +3519,11 @@
     "drop/20261208-fordow-bomb": "2026-12-09-101",
     "drop/20261208-pistol-shrimp": "2026-12-09-102",
     "drop/20261209-hornbill-headbutt": "2026-12-09-103",
-    "drop/20261210-emu-war": "2026-12-10-101"
+    "drop/20261210-emu-war": "2026-12-10-101",
+    "drop/20261210-stress-brain": "2026-12-11-101"
   },
-  "refs_day": "2026-12-10",
-  "carousel_day": "2026-12-10",
+  "refs_day": "2026-12-11",
+  "carousel_day": "2026-12-11",
   "xpost_tries": {
     "2026-11-17-101": {
       "Instagram": 2,
@@ -3537,7 +3544,7 @@
     "2026-10-29-104": {},
     "2026-11-01-105": {},
     "2026-11-08-102": {
-      "Instagram": 1,
+      "Instagram": 2,
       "Facebook": 1
     }
   },
@@ -3566,17 +3573,16 @@
     "2026-11-20-104": "2026-12-10T04:05:30.750035+00:00"
   },
   "xpost_slots": {
-    "2026-12-08": [
-      "03:30",
-      "14:30"
-    ],
     "2026-12-09": [
       "00:00",
       "12:30"
     ],
     "2026-12-10": [
       "03:30"
+    ],
+    "2026-12-11": [
+      "06:30"
     ]
   },
-  "xpost_backlog_last": "2026-12-10T04:01:54.928755+00:00"
+  "xpost_backlog_last": "2026-12-11T07:12:25.668016+00:00"
 }
