@@ -1,0 +1,54 @@
+{
+ "kind": "short",
+ "title": "Why Do You Feed Mites 500M Skin Cells a Day? 🛏️",
+ "description": "Why do dust mites live in your bed and eat your dead skin? You shed about 500 million skin cells a day, yet most house dust isn't skin at all: over 60% comes in from outside.\n\nFollow Zorbly for a new mystery every day.\n\nSources: https://www.sciencedaily.com/releases/2009/10/091028114023.htm https://www.livescience.com/32337-is-house-dust-mostly-dead-skin.html https://www.lung.org/clean-air/at-home/indoor-air-pollutants/dust-mites\n\nAnimated in the Copperplate Engraving style.\n\n#shorts #dustmites #science #humanbody",
+ "hashtags": [
+  "#shorts",
+  "#dustmites",
+  "#science",
+  "#humanbody"
+ ],
+ "tags": [
+  "dust mites",
+  "dust mites in bed",
+  "what is dust made of",
+  "is dust dead skin",
+  "house dust",
+  "skin cells shed per day",
+  "dust mite allergy",
+  "why do i sneeze",
+  "how often to wash pillowcase",
+  "microscopic animals",
+  "science shorts",
+  "human body facts",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: when did you last wash your pillowcase? 🛏️",
+ "thumbnail_text": "YOUR PILLOW IS ALIVE",
+ "style": "Copperplate Engraving (natural-history microscope plate: cream laid paper, warm near-black burin line, amber wash on the mite, madder stamps)",
+ "topic": "Why do you feed mites 500M skin cells a day? (house dust: >60% comes from outdoors, Layton & Beamer, Univ. of Arizona 2009; adults shed ~500 million skin cells a day (ACS via Live Science); house dust mites ~0.5 mm, eight legs, eat skin flakes, up to millions in a mattress, don't drink but absorb moisture from the air; allergy comes mainly from proteins in their feces)",
+ "script": "Your bed can hold millions of tiny animals that eat your skin. They live in your dust. And you probably think dust is mostly dead skin, right? Nope. In one Arizona study, over sixty percent of house dust came in from outside. Soil. Pollen. Whatever's on your shoes. But you still shed about five hundred million skin cells a day. And that's dinner. Dust mites. Eight legs, half a millimetre long. They never drink. They soak water straight out of the air. And that itchy sneeze? Not the mites. Their poop. So be honest. When did you last wash your pillowcase?",
+ "key_facts": [
+  "Over 60% of house dust originates outdoors (Layton & Beamer, University of Arizona, 2009)",
+  "Adults shed about 500 million skin cells a day (American Chemical Society, via Live Science)",
+  "Dust mites are about half a millimetre long, have eight legs and feed on skin flakes",
+  "Dust mites do not drink water; they absorb moisture from the air (American Lung Association)",
+  "Mite allergy comes from proteins in their feces, urine and decaying bodies (American Lung Association)"
+ ],
+ "sources": [
+  "https://www.sciencedaily.com/releases/2009/10/091028114023.htm",
+  "https://www.livescience.com/32337-is-house-dust-mostly-dead-skin.html",
+  "https://www.lung.org/clean-air/at-home/indoor-air-pollutants/dust-mites",
+  "https://entomology.mgcafe.uky.edu/ef646"
+ ],
+ "category": "27",
+ "proven_by": "Kurzgesagt – In a Nutshell: Dust Is Not What You Think (Short, 3,123,870 views, published 2026-08-27, 2.4x channel median) - content/reference_signals.json, https://www.youtube.com/watch?v=YqAI0oqtt7w. Zorbly tells it through the dust mite eating your skin; script, visuals and title are its own.",
+ "voice": "am_michael",
+ "recipe": "Zorbly winners' 'Why do you <verb> <number> ...?' question with 'you' and a big number (title.py 100, 47 chars), riding Kurzgesagt's 3.1M dust Short with a different angle (the mites); hook names the creature in 3 s, turn (dust is mostly NOT skin), surprising details (mites never drink; the allergy is their poop), comment question loops back to the pillow",
+ "first_frame": "A finished, huge engraved dust mite (amber wash, eight legs walking, mouthparts chewing a skin flake) on woven pillow fabric filling the frame, with 'YOUR PILLOW / is alive' at full size on a paper band",
+ "hook": "Your bed can hold millions of tiny animals that eat your skin.",
+ "hook_score": 42,
+ "title_score": 100,
+ "sheet_id": null,
+ "style_sample": null
+}

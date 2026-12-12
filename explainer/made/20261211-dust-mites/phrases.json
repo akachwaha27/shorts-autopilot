@@ -1,0 +1,497 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.61,
+  "text": "Your bed can hold millions of tiny animals that eat your skin.",
+  "words": [
+   [
+    "your",
+    0.25
+   ],
+   [
+    "bed",
+    0.52
+   ],
+   [
+    "can",
+    0.72
+   ],
+   [
+    "hold",
+    0.92
+   ],
+   [
+    "millions",
+    1.19
+   ],
+   [
+    "of",
+    1.73
+   ],
+   [
+    "tiny",
+    1.86
+   ],
+   [
+    "animals",
+    2.13
+   ],
+   [
+    "that",
+    2.61
+   ],
+   [
+    "eat",
+    2.87
+   ],
+   [
+    "your",
+    3.08
+   ],
+   [
+    "skin",
+    3.35
+   ]
+  ]
+ },
+ {
+  "s": 3.84,
+  "e": 5.18,
+  "text": "They live in your dust.",
+  "words": [
+   [
+    "they",
+    3.84
+   ],
+   [
+    "live",
+    4.14
+   ],
+   [
+    "in",
+    4.44
+   ],
+   [
+    "your",
+    4.59
+   ],
+   [
+    "dust",
+    4.88
+   ]
+  ]
+ },
+ {
+  "s": 5.34,
+  "e": 8.52,
+  "text": "And you probably think dust is mostly dead skin, right?",
+  "words": [
+   [
+    "and",
+    5.34
+   ],
+   [
+    "you",
+    5.55
+   ],
+   [
+    "probably",
+    5.77
+   ],
+   [
+    "think",
+    6.35
+   ],
+   [
+    "dust",
+    6.71
+   ],
+   [
+    "is",
+    7.0
+   ],
+   [
+    "mostly",
+    7.15
+   ],
+   [
+    "dead",
+    7.58
+   ],
+   [
+    "skin",
+    7.87
+   ],
+   [
+    "right",
+    8.16
+   ]
+  ]
+ },
+ {
+  "s": 9.39,
+  "e": 10.0,
+  "text": "Nope.",
+  "words": [
+   [
+    "nope",
+    9.39
+   ]
+  ]
+ },
+ {
+  "s": 10.24,
+  "e": 15.81,
+  "text": "In one Arizona study, over sixty percent of house dust came in from outside.",
+  "words": [
+   [
+    "in",
+    10.24
+   ],
+   [
+    "one",
+    10.42
+   ],
+   [
+    "arizona",
+    10.69
+   ],
+   [
+    "study",
+    11.33
+   ],
+   [
+    "over",
+    11.79
+   ],
+   [
+    "sixty",
+    12.15
+   ],
+   [
+    "percent",
+    12.61
+   ],
+   [
+    "of",
+    13.25
+   ],
+   [
+    "house",
+    13.43
+   ],
+   [
+    "dust",
+    13.89
+   ],
+   [
+    "came",
+    14.25
+   ],
+   [
+    "in",
+    14.62
+   ],
+   [
+    "from",
+    14.8
+   ],
+   [
+    "outside",
+    15.17
+   ]
+  ]
+ },
+ {
+  "s": 16.34,
+  "e": 18.41,
+  "text": "Soil. Pollen. Whatever's on your shoes.",
+  "words": [
+   [
+    "soil",
+    16.34
+   ],
+   [
+    "pollen",
+    16.62
+   ],
+   [
+    "whatevers",
+    17.03
+   ],
+   [
+    "on",
+    17.66
+   ],
+   [
+    "your",
+    17.79
+   ],
+   [
+    "shoes",
+    18.07
+   ]
+  ]
+ },
+ {
+  "s": 18.56,
+  "e": 22.14,
+  "text": "But you still shed about five hundred million skin cells a day.",
+  "words": [
+   [
+    "but",
+    18.56
+   ],
+   [
+    "you",
+    18.78
+   ],
+   [
+    "still",
+    18.99
+   ],
+   [
+    "shed",
+    19.34
+   ],
+   [
+    "about",
+    19.62
+   ],
+   [
+    "five",
+    19.97
+   ],
+   [
+    "hundred",
+    20.25
+   ],
+   [
+    "million",
+    20.74
+   ],
+   [
+    "skin",
+    21.23
+   ],
+   [
+    "cells",
+    21.51
+   ],
+   [
+    "a",
+    21.86
+   ],
+   [
+    "day",
+    21.93
+   ]
+  ]
+ },
+ {
+  "s": 22.98,
+  "e": 23.98,
+  "text": "And that's dinner.",
+  "words": [
+   [
+    "and",
+    22.98
+   ],
+   [
+    "thats",
+    23.2
+   ],
+   [
+    "dinner",
+    23.55
+   ]
+  ]
+ },
+ {
+  "s": 24.27,
+  "e": 27.02,
+  "text": "Dust mites. Eight legs, half a millimetre long.",
+  "words": [
+   [
+    "dust",
+    24.27
+   ],
+   [
+    "mites",
+    24.57
+   ],
+   [
+    "eight",
+    24.94
+   ],
+   [
+    "legs",
+    25.31
+   ],
+   [
+    "half",
+    25.61
+   ],
+   [
+    "a",
+    25.91
+   ],
+   [
+    "millimetre",
+    25.98
+   ],
+   [
+    "long",
+    26.73
+   ]
+  ]
+ },
+ {
+  "s": 27.15,
+  "e": 30.02,
+  "text": "They never drink. They soak water straight out of the air.",
+  "words": [
+   [
+    "they",
+    27.15
+   ],
+   [
+    "never",
+    27.4
+   ],
+   [
+    "drink",
+    27.71
+   ],
+   [
+    "they",
+    28.02
+   ],
+   [
+    "soak",
+    28.27
+   ],
+   [
+    "water",
+    28.52
+   ],
+   [
+    "straight",
+    28.83
+   ],
+   [
+    "out",
+    29.33
+   ],
+   [
+    "of",
+    29.52
+   ],
+   [
+    "the",
+    29.64
+   ],
+   [
+    "air",
+    29.83
+   ]
+  ]
+ },
+ {
+  "s": 30.2,
+  "e": 32.57,
+  "text": "And that itchy sneeze? Not the mites.",
+  "words": [
+   [
+    "and",
+    30.2
+   ],
+   [
+    "that",
+    30.44
+   ],
+   [
+    "itchy",
+    30.77
+   ],
+   [
+    "sneeze",
+    31.18
+   ],
+   [
+    "not",
+    31.67
+   ],
+   [
+    "the",
+    31.92
+   ],
+   [
+    "mites",
+    32.17
+   ]
+  ]
+ },
+ {
+  "s": 33.45,
+  "e": 34.26,
+  "text": "Their poop.",
+  "words": [
+   [
+    "their",
+    33.45
+   ],
+   [
+    "poop",
+    33.9
+   ]
+  ]
+ },
+ {
+  "s": 34.36,
+  "e": 37.87,
+  "text": "So be honest. When did you last wash your pillowcase?",
+  "words": [
+   [
+    "so",
+    34.36
+   ],
+   [
+    "be",
+    34.52
+   ],
+   [
+    "honest",
+    34.69
+   ],
+   [
+    "when",
+    35.19
+   ],
+   [
+    "did",
+    35.53
+   ],
+   [
+    "you",
+    35.78
+   ],
+   [
+    "last",
+    36.03
+   ],
+   [
+    "wash",
+    36.37
+   ],
+   [
+    "your",
+    36.7
+   ],
+   [
+    "pillowcase",
+    37.04
+   ]
+  ]
+ }
+]

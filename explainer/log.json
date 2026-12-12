@@ -3121,5 +3121,27 @@
   "music": "music_bed.py playful",
   "source": "atlas",
   "notes": "12:37 ET story-bank slot. Kohima, bin Laden raid, Entebbe, DMZ soldier and Math Olympiad still unconfirmed for 1M+ (per earlier runs); Emu War made, so took the next bank item 'Pepsi's Harrier jet'. Its 1M+ view count could not be confirmed this run either (YouTube fetches rate-limited, vidIQ 1 credit left) - flagged for Ashu. Flat-Vector from pick.py in a new 90s TV-ad palette; generic 'COLA' can and generic jump-jet, no Pepsi logo. Final re-encoded CRF 22 veryfast (48 MB -> 13 MB, QC unchanged)."
+ },
+ {
+  "date": "2026-12-11",
+  "id": "20261211-dust-mites",
+  "kind": "short",
+  "style": "Copperplate Engraving (natural-history microscope plate: cream laid paper, warm near-black burin line, amber wash on the mite, madder stamps)",
+  "topic": "Why do you feed mites 500M skin cells a day? (house dust: >60% comes from outdoors, Layton & Beamer, Univ. of Arizona 2009; adults shed ~500 million skin cells a day (ACS via Live Science); house dust mites ~0.5 mm, eight legs, eat skin flakes, up to millions in a mattress, don't drink but absorb moisture from the air; allergy comes mainly from proteins in their feces)",
+  "title": "Why Do You Feed Mites 500M Skin Cells a Day? 🛏️",
+  "seconds": 38.9,
+  "words": 101,
+  "voice": "am_michael",
+  "proven_by": "Kurzgesagt – In a Nutshell: Dust Is Not What You Think (Short, 3,123,870 views, published 2026-08-27, 2.4x channel median) - content/reference_signals.json, https://www.youtube.com/watch?v=YqAI0oqtt7w. Zorbly tells it through the dust mite eating your skin; script, visuals and title are its own.",
+  "recipe": "Zorbly winners' 'Why do you <verb> <number> ...?' question with 'you' and a big number (title.py 100, 47 chars), riding Kurzgesagt's 3.1M dust Short with a different angle (the mites); hook names the creature in 3 s, turn (dust is mostly NOT skin), surprising details (mites never drink; the allergy is their poop), comment question loops back to the pillow",
+  "first_frame": "A finished, huge engraved dust mite (amber wash, eight legs walking, mouthparts chewing a skin flake) on woven pillow fabric filling the frame, with 'YOUR PILLOW / is alive' at full size on a paper band",
+  "hook_score": 42,
+  "title_score": 100,
+  "sheet_id": null,
+  "storyboard": "none (unattended run)",
+  "qc": "QC PASS (short, 38.9s): -16.2 LUFS, true peak -3.4 dBTP, frozen 0.0%, sentence pauses 0.10-0.88 s stdev 0.30",
+  "loudness": "-16.2 LUFS integrated, -3.4 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop_branch": "drop/20261211-dust-mites"
  }
 ]
