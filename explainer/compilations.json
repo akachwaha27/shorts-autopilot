@@ -60,7 +60,28 @@
     "20261110-hummingbird-torpor"
    ],
    "drop": "drop/20261205-comp-animal-mysteries"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "20261212-comp-animal-superpowers",
+   "title": "12 Animal Superpowers That Sound Fake",
+   "theme": "animal superpowers",
+   "shorts": [
+    "20261207-fly-swat",
+    "20261120-hamster-cheeks",
+    "20261119-shark-swim",
+    "20261116-penguin-waddle",
+    "20261115-mantis-shrimp-punch",
+    "20261115-pill-bug",
+    "20261207-elephant-trunk",
+    "20261116-antarctic-fish",
+    "20261117-duck-feet",
+    "20261110-dog-head-tilt",
+    "20261112-polar-bear-skin",
+    "20261111-octopus-hearts"
+   ],
+   "drop": "drop/20261212-comp-animal-superpowers"
   }
  ],
- "notes": "Shorts listed here are used; skip them in future compilations. 20261029-onion-tears and 20261027-ear-pop were skipped on 2026-11-28 because their GitHub releases (videos-2026-10-29, videos-2026-10-28) no longer exist, so the original audio track can't be downloaded. 2026-12-05: 20261026-bat-sleep, 20261030-hippo-sweat and 20261104-anteater-no-teeth skipped because their releases (videos-2026-10-26, -10-30, -11-04) no longer exist."
+ "notes": "Shorts listed here are used; skip them in future compilations. 20261029-onion-tears and 20261027-ear-pop were skipped on 2026-11-28 because their GitHub releases (videos-2026-10-29, videos-2026-10-28) no longer exist, so the original audio track can't be downloaded. 2026-12-05: 20261026-bat-sleep, 20261030-hippo-sweat and 20261104-anteater-no-teeth skipped because their releases (videos-2026-10-26, -10-30, -11-04) no longer exist. 2026-12-12: releases before videos-2026-11-08 no longer exist, so every Short dated before Nov 8 (popcorn, apple browning, dog wet nose, etc.) can't be used; Kawaii Anime, Synthwave and neon Shorts excluded (Dec 5 rule)."
 }

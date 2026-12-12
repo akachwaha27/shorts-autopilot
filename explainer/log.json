@@ -3166,5 +3166,38 @@
   "loudness": "-16.2 LUFS, true peak -3.2 dBTP (measured, not heard)",
   "qc": "QC PASS (short, 31.5s): -16.2 LUFS, TP -3.2 dBTP, frozen 0.0%, sentence pauses 0.14-0.99 s (stdev 0.29)",
   "note": "no storyboard step (unattended run); 05:37 slot -> animal explainer; train-tracks sheet row S001 skipped (not animal/body, 1M proof not checked); Lemo-Opuscar one-line style, own Canvas line renderer (no engine shipped)"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "20261212-comp-animal-superpowers",
+  "kind": "long",
+  "format": "compilation",
+  "style": "Compilation: 16-Bit Pixel Odyssey, Brick Toy, Copperplate Engraving, Cut-Paper Diorama, Data Storytelling, Flat-Vector Science, Isometric Picture Book, Low-Poly Faceted, Pictogram Motion, Whiteboard Explainer",
+  "topic": "Compilation: 12 animal-superpower Shorts",
+  "title": "12 Animal Superpowers That Sound Fake",
+  "seconds": 596.6,
+  "words": null,
+  "chapters": 12,
+  "shorts": [
+   "20261207-fly-swat",
+   "20261120-hamster-cheeks",
+   "20261119-shark-swim",
+   "20261116-penguin-waddle",
+   "20261115-mantis-shrimp-punch",
+   "20261115-pill-bug",
+   "20261207-elephant-trunk",
+   "20261116-antarctic-fish",
+   "20261117-duck-feet",
+   "20261110-dog-head-tilt",
+   "20261112-polar-bear-skin",
+   "20261111-octopus-hearts"
+  ],
+  "proven_by": "Zorbly's own top unused public Shorts by views (archive/videos.json youtube_stats, 105-989 views each); compilation shape proven by '15 Animal Facts That Sound Fake'",
+  "recipe": "'<N> Animal X That Sound Fake' listicle compilation, best-viewed Short first",
+  "title_score": 100,
+  "loudness": "-16.2 LUFS integrated, -3.0 dBTP true peak (measured, not heard)",
+  "qc": "QC PASS (long, 596.6s): frozen 0.6%, 5 stretches >= 0.5 s",
+  "drop": "drop/20261212-comp-animal-superpowers",
+  "notes": "Saturday compilation, unattended run. 12 unused public animal Shorts by views (no Kawaii/Synthwave/neon), each story.js re-laid out natively for 1920x1080 by 4 parallel subagents (11-23 test frames each), full render, muxed with the original Short's audio from its GitHub release, concatenated best-viewed first, 92.2 MB. First QC failed (14% frozen, inherited from pre-Dec-6 Shorts): fixed with a slow post-render camera drift on 9 Shorts; mantis strike zoom showed a black strip below the reef (fixed by clamping the zoom target)."
  }
 ]
