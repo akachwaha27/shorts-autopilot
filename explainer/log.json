@@ -3143,5 +3143,28 @@
   "loudness": "-16.2 LUFS integrated, -3.4 dBTP (measured, not heard)",
   "style_sample": null,
   "drop_branch": "drop/20261211-dust-mites"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "20261212-headless-roach",
+  "kind": "short",
+  "style": "One-line Drawing (warm white paper, warm-black ink, one blue accent for the water drop)",
+  "topic": "Why can a cockroach live about a week without its head? (breathes passively through spiracles along the body, no need for the head; low-pressure open circulation, so the neck wound clots and it doesn't bleed out; walking and reflexes run by ganglia ('mini brains') in each body segment; dies of thirst/starvation because it can't drink; the severed head's antennae can keep moving for hours (Science Focus, WorldAtlas, Scientific American 2007 / Joseph Kunkel))",
+  "title": "How Can a Cockroach Live 7 Days Without a Head? 🪳",
+  "seconds": 31.5,
+  "words": 92,
+  "voice": "af_heart",
+  "proven_by": "Zack D. Films Short 'How Cockroaches Live Without Their Head 😯' (Zack D. Films' Short median in content/reference_signals.json is ~4.3M views); also Dr. Binocs / Peekaboo Kidz 'Creepiest Insect: How Cockroach Can Live Without Its Head' and many cockroach-headless Shorts. Exact view count NOT confirmed this run: vidIQ had 1 credit and YouTube pages could not be fetched. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly winners' 'How can ... you'-style question with a number (title.py 98, 49 chars); spoken hook is the Why-question itself (hookscore 48); a turn (you breathe with your nose -> it doesn't), loop ending back to the hook's headless roach with a yes/no comment question",
+  "first_frame": "Finished one-line cockroach (head on, antennae up) large and centred on warm paper with 'No head? No problem.' in big handwriting at full opacity; legs scuttle, antennae wave and the camera drifts from frame 0; the head pops off at 2.6 s",
+  "hook": "Why doesn't a cockroach die when you take its head off?",
+  "hook_score": 48,
+  "title_score": 98,
+  "sheet_id": null,
+  "drop": "drop/20261212-headless-roach",
+  "style_sample": null,
+  "loudness": "-16.2 LUFS, true peak -3.2 dBTP (measured, not heard)",
+  "qc": "QC PASS (short, 31.5s): -16.2 LUFS, TP -3.2 dBTP, frozen 0.0%, sentence pauses 0.14-0.99 s (stdev 0.29)",
+  "note": "no storyboard step (unattended run); 05:37 slot -> animal explainer; train-tracks sheet row S001 skipped (not animal/body, 1M proof not checked); Lemo-Opuscar one-line style, own Canvas line renderer (no engine shipped)"
  }
 ]

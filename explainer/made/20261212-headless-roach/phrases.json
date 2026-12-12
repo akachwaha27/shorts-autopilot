@@ -1,0 +1,447 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.8,
+  "text": "Why doesn't a cockroach die when you take its head off?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "doesnt",
+    0.43
+   ],
+   [
+    "a",
+    0.78
+   ],
+   [
+    "cockroach",
+    0.84
+   ],
+   [
+    "die",
+    1.38
+   ],
+   [
+    "when",
+    1.56
+   ],
+   [
+    "you",
+    1.79
+   ],
+   [
+    "take",
+    1.97
+   ],
+   [
+    "its",
+    2.21
+   ],
+   [
+    "head",
+    2.39
+   ],
+   [
+    "off",
+    2.63
+   ]
+  ]
+ },
+ {
+  "s": 3.32,
+  "e": 5.28,
+  "text": "It just keeps walking. For about a week.",
+  "words": [
+   [
+    "it",
+    3.32
+   ],
+   [
+    "just",
+    3.44
+   ],
+   [
+    "keeps",
+    3.69
+   ],
+   [
+    "walking",
+    4.01
+   ],
+   [
+    "for",
+    4.45
+   ],
+   [
+    "about",
+    4.64
+   ],
+   [
+    "a",
+    4.96
+   ],
+   [
+    "week",
+    5.02
+   ]
+  ]
+ },
+ {
+  "s": 5.46,
+  "e": 7.21,
+  "text": "You breathe through your nose and mouth.",
+  "words": [
+   [
+    "you",
+    5.46
+   ],
+   [
+    "breathe",
+    5.62
+   ],
+   [
+    "through",
+    5.99
+   ],
+   [
+    "your",
+    6.36
+   ],
+   [
+    "nose",
+    6.57
+   ],
+   [
+    "and",
+    6.78
+   ],
+   [
+    "mouth",
+    6.94
+   ]
+  ]
+ },
+ {
+  "s": 8.2,
+  "e": 8.95,
+  "text": "It doesn't.",
+  "words": [
+   [
+    "it",
+    8.2
+   ],
+   [
+    "doesnt",
+    8.39
+   ]
+  ]
+ },
+ {
+  "s": 9.21,
+  "e": 11.73,
+  "text": "It breathes through tiny holes along its sides.",
+  "words": [
+   [
+    "it",
+    9.21
+   ],
+   [
+    "breathes",
+    9.34
+   ],
+   [
+    "through",
+    9.86
+   ],
+   [
+    "tiny",
+    10.31
+   ],
+   [
+    "holes",
+    10.57
+   ],
+   [
+    "along",
+    10.89
+   ],
+   [
+    "its",
+    11.21
+   ],
+   [
+    "sides",
+    11.4
+   ]
+  ]
+ },
+ {
+  "s": 12.07,
+  "e": 15.63,
+  "text": "Its blood isn't pumped hard like yours, so the neck just clots shut.",
+  "words": [
+   [
+    "its",
+    12.07
+   ],
+   [
+    "blood",
+    12.27
+   ],
+   [
+    "isnt",
+    12.61
+   ],
+   [
+    "pumped",
+    12.87
+   ],
+   [
+    "hard",
+    13.28
+   ],
+   [
+    "like",
+    13.55
+   ],
+   [
+    "yours",
+    13.82
+   ],
+   [
+    "so",
+    14.15
+   ],
+   [
+    "the",
+    14.29
+   ],
+   [
+    "neck",
+    14.49
+   ],
+   [
+    "just",
+    14.76
+   ],
+   [
+    "clots",
+    15.03
+   ],
+   [
+    "shut",
+    15.36
+   ]
+  ]
+ },
+ {
+  "s": 15.77,
+  "e": 19.33,
+  "text": "And its legs are run by mini brains in every body segment.",
+  "words": [
+   [
+    "and",
+    15.77
+   ],
+   [
+    "its",
+    16.0
+   ],
+   [
+    "legs",
+    16.23
+   ],
+   [
+    "are",
+    16.54
+   ],
+   [
+    "run",
+    16.78
+   ],
+   [
+    "by",
+    17.01
+   ],
+   [
+    "mini",
+    17.16
+   ],
+   [
+    "brains",
+    17.47
+   ],
+   [
+    "in",
+    17.94
+   ],
+   [
+    "every",
+    18.09
+   ],
+   [
+    "body",
+    18.48
+   ],
+   [
+    "segment",
+    18.79
+   ]
+  ]
+ },
+ {
+  "s": 19.61,
+  "e": 22.8,
+  "text": "Even the head, all alone, waves its antennae for hours.",
+  "words": [
+   [
+    "even",
+    19.61
+   ],
+   [
+    "the",
+    19.91
+   ],
+   [
+    "head",
+    20.13
+   ],
+   [
+    "all",
+    20.42
+   ],
+   [
+    "alone",
+    20.65
+   ],
+   [
+    "waves",
+    21.02
+   ],
+   [
+    "its",
+    21.39
+   ],
+   [
+    "antennae",
+    21.61
+   ],
+   [
+    "for",
+    22.2
+   ],
+   [
+    "hours",
+    22.43
+   ]
+  ]
+ },
+ {
+  "s": 23.68,
+  "e": 25.11,
+  "text": "So what finally kills it?",
+  "words": [
+   [
+    "so",
+    23.68
+   ],
+   [
+    "what",
+    23.82
+   ],
+   [
+    "finally",
+    24.1
+   ],
+   [
+    "kills",
+    24.61
+   ],
+   [
+    "it",
+    24.96
+   ]
+  ]
+ },
+ {
+  "s": 25.7,
+  "e": 27.53,
+  "text": "Thirst. No mouth, no water.",
+  "words": [
+   [
+    "thirst",
+    25.7
+   ],
+   [
+    "no",
+    26.25
+   ],
+   [
+    "mouth",
+    26.43
+   ],
+   [
+    "no",
+    26.89
+   ],
+   [
+    "water",
+    27.07
+   ]
+  ]
+ },
+ {
+  "s": 27.7,
+  "e": 30.47,
+  "text": "So be honest. Would you still chase one with a shoe?",
+  "words": [
+   [
+    "so",
+    27.7
+   ],
+   [
+    "be",
+    27.84
+   ],
+   [
+    "honest",
+    27.98
+   ],
+   [
+    "would",
+    28.4
+   ],
+   [
+    "you",
+    28.74
+   ],
+   [
+    "still",
+    28.95
+   ],
+   [
+    "chase",
+    29.3
+   ],
+   [
+    "one",
+    29.64
+   ],
+   [
+    "with",
+    29.85
+   ],
+   [
+    "a",
+    30.13
+   ],
+   [
+    "shoe",
+    30.2
+   ]
+  ]
+ }
+]
