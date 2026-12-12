@@ -1893,7 +1893,7 @@
       "source": "claude",
       "branch": "drop/20261206-antwerp-sandwich",
       "redos": 0,
-      "updated": "2026-12-07T03:39:18.087899+00:00",
+      "updated": "2026-12-12T03:09:16.252291+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Flat-Vector Science (muted dusk crime palette) style). Voice: Kokoro text-to-speech."
       ],
@@ -1917,12 +1917,12 @@
           "private"
         ],
         "Instagram": [
-          null,
-          "waits until public on YouTube"
+          "https://www.instagram.com/reel/Dg1Ta8Hzgve/",
+          "published"
         ],
         "Facebook": [
-          null,
-          "waits until public on YouTube"
+          "https://www.facebook.com/reel/1929357834595163",
+          "published"
         ],
         "TikTok": [
           null,
@@ -1930,7 +1930,22 @@
         ]
       },
       "uploaded_at": "2026-12-07T03:39:18.087918+00:00",
-      "slot": "2026-12-07T20:15:00+00:00"
+      "slot": "2026-12-07T20:15:00+00:00",
+      "crosspost_tries": {
+        "Instagram": 2,
+        "Facebook": 1
+      },
+      "crosspost_done": "2026-12-12T03:09:16.252275+00:00",
+      "carousel": {
+        "Instagram": [
+          "https://www.instagram.com/p/Dg1TtNxlEiV/",
+          "published"
+        ],
+        "Facebook": [
+          "https://www.facebook.com/1390070587532874_122108099121570293",
+          "published"
+        ]
+      }
     },
     "2026-12-06-106": {
       "topic": {
@@ -3146,6 +3161,214 @@
       },
       "uploaded_at": "2026-12-11T09:46:54.512880+00:00",
       "slot": "2026-12-11T20:15:00+00:00"
+    },
+    "2026-12-12-101": {
+      "topic": {
+        "title": "Why do you feed mites 500M skin cells a day? (house dust: >60% comes from outdoors, Layton & Beamer, Univ. of Arizona 2009; adults shed ~500 million skin cells a day (ACS via Live Science); house dust mites ~0.5 mm, eight legs, eat skin flakes, up to millions in a mattress, don't drink but absorb moisture from the air; allergy comes mainly from proteins in their feces)",
+        "format": "animated",
+        "angle": "Copperplate Engraving (natural-history microscope plate: cream laid paper, warm near-black burin line, amber wash on the mite, madder stamps)"
+      },
+      "package": {
+        "title": "Why Do You Feed Mites 500M Skin Cells a Day? \ud83d\udecf\ufe0f",
+        "description": "Why do dust mites live in your bed and eat your dead skin? You shed about 500 million skin cells a day, yet most house dust isn't skin at all: over 60% comes in from outside.\n\nFollow Zorbly for a new mystery every day.\n\nSources: https://www.sciencedaily.com/releases/2009/10/091028114023.htm https://www.livescience.com/32337-is-house-dust-mostly-dead-skin.html https://www.lung.org/clean-air/at-home/indoor-air-pollutants/dust-mites\n\nAnimated in the Copperplate Engraving style.\n\n#shorts #dustmites #science #humanbody\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#dustmites",
+          "#science",
+          "#humanbody"
+        ],
+        "tags": [
+          "dust mites",
+          "dust mites in bed",
+          "what is dust made of",
+          "is dust dead skin",
+          "house dust",
+          "skin cells shed per day",
+          "dust mite allergy",
+          "why do i sneeze",
+          "how often to wash pillowcase",
+          "microscopic animals",
+          "science shorts",
+          "human body facts",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Be honest: when did you last wash your pillowcase? \ud83d\udecf\ufe0f",
+        "thumbnail_text": "YOUR PILLOW IS ALIVE",
+        "hook_text": "Your bed can hold millions of tiny animals that eat your skin.",
+        "primary_keyword": "",
+        "script": "Your bed can hold millions of tiny animals that eat your skin. They live in your dust. And you probably think dust is mostly dead skin, right? Nope. In one Arizona study, over sixty percent of house dust came in from outside. Soil. Pollen. Whatever's on your shoes. But you still shed about five hundred million skin cells a day. And that's dinner. Dust mites. Eight legs, half a millimetre long. They never drink. They soak water straight out of the air. And that itchy sneeze? Not the mites. Their poop. So be honest. When did you last wash your pillowcase?",
+        "key_facts": [
+          "Over 60% of house dust originates outdoors (Layton & Beamer, University of Arizona, 2009)",
+          "Adults shed about 500 million skin cells a day (American Chemical Society, via Live Science)",
+          "Dust mites are about half a millimetre long, have eight legs and feed on skin flakes",
+          "Dust mites do not drink water; they absorb moisture from the air (American Lung Association)",
+          "Mite allergy comes from proteins in their feces, urine and decaying bodies (American Lung Association)"
+        ],
+        "voice": "am_michael",
+        "format": "animated",
+        "style": "Copperplate Engraving (natural-history microscope plate: cream laid paper, warm near-black burin line, amber wash on the mite, madder stamps)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261211-dust-mites",
+      "redos": 0,
+      "updated": "2026-12-12T03:02:59.706126+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Copperplate Engraving (natural-history microscope plate: cream laid paper, warm near-black burin line, amber wash on the mite, madder stamps) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-12",
+        "name": "2026-12-12-101.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-12",
+        "name": "2026-12-12-101-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:03,610\nYour bed can hold millions of tiny animals that eat your skin.\n\n2\n00:00:03,840 --> 00:00:05,180\nThey live in your dust.\n\n3\n00:00:05,340 --> 00:00:08,520\nAnd you probably think dust is mostly dead skin, right?\n\n4\n00:00:09,390 --> 00:00:10,000\nNope.\n\n5\n00:00:10,240 --> 00:00:15,810\nIn one Arizona study, over sixty percent of house dust came in from outside.\n\n6\n00:00:16,340 --> 00:00:18,410\nSoil. Pollen. Whatever's on your shoes.\n\n7\n00:00:18,560 --> 00:00:22,140\nBut you still shed about five hundred million skin cells a day.\n\n8\n00:00:22,980 --> 00:00:23,980\nAnd that's dinner.\n\n9\n00:00:24,270 --> 00:00:27,020\nDust mites. Eight legs, half a millimetre long.\n\n10\n00:00:27,150 --> 00:00:30,020\nThey never drink. They soak water straight out of the air.\n\n11\n00:00:30,200 --> 00:00:32,570\nAnd that itchy sneeze? Not the mites.\n\n12\n00:00:33,450 --> 00:00:34,260\nTheir poop.\n\n13\n00:00:34,360 --> 00:00:37,870\nSo be honest. When did you last wash your pillowcase?\n\n",
+      "tg_msg": 1410
+    },
+    "2026-12-12-102": {
+      "topic": {
+        "title": "Pepsi's Harrier jet (Leonard v. PepsiCo): 1996 Pepsi Stuff TV ad showed a teen landing a Harrier jet at school, priced at 7,000,000 Pepsi Points; catalog rules needed only 15 real points, the rest could be bought at 10 cents each; John Leonard, a 21-year-old business student, raised money from investors and on 28 Mar 1996 mailed a check for $700,008.50 (incl. $10 shipping); Pepsi returned it, called the jet 'fanciful' and sent coupons; jet worth ~$33M (The Hustle) / $37.4M (Wikipedia); Judge Kimba Wood (S.D.N.Y., 5 Aug 1999) ruled for PepsiCo: an ad is not an offer, no reasonable person would think Pepsi seriously offered a jet, no signed writing; affirmed 2000; Pepsi re-aired the ad at 700,000,000 points with 'just kidding'",
+        "format": "animated",
+        "angle": "Flat-Vector Science (90s TV-ad palette: peach sky, mustard ground, teal and wood, slate-grey jet)"
+      },
+      "package": {
+        "title": "How Could You Buy a $33M Jet With Pepsi? \u2708\ufe0f",
+        "description": "How could you buy a $33 million fighter jet with Pepsi points? In 1996 a student found a loophole in a Pepsi ad and mailed a $700,000 check for a Harrier jet.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #pepsi #history #lawsuit\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#pepsi",
+          "#history",
+          "#lawsuit"
+        ],
+        "tags": [
+          "pepsi harrier jet",
+          "pepsi points",
+          "pepsi where's my jet",
+          "john leonard pepsi",
+          "leonard v pepsico",
+          "pepsi jet lawsuit",
+          "harrier jet",
+          "pepsi stuff 1996",
+          "weird lawsuits",
+          "advertising fails",
+          "history shorts",
+          "crazy true stories",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Would you have mailed Pepsi the $700,000 check? Yes or no \u2708\ufe0f",
+        "thumbnail_text": "A JET FOR SODA?",
+        "hook_text": "Why could you once buy a fighter jet with Pepsi?",
+        "primary_keyword": "",
+        "script": "Why could you once buy a fighter jet with Pepsi? In 1996, a Pepsi ad showed a teen landing a Harrier jet at school. Its price? Seven million Pepsi Points. Drink that much Pepsi? Impossible. But student John Leonard read the fine print. You needed just fifteen real points. The rest cost ten cents each. So a thirty-three million dollar jet now cost seven hundred grand. He found investors and mailed Pepsi the check. Pepsi sent it back. With coupons. So he sued. A judge ruled no reasonable person would believe the offer. Then Pepsi changed the ad to seven hundred million points. So, would you have mailed that check?",
+        "key_facts": [
+          "1996 Pepsi Stuff ad: Harrier jet for 7,000,000 Pepsi Points",
+          "Only 15 points had to come from cans/bottles; extra points cost 10 cents each",
+          "Leonard mailed $700,008.50 (incl. shipping) on 28 March 1996, backed by investors",
+          "Pepsi returned the check with coupons and called the jet 'fanciful'",
+          "Judge Kimba Wood ruled in 1999 no reasonable person would believe the offer was serious",
+          "Pepsi changed the ad to 700,000,000 points with 'just kidding'"
+        ],
+        "voice": "af_bella (speed 1.06)",
+        "format": "animated",
+        "style": "Flat-Vector Science (90s TV-ad palette: peach sky, mustard ground, teal and wood, slate-grey jet)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261211-pepsi-jet",
+      "redos": 0,
+      "updated": "2026-12-12T03:03:13.443601+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Flat-Vector Science (90s TV-ad palette: peach sky, mustard ground, teal and wood, slate-grey jet) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-12",
+        "name": "2026-12-12-102.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-12",
+        "name": "2026-12-12-102-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,520\nWhy could you once buy a fighter jet with Pepsi?\n\n2\n00:00:03,030 --> 00:00:07,850\nIn 1996, a Pepsi ad showed a teen landing a Harrier jet at school.\n\n3\n00:00:08,230 --> 00:00:10,600\nIts price? Seven million Pepsi Points.\n\n4\n00:00:10,920 --> 00:00:12,850\nDrink that much Pepsi? Impossible.\n\n5\n00:00:12,990 --> 00:00:15,340\nBut student John Leonard read the fine print.\n\n6\n00:00:15,950 --> 00:00:17,490\nYou needed just fifteen real points.\n\n7\n00:00:17,670 --> 00:00:19,190\nThe rest cost ten cents each.\n\n8\n00:00:20,100 --> 00:00:23,820\nSo a thirty-three million dollar jet now cost seven hundred grand.\n\n9\n00:00:24,420 --> 00:00:26,850\nHe found investors and mailed Pepsi the check.\n\n10\n00:00:27,130 --> 00:00:29,080\nPepsi sent it back. With coupons.\n\n11\n00:00:29,200 --> 00:00:29,960\nSo he sued.\n\n12\n00:00:30,160 --> 00:00:34,230\nA judge ruled no reasonable person would believe the offer.\n\n13\n00:00:35,020 --> 00:00:38,420\nThen Pepsi changed the ad to seven hundred million points.\n\n14\n00:00:38,520 --> 00:00:40,160\nSo, would you have mailed that check?\n\n",
+      "tg_msg": 1411
+    },
+    "2026-12-12-103": {
+      "topic": {
+        "title": "How can you live with two hearts? (heterotopic 'piggyback' heart transplant: a donor heart is attached beside the patient's own instead of replacing it; Hannah Clark, UK, got one from Sir Magdi Yacoub aged about two (1995/96, reports differ) for heart failure; lived about ten years with both hearts beating; anti-rejection drugs led to a lymphoproliferative cancer, so in Feb 2006 Victor Tsang and Magdi Yacoub's team removed the donor heart (Great Ormond Street) and her own heart, which had recovered, took over; reported in The Lancet 2009 (Scientific American, RNZ, CORDIS))",
+        "format": "animated",
+        "angle": "16-Bit Pixel Odyssey (warm clinic palette: cream walls, dusty teal tiles and RPG windows, brick-red hearts)"
+      },
+      "package": {
+        "title": "How Can You Live 10 Years With 2 Hearts? \u2764\ufe0f",
+        "description": "How can you live with two hearts? Doctors once stitched a donor heart in beside a toddler's failing heart, and ten years later her own heart had healed.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #heart #science #humanbody\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#heart",
+          "#science",
+          "#humanbody"
+        ],
+        "tags": [
+          "two hearts",
+          "piggyback heart transplant",
+          "heterotopic heart transplant",
+          "heart transplant",
+          "human heart",
+          "heart facts",
+          "human body",
+          "medical miracle",
+          "heart healed itself",
+          "girl with two hearts",
+          "science shorts",
+          "body facts",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "If you had two hearts, would you keep the spare or give it back? \u2764\ufe0f",
+        "thumbnail_text": "DOUBLE HEARTBEAT",
+        "hook_text": "You can live with two hearts. One girl did, for ten years.",
+        "primary_keyword": "",
+        "script": "You can live with two hearts. One girl did, for ten years. At two years old, her own heart was failing. So surgeons didn't take it out. They stitched a donor heart in, right beside it. Doctors call it a piggyback transplant. The new heart did the hard pumping, so the old one could rest. Two hearts, each keeping its own beat. Then came the twist. Her anti-rejection drugs were making her seriously ill. So doctors checked her old heart. It had healed. They took the spare out, and her own heart took over. So if you had two hearts, would you keep the spare?",
+        "key_facts": [
+          "A heterotopic ('piggyback') heart transplant adds a donor heart beside the patient's own instead of replacing it",
+          "A British girl got one at about age two for heart failure (Sir Magdi Yacoub; 1995/96, reports differ)",
+          "She lived about ten years with two hearts",
+          "Anti-rejection drugs caused a serious illness (a lymphoproliferative cancer), so the donor heart was removed in Feb 2006",
+          "Her own heart had recovered and took over; reported in The Lancet in 2009"
+        ],
+        "voice": "am_fenrir",
+        "format": "animated",
+        "style": "16-Bit Pixel Odyssey (warm clinic palette: cream walls, dusty teal tiles and RPG windows, brick-red hearts)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261211-two-hearts",
+      "redos": 0,
+      "updated": "2026-12-12T03:03:24.424702+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (16-Bit Pixel Odyssey (warm clinic palette: cream walls, dusty teal tiles and RPG windows, brick-red hearts) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-12",
+        "name": "2026-12-12-103.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-12",
+        "name": "2026-12-12-103-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:03,290\nYou can live with two hearts. One girl did, for ten years.\n\n2\n00:00:03,730 --> 00:00:05,830\nAt two years old, her own heart was failing.\n\n3\n00:00:05,980 --> 00:00:07,450\nSo surgeons didn't take it out.\n\n4\n00:00:08,400 --> 00:00:10,630\nThey stitched a donor heart in, right beside it.\n\n5\n00:00:10,830 --> 00:00:12,730\nDoctors call it a piggyback transplant.\n\n6\n00:00:12,880 --> 00:00:14,600\nThe new heart did the hard pumping,\n\n7\n00:00:14,710 --> 00:00:16,100\nso the old one could rest.\n\n8\n00:00:16,400 --> 00:00:18,340\nTwo hearts, each keeping its own beat.\n\n9\n00:00:19,290 --> 00:00:20,380\nThen came the twist.\n\n10\n00:00:20,580 --> 00:00:23,680\nHer anti-rejection drugs were making her seriously ill.\n\n11\n00:00:23,760 --> 00:00:26,600\nSo doctors checked her old heart. It had healed.\n\n12\n00:00:26,910 --> 00:00:29,430\nThey took the spare out, and her own heart took over.\n\n13\n00:00:30,360 --> 00:00:32,770\nSo if you had two hearts, would you keep the spare?\n\n",
+      "tg_msg": 1412
     }
   },
   "history": [
@@ -3224,7 +3447,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-12-11",
+  "cleanup_day": "2026-12-12",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -3445,10 +3668,13 @@
     "drop/20261208-pistol-shrimp": "2026-12-09-102",
     "drop/20261209-hornbill-headbutt": "2026-12-09-103",
     "drop/20261210-emu-war": "2026-12-10-101",
-    "drop/20261210-stress-brain": "2026-12-11-101"
+    "drop/20261210-stress-brain": "2026-12-11-101",
+    "drop/20261211-dust-mites": "2026-12-12-101",
+    "drop/20261211-pepsi-jet": "2026-12-12-102",
+    "drop/20261211-two-hearts": "2026-12-12-103"
   },
-  "refs_day": "2026-12-11",
-  "carousel_day": "2026-12-11",
+  "refs_day": "2026-12-12",
+  "carousel_day": "2026-12-12",
   "xpost_tries": {
     "2026-11-17-101": {
       "Instagram": 2,
@@ -3495,7 +3721,10 @@
     "2026-11-15-105": "2026-12-09T12:57:59.215109+00:00",
     "2026-11-20-103": "2026-12-09T13:00:09.121609+00:00",
     "2026-11-20-105": "2026-12-10T04:00:40.433046+00:00",
-    "2026-11-20-104": "2026-12-10T04:05:30.750035+00:00"
+    "2026-11-20-104": "2026-12-10T04:05:30.750035+00:00",
+    "2026-11-21-102": "2026-12-12T03:07:01.421716+00:00",
+    "2026-11-21-104": "2026-12-12T03:10:31.471223+00:00",
+    "2026-11-21-101": "2026-12-12T03:12:32.509901+00:00"
   },
   "xpost_slots": {
     "2026-12-09": [
