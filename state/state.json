@@ -1431,7 +1431,7 @@
       "source": "claude",
       "branch": "drop/20261206-cat-mouse-gift",
       "redos": 0,
-      "updated": "2026-12-06T15:17:04.584521+00:00",
+      "updated": "2026-12-13T05:39:34.818414+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Low-poly Retro 3D style). Voice: Kokoro text-to-speech."
       ],
@@ -1455,12 +1455,12 @@
           "private"
         ],
         "Instagram": [
-          null,
-          "waits until public on YouTube"
+          "https://www.instagram.com/reel/Dg4JXKPBLDh/",
+          "published"
         ],
         "Facebook": [
-          null,
-          "waits until public on YouTube"
+          "https://www.facebook.com/reel/1858185848764448",
+          "published"
         ],
         "TikTok": [
           null,
@@ -1468,7 +1468,22 @@
         ]
       },
       "uploaded_at": "2026-12-06T15:17:04.584537+00:00",
-      "slot": "2026-12-06T19:15:00+00:00"
+      "slot": "2026-12-06T19:15:00+00:00",
+      "crosspost_tries": {
+        "Instagram": 1,
+        "Facebook": 1
+      },
+      "crosspost_done": "2026-12-13T05:39:34.818399+00:00",
+      "carousel": {
+        "Instagram": [
+          "https://www.instagram.com/p/Dg4JqkzjHs5/",
+          "published"
+        ],
+        "Facebook": [
+          "https://www.facebook.com/1390070587532874_122109292497570293",
+          "published"
+        ]
+      }
     },
     "2026-12-06-102": {
       "topic": {
@@ -3398,12 +3413,12 @@
         "format": "long",
         "style": "Compilation: 16-Bit Pixel Odyssey, Brick Toy, Copperplate Engraving, Cut-Paper Diorama, Data Storytelling, Flat-Vector Science, Isometric Picture Book, Low-Poly Faceted, Pictogram Motion, Whiteboard Explainer"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261212-comp-animal-superpowers",
       "redos": 0,
-      "updated": "2026-12-12T17:56:19.631114+00:00",
+      "updated": "2026-12-13T05:41:40.863924+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Compilation: 16-Bit Pixel Odyssey, Brick Toy, Copperplate Engraving, Cut-Paper Diorama, Data Storytelling, Flat-Vector Science, Isometric Picture Book, Low-Poly Faceted, Pictogram Motion, Whiteboard Explainer style). Voice: Kokoro text-to-speech."
       ],
@@ -3418,7 +3433,17 @@
         "name": "2026-12-12-104-thumb.jpg"
       },
       "srt": null,
-      "tg_msg": 1426
+      "tg_msg": 1426,
+      "approved_by": "auto",
+      "description_full": "Can a fly really see your swat coming, and why would a shark drown if it stopped swimming? Here are 12 animal superpowers that sound fake but are real, from hamster cheek pockets and a shrimp that punches through glass to fish with antifreeze blood and an octopus with three hearts.\n\nChapters:\n0:00 How a fly dodges you in 0.1 seconds\n0:36 Why hamster cheeks stretch almost 3x\n1:25 The shark that drowns if it stops\n2:12 Why penguins waddle\n3:09 How a tiny shrimp cracks glass\n3:59 Why pill bugs roll into a ball\n4:51 A nose with 90,000 muscles\n5:29 How fish survive -1.9\u00b0C water\n6:26 Why duck feet don't freeze on ice\n7:24 Why your dog tilts its head\n8:16 Polar bears aren't really white\n9:07 Why an octopus has 3 hearts\n\nSources:\nhttps://www.nationalgeographic.com/animals/article/cheek-pouches-stuffed-animals-news\nhttps://www.britannica.com/story/do-sharks-really-die-if-they-stop-swimming\nhttps://newsarchive.berkeley.edu/news/media/releases/2000/12/20_wadl.html\nhttps://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/mechanics-of-movement-mantis-shrimp/\nhttps://www.alabamawildlife.org/wonders-of-wildlife-pill-bug/\nhttps://news.illinois.edu/study-antifreeze-proteins-in-antarctic-fishes-prevent-freezing-and-melting/\nhttps://askanaturalist.com/why-don%E2%80%99t-ducks%E2%80%99-feet-freeze/\nhttps://www.smithsonianmag.com/smart-news/why-do-dogs-tilt-their-heads-new-study-offers-clues-180978980/\nhttps://www.gi.alaska.edu/alaska-science-forum/debunking-myth-polar-bear-hair\nhttps://www.livescience.com/how-many-hearts-does-an-octopus-have\n\nFollow Zorbly for a new mystery every day.\n\n#animals #animalfacts #didyouknow\n\nFollow Zorbly AI for a new Short every day.\n\n#animals #animalfacts #didyouknow\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Compilation: 16-Bit Pixel Odyssey, Brick Toy, Copperplate Engraving, Cut-Paper Diorama, Data Storytelling, Flat-Vector Science, Isometric Picture Book, Low-Poly Faceted, Pictogram Motion, Whiteboard Explainer style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/nNHVwpSaMwc",
+          "private \u00b7 thumbnail \u2705"
+        ]
+      },
+      "uploaded_at": "2026-12-13T05:41:40.863941+00:00",
+      "slot": "2026-12-13T15:15:00+00:00"
     },
     "2026-12-12-105": {
       "topic": {
@@ -3467,12 +3492,12 @@
         "format": "animated",
         "style": "One-line Drawing (warm white paper, warm-black ink, one blue accent for the water drop)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261212-headless-roach",
       "redos": 0,
-      "updated": "2026-12-12T17:56:30.760735+00:00",
+      "updated": "2026-12-13T05:41:44.157884+00:00",
       "credits": [
         "Animation: code-drawn in Claude (One-line Drawing (warm white paper, warm-black ink, one blue accent for the water drop) style). Voice: Kokoro text-to-speech."
       ],
@@ -3487,7 +3512,29 @@
         "name": "2026-12-12-105-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,800\nWhy doesn't a cockroach die when you take its head off?\n\n2\n00:00:03,320 --> 00:00:05,280\nIt just keeps walking. For about a week.\n\n3\n00:00:05,460 --> 00:00:07,210\nYou breathe through your nose and mouth.\n\n4\n00:00:08,200 --> 00:00:08,950\nIt doesn't.\n\n5\n00:00:09,210 --> 00:00:11,730\nIt breathes through tiny holes along its sides.\n\n6\n00:00:12,070 --> 00:00:15,630\nIts blood isn't pumped hard like yours, so the neck just clots shut.\n\n7\n00:00:15,770 --> 00:00:19,330\nAnd its legs are run by mini brains in every body segment.\n\n8\n00:00:19,610 --> 00:00:22,800\nEven the head, all alone, waves its antennae for hours.\n\n9\n00:00:23,680 --> 00:00:25,110\nSo what finally kills it?\n\n10\n00:00:25,700 --> 00:00:27,530\nThirst. No mouth, no water.\n\n11\n00:00:27,700 --> 00:00:30,470\nSo be honest. Would you still chase one with a shoe?\n\n",
-      "tg_msg": 1427
+      "tg_msg": 1427,
+      "approved_by": "auto",
+      "description_full": "Why doesn't a cockroach die without its head? A headless cockroach can keep walking for about a week, because it breathes through holes in its body and its legs run on mini brains, until thirst finally gets it.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #cockroach #insects #animalfacts\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #cockroach #insects #animalfacts\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (One-line Drawing (warm white paper, warm-black ink, one blue accent for the water drop) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/4bHJAEQW4_I",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-13T05:41:44.157900+00:00",
+      "slot": "2026-12-13T19:15:00+00:00"
     },
     "2026-12-12-106": {
       "topic": {
@@ -3537,12 +3584,12 @@
         "format": "animated",
         "style": "16-Bit Pixel Odyssey (moonlit grey-blue night palette: slate sky, pale concrete walls, dusty earth, dim amber windows)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261212-binladen-crash",
       "redos": 0,
-      "updated": "2026-12-12T18:06:18.468821+00:00",
+      "updated": "2026-12-13T05:41:48.766806+00:00",
       "credits": [
         "Animation: code-drawn in Claude (16-Bit Pixel Odyssey (moonlit grey-blue night palette: slate sky, pale concrete walls, dusty earth, dim amber windows) style). Voice: Kokoro text-to-speech."
       ],
@@ -3557,7 +3604,98 @@
         "name": "2026-12-12-106-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:03,430\nThe bin Laden raid nearly failed in 60 seconds.\n\n2\n00:00:03,890 --> 00:00:08,970\nMay 2011, Pakistan. Two stealth Black Hawks reach the compound.\n\n3\n00:00:09,310 --> 00:00:11,990\nThe first tries to hover over the yard. And it sinks.\n\n4\n00:00:12,750 --> 00:00:14,310\nThe culprit? A fence.\n\n5\n00:00:14,490 --> 00:00:17,120\nThe SEALs rehearsed on a full-size copy.\n\n6\n00:00:17,310 --> 00:00:21,940\nBut the copy had a chain-link fence. The real yard had twelve-foot walls.\n\n7\n00:00:22,160 --> 00:00:25,470\nThe rotor wash bounced off them. Warmer air, less lift.\n\n8\n00:00:25,590 --> 00:00:28,520\nThe pilot set it down hard. Nobody was hurt.\n\n9\n00:00:29,330 --> 00:00:32,990\nThe raid went on. About forty minutes. Bin Laden was killed.\n\n10\n00:00:33,280 --> 00:00:36,340\nThey blew up their own helicopter. The tail survived.\n\n11\n00:00:36,810 --> 00:00:40,050\nPakistan called it a violation of its sovereignty.\n\n12\n00:00:40,340 --> 00:00:41,950\nWould you have spotted the fence?\n\n",
-      "tg_msg": 1435
+      "tg_msg": 1435,
+      "approved_by": "auto",
+      "description_full": "Why did a stealth Black Hawk crash in the first minute of the 2011 bin Laden raid? The SEALs practised on a copy of the compound with a chain-link fence, but the real yard had 12-foot walls that bounced the rotor wash back down.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #binladen #history #military\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #binladen #history #military\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (16-Bit Pixel Odyssey (moonlit grey-blue night palette: slate sky, pale concrete walls, dusty earth, dim amber windows) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/rPDbVukgOlc",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-13T05:41:48.766823+00:00",
+      "slot": "2026-12-14T00:15:00+00:00"
+    },
+    "2026-12-13-101": {
+      "topic": {
+        "title": "Why can't you fly even with 20-foot wings? (Ty Hedrick, UNC, via Live Science: a ~70 kg person needs ~20 ft / 6 m wingspan; birds put on average 16-18%, some up to 30% of muscle into flight/chest (Live Science); MIT's Mark Drela: arms and chest don't have nearly enough muscle mass, legs could in theory; Daedalus 88, 23 Apr 1988: Kanellos Kanellopoulos pedalled from Heraklion, Crete toward Santorini, 115.11 km in 3 h 54 min 59 s (Guinness), wingspan 112 ft, craft 68 lb (~31 kg) (MIT); a gust broke the tail and it fell into the sea a few feet from the shore (Guinness); record still stands)",
+        "format": "animated",
+        "angle": "Flat-Vector Science (Aegean morning palette: pale sky, whitewash, terracotta, olive, sea blue; no neon)"
+      },
+      "package": {
+        "title": "Why Do You Need 20-Foot Wings to Fly? \ud83e\udebd",
+        "description": "Why can't humans fly, even with wings strapped to their arms? A person would need about 20-foot wings, and arm and chest muscles are nowhere near strong enough, but in 1988 a cyclist pedalled a 112-foot-wide plane 115 km from Crete toward Santorini.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #flight #sciencefacts\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#humanbody",
+          "#flight",
+          "#sciencefacts"
+        ],
+        "tags": [
+          "why can't humans fly",
+          "can humans fly with wings",
+          "human wings",
+          "how big would human wings be",
+          "human powered flight",
+          "daedalus 88",
+          "pedal plane",
+          "crete to santorini",
+          "bird flight muscles",
+          "human body facts",
+          "science shorts",
+          "flight facts",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Your pick: strap on 20-foot wings and flap, or pedal a 31 kg plane over the sea? \ud83e\udebd\ud83d\udeb2",
+        "thumbnail_text": "STILL GROUNDED",
+        "hook_text": "Strap twenty-foot wings to your arms, and you still won't fly.",
+        "primary_keyword": "",
+        "script": "Strap twenty-foot wings to your arms, and you still won't fly. That's the wingspan a seventy-kilo person would need. Flap, flap, flap. Nothing. Birds pack up to thirty percent of their muscle into their chest. Your chest? Nowhere near enough. But your legs are a different story. In 1988, a Greek cyclist climbed into a pedal plane. Its wings were 112 feet wide. The whole plane weighed thirty-one kilos. He pedaled from Crete toward Santorini for almost four hours. Then a gust snapped the tail, a few feet from the beach. 115 kilometers. Still the world record. So: flap twenty-foot wings, or pedal over the sea?",
+        "key_facts": [
+          "A ~70 kg person would need about a 20-foot (6 m) wingspan (Ty Hedrick, UNC, via Live Science)",
+          "Birds keep up to 30% of their muscle in the chest for flying (Live Science)",
+          "Human arms and chest don't have nearly enough muscle mass to flap-fly (MIT's Mark Drela)",
+          "Daedalus 88: 112-ft wingspan, 68 lb (~31 kg) (MIT)",
+          "23 Apr 1988: Kanellos Kanellopoulos pedalled 115.11 km from Crete toward Santorini in 3 h 54 min; a gust broke the tail a few feet from shore (Guinness World Records)"
+        ],
+        "voice": "am_fenrir (speed 1.04)",
+        "format": "animated",
+        "style": "Flat-Vector Science (Aegean morning palette: pale sky, whitewash, terracotta, olive, sea blue; no neon)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261212-human-wings",
+      "redos": 0,
+      "updated": "2026-12-13T05:38:17.739925+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Flat-Vector Science (Aegean morning palette: pale sky, whitewash, terracotta, olive, sea blue; no neon) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-13",
+        "name": "2026-12-13-101.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-13",
+        "name": "2026-12-13-101-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:03,460\nStrap twenty-foot wings to your arms, and you still won't fly.\n\n2\n00:00:03,720 --> 00:00:06,570\nThat's the wingspan a seventy-kilo person would need.\n\n3\n00:00:07,150 --> 00:00:08,500\nFlap, flap, flap. Nothing.\n\n4\n00:00:08,750 --> 00:00:12,220\nBirds pack up to thirty percent of their muscle into their chest.\n\n5\n00:00:12,770 --> 00:00:14,270\nYour chest? Nowhere near enough.\n\n6\n00:00:15,210 --> 00:00:16,880\nBut your legs are a different story.\n\n7\n00:00:17,230 --> 00:00:20,970\nIn 1988, a Greek cyclist climbed into a pedal plane.\n\n8\n00:00:21,180 --> 00:00:26,370\nIts wings were 112 feet wide. The whole plane weighed thirty-one kilos.\n\n9\n00:00:26,810 --> 00:00:30,350\nHe pedaled from Crete toward Santorini for almost four hours.\n\n10\n00:00:31,210 --> 00:00:33,840\nThen a gust snapped the tail, a few feet from the beach.\n\n11\n00:00:34,270 --> 00:00:37,380\n115 kilometers. Still the world record.\n\n12\n00:00:37,480 --> 00:00:40,190\nSo: flap twenty-foot wings, or pedal over the sea?\n\n",
+      "tg_msg": 1436
     }
   },
   "history": [
@@ -3636,7 +3774,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-12-12",
+  "cleanup_day": "2026-12-13",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -3863,10 +4001,11 @@
     "drop/20261211-two-hearts": "2026-12-12-103",
     "drop/20261212-comp-animal-superpowers": "2026-12-12-104",
     "drop/20261212-headless-roach": "2026-12-12-105",
-    "drop/20261212-binladen-crash": "2026-12-12-106"
+    "drop/20261212-binladen-crash": "2026-12-12-106",
+    "drop/20261212-human-wings": "2026-12-13-101"
   },
-  "refs_day": "2026-12-12",
-  "carousel_day": "2026-12-12",
+  "refs_day": "2026-12-13",
+  "carousel_day": "2026-12-13",
   "xpost_tries": {
     "2026-11-17-101": {
       "Instagram": 2,
@@ -3916,7 +4055,8 @@
     "2026-11-08-102": "2026-12-12T07:05:46.609165+00:00",
     "2026-11-11-102": "2026-12-12T18:00:21.181396+00:00",
     "2026-11-21-105": "2026-12-12T18:03:02.635752+00:00",
-    "2026-11-22-101": "2026-12-12T18:03:40.384896+00:00"
+    "2026-11-22-101": "2026-12-12T18:03:40.384896+00:00",
+    "2026-11-22-102": "2026-12-13T05:43:47.651522+00:00"
   },
   "xpost_slots": {
     "2026-12-10": [
