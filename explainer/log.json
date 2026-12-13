@@ -3307,5 +3307,28 @@
   "storyboard": "none (unattended run)",
   "drop": "drop/20261213-ww2-part2",
   "notes": "7 chapter films on one shared kit.js (Part 1's look); ch1 written by the lead, ch2-7 by 3 subagents from a brief + shot lists; test frames on every scene change; ~10 min render per chapter; ch7 got a 2.5% ffmpeg drift (frozen 4.8% -> 0.6%); card titles auto-fit and re-spliced in ch2-4. vidIQ had no credits: proven_by confirmed via outlierkit.com."
+ },
+ {
+  "date": "2026-12-13",
+  "id": "20261213-wisdom-teeth",
+  "kind": "short",
+  "style": "Mid-century Cartoon (oatmeal paper, warm-black broken ink, powder blue / olive / tomato / plum grounds, the wisdom tooth always mustard)",
+  "topic": "Why is your jaw too small for your own teeth? (wisdom teeth = third molars, last of 32 permanent teeth, usually erupt 17-25 (Pitt / Curious Kids); ancient diets of tough raw food vs farming/cooking: von Cramon-Taubadel, PNAS 2011, skulls from 11 populations, hunter-gatherers had longer narrower jaws, farmers shorter ones (Live Science); jaws shrank faster than teeth (TED-Ed, G. Richard Scott); Carter & Worthington meta-analyses (J Dent Res 2015: 92 studies, 63,314 people, 22.63% missing at least one third molar; 2016: 49 studies, 83,484 people, 24.4% impacted) via Colgate)",
+  "title": "Why Do 1 in 4 People Get Stuck Wisdom Teeth? 🦷",
+  "seconds": 40.4,
+  "words": 110,
+  "voice": "am_michael (speed 1.05)",
+  "proven_by": "TED-Ed: 'Why do we have crooked teeth when our ancestors didn't?' (G. Richard Scott, May 2023; wisdom teeth and shrinking jaws; 5,055,161 plays on ted.com, checked 2026-12-13). vidIQ had no credits, so the YouTube count was not pulled. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly winners' 'Why do ... ?' question with a number (title.py 98) on TED-Ed's proven wisdom-teeth/shrinking-jaw subject; turn: long roomy ancient jaw -> farming and cooking -> shorter jaw, same teeth; double '1 in 4' twist; either/or comment question looping to the hook's jammed tooth",
+  "first_frame": "Finished side cutaway of a lower jaw filling the frame: cream molars in gum and bone, the mustard wisdom tooth lying sideways jammed against its neighbour under the rising jaw bone, a red pain starburst throbbing; 'NO ROOM LEFT' slab card at full size and opacity",
+  "hook": "Your jaw is too small for your own teeth.",
+  "hook_score": 42,
+  "title_score": 98,
+  "sheet_id": null,
+  "style_sample": null,
+  "qc": "QC PASS (short, 40.4s): -16.1 LUFS, true peak -2.8 dBTP, frozen 0.0%, sentence pauses 0.12-0.84 s (stdev 0.26)",
+  "loudness": "-16.1 LUFS integrated, -2.8 dBTP (measured by qc.py, not listened to)",
+  "drop": "drop/20261213-wisdom-teeth",
+  "note": "no storyboard step (unattended run); 5:37 slot -> human-body explainer; pick.py's first style (One-line Drawing) repeated yesterday's Short, re-ran -> Mid-century Cartoon; music bed curious"
  }
 ]

@@ -94,7 +94,8 @@ def main():
     ready.sort(key=lambda r: not r.get("inspired_by"))  # rows built from what is breaking out go first
     row = ready[0] if ready else None
     # AK_ log rows often carry a palette note, e.g. "Flat-Vector Science (muted dusk palette)": compare base names
-    recent = [str(r.get("style") or "").split(" (")[0].strip() for r in log[-4:]]
+    # AK_ Dec 13 2026: count only this kind's rows (long docs and compilations used to push yesterday's Short style out of the window)
+    recent = [str(r.get("style") or "").split(" (")[0].strip() for r in [r for r in log if r.get("kind") == kind][-4:]]
     rng = random.SystemRandom()
     wanted = [s for s in (row["styles"].split("|") if row and row.get("styles") else []) if s in ALL_STYLES]
     # AK_ pick the source first (Lemo with probability LEMO_SHARE), then a style from it; the row's own styles

@@ -1,0 +1,53 @@
+{
+ "kind": "short",
+ "title": "Why Do 1 in 4 People Get Stuck Wisdom Teeth? 🦷",
+ "description": "Why do wisdom teeth get stuck? Our jaws got shorter once farming and cooking made food soft, but our teeth didn't shrink nearly as fast, so about 1 in 4 people have an impacted wisdom tooth and about 1 in 4 are missing at least one.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #wisdomteeth #humanbody #sciencefacts",
+ "hashtags": [
+  "#shorts",
+  "#wisdomteeth",
+  "#humanbody",
+  "#sciencefacts"
+ ],
+ "tags": [
+  "wisdom teeth",
+  "why do we have wisdom teeth",
+  "impacted wisdom teeth",
+  "why do wisdom teeth get stuck",
+  "jaw too small for teeth",
+  "third molars",
+  "born without wisdom teeth",
+  "human evolution teeth",
+  "cooking shrank our jaws",
+  "human body facts",
+  "science shorts",
+  "teeth facts",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: all four, stuck, or none at all? 🦷👇",
+ "thumbnail_text": "NO ROOM LEFT",
+ "style": "Mid-century Cartoon (oatmeal paper, warm-black broken ink, powder blue / olive / tomato / plum grounds, the wisdom tooth always mustard)",
+ "topic": "Why is your jaw too small for your own teeth? (wisdom teeth = third molars, last of 32 permanent teeth, usually erupt 17-25 (Pitt / Curious Kids); ancient diets of tough raw food vs farming/cooking: von Cramon-Taubadel, PNAS 2011, skulls from 11 populations, hunter-gatherers had longer narrower jaws, farmers shorter ones (Live Science); jaws shrank faster than teeth (TED-Ed, G. Richard Scott); Carter & Worthington meta-analyses (J Dent Res 2015: 92 studies, 63,314 people, 22.63% missing at least one third molar; 2016: 49 studies, 83,484 people, 24.4% impacted) via Colgate)",
+ "script": "Your jaw is too small for your own teeth. And wisdom teeth pay the price. They're the last molars to show up, somewhere between seventeen and twenty-five. Ancient hunter-gatherers chewed raw roots and tough meat. All day. That chewing grew long, roomy jaws, with space for every tooth. Then came farming. And cooking. Soft food meant less chewing, so jaws grew shorter. But the teeth didn't shrink nearly as fast. Now about one in four people has a wisdom tooth stuck in the bone, often sideways. And the twist? About one in four is missing at least one completely. So which are you: all four, stuck, or none at all?",
+ "key_facts": [
+  "Wisdom teeth are the last of the 32 permanent teeth, usually arriving between 17 and 25 (University of Pittsburgh)",
+  "Hunter-gatherer skulls have longer, narrower jaws; farmers' softer diets gave shorter jaws (von Cramon-Taubadel, PNAS 2011, 11 populations, via Live Science)",
+  "Jaws shrank faster than teeth after cooking and farming softened food (TED-Ed / G. Richard Scott; Smithsonian Human Origins)",
+  "About 24.4% of people have at least one impacted wisdom tooth (meta-analysis of 49 studies, 83,484 people)",
+  "About 22.6% are missing at least one wisdom tooth (meta-analysis of 92 studies, 63,314 people)"
+ ],
+ "sources": [
+  "https://www.livescience.com/17127-wisdom-teeth-human-ancestors-diet.html",
+  "https://www.colgate.com/en-sa/oral-health/wisdom-teeth/does-everyone-have-wisdom-teeth",
+  "https://pittwire.pitt.edu/pittwire/features-articles/curious-kids-wisdom-teeth"
+ ],
+ "category": "27",
+ "proven_by": "TED-Ed: 'Why do we have crooked teeth when our ancestors didn't?' (G. Richard Scott, May 2023; wisdom teeth and shrinking jaws; 5,055,161 plays on ted.com, checked 2026-12-13). vidIQ had no credits, so the YouTube count was not pulled. Script, visuals and title are Zorbly's own.",
+ "voice": "am_michael (speed 1.05)",
+ "recipe": "Zorbly winners' 'Why do ... ?' question with a number (title.py 98) on TED-Ed's proven wisdom-teeth/shrinking-jaw subject; turn: long roomy ancient jaw -> farming and cooking -> shorter jaw, same teeth; double '1 in 4' twist; either/or comment question looping to the hook's jammed tooth",
+ "first_frame": "Finished side cutaway of a lower jaw filling the frame: cream molars in gum and bone, the mustard wisdom tooth lying sideways jammed against its neighbour under the rising jaw bone, a red pain starburst throbbing; 'NO ROOM LEFT' slab card at full size and opacity",
+ "hook": "Your jaw is too small for your own teeth.",
+ "hook_score": 42,
+ "title_score": 98,
+ "sheet_id": null,
+ "note": "no storyboard step (unattended run); 5:37 slot -> human-body explainer; sheet row S001 (train tracks) skipped for this slot; pick.py's first style (One-line Drawing) was yesterday's Short, re-ran once -> Mid-century Cartoon"
+}
