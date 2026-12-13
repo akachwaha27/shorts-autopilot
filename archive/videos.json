@@ -21188,12 +21188,12 @@
   "pinned_comment": "Have you ever tried salt on watermelon or pineapple? Did it taste sweeter to you?",
   "platforms": {
    "Facebook": {
-    "link": null,
-    "status": "skipped (not configured)"
+    "link": "https://www.facebook.com/reel/1691341975788910",
+    "status": "published"
    },
    "Instagram": {
     "link": null,
-    "status": "skipped (not configured)"
+    "status": "FAILED: IG upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
    },
    "TikTok": {
     "link": null,
