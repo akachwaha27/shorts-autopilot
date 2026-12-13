@@ -135,6 +135,17 @@ earn watch hours, so retention decides every choice.
   recreations) and load map boundaries from npm (`npm i world-atlas us-atlas`, then point map.json `source` at
   node_modules/.../countries-50m.json); it renders ~4.5 fps for two 1080p workers, so a 22-min film needs ~2.5 h
   (render chapters with `--t0/--t1` in parallel halves if time is short). Do not burn captions (YouTube gets the SRT).
+- **Evidence wall: some documentaries, not all (Ashu, Dec 13 2026).** Use the cinematic-film engine only when the story
+  fits it (true crime, heists, escapes, spies, investigations, mysteries) and at most one documentary in three, never
+  two in a row: check the `style` of the last documentaries in explainer/log.json. Every other documentary uses another
+  allowed style. Regular Shorts never use it; a Short cut from an evidence-wall documentary may, with its own 9:16
+  camera path (not the 16:9 keys zoomed in).
+  When used, follow `explainer/made/20261213-alcatraz-cinematic-sample/` (Ashu approved its v2): **every spoken
+  detail gets its own visual on its word** (three things named = three items or three label cards; a number = a
+  Counter, Chalk tallies or a DotField; a place = an XMarker or Route; a change of status = a strike or a Stamp); the
+  camera and spotlight move together (call `film.focus` with every `film.cam`); give items a negative t_in so frame 0
+  shows the finished hook; raise a DotField's `z` above the print it fills; halve `film.look["grain"]`. Prints are
+  drawn illustrations marked ILLUSTRATION unless Wikimedia is reachable.
 - **Delivery:** encode the joined film at 1920x1080, `-crf 23 -maxrate 1300k -bufsize 2600k` (about 200-250 MB for
   22 min). make_drop.py sends long videos over 95 MB as 90 MB parts and the bot joins them.
 - Thumbnail: a `thumbnail` frame with 2-4 huge words and one clear subject in the film's look. Titles: 10 in
