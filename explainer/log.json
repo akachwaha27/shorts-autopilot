@@ -3330,5 +3330,28 @@
   "loudness": "-16.1 LUFS integrated, -2.8 dBTP (measured by qc.py, not listened to)",
   "drop": "drop/20261213-wisdom-teeth",
   "note": "no storyboard step (unattended run); 5:37 slot -> human-body explainer; pick.py's first style (One-line Drawing) repeated yesterday's Short, re-ran -> Mid-century Cartoon; music bed curious"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "20261213-cobra-effect",
+  "kind": "short",
+  "style": "1930s Rubber Hose Cartoon (warm paper-grey 1930s print: velvet stage, wallpapered office, brick room, old-town street, archive shelves, Hanoi shophouses, barn; pie-eyed cobras and rats, film gate and damage; strictly greyscale, no neon)",
+  "topic": "The Cobra Effect (cash per dead cobra in British-ruled Delhi, the story goes; term coined by Horst Siebert 2001; a 2025 Friends of Snakes Society investigation found no contemporary record of cobra breeding) and the real 1902 Hanoi rat bounty (1 cent per tail, 20,112 tails on June 21 1902, tailless live rats, rat farms on the outskirts)",
+  "title": "Why Did a Snake Reward Breed More Snakes? 🐍",
+  "seconds": 43.1,
+  "words": 110,
+  "voice": "af_heart",
+  "proven_by": "FinNews: When Economic Solutions Make Things Worse (The Cobra Effect) (4,714,783 views) https://www.youtube.com/watch?v=BAOEkQQ796I",
+  "recipe": "One-liner story bank slot: strange true claim as a 'you' question in the first 3 s, then a turn (the famous story may be fake) and a real proven case, ending on a comment question that loops to the hook; Why-question title with one emoji (channel data: Why titles median 574 views)",
+  "first_frame": "Finished grinning rubber-hose cobra, hood flared, rising from a wicker basket centre-frame on a velvet stage with coin stacks, plus 'CASH FOR COBRAS!' hook text at full size; cobra sways, blinks and flicks its tongue from frame 0",
+  "hook": "Why would paying you for dead cobras make more cobras?",
+  "hook_score": 52,
+  "title_score": 80,
+  "sheet_id": null,
+  "style_sample": null,
+  "qc": "QC PASS (short, 43.1s): -16.0 LUFS, true peak -3.5 dBTP, frozen 0.0%, sentence pauses 0.10-0.97 s (stdev 0.30)",
+  "loudness": "-16.0 LUFS integrated, -3.5 dBTP (measured by qc.py/ebur128, not listened to)",
+  "drop": "drop/20261213-cobra-effect",
+  "notes": "12:37 ET story-bank slot. Kohima, Entebbe, DMZ soldier and Math Olympiad escape still unconfirmed for 1M+ (vidIQ 1 credit left, YouTube search pages blocked/rate-limited); every bank item through Pepsi's Harrier jet already made, so took 'The Cobra Effect' (FinNews 4.7M). Angle: the famous Delhi cobra story is unverified (Friends of Snakes Society 2025), the real proven case is Hanoi's 1902 rat-tail bounty. Rubber Hose from pick.py (not war/crime; greyscale 1930s print, no neon). Hook re-recorded once to lift hookscore 32 -> 52. Title.py 80: the 90+ options needed an invented number or a rat-led title that didn't match the cobra first frame. No storyboard (unattended run)."
  }
 ]

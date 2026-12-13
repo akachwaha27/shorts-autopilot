@@ -1,0 +1,547 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.12,
+  "text": "Why would paying you for dead cobras make more cobras?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "would",
+    0.45
+   ],
+   [
+    "paying",
+    0.77
+   ],
+   [
+    "you",
+    1.16
+   ],
+   [
+    "for",
+    1.36
+   ],
+   [
+    "dead",
+    1.55
+   ],
+   [
+    "cobras",
+    1.81
+   ],
+   [
+    "make",
+    2.2
+   ],
+   [
+    "more",
+    2.46
+   ],
+   [
+    "cobras",
+    2.72
+   ]
+  ]
+ },
+ {
+  "s": 3.62,
+  "e": 4.93,
+  "text": "That's the Cobra Effect.",
+  "words": [
+   [
+    "thats",
+    3.62
+   ],
+   [
+    "the",
+    3.96
+   ],
+   [
+    "cobra",
+    4.17
+   ],
+   [
+    "effect",
+    4.52
+   ]
+  ]
+ },
+ {
+  "s": 5.22,
+  "e": 8.78,
+  "text": "The story goes: British-ruled Delhi paid cash per dead cobra.",
+  "words": [
+   [
+    "the",
+    5.22
+   ],
+   [
+    "story",
+    5.44
+   ],
+   [
+    "goes",
+    5.8
+   ],
+   [
+    "britishruled",
+    6.09
+   ],
+   [
+    "delhi",
+    6.96
+   ],
+   [
+    "paid",
+    7.33
+   ],
+   [
+    "cash",
+    7.62
+   ],
+   [
+    "per",
+    7.91
+   ],
+   [
+    "dead",
+    8.13
+   ],
+   [
+    "cobra",
+    8.42
+   ]
+  ]
+ },
+ {
+  "s": 8.97,
+  "e": 11.65,
+  "text": "So people bred cobras. At home. For money.",
+  "words": [
+   [
+    "so",
+    8.97
+   ],
+   [
+    "people",
+    9.13
+   ],
+   [
+    "bred",
+    9.64
+   ],
+   [
+    "cobras",
+    9.97
+   ],
+   [
+    "at",
+    10.48
+   ],
+   [
+    "home",
+    10.65
+   ],
+   [
+    "for",
+    10.98
+   ],
+   [
+    "money",
+    11.23
+   ]
+  ]
+ },
+ {
+  "s": 12.62,
+  "e": 14.96,
+  "text": "Officials caught on and cancelled the reward.",
+  "words": [
+   [
+    "officials",
+    12.62
+   ],
+   [
+    "caught",
+    13.17
+   ],
+   [
+    "on",
+    13.54
+   ],
+   [
+    "and",
+    13.67
+   ],
+   [
+    "cancelled",
+    13.85
+   ],
+   [
+    "the",
+    14.41
+   ],
+   [
+    "reward",
+    14.59
+   ]
+  ]
+ },
+ {
+  "s": 15.07,
+  "e": 16.71,
+  "text": "So breeders let their snakes go.",
+  "words": [
+   [
+    "so",
+    15.07
+   ],
+   [
+    "breeders",
+    15.2
+   ],
+   [
+    "let",
+    15.7
+   ],
+   [
+    "their",
+    15.89
+   ],
+   [
+    "snakes",
+    16.21
+   ],
+   [
+    "go",
+    16.59
+   ]
+  ]
+ },
+ {
+  "s": 17.35,
+  "e": 18.06,
+  "text": "The twist?",
+  "words": [
+   [
+    "the",
+    17.35
+   ],
+   [
+    "twist",
+    17.61
+   ]
+  ]
+ },
+ {
+  "s": 18.69,
+  "e": 22.43,
+  "text": "A 2025 search found no record it ever happened.",
+  "words": [
+   [
+    "a",
+    18.69
+   ],
+   [
+    "2025",
+    18.79
+   ],
+   [
+    "search",
+    19.19
+   ],
+   [
+    "found",
+    19.77
+   ],
+   [
+    "no",
+    20.27
+   ],
+   [
+    "record",
+    20.46
+   ],
+   [
+    "it",
+    21.05
+   ],
+   [
+    "ever",
+    21.25
+   ],
+   [
+    "happened",
+    21.64
+   ]
+  ]
+ },
+ {
+  "s": 23.34,
+  "e": 26.79,
+  "text": "But in 1902, Hanoi really did it. With rats.",
+  "words": [
+   [
+    "but",
+    23.34
+   ],
+   [
+    "in",
+    23.65
+   ],
+   [
+    "1902",
+    23.86
+   ],
+   [
+    "hanoi",
+    24.28
+   ],
+   [
+    "really",
+    24.8
+   ],
+   [
+    "did",
+    25.43
+   ],
+   [
+    "it",
+    25.74
+   ],
+   [
+    "with",
+    25.95
+   ],
+   [
+    "rats",
+    26.37
+   ]
+  ]
+ },
+ {
+  "s": 27.21,
+  "e": 28.44,
+  "text": "One cent per rat tail.",
+  "words": [
+   [
+    "one",
+    27.21
+   ],
+   [
+    "cent",
+    27.42
+   ],
+   [
+    "per",
+    27.71
+   ],
+   [
+    "rat",
+    27.93
+   ],
+   [
+    "tail",
+    28.15
+   ]
+  ]
+ },
+ {
+  "s": 28.56,
+  "e": 31.52,
+  "text": "One June day, over twenty thousand tails came in.",
+  "words": [
+   [
+    "one",
+    28.56
+   ],
+   [
+    "june",
+    28.79
+   ],
+   [
+    "day",
+    29.09
+   ],
+   [
+    "over",
+    29.32
+   ],
+   [
+    "twenty",
+    29.62
+   ],
+   [
+    "thousand",
+    30.08
+   ],
+   [
+    "tails",
+    30.69
+   ],
+   [
+    "came",
+    31.07
+   ],
+   [
+    "in",
+    31.37
+   ]
+  ]
+ },
+ {
+  "s": 31.64,
+  "e": 34.49,
+  "text": "Then inspectors spotted live rats with no tails.",
+  "words": [
+   [
+    "then",
+    31.64
+   ],
+   [
+    "inspectors",
+    31.92
+   ],
+   [
+    "spotted",
+    32.64
+   ],
+   [
+    "live",
+    33.14
+   ],
+   [
+    "rats",
+    33.42
+   ],
+   [
+    "with",
+    33.71
+   ],
+   [
+    "no",
+    33.99
+   ],
+   [
+    "tails",
+    34.13
+   ]
+  ]
+ },
+ {
+  "s": 34.66,
+  "e": 37.39,
+  "text": "Catchers snipped the tail and let the rat go breed.",
+  "words": [
+   [
+    "catchers",
+    34.66
+   ],
+   [
+    "snipped",
+    35.19
+   ],
+   [
+    "the",
+    35.66
+   ],
+   [
+    "tail",
+    35.86
+   ],
+   [
+    "and",
+    36.12
+   ],
+   [
+    "let",
+    36.32
+   ],
+   [
+    "the",
+    36.52
+   ],
+   [
+    "rat",
+    36.72
+   ],
+   [
+    "go",
+    36.92
+   ],
+   [
+    "breed",
+    37.05
+   ]
+  ]
+ },
+ {
+  "s": 38.16,
+  "e": 39.77,
+  "text": "Some even ran rat farms.",
+  "words": [
+   [
+    "some",
+    38.16
+   ],
+   [
+    "even",
+    38.5
+   ],
+   [
+    "ran",
+    38.83
+   ],
+   [
+    "rat",
+    39.09
+   ],
+   [
+    "farms",
+    39.34
+   ]
+  ]
+ },
+ {
+  "s": 39.87,
+  "e": 42.1,
+  "text": "So be honest: would you breed the cobras?",
+  "words": [
+   [
+    "so",
+    39.87
+   ],
+   [
+    "be",
+    40.01
+   ],
+   [
+    "honest",
+    40.15
+   ],
+   [
+    "would",
+    40.57
+   ],
+   [
+    "you",
+    40.92
+   ],
+   [
+    "breed",
+    41.13
+   ],
+   [
+    "the",
+    41.48
+   ],
+   [
+    "cobras",
+    41.68
+   ]
+  ]
+ }
+]
