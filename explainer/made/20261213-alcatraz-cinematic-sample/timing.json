@@ -1,0 +1,134 @@
+{
+  "total_duration": 60.809,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cold_open",
+      "caption": "June 12th, 1962. The morning bed check on Alcatraz.",
+      "vo": "June twelfth, nineteen sixty-two. The morning bed check on Alcatraz.",
+      "start": 0.9,
+      "end": 5.698,
+      "duration": 4.798
+    },
+    {
+      "id": 2,
+      "scene": "T01_cold_open",
+      "caption": "Three inmates are still asleep in their bunks.",
+      "vo": "Three inmates are still asleep in their bunks.",
+      "start": 6.148,
+      "end": 9.003,
+      "duration": 2.855
+    },
+    {
+      "id": 3,
+      "scene": "T01_cold_open",
+      "caption": "Except the heads are plaster, paint and real human hair.",
+      "vo": "Except the heads are plaster, paint, and real human hair.",
+      "start": 9.453,
+      "end": 13.171,
+      "duration": 3.718
+    },
+    {
+      "id": 4,
+      "scene": "T01_cold_open",
+      "caption": "Frank Morris and the brothers John and Clarence Anglin are gone.",
+      "vo": "Frank Morris, and the brothers John and Clarence Anglin, are gone.",
+      "start": 13.621,
+      "end": 17.674,
+      "duration": 4.054
+    },
+    {
+      "id": 5,
+      "scene": "T02_plan",
+      "caption": "They had been planning it since the previous December.",
+      "vo": "They had been planning it since the previous December.",
+      "start": 18.674,
+      "end": 21.635,
+      "duration": 2.96
+    },
+    {
+      "id": 6,
+      "scene": "T02_plan",
+      "caption": "A drill made from a broken vacuum cleaner motor.",
+      "vo": "A drill made from a broken vacuum cleaner motor.",
+      "start": 22.085,
+      "end": 25.348,
+      "duration": 3.263
+    },
+    {
+      "id": 7,
+      "scene": "T02_plan",
+      "caption": "And a raft built from more than fifty raincoats.",
+      "vo": "And a raft, built from more than fifty raincoats.",
+      "start": 25.798,
+      "end": 28.667,
+      "duration": 2.869
+    },
+    {
+      "id": 8,
+      "scene": "T02_plan",
+      "caption": "A fourth man, Allen West, couldn't get his vent open in time.",
+      "vo": "A fourth man, Allen West, couldn't get his vent open in time.",
+      "start": 29.117,
+      "end": 33.217,
+      "duration": 4.101
+    },
+    {
+      "id": 9,
+      "scene": "T03_bay",
+      "caption": "Angel Island was just over a mile away, across cold, fast water.",
+      "vo": "Angel Island was just over a mile away, across cold, fast water.",
+      "start": 34.117,
+      "end": 38.921,
+      "duration": 4.804
+    },
+    {
+      "id": 10,
+      "scene": "T03_bay",
+      "caption": "Searchers found a packet of letters sealed in rubber.",
+      "vo": "Searchers found a packet of letters, sealed in rubber.",
+      "start": 39.371,
+      "end": 42.696,
+      "duration": 3.325
+    },
+    {
+      "id": 11,
+      "scene": "T03_bay",
+      "caption": "Then paddle pieces, and a homemade life vest on a beach.",
+      "vo": "Then paddle pieces, and a homemade life vest on a beach.",
+      "start": 43.146,
+      "end": 46.956,
+      "duration": 3.81
+    },
+    {
+      "id": 12,
+      "scene": "T04_close",
+      "caption": "The FBI closed its case in 1979.",
+      "vo": "The FBI closed its case in nineteen seventy-nine.",
+      "start": 47.956,
+      "end": 51.567,
+      "duration": 3.611
+    },
+    {
+      "id": 13,
+      "scene": "T04_close",
+      "caption": "The Marshals still list it as open.",
+      "vo": "The Marshals still list it as open.",
+      "start": 52.017,
+      "end": 54.374,
+      "duration": 2.357
+    },
+    {
+      "id": 14,
+      "scene": "T04_close",
+      "caption": "So did they drown that night, or did they make it?",
+      "vo": "So, did they drown that night? Or did they make it?",
+      "start": 54.824,
+      "end": 57.809,
+      "duration": 2.985
+    }
+  ]
+}

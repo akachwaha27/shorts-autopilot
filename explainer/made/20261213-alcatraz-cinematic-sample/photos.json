@@ -1,0 +1,62 @@
+{
+ "grade": "sepia",
+ "photos": [
+  {
+   "id": "P01",
+   "file": "cell.jpg",
+   "kind": "photo",
+   "what": "Illustration: cell bunk with a dummy head"
+  },
+  {
+   "id": "P02",
+   "file": "sil1.jpg",
+   "kind": "photo",
+   "what": "Illustration: silhouette, Frank Morris"
+  },
+  {
+   "id": "P03",
+   "file": "sil2.jpg",
+   "kind": "photo",
+   "what": "Illustration: silhouette, John Anglin"
+  },
+  {
+   "id": "P04",
+   "file": "sil3.jpg",
+   "kind": "photo",
+   "what": "Illustration: silhouette, Clarence Anglin"
+  },
+  {
+   "id": "P05",
+   "file": "drill.jpg",
+   "kind": "photo",
+   "what": "Illustration: drill from a vacuum motor"
+  },
+  {
+   "id": "P06",
+   "file": "raft.jpg",
+   "kind": "photo",
+   "what": "Illustration: raincoat raft"
+  },
+  {
+   "id": "P07",
+   "file": "vent.jpg",
+   "kind": "photo",
+   "what": "Illustration: cell vent"
+  },
+  {
+   "id": "P08",
+   "file": "vest.jpg",
+   "kind": "photo",
+   "what": "Illustration: life vest on a beach"
+  },
+  {
+   "id": "P09",
+   "file": "baymap.jpg",
+   "kind": "document",
+   "what": "Illustration: San Francisco Bay map"
+  }
+ ],
+ "recreations": [
+  "All prints are illustrations drawn in code for Zorbly, not archive photos."
+ ]
+}

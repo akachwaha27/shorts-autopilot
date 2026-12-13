@@ -1,0 +1,26 @@
+{"title": "The Alcatraz Escape",
+ "takes": [
+  {"take": "T01_cold_open", "lines": [
+   {"id": 1, "text": "June 12th, 1962. The morning bed check on Alcatraz.", "spoken": "June twelfth, nineteen sixty-two. The morning bed check on Alcatraz.", "hero": "the date big; pin on Alcatraz", "typed": "JUNE 12, 1962"},
+   {"id": 2, "text": "Three inmates are still asleep in their bunks.", "spoken": "Three inmates are still asleep in their bunks.", "hero": "the cell print", "typed": ""},
+   {"id": 3, "text": "Except the heads are plaster, paint and real human hair.", "spoken": "Except the heads are plaster, paint, and real human hair.", "hero": "stamp DUMMY on the head", "typed": "DUMMY"},
+   {"id": 4, "text": "Frank Morris and the brothers John and Clarence Anglin are gone.", "spoken": "Frank Morris, and the brothers John and Clarence Anglin, are gone.", "hero": "three name-tagged silhouettes", "typed": "ESCAPED", "gap_after": 1.0}
+  ]},
+  {"take": "T02_plan", "lines": [
+   {"id": 5, "text": "They had been planning it since the previous December.", "spoken": "They had been planning it since the previous December.", "hero": "date card", "typed": "DECEMBER 1961"},
+   {"id": 6, "text": "A drill made from a broken vacuum cleaner motor.", "spoken": "A drill made from a broken vacuum cleaner motor.", "hero": "the drill print", "typed": ""},
+   {"id": 7, "text": "And a raft built from more than fifty raincoats.", "spoken": "And a raft, built from more than fifty raincoats.", "hero": "raft print; counter", "typed": "50+ RAINCOATS"},
+   {"id": 8, "text": "A fourth man, Allen West, couldn't get his vent open in time.", "spoken": "A fourth man, Allen West, couldn't get his vent open in time.", "hero": "vent print; stamp", "typed": "LEFT BEHIND", "gap_after": 0.9}
+  ]},
+  {"take": "T03_bay", "lines": [
+   {"id": 9, "text": "Angel Island was just over a mile away, across cold, fast water.", "spoken": "Angel Island was just over a mile away, across cold, fast water.", "hero": "route on the map", "typed": "1+ MILE"},
+   {"id": 10, "text": "Searchers found a packet of letters sealed in rubber.", "spoken": "Searchers found a packet of letters, sealed in rubber.", "hero": "document", "typed": ""},
+   {"id": 11, "text": "Then paddle pieces, and a homemade life vest on a beach.", "spoken": "Then paddle pieces, and a homemade life vest on a beach.", "hero": "life vest print", "typed": ""}
+  ]},
+  {"take": "T04_close", "lines": [
+   {"id": 12, "text": "The FBI closed its case in 1979.", "spoken": "The FBI closed its case in nineteen seventy-nine.", "hero": "stamp CASE CLOSED", "typed": "CASE CLOSED"},
+   {"id": 13, "text": "The Marshals still list it as open.", "spoken": "The Marshals still list it as open.", "hero": "stamp OPEN", "typed": "OPEN"},
+   {"id": 14, "text": "So did they drown that night, or did they make it?", "spoken": "So, did they drown that night? Or did they make it?", "hero": "pull back to the whole wall", "typed": "THE ALCATRAZ ESCAPE"}
+  ]}
+ ],
+ "fact_notes": ["FBI famous cases page: escape evening of June 11, found at bed check June 12 1962; dummy heads of plaster, flesh-tone paint and real human hair; drill from a broken vacuum cleaner motor; raft from more than 50 raincoats; Allen West left behind; Angel Island just over a mile; packet of letters sealed in rubber found within two days; paddle pieces and a homemade life vest on Cronkhite Beach; case closed Dec 31 1979 and handed to US Marshals. https://www.fbi.gov/history/famous-cases/alcatraz-escape"]}
