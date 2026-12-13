@@ -3,7 +3,7 @@
 deletes the branch, so video files never pile up in the repo history).
 
 usage: python3 scripts/make_drop.py <workdir> <id>
-<workdir> must hold final.mp4 and meta.json; captions.srt and out/thumbnail.jpg are picked up when present.
+<workdir> must hold final.mp4 and meta.json (long videos over 95 MB go as 90 MB parts); captions.srt and out/thumbnail.jpg are picked up when present.
 meta.json: {"kind": "short"|"long", "title", "description", "hashtags": [...], "tags": [...], "pinned_comment",
             "thumbnail_text", "style", "topic", "script", "key_facts": [...], "category": "27"}
 """
@@ -40,13 +40,23 @@ def main():
     adur = run("ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=duration", "-of", "csv=p=0", video).strip()
     if not adur or float(adur) < dur - 0.3:  # the old mix cut the last ~3 s of voice; never ship that again
         raise SystemExit(f"audio track ({adur or 'none'} s) is shorter than the video ({dur:.1f} s): re-run scripts/mix.sh")
-    if os.path.getsize(video) > 95_000_000:
+    size = os.path.getsize(video)
+    if size > 95_000_000 and meta["kind"] != "long":
         raise SystemExit("video is over 95 MB; re-encode with a higher CRF")
+    if size > 600_000_000:
+        raise SystemExit("video is over 600 MB; re-encode with a higher CRF")
     meta["duration"] = round(dur, 1)
     tmp = tempfile.mkdtemp()
     dest = os.path.join(tmp, "drops", did)
     os.makedirs(dest)
-    shutil.copy(video, os.path.join(dest, "video.mp4"))
+    if size > 95_000_000:  # GitHub refuses files over 100 MB: send 90 MB parts, the bot (autopilot/drops.py) joins them
+        with open(video, "rb") as f:
+            i = 0
+            while chunk := f.read(90_000_000):
+                open(os.path.join(dest, f"video.mp4.part{i:03d}"), "wb").write(chunk)
+                i += 1
+    else:
+        shutil.copy(video, os.path.join(dest, "video.mp4"))
     for src, name in (("captions.srt", "captions.srt"), ("out/thumbnail.jpg", "thumbnail.jpg"),
                       ("thumbnail.jpg", "thumbnail.jpg")):
         if os.path.exists(os.path.join(work, src)):

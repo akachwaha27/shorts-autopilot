@@ -76,6 +76,13 @@ def ingest(st, notify=True):
 
 def _queue(st, folder, meta, branch):
     video = os.path.join(folder, meta.get("video", "video.mp4"))
+    parts = sorted(f for f in os.listdir(folder) if f.startswith(os.path.basename(video) + ".part"))
+    if not os.path.exists(video) and parts:  # long videos over GitHub's 100 MB file limit arrive split (make_drop.py)
+        with open(video, "wb") as out:
+            for p in parts:
+                with open(os.path.join(folder, p), "rb") as f:
+                    shutil.copyfileobj(f, out)
+                os.remove(os.path.join(folder, p))
     if not os.path.exists(video):
         raise ValueError(f"{video} is missing")
     vid = _new_vid(st)

@@ -10,7 +10,7 @@ The runs are unattended: no storyboard approval, no "ship it?" questions. Ashu's
 
 | | Short | Long |
 |---|---|---|
-| Canvas | 1080x1920 (`shell-9x16.html`) | 1280x720 (`shell-16x9.html`) |
+| Canvas | 1080x1920 (`shell-9x16.html`) | 1920x1080 (see "Daily documentaries") |
 | Script | 110-135 words, 20-30 phrases | 420-540 words (3-4 min), 70-110 phrases |
 | Voice + tail | must end under 59 s | 3-4 min |
 | Beats / scenes | 7-10 | 20-35, a new scene every 6-12 s |
@@ -99,6 +99,46 @@ the audio was mono, and the WW2 film's picture was frozen 21% of the time. These
 **Check before shipping** (both must pass; fix and re-render if not):
 `python3 explainer/scripts/qc.py $W/final.mp4 $W/phrases.json` (frozen picture, metronome pauses, loudness, stereo,
 decode). Put its PASS output in the log row (`qc`).
+
+## Daily documentaries (Ashu, Dec 12 2026; replaces the Tue story / Sat compilation long videos)
+One 20-25 minute documentary every day, made by the scheduled task "Zorbly daily documentary". Long videos exist to
+earn watch hours, so retention decides every choice.
+- **Proven at 10M+.** Every film retells a story that already has a documentary/animated-history video on YouTube
+  with 10,000,000+ views (Ashu prefers 20M+). Confirm it with vidIQ (vidiq_youtube_search / vidiq_get_videos_by_ids)
+  or web search and record it as `proven_by` ("<channel>: <title> (<views> views) <url>"). Record every film in
+  explainer/stories.json and never repeat a story.
+- **Learn from the reference, never copy it.** Study the top 1-3 reference videos (vidiq_video_transcript /
+  vidiq_video_watch, its description and chapters): how the cold open hooks, chapter lengths, where the turns and
+  jokes land, the pacing of cuts and camera moves, the kind of visuals (maps, characters, counters, an evidence
+  board). Write that down as a structure sheet in the workdir. Then research the facts yourself (sources in the
+  description) and write a NEW script in Zorbly's voice with your own wording, jokes, visuals and characters.
+  Never paste, translate, paraphrase line by line or reorder their script, and never reuse their characters,
+  artwork, title or thumbnail: that is copyright infringement and YouTube's reused/inauthentic-content rule
+  removes monetization for it.
+- **Length:** 20-25 min = about 2,900-3,500 words (bm_george reads ~2.4 words/s; other voices ~2.6). 6-8 chapters
+  of 3-4 min, each ending on a question or twist, a pattern interrupt every 60-90 s, a cold open with the strangest
+  true fact on screen at t=0, a payoff that answers the opening, and a last line pointing to another Zorbly video.
+- **Build it as chapters.** Each chapter is its own film: its own script.txt, voice (tts.py, same voice for all),
+  phrases.json and story.js, all drawing from ONE shared kit file (`$W/kit.js`, passed with `build.js --pre`)
+  that holds the palette, type, characters, map helpers and transitions, so the whole documentary has one look.
+  Write the kit and chapter 1 yourself; subagents may write the other chapters in parallel from the kit and a
+  shot list (2 CPUs: at most 2 renders at a time). Each chapter: test frames (t=0, every scene change, every key
+  number), full render, mix.sh with a music_bed.py bed, then concatenate the chapters with the ffmpeg concat
+  demuxer and re-encode once.
+- **Engines.** Either this repo's canvas harness (styles from pick.py long; ~8 fps for two 1080p renders) or the
+  vendored **cinematic-film** skill (`explainer/skills/cinematic-film/`, MIT): Skia "one camera over one evidence
+  wall" films (cork wall, slate, paper, blueprint looks; prints, clippings, stamps, red string, maps, counters,
+  word-timed hits). It suits true crime, heists, escapes, spies and investigations. Notes for it here:
+  its approval gates are skipped (unattended run); voice it with Kokoro via
+  `tts_say.py --cmd "python3 /home/claude/shorts-autopilot/explainer/scripts/kokoro_takes.py {txt} {out} --voice bm_george"`;
+  Wikimedia Commons and cdn.jsdelivr.net are blocked in the sandbox, so draw documents yourself (labelled
+  recreations) and load map boundaries from npm (`npm i world-atlas us-atlas`, then point map.json `source` at
+  node_modules/.../countries-50m.json); it renders ~4.5 fps for two 1080p workers, so a 22-min film needs ~2.5 h
+  (render chapters with `--t0/--t1` in parallel halves if time is short). Do not burn captions (YouTube gets the SRT).
+- **Delivery:** encode the joined film at 1920x1080, `-crf 23 -maxrate 1300k -bufsize 2600k` (about 200-250 MB for
+  22 min). make_drop.py sends long videos over 95 MB as 90 MB parts and the bot joins them.
+- Thumbnail: a `thumbnail` frame with 2-4 huge words and one clear subject in the film's look. Titles: 10 in
+  proven shapes ("How X...", "Why X...", "The X That Y"), scored with tools/yt_skill/title.py, under 60 characters.
 
 ## Get better every run (Ashu, Dec 5 2026)
 - Before building, read `explainer/lessons.md` and apply every lesson that fits this video.
