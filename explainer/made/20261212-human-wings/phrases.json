@@ -1,0 +1,510 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.46,
+  "text": "Strap twenty-foot wings to your arms, and you still won't fly.",
+  "words": [
+   [
+    "strap",
+    0.25
+   ],
+   [
+    "twentyfoot",
+    0.58
+   ],
+   [
+    "wings",
+    1.25
+   ],
+   [
+    "to",
+    1.59
+   ],
+   [
+    "your",
+    1.72
+   ],
+   [
+    "arms",
+    1.99
+   ],
+   [
+    "and",
+    2.26
+   ],
+   [
+    "you",
+    2.46
+   ],
+   [
+    "still",
+    2.66
+   ],
+   [
+    "wont",
+    2.99
+   ],
+   [
+    "fly",
+    3.26
+   ]
+  ]
+ },
+ {
+  "s": 3.72,
+  "e": 6.57,
+  "text": "That's the wingspan a seventy-kilo person would need.",
+  "words": [
+   [
+    "thats",
+    3.72
+   ],
+   [
+    "the",
+    4.05
+   ],
+   [
+    "wingspan",
+    4.25
+   ],
+   [
+    "a",
+    4.78
+   ],
+   [
+    "seventykilo",
+    4.85
+   ],
+   [
+    "person",
+    5.58
+   ],
+   [
+    "would",
+    5.98
+   ],
+   [
+    "need",
+    6.31
+   ]
+  ]
+ },
+ {
+  "s": 7.15,
+  "e": 8.5,
+  "text": "Flap, flap, flap. Nothing.",
+  "words": [
+   [
+    "flap",
+    7.15
+   ],
+   [
+    "flap",
+    7.43
+   ],
+   [
+    "flap",
+    7.72
+   ],
+   [
+    "nothing",
+    8.0
+   ]
+  ]
+ },
+ {
+  "s": 8.75,
+  "e": 12.22,
+  "text": "Birds pack up to thirty percent of their muscle into their chest.",
+  "words": [
+   [
+    "birds",
+    8.75
+   ],
+   [
+    "pack",
+    9.07
+   ],
+   [
+    "up",
+    9.34
+   ],
+   [
+    "to",
+    9.47
+   ],
+   [
+    "thirty",
+    9.6
+   ],
+   [
+    "percent",
+    9.99
+   ],
+   [
+    "of",
+    10.45
+   ],
+   [
+    "their",
+    10.58
+   ],
+   [
+    "muscle",
+    10.91
+   ],
+   [
+    "into",
+    11.3
+   ],
+   [
+    "their",
+    11.56
+   ],
+   [
+    "chest",
+    11.89
+   ]
+  ]
+ },
+ {
+  "s": 12.77,
+  "e": 14.27,
+  "text": "Your chest? Nowhere near enough.",
+  "words": [
+   [
+    "your",
+    12.77
+   ],
+   [
+    "chest",
+    13.0
+   ],
+   [
+    "nowhere",
+    13.29
+   ],
+   [
+    "near",
+    13.7
+   ],
+   [
+    "enough",
+    13.93
+   ]
+  ]
+ },
+ {
+  "s": 15.21,
+  "e": 16.88,
+  "text": "But your legs are a different story.",
+  "words": [
+   [
+    "but",
+    15.21
+   ],
+   [
+    "your",
+    15.38
+   ],
+   [
+    "legs",
+    15.61
+   ],
+   [
+    "are",
+    15.84
+   ],
+   [
+    "a",
+    16.02
+   ],
+   [
+    "different",
+    16.07
+   ],
+   [
+    "story",
+    16.59
+   ]
+  ]
+ },
+ {
+  "s": 17.23,
+  "e": 20.97,
+  "text": "In 1988, a Greek cyclist climbed into a pedal plane.",
+  "words": [
+   [
+    "in",
+    17.23
+   ],
+   [
+    "1988",
+    17.41
+   ],
+   [
+    "a",
+    17.78
+   ],
+   [
+    "greek",
+    17.87
+   ],
+   [
+    "cyclist",
+    18.32
+   ],
+   [
+    "climbed",
+    18.96
+   ],
+   [
+    "into",
+    19.6
+   ],
+   [
+    "a",
+    19.96
+   ],
+   [
+    "pedal",
+    20.05
+   ],
+   [
+    "plane",
+    20.51
+   ]
+  ]
+ },
+ {
+  "s": 21.18,
+  "e": 26.37,
+  "text": "Its wings were 112 feet wide. The whole plane weighed thirty-one kilos.",
+  "words": [
+   [
+    "its",
+    21.18
+   ],
+   [
+    "wings",
+    21.46
+   ],
+   [
+    "were",
+    21.91
+   ],
+   [
+    "112",
+    22.27
+   ],
+   [
+    "feet",
+    22.55
+   ],
+   [
+    "wide",
+    22.91
+   ],
+   [
+    "the",
+    23.28
+   ],
+   [
+    "whole",
+    23.55
+   ],
+   [
+    "plane",
+    24.0
+   ],
+   [
+    "weighed",
+    24.46
+   ],
+   [
+    "thirtyone",
+    25.1
+   ],
+   [
+    "kilos",
+    25.91
+   ]
+  ]
+ },
+ {
+  "s": 26.81,
+  "e": 30.35,
+  "text": "He pedaled from Crete toward Santorini for almost four hours.",
+  "words": [
+   [
+    "he",
+    26.81
+   ],
+   [
+    "pedaled",
+    26.95
+   ],
+   [
+    "from",
+    27.43
+   ],
+   [
+    "crete",
+    27.71
+   ],
+   [
+    "toward",
+    28.06
+   ],
+   [
+    "santorini",
+    28.47
+   ],
+   [
+    "for",
+    29.1
+   ],
+   [
+    "almost",
+    29.31
+   ],
+   [
+    "four",
+    29.73
+   ],
+   [
+    "hours",
+    30.0
+   ]
+  ]
+ },
+ {
+  "s": 31.21,
+  "e": 33.84,
+  "text": "Then a gust snapped the tail, a few feet from the beach.",
+  "words": [
+   [
+    "then",
+    31.21
+   ],
+   [
+    "a",
+    31.45
+   ],
+   [
+    "gust",
+    31.51
+   ],
+   [
+    "snapped",
+    31.76
+   ],
+   [
+    "the",
+    32.18
+   ],
+   [
+    "tail",
+    32.37
+   ],
+   [
+    "a",
+    32.61
+   ],
+   [
+    "few",
+    32.67
+   ],
+   [
+    "feet",
+    32.86
+   ],
+   [
+    "from",
+    33.1
+   ],
+   [
+    "the",
+    33.35
+   ],
+   [
+    "beach",
+    33.53
+   ]
+  ]
+ },
+ {
+  "s": 34.27,
+  "e": 37.38,
+  "text": "115 kilometers. Still the world record.",
+  "words": [
+   [
+    "115",
+    34.27
+   ],
+   [
+    "kilometers",
+    34.56
+   ],
+   [
+    "still",
+    35.53
+   ],
+   [
+    "the",
+    36.02
+   ],
+   [
+    "world",
+    36.31
+   ],
+   [
+    "record",
+    36.8
+   ]
+  ]
+ },
+ {
+  "s": 37.48,
+  "e": 40.19,
+  "text": "So: flap twenty-foot wings, or pedal over the sea?",
+  "words": [
+   [
+    "so",
+    37.48
+   ],
+   [
+    "flap",
+    37.63
+   ],
+   [
+    "twentyfoot",
+    37.91
+   ],
+   [
+    "wings",
+    38.62
+   ],
+   [
+    "or",
+    38.98
+   ],
+   [
+    "pedal",
+    39.12
+   ],
+   [
+    "over",
+    39.48
+   ],
+   [
+    "the",
+    39.76
+   ],
+   [
+    "sea",
+    39.98
+   ]
+  ]
+ }
+]

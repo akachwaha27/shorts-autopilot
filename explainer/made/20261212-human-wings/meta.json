@@ -1,0 +1,53 @@
+{
+ "kind": "short",
+ "title": "Why Do You Need 20-Foot Wings to Fly? 🪽",
+ "description": "Why can't humans fly, even with wings strapped to their arms? A person would need about 20-foot wings, and arm and chest muscles are nowhere near strong enough, but in 1988 a cyclist pedalled a 112-foot-wide plane 115 km from Crete toward Santorini.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #flight #sciencefacts",
+ "hashtags": [
+  "#shorts",
+  "#humanbody",
+  "#flight",
+  "#sciencefacts"
+ ],
+ "tags": [
+  "why can't humans fly",
+  "can humans fly with wings",
+  "human wings",
+  "how big would human wings be",
+  "human powered flight",
+  "daedalus 88",
+  "pedal plane",
+  "crete to santorini",
+  "bird flight muscles",
+  "human body facts",
+  "science shorts",
+  "flight facts",
+  "zorbly"
+ ],
+ "pinned_comment": "Your pick: strap on 20-foot wings and flap, or pedal a 31 kg plane over the sea? 🪽🚲",
+ "thumbnail_text": "STILL GROUNDED",
+ "style": "Flat-Vector Science (Aegean morning palette: pale sky, whitewash, terracotta, olive, sea blue; no neon)",
+ "topic": "Why can't you fly even with 20-foot wings? (Ty Hedrick, UNC, via Live Science: a ~70 kg person needs ~20 ft / 6 m wingspan; birds put on average 16-18%, some up to 30% of muscle into flight/chest (Live Science); MIT's Mark Drela: arms and chest don't have nearly enough muscle mass, legs could in theory; Daedalus 88, 23 Apr 1988: Kanellos Kanellopoulos pedalled from Heraklion, Crete toward Santorini, 115.11 km in 3 h 54 min 59 s (Guinness), wingspan 112 ft, craft 68 lb (~31 kg) (MIT); a gust broke the tail and it fell into the sea a few feet from the shore (Guinness); record still stands)",
+ "script": "Strap twenty-foot wings to your arms, and you still won't fly. That's the wingspan a seventy-kilo person would need. Flap, flap, flap. Nothing. Birds pack up to thirty percent of their muscle into their chest. Your chest? Nowhere near enough. But your legs are a different story. In 1988, a Greek cyclist climbed into a pedal plane. Its wings were 112 feet wide. The whole plane weighed thirty-one kilos. He pedaled from Crete toward Santorini for almost four hours. Then a gust snapped the tail, a few feet from the beach. 115 kilometers. Still the world record. So: flap twenty-foot wings, or pedal over the sea?",
+ "key_facts": [
+  "A ~70 kg person would need about a 20-foot (6 m) wingspan (Ty Hedrick, UNC, via Live Science)",
+  "Birds keep up to 30% of their muscle in the chest for flying (Live Science)",
+  "Human arms and chest don't have nearly enough muscle mass to flap-fly (MIT's Mark Drela)",
+  "Daedalus 88: 112-ft wingspan, 68 lb (~31 kg) (MIT)",
+  "23 Apr 1988: Kanellos Kanellopoulos pedalled 115.11 km from Crete toward Santorini in 3 h 54 min; a gust broke the tail a few feet from shore (Guinness World Records)"
+ ],
+ "sources": [
+  "https://www.livescience.com/health/if-humans-could-fly-how-big-would-our-wings-be",
+  "https://engineering.mit.edu/ask-an-engineer/can-humans-fly-like-birds",
+  "https://www.guinnessworldrecords.com/world-records/longest-human-powered-flight-(distance)"
+ ],
+ "category": "27",
+ "proven_by": "Kurzgesagt – In a Nutshell Short 'Could Humans Evolve Flight?' (3,183,567 views in content/reference_signals.json, 2026-12-12). Script, visuals and title are Zorbly's own.",
+ "voice": "am_fenrir (speed 1.04)",
+ "recipe": "Zorbly winners' 'Why ... you' question with a number (title.py 100, 39 chars) + Kurzgesagt's proven 'could humans fly' subject; turn: arms fail -> legs succeed (1988 pedal plane); loop ending back to the hook's 20-foot wings with an either/or comment question",
+ "first_frame": "Finished aviator with huge feather wings strapped to his arms, flapping on a whitewashed Aegean cliff terrace, wings filling the frame width; 'STILL GROUNDED' in big yellow type + 'ALTITUDE: 0 m' pill at full opacity from frame 0",
+ "hook": "Strap twenty-foot wings to your arms, and you still won't fly.",
+ "hook_score": 42,
+ "title_score": 100,
+ "sheet_id": null,
+ "note": "no storyboard step (unattended run); 19:37 slot -> human body explainer; no animal/body row ready in the sheet, fresh topic"
+}

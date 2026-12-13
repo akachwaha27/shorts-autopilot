@@ -3223,5 +3223,28 @@
   "qc": "QC PASS (short, 43.0s): -16.0 LUFS, TP -3.7 dBTP, frozen 0.0%, sentence pauses 0.12-0.81 s (stdev 0.22)",
   "storyboard": "none (unattended run)",
   "note": "no storyboard step (unattended run); 12:37 story-bank slot; story bank: Kohima still unproven (earlier runs found ~450K); took the next bank item 'The bin Laden raid's first minute'; music bed: tense; vidIQ out of credits, YouTube fetches rate-limited"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "20261212-human-wings",
+  "kind": "short",
+  "style": "Flat-Vector Science (Aegean morning palette: pale sky, whitewash, terracotta, olive, sea blue; no neon)",
+  "topic": "Why can't you fly even with 20-foot wings? (Ty Hedrick, UNC, via Live Science: a ~70 kg person needs ~20 ft / 6 m wingspan; birds put on average 16-18%, some up to 30% of muscle into flight/chest (Live Science); MIT's Mark Drela: arms and chest don't have nearly enough muscle mass, legs could in theory; Daedalus 88, 23 Apr 1988: Kanellos Kanellopoulos pedalled from Heraklion, Crete toward Santorini, 115.11 km in 3 h 54 min 59 s (Guinness), wingspan 112 ft, craft 68 lb (~31 kg) (MIT); a gust broke the tail and it fell into the sea a few feet from the shore (Guinness); record still stands)",
+  "title": "Why Do You Need 20-Foot Wings to Fly? 🪽",
+  "seconds": 41.2,
+  "words": 106,
+  "voice": "am_fenrir (speed 1.04)",
+  "proven_by": "Kurzgesagt – In a Nutshell Short 'Could Humans Evolve Flight?' (3,183,567 views in content/reference_signals.json, 2026-12-12). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly winners' 'Why ... you' question with a number (title.py 100, 39 chars) + Kurzgesagt's proven 'could humans fly' subject; turn: arms fail -> legs succeed (1988 pedal plane); loop ending back to the hook's 20-foot wings with an either/or comment question",
+  "first_frame": "Finished aviator with huge feather wings strapped to his arms, flapping on a whitewashed Aegean cliff terrace, wings filling the frame width; 'STILL GROUNDED' in big yellow type + 'ALTITUDE: 0 m' pill at full opacity from frame 0",
+  "hook": "Strap twenty-foot wings to your arms, and you still won't fly.",
+  "hook_score": 42,
+  "title_score": 100,
+  "sheet_id": null,
+  "drop": "drop/20261212-human-wings",
+  "style_sample": null,
+  "loudness": "-16.1 LUFS, true peak -3.3 dBTP (measured, not heard)",
+  "qc": "QC PASS (short, 41.2s): -16.1 LUFS, TP -3.3 dBTP, frozen 0.0%, sentence pauses 0.10-0.94 s (stdev 0.25)",
+  "note": "no storyboard step (unattended run); 19:37 slot -> human body explainer; no animal/body row ready in the sheet, fresh topic; own Canvas code from the Atlas Flat-Vector template; 3 test rounds"
  }
 ]
