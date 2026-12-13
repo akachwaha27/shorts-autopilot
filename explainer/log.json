@@ -3246,5 +3246,66 @@
   "loudness": "-16.1 LUFS, true peak -3.3 dBTP (measured, not heard)",
   "qc": "QC PASS (short, 41.2s): -16.1 LUFS, TP -3.3 dBTP, frozen 0.0%, sentence pauses 0.10-0.94 s (stdev 0.25)",
   "note": "no storyboard step (unattended run); 19:37 slot -> human body explainer; no animal/body row ready in the sheet, fresh topic; own Canvas code from the Atlas Flat-Vector template; 3 test rounds"
+ },
+ {
+  "date": "2026-12-13",
+  "id": "20261213-ww2-part2",
+  "kind": "long",
+  "format": "story",
+  "model": "opus-5.5",
+  "style": "Flat Cartoon Documentary (muted wartime palette)",
+  "topic": "World War 2 Part 2: 1940, Norway, the fall of France, Dunkirk and the Battle of Britain",
+  "title": "How France Fell in Just 6 Weeks - WW2 Part 2",
+  "seconds": 1450.7,
+  "words": 3520,
+  "voice": "bm_george",
+  "voice_speed": 1.03,
+  "series": "Zorbly Explains",
+  "part": 2,
+  "chapters": [
+   [
+    0,
+    "They stole a train carriage"
+   ],
+   [
+    62.9,
+    "Chapter 1: Missed the Bus"
+   ],
+   [
+    219.57,
+    "Chapter 2: The Plan in the Forest"
+   ],
+   [
+    421.33,
+    "Chapter 3: Through the Ardennes"
+   ],
+   [
+    622.43,
+    "Chapter 4: The Miracle of Dunkirk"
+   ],
+   [
+    829.53,
+    "Chapter 5: Forty-Six Days"
+   ],
+   [
+    1057.03,
+    "Chapter 6: The Few"
+   ],
+   [
+    1287.63,
+    "Chapter 7: Cat's Eyes and the Road East"
+   ]
+  ],
+  "proven_by": "OverSimplified: WW2 - OverSimplified (Part 2) (68M views, outlierkit.com Dec 12 2026) https://www.youtube.com/watch?v=fo2Rb9h788s",
+  "recipe": "OverSimplified series shape continued from our Part 1: cold open with the strangest true fact finished at t=0 (THEY STOLE A TRAIN CARRIAGE), three-part promise, 7 chapter cards each ending on a cliffhanger ('the German tanks stopped', 'France is not'), midpoint subscribe ask tied to the series, callback payoff (carriage at Compiègne), quiet cards for deaths, tease of Part 3; own script, jokes and drawings",
+  "title_score": 100,
+  "qc": "QC PASS (long, 1450.7s)\n  - loudness -15.9 LUFS\n  - true peak -1.4 dBTP\n  - frozen 11.7s of 1451s (0.8%), 17 stretches >= 0.5 s\n  - sentence pauses 0.09-0.97s, stdev 0.25",
+  "loudness": "-15.9 LUFS integrated, -1.4 dBTP true peak (measured on final.mp4 with ebur128, not heard)",
+  "music": "music_bed.py per chapter: serious (1,4,5), tense (2,3,6), curious (7)",
+  "first_frame": "finished cold open: soldiers hauling the Compiègne railway carriage out of a smashed museum wall, 'THEY STOLE / A TRAIN CARRIAGE'",
+  "thumbnail_text": "BEATEN BY A FOREST",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20261213-ww2-part2",
+  "notes": "7 chapter films on one shared kit.js (Part 1's look); ch1 written by the lead, ch2-7 by 3 subagents from a brief + shot lists; test frames on every scene change; ~10 min render per chapter; ch7 got a 2.5% ffmpeg drift (frozen 4.8% -> 0.6%); card titles auto-fit and re-spliced in ch2-4. vidIQ had no credits: proven_by confirmed via outlierkit.com."
  }
 ]
