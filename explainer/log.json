@@ -3461,5 +3461,28 @@
   "sheet_id": null,
   "drop": "drop/20261214-green-mammals",
   "storyboard": "skipped (unattended run)"
+ },
+ {
+  "date": "2026-12-14",
+  "id": "20261214-kohima-court",
+  "kind": "short",
+  "style": "Flat-Vector Science (misty Naga-hills palette: grey-blue sky, sage and moss ridges, earth brown, faded slate court, khaki; serious, no neon)",
+  "topic": "Battle of the Tennis Court, Kohima (April-May 1944: ~15,000 men of the Japanese 31st Division (Lt Gen Sato) advanced from Burma under Operation U-Go to take Kohima and the road to the Dimapur base; ~1,500 defenders incl. 446 Royal West Kents held the ridge (Kohima Museum); the front line ran across Deputy Commissioner Charles Pawsey's tennis court, 8 Apr - 13 May; grenades thrown across it, a soldier's diary: 'the nearest approach to a snowball fight that could be imagined' (Forces News); relief 18 April, then stalemate; 13 May 1944 a Grant tank of 149th RAC was hauled up onto the court and fired into bunkers from <20 yards, breaking the deadlock (Wikipedia); road to Imphal reopened 22 June, Japanese withdrew; court now marked by white concrete lines in Kohima War Cemetery (CWGC/Wikipedia))",
+  "title": "Why Was a Tennis Court the Front Line in 1944? 🎾",
+  "seconds": 45.0,
+  "words": 105,
+  "voice": "bm_george (speed 1.18)",
+  "proven_by": "Ashu's proven story bank (Battle of Kohima's tennis court); candidate references on the exact subject: 'The Tank That Ended the Battle of the Tennis Court' (youtube.com/shorts/AZ80jotOta8), 'The Battle of Kohima 1944 World War II' (youtube.com/watch?v=qpHBoFxzmII), 'The Kohima Epitaph: Britain's Forgotten Battle That Changed WW2' (youtube.com/watch?v=t0g2yFPlFYo). Exact 1M+ view count NOT confirmed this run: vidIQ had 1 credit left and YouTube pages return an empty shell to the fetch tool. Script, visuals and title are Zorbly's own.",
+  "recipe": "12:37 story slot: Zorbly's 'Why ... ?' question title with a year (title.py 98, 48 chars, one emoji); spoken hook states the strange fact (two armies across a tennis court); turn = the front line is literally the baselines, broken by a tank hauled onto the court; ends on a 'name a stranger battlefield' comment challenge looping back to the hook's court",
+  "first_frame": "Finished faded-slate tennis court seen from above and behind the defenders' sandbagged near baseline (brodie helmets, rifles), the attackers' trench on the far baseline, a ruined hill bungalow and pines behind, a grenade arcing over the court, 'ONLY 24 M APART' hook text and a 'KOHIMA · 1944' pill at full size; grenade, smoke, helmets and camera move from frame 0",
+  "hook": "In 1944, two armies fought across a tennis court.",
+  "hook_score": 39,
+  "title_score": 98,
+  "loudness": "-16.1 LUFS, true peak -3.6 dBTP (measured, not heard)",
+  "qc": "QC PASS (short, 45.0s): loudness -16.1 LUFS, true peak -3.6 dBTP, frozen 0.0%, sentence pauses 0.15-0.82 s (stdev 0.20)",
+  "style_sample": null,
+  "sheet_id": null,
+  "drop": "drop/20261214-kohima-court",
+  "storyboard": "skipped (unattended run)"
  }
 ]

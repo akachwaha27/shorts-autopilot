@@ -1,0 +1,527 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.77,
+  "text": "In 1944, two armies fought across a tennis court.",
+  "words": [
+   [
+    "in",
+    0.25
+   ],
+   [
+    "1944",
+    0.43
+   ],
+   [
+    "two",
+    0.79
+   ],
+   [
+    "armies",
+    1.06
+   ],
+   [
+    "fought",
+    1.6
+   ],
+   [
+    "across",
+    2.15
+   ],
+   [
+    "a",
+    2.69
+   ],
+   [
+    "tennis",
+    2.78
+   ],
+   [
+    "court",
+    3.32
+   ]
+  ]
+ },
+ {
+  "s": 4.3,
+  "e": 5.79,
+  "text": "Kohima, northeast India.",
+  "words": [
+   [
+    "kohima",
+    4.3
+   ],
+   [
+    "northeast",
+    4.75
+   ],
+   [
+    "india",
+    5.42
+   ]
+  ]
+ },
+ {
+  "s": 6.07,
+  "e": 10.35,
+  "text": "Some 15,000 Japanese troops came to take the road into India.",
+  "words": [
+   [
+    "some",
+    6.07
+   ],
+   [
+    "15000",
+    6.42
+   ],
+   [
+    "japanese",
+    6.86
+   ],
+   [
+    "troops",
+    7.56
+   ],
+   [
+    "came",
+    8.08
+   ],
+   [
+    "to",
+    8.43
+   ],
+   [
+    "take",
+    8.6
+   ],
+   [
+    "the",
+    8.95
+   ],
+   [
+    "road",
+    9.21
+   ],
+   [
+    "into",
+    9.56
+   ],
+   [
+    "india",
+    9.91
+   ]
+  ]
+ },
+ {
+  "s": 10.59,
+  "e": 12.88,
+  "text": "About 1,500 defenders blocked it.",
+  "words": [
+   [
+    "about",
+    10.59
+   ],
+   [
+    "1500",
+    11.01
+   ],
+   [
+    "defenders",
+    11.35
+   ],
+   [
+    "blocked",
+    12.12
+   ],
+   [
+    "it",
+    12.71
+   ]
+  ]
+ },
+ {
+  "s": 13.7,
+  "e": 14.83,
+  "text": "And the front line?",
+  "words": [
+   [
+    "and",
+    13.7
+   ],
+   [
+    "the",
+    13.92
+   ],
+   [
+    "front",
+    14.15
+   ],
+   [
+    "line",
+    14.53
+   ]
+  ]
+ },
+ {
+  "s": 15.45,
+  "e": 17.23,
+  "text": "A British official's tennis court.",
+  "words": [
+   [
+    "a",
+    15.45
+   ],
+   [
+    "british",
+    15.52
+   ],
+   [
+    "officials",
+    15.96
+   ],
+   [
+    "tennis",
+    16.53
+   ],
+   [
+    "court",
+    16.92
+   ]
+  ]
+ },
+ {
+  "s": 17.59,
+  "e": 19.31,
+  "text": "One army on each baseline.",
+  "words": [
+   [
+    "one",
+    17.59
+   ],
+   [
+    "army",
+    17.83
+   ],
+   [
+    "on",
+    18.16
+   ],
+   [
+    "each",
+    18.32
+   ],
+   [
+    "baseline",
+    18.65
+   ]
+  ]
+ },
+ {
+  "s": 19.46,
+  "e": 21.73,
+  "text": "Barely 24 meters apart.",
+  "words": [
+   [
+    "barely",
+    19.46
+   ],
+   [
+    "24",
+    20.18
+   ],
+   [
+    "meters",
+    20.42
+   ],
+   [
+    "apart",
+    21.14
+   ]
+  ]
+ },
+ {
+  "s": 22.05,
+  "e": 23.71,
+  "text": "Grenades flew across it.",
+  "words": [
+   [
+    "grenades",
+    22.05
+   ],
+   [
+    "flew",
+    22.71
+   ],
+   [
+    "across",
+    23.05
+   ],
+   [
+    "it",
+    23.55
+   ]
+  ]
+ },
+ {
+  "s": 24.02,
+  "e": 26.81,
+  "text": "One soldier compared it to a snowball fight.",
+  "words": [
+   [
+    "one",
+    24.02
+   ],
+   [
+    "soldier",
+    24.25
+   ],
+   [
+    "compared",
+    24.79
+   ],
+   [
+    "it",
+    25.42
+   ],
+   [
+    "to",
+    25.57
+   ],
+   [
+    "a",
+    25.73
+   ],
+   [
+    "snowball",
+    25.8
+   ],
+   [
+    "fight",
+    26.42
+   ]
+  ]
+ },
+ {
+  "s": 27.57,
+  "e": 28.89,
+  "text": "Weeks of stalemate.",
+  "words": [
+   [
+    "weeks",
+    27.57
+   ],
+   [
+    "of",
+    27.98
+   ],
+   [
+    "stalemate",
+    28.15
+   ]
+  ]
+ },
+ {
+  "s": 29.2,
+  "e": 32.87,
+  "text": "On May 13th, a tank was hauled up the hill, onto the court.",
+  "words": [
+   [
+    "on",
+    29.2
+   ],
+   [
+    "may",
+    29.36
+   ],
+   [
+    "13th",
+    29.61
+   ],
+   [
+    "a",
+    29.95
+   ],
+   [
+    "tank",
+    30.03
+   ],
+   [
+    "was",
+    30.37
+   ],
+   [
+    "hauled",
+    30.62
+   ],
+   [
+    "up",
+    31.12
+   ],
+   [
+    "the",
+    31.29
+   ],
+   [
+    "hill",
+    31.54
+   ],
+   [
+    "onto",
+    31.87
+   ],
+   [
+    "the",
+    32.21
+   ],
+   [
+    "court",
+    32.46
+   ]
+  ]
+ },
+ {
+  "s": 33.04,
+  "e": 35.83,
+  "text": "The line broke. And the march on India stalled.",
+  "words": [
+   [
+    "the",
+    33.04
+   ],
+   [
+    "line",
+    33.26
+   ],
+   [
+    "broke",
+    33.56
+   ],
+   [
+    "and",
+    33.94
+   ],
+   [
+    "the",
+    34.17
+   ],
+   [
+    "march",
+    34.39
+   ],
+   [
+    "on",
+    34.77
+   ],
+   [
+    "india",
+    34.92
+   ],
+   [
+    "stalled",
+    35.3
+   ]
+  ]
+ },
+ {
+  "s": 36.12,
+  "e": 40.5,
+  "text": "Today its lines are marked in white concrete, inside a war cemetery.",
+  "words": [
+   [
+    "today",
+    36.12
+   ],
+   [
+    "its",
+    36.52
+   ],
+   [
+    "lines",
+    36.76
+   ],
+   [
+    "are",
+    37.15
+   ],
+   [
+    "marked",
+    37.39
+   ],
+   [
+    "in",
+    37.87
+   ],
+   [
+    "white",
+    38.03
+   ],
+   [
+    "concrete",
+    38.43
+   ],
+   [
+    "inside",
+    39.07
+   ],
+   [
+    "a",
+    39.54
+   ],
+   [
+    "war",
+    39.62
+   ],
+   [
+    "cemetery",
+    39.86
+   ]
+  ]
+ },
+ {
+  "s": 40.83,
+  "e": 44.11,
+  "text": "Can you name a stranger battlefield than a tennis court?",
+  "words": [
+   [
+    "can",
+    40.83
+   ],
+   [
+    "you",
+    41.04
+   ],
+   [
+    "name",
+    41.25
+   ],
+   [
+    "a",
+    41.54
+   ],
+   [
+    "stranger",
+    41.61
+   ],
+   [
+    "battlefield",
+    42.18
+   ],
+   [
+    "than",
+    42.97
+   ],
+   [
+    "a",
+    43.26
+   ],
+   [
+    "tennis",
+    43.33
+   ],
+   [
+    "court",
+    43.76
+   ]
+  ]
+ }
+]
