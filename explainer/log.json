@@ -3376,5 +3376,67 @@
   "sheet_id": null,
   "drop": "drop/20261213-moldy-bread",
   "storyboard": "skipped (unattended run)"
+ },
+ {
+  "date": "2026-12-14",
+  "id": "20261214-ww1-how-it-started",
+  "kind": "long",
+  "format": "story",
+  "model": "opus-5.5",
+  "style": "Halftone Dossier (1914 case-file palette)",
+  "topic": "World War 1: how it started (1871 alliances, Sarajevo 28 June 1914, July Crisis, Schlieffen Plan, Marne, Race to the Sea, Christmas truce, A III 118 plate coincidence)",
+  "title": "How One Wrong Turn Started World War 1",
+  "seconds": 1437.5,
+  "words": 3559,
+  "voice": "bm_george",
+  "voice_speed": 1.06,
+  "series": "Zorbly Explains WW1",
+  "part": 1,
+  "chapters": [
+   [
+    0,
+    "One wrong turn"
+   ],
+   [
+    40.9,
+    "Chapter 1: A Very Awkward Family"
+   ],
+   [
+    257.37,
+    "Chapter 2: The Powder Keg"
+   ],
+   [
+    462.43,
+    "Chapter 3: Sarajevo"
+   ],
+   [
+    659.63,
+    "Chapter 4: Thirty-Seven Days"
+   ],
+   [
+    875.97,
+    "Chapter 5: Six Weeks to Paris"
+   ],
+   [
+    1073.1,
+    "Chapter 6: The Taxis of the Marne"
+   ],
+   [
+    1248.0,
+    "Chapter 7: Over by Christmas"
+   ]
+  ],
+  "proven_by": "OverSimplified: WW1 - Oversimplified (Part 1) (47.4M views, glasp.co Dec 14 2026) https://www.youtube.com/watch?v=dHSQAEam2yc",
+  "recipe": "OverSimplified-style history recipe in our own script and Halftone Dossier case-file look: cold open with the strangest true fact finished at t=0 (ONE WRONG TURN, stalled car at the deli), three-part promise + plate open loop, 7 case-file chapter cards each ending on a twist/question, midpoint subscribe ask tied to the series, quiet cards for every death, myth-busting beats (sandwich, Kaiser quotes), payoff closes the loop (A III 118 = 11-11-18), next-part tease + WW2 Part 1 end screen",
+  "title_score": 100,
+  "thumbnail_text": "NOBODY TOLD THE DRIVER",
+  "qc": "QC PASS (long, 1437.5s)\n  - loudness -15.9 LUFS\n  - true peak -1.3 dBTP\n  - frozen 4.2s of 1437s (0.3%), 7 stretches >= 0.5 s\n  - sentence pauses 0.08-4.20s, stdev 0.56 (4.2 s = chapter-card gaps)",
+  "loudness": "-15.9 LUFS integrated, -1.3 dBTP true peak (measured on final.mp4 with ebur128, not heard)",
+  "music": "music_bed.py per chapter: curious (1), tense (2,3,6), serious (4,5,7)",
+  "first_frame": "finished cold open: the Archduke's open car stalled at the corner of Franz Joseph Street outside the delicatessen, driver gaping, red dashed wrong-turn arrow, 'ONE WRONG TURN'",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20261214-ww1-how-it-started",
+  "style_sample": null,
+  "notes": "7 chapter films on one shared kit.js (WW2 kit restyled to Halftone Dossier: dot patterns, misregistered serif headlines, rough stamps, case-file cards, 1914 map polygons, new hats); ch1 by the lead, ch2-7 by 3 subagents from BRIEF.md; renders 2 at a time ~6 fps each; chapters mixed with a no-re-encode mix.sh copy, joined with the concat demuxer and encoded once (CRF 23, 1300k max, 261 MB, sent as parts). vidIQ had 1 credit: proven_by via glasp.co."
  }
 ]
