@@ -1,0 +1,56 @@
+{
+ "kind": "short",
+ "title": "Why Does 1 Mold Spot Ruin Your Whole Loaf? 🍞",
+ "description": "Is it safe to cut mold off bread? The green spot is only the tip: mold's root threads spread deep through bread's air holes, which is why the USDA says to toss moldy bread but lets you cut 1 inch off hard cheese.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #foodscience #moldybread #sciencefacts",
+ "hashtags": [
+  "#shorts",
+  "#foodscience",
+  "#moldybread",
+  "#sciencefacts"
+ ],
+ "tags": [
+  "moldy bread",
+  "mold on bread",
+  "is it safe to eat moldy bread",
+  "cut mold off bread",
+  "mold roots",
+  "hyphae",
+  "mold on cheese",
+  "USDA mold",
+  "mycotoxins",
+  "what happens if you eat mold",
+  "food science",
+  "food safety",
+  "claymation",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: do you cut the moldy spot off, or toss the whole loaf? 🍞",
+ "thumbnail_text": "IT HAS ROOTS",
+ "style": "Claymation Set",
+ "topic": "Why moldy bread can't be saved but hard cheese can (USDA FSIS 'Molds on Food': mold = root threads + stalk + spores; roots can be very deep; porous bread is contaminated below the surface, discard; hard cheese: cut at least 1 inch around and below the spot; some molds make mycotoxins, aflatoxin most dangerous; Penn State/Cornell experts: healthy people who eat a bit usually have no symptoms, stomach acid and enzymes break mold cells down)",
+ "script": "That green spot on your bread? It's just the tip. The fuzz is a fungus, stalks holding spores. But underneath, thin root threads spread out. And bread is full of air holes. So the threads slip deep, where you can't see them. That's why the USDA says: bin the whole loaf. Hard cheese? Too dense for the roots to travel far. Cut an inch around the spot, and keep the rest. Already swallowed a bite? Most healthy people are fine. Stomach acid breaks the mold down. The real worry? Some molds make poisons called mycotoxins. So, that spot on your bread. Would you cut it off, or toss the loaf?",
+ "key_facts": [
+  "Molds have root threads that invade food, a stalk above it, and spores at the ends of the stalks (USDA FSIS).",
+  "The roots can be hard to see and may be very deep in the food; porous foods like bread can be contaminated below the surface, so discard them (USDA FSIS).",
+  "Hard cheese: cut off at least 1 inch around and below the mold spot (USDA FSIS).",
+  "Usually nothing serious happens if a healthy person eats a little mold; stomach acids and digestive enzymes break the cells down (Josephine Wee, Penn State; Randy Worobo, Cornell).",
+  "Some molds make mycotoxins, poisonous substances mostly found in grain and nut crops; aflatoxin is the most dangerous (USDA FSIS)."
+ ],
+ "sources": [
+  "https://www.fsis.usda.gov/sites/default/files/media_file/2021-02/Molds_on_Food.pdf",
+  "https://iee.psu.edu/news/what-happens-if-you-eat-mold-food-safety-experts-share-which-types-avoid-most",
+  "https://ed.ted.com/lessons/what-happens-if-you-accidentally-eat-moldy-food-josephine-wee"
+ ],
+ "category": "27",
+ "proven_by": "TED-Ed: What happens if you accidentally eat moldy food? - Josephine Wee (5,727,982 views, 10.7x the channel median, content/reference_signals.json 2026-12-13) https://www.youtube.com/watch?v=1IVlILdETAw. Script, visuals and title are Zorbly's own.",
+ "voice": "af_bella (speed 1.05)",
+ "recipe": "Viral-recipes A + channel data: relatable everyday object with a face, strange true fact in the first line, a turn (bread vs cheese), Why-question title with 'your' and a number (title.py 98), one emoji; ends on a cut-or-toss comment question that loops back to the hook's spot",
+ "first_frame": "Finished clay slice of bread with a worried face eyeing a fuzzy green mold spot on its own face, centred and filling the frame on a sage pantry set, plus 'IT HAS ROOTS' pressed clay letters at full size; the slice breathes, blinks and spores drift from frame 0",
+ "hook": "That green spot on your bread? It's just the tip.",
+ "hook_score": 40,
+ "title_score": 98,
+ "sheet_id": null,
+ "loudness": "-16.1 LUFS, true peak -3.3 dBTP (measured, not heard)",
+ "qc": "QC PASS (short, 37.3s): loudness -16.1 LUFS, true peak -3.3 dBTP, frozen 0.0%, sentence pauses 0.08-0.88 s (stdev 0.25)",
+ "note": "Unattended run: no storyboard step. 19:37 slot = body/food Why explainer. vidIQ had 1 credit, so proven_by comes from reference_signals.json."
+}

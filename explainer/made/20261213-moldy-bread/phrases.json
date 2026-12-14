@@ -1,0 +1,561 @@
+[
+ {
+  "s": 0.25,
+  "e": 1.61,
+  "text": "That green spot on your bread?",
+  "words": [
+   [
+    "that",
+    0.25
+   ],
+   [
+    "green",
+    0.48
+   ],
+   [
+    "spot",
+    0.76
+   ],
+   [
+    "on",
+    0.99
+   ],
+   [
+    "your",
+    1.1
+   ],
+   [
+    "bread",
+    1.32
+   ]
+  ]
+ },
+ {
+  "s": 2.1,
+  "e": 3.05,
+  "text": "It's just the tip.",
+  "words": [
+   [
+    "its",
+    2.1
+   ],
+   [
+    "just",
+    2.32
+   ],
+   [
+    "the",
+    2.61
+   ],
+   [
+    "tip",
+    2.83
+   ]
+  ]
+ },
+ {
+  "s": 3.36,
+  "e": 5.82,
+  "text": "The fuzz is a fungus, stalks holding spores.",
+  "words": [
+   [
+    "the",
+    3.36
+   ],
+   [
+    "fuzz",
+    3.57
+   ],
+   [
+    "is",
+    3.85
+   ],
+   [
+    "a",
+    3.99
+   ],
+   [
+    "fungus",
+    4.06
+   ],
+   [
+    "stalks",
+    4.48
+   ],
+   [
+    "holding",
+    4.91
+   ],
+   [
+    "spores",
+    5.4
+   ]
+  ]
+ },
+ {
+  "s": 5.96,
+  "e": 8.37,
+  "text": "But underneath, thin root threads spread out.",
+  "words": [
+   [
+    "but",
+    5.96
+   ],
+   [
+    "underneath",
+    6.15
+   ],
+   [
+    "thin",
+    6.8
+   ],
+   [
+    "root",
+    7.07
+   ],
+   [
+    "threads",
+    7.33
+   ],
+   [
+    "spread",
+    7.78
+   ],
+   [
+    "out",
+    8.18
+   ]
+  ]
+ },
+ {
+  "s": 8.56,
+  "e": 10.04,
+  "text": "And bread is full of air holes.",
+  "words": [
+   [
+    "and",
+    8.56
+   ],
+   [
+    "bread",
+    8.74
+   ],
+   [
+    "is",
+    9.05
+   ],
+   [
+    "full",
+    9.17
+   ],
+   [
+    "of",
+    9.42
+   ],
+   [
+    "air",
+    9.54
+   ],
+   [
+    "holes",
+    9.73
+   ]
+  ]
+ },
+ {
+  "s": 10.12,
+  "e": 12.66,
+  "text": "So the threads slip deep, where you can't see them.",
+  "words": [
+   [
+    "so",
+    10.12
+   ],
+   [
+    "the",
+    10.26
+   ],
+   [
+    "threads",
+    10.45
+   ],
+   [
+    "slip",
+    10.91
+   ],
+   [
+    "deep",
+    11.17
+   ],
+   [
+    "where",
+    11.43
+   ],
+   [
+    "you",
+    11.75
+   ],
+   [
+    "cant",
+    11.95
+   ],
+   [
+    "see",
+    12.21
+   ],
+   [
+    "them",
+    12.4
+   ]
+  ]
+ },
+ {
+  "s": 13.46,
+  "e": 16.19,
+  "text": "That's why the USDA says: bin the whole loaf.",
+  "words": [
+   [
+    "thats",
+    13.46
+   ],
+   [
+    "why",
+    13.86
+   ],
+   [
+    "the",
+    14.1
+   ],
+   [
+    "usda",
+    14.35
+   ],
+   [
+    "says",
+    14.67
+   ],
+   [
+    "bin",
+    14.99
+   ],
+   [
+    "the",
+    15.23
+   ],
+   [
+    "whole",
+    15.47
+   ],
+   [
+    "loaf",
+    15.87
+   ]
+  ]
+ },
+ {
+  "s": 16.42,
+  "e": 17.29,
+  "text": "Hard cheese?",
+  "words": [
+   [
+    "hard",
+    16.42
+   ],
+   [
+    "cheese",
+    16.77
+   ]
+  ]
+ },
+ {
+  "s": 17.87,
+  "e": 19.88,
+  "text": "Too dense for the roots to travel far.",
+  "words": [
+   [
+    "too",
+    17.87
+   ],
+   [
+    "dense",
+    18.07
+   ],
+   [
+    "for",
+    18.41
+   ],
+   [
+    "the",
+    18.61
+   ],
+   [
+    "roots",
+    18.81
+   ],
+   [
+    "to",
+    19.14
+   ],
+   [
+    "travel",
+    19.28
+   ],
+   [
+    "far",
+    19.68
+   ]
+  ]
+ },
+ {
+  "s": 20.09,
+  "e": 22.3,
+  "text": "Cut an inch around the spot, and keep the rest.",
+  "words": [
+   [
+    "cut",
+    20.09
+   ],
+   [
+    "an",
+    20.27
+   ],
+   [
+    "inch",
+    20.4
+   ],
+   [
+    "around",
+    20.64
+   ],
+   [
+    "the",
+    21.01
+   ],
+   [
+    "spot",
+    21.2
+   ],
+   [
+    "and",
+    21.44
+   ],
+   [
+    "keep",
+    21.63
+   ],
+   [
+    "the",
+    21.87
+   ],
+   [
+    "rest",
+    22.06
+   ]
+  ]
+ },
+ {
+  "s": 22.4,
+  "e": 23.65,
+  "text": "Already swallowed a bite?",
+  "words": [
+   [
+    "already",
+    22.4
+   ],
+   [
+    "swallowed",
+    22.82
+   ],
+   [
+    "a",
+    23.35
+   ],
+   [
+    "bite",
+    23.41
+   ]
+  ]
+ },
+ {
+  "s": 24.16,
+  "e": 25.51,
+  "text": "Most healthy people are fine.",
+  "words": [
+   [
+    "most",
+    24.16
+   ],
+   [
+    "healthy",
+    24.38
+   ],
+   [
+    "people",
+    24.78
+   ],
+   [
+    "are",
+    25.11
+   ],
+   [
+    "fine",
+    25.28
+   ]
+  ]
+ },
+ {
+  "s": 25.69,
+  "e": 27.55,
+  "text": "Stomach acid breaks the mold down.",
+  "words": [
+   [
+    "stomach",
+    25.69
+   ],
+   [
+    "acid",
+    26.15
+   ],
+   [
+    "breaks",
+    26.42
+   ],
+   [
+    "the",
+    26.82
+   ],
+   [
+    "mold",
+    27.02
+   ],
+   [
+    "down",
+    27.28
+   ]
+  ]
+ },
+ {
+  "s": 28.43,
+  "e": 29.26,
+  "text": "The real worry?",
+  "words": [
+   [
+    "the",
+    28.43
+   ],
+   [
+    "real",
+    28.64
+   ],
+   [
+    "worry",
+    28.92
+   ]
+  ]
+ },
+ {
+  "s": 29.81,
+  "e": 32.51,
+  "text": "Some molds make poisons called mycotoxins.",
+  "words": [
+   [
+    "some",
+    29.81
+   ],
+   [
+    "molds",
+    30.11
+   ],
+   [
+    "make",
+    30.48
+   ],
+   [
+    "poisons",
+    30.78
+   ],
+   [
+    "called",
+    31.31
+   ],
+   [
+    "mycotoxins",
+    31.76
+   ]
+  ]
+ },
+ {
+  "s": 32.59,
+  "e": 34.04,
+  "text": "So, that spot on your bread.",
+  "words": [
+   [
+    "so",
+    32.59
+   ],
+   [
+    "that",
+    32.73
+   ],
+   [
+    "spot",
+    33.0
+   ],
+   [
+    "on",
+    33.28
+   ],
+   [
+    "your",
+    33.42
+   ],
+   [
+    "bread",
+    33.7
+   ]
+  ]
+ },
+ {
+  "s": 34.31,
+  "e": 36.3,
+  "text": "Would you cut it off, or toss the loaf?",
+  "words": [
+   [
+    "would",
+    34.31
+   ],
+   [
+    "you",
+    34.65
+   ],
+   [
+    "cut",
+    34.86
+   ],
+   [
+    "it",
+    35.06
+   ],
+   [
+    "off",
+    35.2
+   ],
+   [
+    "or",
+    35.41
+   ],
+   [
+    "toss",
+    35.54
+   ],
+   [
+    "the",
+    35.82
+   ],
+   [
+    "loaf",
+    36.02
+   ]
+  ]
+ }
+]
