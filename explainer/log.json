@@ -3438,5 +3438,28 @@
   "drop": "drop/20261214-ww1-how-it-started",
   "style_sample": null,
   "notes": "7 chapter films on one shared kit.js (WW2 kit restyled to Halftone Dossier: dot patterns, misregistered serif headlines, rough stamps, case-file cards, 1914 map polygons, new hats); ch1 by the lead, ch2-7 by 3 subagents from BRIEF.md; renders 2 at a time ~6 fps each; chapters mixed with a no-re-encode mix.sh copy, joined with the concat demuxer and encoded once (CRF 23, 1300k max, 261 MB, sent as parts). vidIQ had 1 credit: proven_by via glasp.co."
+ },
+ {
+  "date": "2026-12-14",
+  "id": "20261214-green-mammals",
+  "kind": "short",
+  "style": "16-Bit Pixel Odyssey (sunlit rainforest day palette: moss, fern, warm haze, bark brown; grey-blue Cretaceous night; jungle-teal RPG windows; no neon)",
+  "topic": "Why is there no green mammal? (mammals have one colour-producing pigment, melanin: black, brown, grey, reddish-ginger; fur is too simple for structural colour (Matthew Shawkey, Ghent, via Live Science); birds/reptiles/amphibians make green with yellow pigment (carotenoids/pteridines) over structures that scatter blue (Discover Wildlife); mammals spent 100M+ years mostly nocturnal under dinosaurs, 2025 Science study of Jurassic/Cretaceous mammal fossils found brown/grey melanosomes (Live Science); sloths look green from Trichophilus algae growing in their hair grooves; most mammals are dichromats, so an orange tiger appears green to deer (Fennell, Talas et al., J. R. Soc. Interface 2019, Bristol))",
+  "title": "Why Are 6,000 Mammals Never Green? 🐒",
+  "seconds": 41.9,
+  "words": 110,
+  "voice": "am_fenrir",
+  "proven_by": "MinuteEarth: Why Green Mammals Don't Exist (1,738,889 views, content/reference_signals.json 2026-12-14) https://www.youtube.com/watch?v=rXba_rlNCjo. Script, visuals and title are Zorbly's own.",
+  "recipe": "Viral-recipes A + channel data: an impossible-claim hook with 'you' (hookscore 43 vs 33 for the plain statement), a 'Why ...?' title with a big number (title.py 100) and one emoji, a turn (green animals cheat -> mammals don't even need it: to a deer the tiger IS green), ends on a 'name one' comment challenge that loops to the hook",
+  "first_frame": "Finished brown pixel monkey hanging from a vine in a sunlit rainforest, centred and filling the frame, painting its belly with a green brush while the green paint beads drip off, a green paint bucket beside it, and an 'IMPOSSIBLE COLOUR?' RPG window at full size; brush, drips, tail and camera move from frame 0",
+  "hook": "You'll never see a green mammal. Not one.",
+  "hook_score": 43,
+  "title_score": 100,
+  "loudness": "-16.1 LUFS, true peak -3.5 dBTP (measured, not heard)",
+  "qc": "QC PASS (short, 41.9s): loudness -16.1 LUFS, true peak -3.5 dBTP, frozen 0.0%, sentence pauses 0.09-0.98 s (stdev 0.25)",
+  "style_sample": null,
+  "sheet_id": null,
+  "drop": "drop/20261214-green-mammals",
+  "storyboard": "skipped (unattended run)"
  }
 ]

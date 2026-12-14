@@ -1,0 +1,55 @@
+{
+ "kind": "short",
+ "title": "Why Are 6,000 Mammals Never Green? 🐒",
+ "description": "Why are there no green mammals? Fur only makes melanin (black, brown, grey and ginger), birds and frogs fake green with yellow pigment over blue-scattering structures, sloths only look green because algae grows in their hair, and to a deer an orange tiger already looks green.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #animalfacts #science",
+ "hashtags": [
+  "#shorts",
+  "#animals",
+  "#animalfacts",
+  "#science"
+ ],
+ "tags": [
+  "why are there no green mammals",
+  "green mammals",
+  "why aren't mammals green",
+  "melanin",
+  "animal colors",
+  "why are tigers orange",
+  "tiger looks green to deer",
+  "sloth algae",
+  "structural color",
+  "why are frogs green",
+  "animal facts",
+  "mammals",
+  "dichromatic vision",
+  "nocturnal bottleneck"
+ ],
+ "pinned_comment": "Name ONE green mammal. Sloths don't count 🦥👇",
+ "thumbnail_text": "IMPOSSIBLE COLOUR?",
+ "style": "16-Bit Pixel Odyssey (sunlit rainforest day palette: moss, fern, warm haze, bark brown; grey-blue Cretaceous night; jungle-teal RPG windows; no neon)",
+ "topic": "Why is there no green mammal? (mammals have one colour-producing pigment, melanin: black, brown, grey, reddish-ginger; fur is too simple for structural colour (Matthew Shawkey, Ghent, via Live Science); birds/reptiles/amphibians make green with yellow pigment (carotenoids/pteridines) over structures that scatter blue (Discover Wildlife); mammals spent 100M+ years mostly nocturnal under dinosaurs, 2025 Science study of Jurassic/Cretaceous mammal fossils found brown/grey melanosomes (Live Science); sloths look green from Trichophilus algae growing in their hair grooves; most mammals are dichromats, so an orange tiger appears green to deer (Fennell, Talas et al., J. R. Soc. Interface 2019, Bristol))",
+ "script": "You'll never see a green mammal. Not one. Frogs go green. Parrots. Lizards. So why not a single monkey? Fur only has one pigment: melanin. Black, brown, grey, ginger. That's the whole paint box. Birds cheat. They put yellow pigment over feathers that scatter blue light. Yellow plus blue looks green. Fur is too simple for that trick. Early mammals hid from dinosaurs at night for a hundred million years, where bright colours were pointless. What about sloths? That green is algae, growing in their hair. Honestly? Mammals don't even need green. To a deer, an orange tiger looks green. So can you name one green mammal? Sloths don't count.",
+ "key_facts": [
+  "Mammals have just one colour-producing pigment, melanin; its absence gives white patches (Matthew Shawkey, Ghent University, Live Science)",
+  "Fur can't produce the nanoscale patterns needed for structural colour (Live Science)",
+  "Birds and reptiles mostly make green with a yellow pigment over microscopic structures that scatter blue light (Discover Wildlife)",
+  "Mammals spent over 100 million years mostly active at night while dinosaurs ruled; a 2025 Science study found six Jurassic/Cretaceous mammal fossils were all brown or grey (Live Science)",
+  "Sloths' green comes from algae (mainly Trichophilus) growing in grooves in their hair (Discover Wildlife, Live Science)",
+  "Tiger fur appears green to dichromatic prey such as deer, which can't tell orange from green (Fennell, Talas et al., J. R. Soc. Interface 2019; University of Bristol)"
+ ],
+ "sources": [
+  "https://www.livescience.com/animals/why-arent-mammals-as-colorful-as-reptiles-birds-or-fish",
+  "https://www.discoverwildlife.com/animal-facts/mammals/why-theres-no-green-mammals",
+  "https://www.bristol.ac.uk/news/2019/may/camouflage-study.html"
+ ],
+ "category": "27",
+ "proven_by": "MinuteEarth: Why Green Mammals Don't Exist (1,738,889 views, content/reference_signals.json 2026-12-14) https://www.youtube.com/watch?v=rXba_rlNCjo. Script, visuals and title are Zorbly's own.",
+ "voice": "am_fenrir",
+ "recipe": "Viral-recipes A + channel data: an impossible-claim hook with 'you' (hookscore 43 vs 33 for the plain statement), a 'Why ...?' title with a big number (title.py 100) and one emoji, a turn (green animals cheat -> mammals don't even need it: to a deer the tiger IS green), ends on a 'name one' comment challenge that loops to the hook",
+ "first_frame": "Finished brown pixel monkey hanging from a vine in a sunlit rainforest, centred and filling the frame, painting its belly with a green brush while the green paint beads drip off, a green paint bucket beside it, and an 'IMPOSSIBLE COLOUR?' RPG window at full size; brush, drips, tail and camera move from frame 0",
+ "hook": "You'll never see a green mammal. Not one.",
+ "hook_score": 43,
+ "title_score": 100,
+ "sheet_id": null,
+ "note": "no storyboard step (unattended run); 5:37 slot -> animal explainer; sheet row S001 (train tracks) skipped for this slot (not animal/body); style from pick.py (16-Bit Pixel Odyssey); vidIQ out of credits, proven subject taken from content/reference_signals.json"
+}
