@@ -1,0 +1,533 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.26,
+  "text": "You want to squish this puppy. But why?",
+  "words": [
+   [
+    "you",
+    0.25
+   ],
+   [
+    "want",
+    0.45
+   ],
+   [
+    "to",
+    0.72
+   ],
+   [
+    "squish",
+    0.85
+   ],
+   [
+    "this",
+    1.26
+   ],
+   [
+    "puppy",
+    1.52
+   ],
+   [
+    "but",
+    1.86
+   ],
+   [
+    "why",
+    2.06
+   ]
+  ]
+ },
+ {
+  "s": 2.96,
+  "e": 4.96,
+  "text": "Scientists tested it with bubble wrap.",
+  "words": [
+   [
+    "scientists",
+    2.96
+   ],
+   [
+    "tested",
+    3.58
+   ],
+   [
+    "it",
+    3.96
+   ],
+   [
+    "with",
+    4.08
+   ],
+   [
+    "bubble",
+    4.33
+   ],
+   [
+    "wrap",
+    4.71
+   ]
+  ]
+ },
+ {
+  "s": 5.5,
+  "e": 8.96,
+  "text": "They showed people animal photos, and let them pop away.",
+  "words": [
+   [
+    "they",
+    5.5
+   ],
+   [
+    "showed",
+    5.81
+   ],
+   [
+    "people",
+    6.27
+   ],
+   [
+    "animal",
+    6.73
+   ],
+   [
+    "photos",
+    7.19
+   ],
+   [
+    "and",
+    7.65
+   ],
+   [
+    "let",
+    7.88
+   ],
+   [
+    "them",
+    8.11
+   ],
+   [
+    "pop",
+    8.42
+   ],
+   [
+    "away",
+    8.65
+   ]
+  ]
+ },
+ {
+  "s": 9.24,
+  "e": 11.69,
+  "text": "Ordinary animals? About a hundred pops.",
+  "words": [
+   [
+    "ordinary",
+    9.24
+   ],
+   [
+    "animals",
+    9.85
+   ],
+   [
+    "about",
+    10.39
+   ],
+   [
+    "a",
+    10.77
+   ],
+   [
+    "hundred",
+    10.85
+   ],
+   [
+    "pops",
+    11.38
+   ]
+  ]
+ },
+ {
+  "s": 11.89,
+  "e": 13.27,
+  "text": "Funny animals? Eighty.",
+  "words": [
+   [
+    "funny",
+    11.89
+   ],
+   [
+    "animals",
+    12.27
+   ],
+   [
+    "eighty",
+    12.81
+   ]
+  ]
+ },
+ {
+  "s": 14.09,
+  "e": 16.05,
+  "text": "Cute ones? A hundred and twenty.",
+  "words": [
+   [
+    "cute",
+    14.09
+   ],
+   [
+    "ones",
+    14.4
+   ],
+   [
+    "a",
+    14.72
+   ],
+   [
+    "hundred",
+    14.8
+   ],
+   [
+    "and",
+    15.35
+   ],
+   [
+    "twenty",
+    15.58
+   ]
+  ]
+ },
+ {
+  "s": 16.75,
+  "e": 18.25,
+  "text": "It's called cute aggression.",
+  "words": [
+   [
+    "its",
+    16.75
+   ],
+   [
+    "called",
+    16.94
+   ],
+   [
+    "cute",
+    17.33
+   ],
+   [
+    "aggression",
+    17.59
+   ]
+  ]
+ },
+ {
+  "s": 18.41,
+  "e": 21.33,
+  "text": "And no, nobody actually wants to hurt the puppy.",
+  "words": [
+   [
+    "and",
+    18.41
+   ],
+   [
+    "no",
+    18.64
+   ],
+   [
+    "nobody",
+    18.8
+   ],
+   [
+    "actually",
+    19.26
+   ],
+   [
+    "wants",
+    19.87
+   ],
+   [
+    "to",
+    20.25
+   ],
+   [
+    "hurt",
+    20.41
+   ],
+   [
+    "the",
+    20.71
+   ],
+   [
+    "puppy",
+    20.94
+   ]
+  ]
+ },
+ {
+  "s": 21.69,
+  "e": 26.28,
+  "text": "Cute things fire up your brain's reward system, until it's almost too much joy.",
+  "words": [
+   [
+    "cute",
+    21.69
+   ],
+   [
+    "things",
+    21.99
+   ],
+   [
+    "fire",
+    22.43
+   ],
+   [
+    "up",
+    22.73
+   ],
+   [
+    "your",
+    22.88
+   ],
+   [
+    "brains",
+    23.17
+   ],
+   [
+    "reward",
+    23.62
+   ],
+   [
+    "system",
+    24.06
+   ],
+   [
+    "until",
+    24.5
+   ],
+   [
+    "its",
+    24.87
+   ],
+   [
+    "almost",
+    25.09
+   ],
+   [
+    "too",
+    25.54
+   ],
+   [
+    "much",
+    25.76
+   ],
+   [
+    "joy",
+    26.05
+   ]
+  ]
+ },
+ {
+  "s": 27.27,
+  "e": 31.06,
+  "text": "So scientists think your brain fakes a little anger, to cool you down.",
+  "words": [
+   [
+    "so",
+    27.27
+   ],
+   [
+    "scientists",
+    27.41
+   ],
+   [
+    "think",
+    28.08
+   ],
+   [
+    "your",
+    28.42
+   ],
+   [
+    "brain",
+    28.69
+   ],
+   [
+    "fakes",
+    29.03
+   ],
+   [
+    "a",
+    29.37
+   ],
+   [
+    "little",
+    29.43
+   ],
+   [
+    "anger",
+    29.84
+   ],
+   [
+    "to",
+    30.18
+   ],
+   [
+    "cool",
+    30.31
+   ],
+   [
+    "you",
+    30.58
+   ],
+   [
+    "down",
+    30.79
+   ]
+  ]
+ },
+ {
+  "s": 31.58,
+  "e": 33.93,
+  "text": "You clench your teeth. You growl. You get a grip.",
+  "words": [
+   [
+    "you",
+    31.58
+   ],
+   [
+    "clench",
+    31.77
+   ],
+   [
+    "your",
+    32.15
+   ],
+   [
+    "teeth",
+    32.4
+   ],
+   [
+    "you",
+    32.72
+   ],
+   [
+    "growl",
+    32.91
+   ],
+   [
+    "you",
+    33.23
+   ],
+   [
+    "get",
+    33.42
+   ],
+   [
+    "a",
+    33.61
+   ],
+   [
+    "grip",
+    33.68
+   ]
+  ]
+ },
+ {
+  "s": 34.1,
+  "e": 37.42,
+  "text": "Handy: a helpless puppy needs a babysitter, not a puddle.",
+  "words": [
+   [
+    "handy",
+    34.1
+   ],
+   [
+    "a",
+    34.47
+   ],
+   [
+    "helpless",
+    34.54
+   ],
+   [
+    "puppy",
+    35.13
+   ],
+   [
+    "needs",
+    35.5
+   ],
+   [
+    "a",
+    35.87
+   ],
+   [
+    "babysitter",
+    35.95
+   ],
+   [
+    "not",
+    36.68
+   ],
+   [
+    "a",
+    36.91
+   ],
+   [
+    "puddle",
+    36.98
+   ]
+  ]
+ },
+ {
+  "s": 37.6,
+  "e": 40.83,
+  "text": "So what are you squishing first: the cheeks, or the paws?",
+  "words": [
+   [
+    "so",
+    37.6
+   ],
+   [
+    "what",
+    37.75
+   ],
+   [
+    "are",
+    38.04
+   ],
+   [
+    "you",
+    38.26
+   ],
+   [
+    "squishing",
+    38.48
+   ],
+   [
+    "first",
+    39.14
+   ],
+   [
+    "the",
+    39.51
+   ],
+   [
+    "cheeks",
+    39.73
+   ],
+   [
+    "or",
+    40.17
+   ],
+   [
+    "the",
+    40.31
+   ],
+   [
+    "paws",
+    40.53
+   ]
+  ]
+ }
+]

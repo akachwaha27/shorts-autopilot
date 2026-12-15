@@ -3567,5 +3567,28 @@
   "style_sample": null,
   "drop": "drop/20261215-cold-war-bear",
   "notes": "New mid-century kit (kit_a/b/c.js) with real Natural Earth borders; ch1 by the lead, ch2-7 by 3 subagents; 529 scenes; two 1080p renders at ~7 fps each. vidIQ had 1 credit: proven_by via glasp.co and the reference transcript could not be read. Titanic (bank) skipped: no page confirmed a 10M+ view count."
+ },
+ {
+  "date": "2026-12-15",
+  "id": "20261215-cute-squeeze",
+  "kind": "short",
+  "style": "Mid-century Cartoon (pistachio / dusty sky / salmon / plum grounds, one caramel-and-chocolate puppy; off-register print)",
+  "topic": "Why do you want to squeeze cute things? (cute aggression: Dyer & Aragon, Yale, SPSP Jan 2013: 90 volunteers popped bubble wrap while viewing animal slideshows, ~120 pops for cute, ~80 funny, just over 100 neutral (Live Science); Stavropoulos & Alba, Front. Behav. Neurosci. 2018, 54 adults, EEG: reward-related activity to cute animals correlated with cute aggression, mediated by feeling overwhelmed; felt with no desire to harm; may help regulate overwhelming positive emotion (NPR))",
+  "title": "Why Does 1 Cute Puppy Make You Growl? 🐶",
+  "seconds": 41.7,
+  "words": 110,
+  "voice": "am_michael (speed 1.08)",
+  "proven_by": "Zack D. Films Short 'Why Cuteness Can Make You Feel Aggressive' (20.4M views, vidIQ figure recorded in explainer/viral-recipes.md on 2026-12-05; not re-checked this run). Script, visuals and title are Zorbly's own.",
+  "recipe": "Viral-recipes A (pet + body fact with 'you'); Zorbly winners' 'Why ... you ...?' title with a number; turn: no one wants to hurt it -> joy overload -> the brain fakes anger; either/or comment question looping back to the hook's squeezing hands",
+  "first_frame": "Finished caramel-and-chocolate puppy face filling the frame, cheeks squished between two hands, mouth in a small 'o', sunburst behind; 'MUST. SQUEEZE.' card at full size; hands, ears and camera move from frame 0",
+  "hook": "You want to squish this puppy. But why?",
+  "hook_score": 45,
+  "title_score": 100,
+  "qc": "QC PASS (short, 41.9s): -16.1 LUFS, true peak -3.4 dBTP, frozen 0.0%, sentence pauses 0.16-0.99 s stdev 0.27",
+  "loudness": "-16.1 LUFS / -3.4 dBTP (measured, not heard)",
+  "sheet_id": "S156",
+  "style_sample": null,
+  "drop": "drop/20261215-cute-squeeze",
+  "storyboard": "skipped (unattended run)"
  }
 ]
