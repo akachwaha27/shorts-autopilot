@@ -3590,5 +3590,28 @@
   "style_sample": null,
   "drop": "drop/20261215-cute-squeeze",
   "storyboard": "skipped (unattended run)"
+ },
+ {
+  "date": "2026-12-15",
+  "id": "20261215-entebbe-mercedes",
+  "kind": "short",
+  "style": "Napkin Sketch (planner's-table palette: white, kraft and slate-blue napkins, warm-black marker, brick red, khaki, cardboard brown; serious, no neon)",
+  "topic": "Operation Entebbe's painted Mercedes (3-4 July 1976: 106 remaining hostages of a hijacked Air France flight held at Entebbe's old terminal, Uganda; Israeli commandos copied Idi Amin's motorcade with a Mercedes and Land Rovers; the only Mercedes found was white so it was painted black, with cardboard plates and little flags; flown ~2,500 miles, low along the Red Sea; two sentries challenged it, reportedly because Amin had recently switched to a white Mercedes, while commando Muki Betzer later called the challenge routine; 53 minutes, 102 of 106 rescued; 4 hostages, 7 hijackers, Yonatan Netanyahu and 20-45 Ugandan soldiers died; Israel: rescue, Uganda/OAU at the UN: act of aggression)",
+  "title": "How Did 1 Paint Job Almost Ruin a Rescue? 🚗",
+  "seconds": 43.8,
+  "words": 110,
+  "voice": "am_fenrir (speed 1.15)",
+  "proven_by": "Ashu's proven story bank (Operation Entebbe); the subject has long-running YouTube coverage, e.g. The Infographics Show 'Crazy Rescue Mission of Hijacked Airplane - Operation Entebbe' and a reaction to it (youtube.com/watch?v=aWdmxdAu098). Exact 1M+ view count NOT confirmed this run: vidIQ had 1 credit left and YouTube pages were rate-limited. Script, visuals and title are Zorbly's own.",
+  "recipe": "12:37 story slot: 'How Did 1 ...?' title with a number and one emoji; second-person hook plus a two-word reversal ('Wrong color.'); turn = the painted-black decoy met a president who had reportedly just switched to white; ends on a would-you question that loops to the half-painted car",
+  "first_frame": "Finished president-style car head-on, filling the frame, half white and half painted black with a paint roller on the dividing line, red flags and a paint bucket; 'BAD PAINT JOB' in big red marker at full size; roller, flags, drips and camera move from frame 0",
+  "hook": "You paint one white car black to save a hundred lives.",
+  "hook_score": 40,
+  "title_score": 98,
+  "qc": "QC PASS (short, 43.8s): -16.1 LUFS, true peak -2.9 dBTP, frozen 0.0%, sentence pauses 0.10-0.88s stdev 0.24",
+  "loudness": "-16.1 LUFS / -2.9 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop": "drop/20261215-entebbe-mercedes",
+  "storyboard": "skipped (unattended run)",
+  "notes": "12:37 ET story-bank slot: first bank item not yet made. Neutral: both sides' descriptions, deaths stated factually and not as the hook, no blood, Amin shown only as a capped silhouette."
  }
 ]

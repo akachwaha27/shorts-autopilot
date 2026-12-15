@@ -1,0 +1,589 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.01,
+  "text": "You paint one white car black to save a hundred lives.",
+  "words": [
+   [
+    "you",
+    0.25
+   ],
+   [
+    "paint",
+    0.44
+   ],
+   [
+    "one",
+    0.76
+   ],
+   [
+    "white",
+    0.96
+   ],
+   [
+    "car",
+    1.28
+   ],
+   [
+    "black",
+    1.47
+   ],
+   [
+    "to",
+    1.79
+   ],
+   [
+    "save",
+    1.92
+   ],
+   [
+    "a",
+    2.18
+   ],
+   [
+    "hundred",
+    2.24
+   ],
+   [
+    "lives",
+    2.69
+   ]
+  ]
+ },
+ {
+  "s": 3.78,
+  "e": 4.47,
+  "text": "Wrong color.",
+  "words": [
+   [
+    "wrong",
+    3.78
+   ],
+   [
+    "color",
+    4.13
+   ]
+  ]
+ },
+ {
+  "s": 4.75,
+  "e": 9.82,
+  "text": "In July 1976, hijackers hold 106 hostages at Entebbe airport, Uganda.",
+  "words": [
+   [
+    "in",
+    4.75
+   ],
+   [
+    "july",
+    4.93
+   ],
+   [
+    "1976",
+    5.3
+   ],
+   [
+    "hijackers",
+    5.66
+   ],
+   [
+    "hold",
+    6.47
+   ],
+   [
+    "106",
+    6.84
+   ],
+   [
+    "hostages",
+    7.11
+   ],
+   [
+    "at",
+    7.83
+   ],
+   [
+    "entebbe",
+    8.01
+   ],
+   [
+    "airport",
+    8.65
+   ],
+   [
+    "uganda",
+    9.28
+   ]
+  ]
+ },
+ {
+  "s": 9.99,
+  "e": 10.85,
+  "text": "Israel's plan?",
+  "words": [
+   [
+    "israels",
+    9.99
+   ],
+   [
+    "plan",
+    10.54
+   ]
+  ]
+ },
+ {
+  "s": 11.48,
+  "e": 13.25,
+  "text": "Fake President Idi Amin's motorcade.",
+  "words": [
+   [
+    "fake",
+    11.48
+   ],
+   [
+    "president",
+    11.72
+   ],
+   [
+    "idi",
+    12.25
+   ],
+   [
+    "amins",
+    12.42
+   ],
+   [
+    "motorcade",
+    12.72
+   ]
+  ]
+ },
+ {
+  "s": 13.67,
+  "e": 14.46,
+  "text": "He rides in a black Mercedes,",
+  "words": [
+   [
+    "he",
+    13.67
+   ],
+   [
+    "rides",
+    13.73
+   ],
+   [
+    "in",
+    13.91
+   ],
+   [
+    "a",
+    13.98
+   ],
+   [
+    "black",
+    14.01
+   ],
+   [
+    "mercedes",
+    14.18
+   ]
+  ]
+ },
+ {
+  "s": 14.55,
+  "e": 16.63,
+  "text": "so commandos paint a white one.",
+  "words": [
+   [
+    "so",
+    14.55
+   ],
+   [
+    "commandos",
+    14.71
+   ],
+   [
+    "paint",
+    15.46
+   ],
+   [
+    "a",
+    15.88
+   ],
+   [
+    "white",
+    15.96
+   ],
+   [
+    "one",
+    16.38
+   ]
+  ]
+ },
+ {
+  "s": 16.73,
+  "e": 18.04,
+  "text": "Cardboard plates, little flags.",
+  "words": [
+   [
+    "cardboard",
+    16.73
+   ],
+   [
+    "plates",
+    17.19
+   ],
+   [
+    "little",
+    17.49
+   ],
+   [
+    "flags",
+    17.79
+   ]
+  ]
+ },
+ {
+  "s": 18.34,
+  "e": 20.53,
+  "text": "They fly it 2,500 miles,",
+  "words": [
+   [
+    "they",
+    18.34
+   ],
+   [
+    "fly",
+    18.83
+   ],
+   [
+    "it",
+    19.19
+   ],
+   [
+    "2500",
+    19.43
+   ],
+   [
+    "miles",
+    19.92
+   ]
+  ]
+ },
+ {
+  "s": 20.66,
+  "e": 22.4,
+  "text": "skimming the Red Sea under radar.",
+  "words": [
+   [
+    "skimming",
+    20.66
+   ],
+   [
+    "the",
+    21.17
+   ],
+   [
+    "red",
+    21.37
+   ],
+   [
+    "sea",
+    21.56
+   ],
+   [
+    "under",
+    21.75
+   ],
+   [
+    "radar",
+    22.07
+   ]
+  ]
+ },
+ {
+  "s": 22.85,
+  "e": 25.19,
+  "text": "Around midnight, it rolls toward the hostages.",
+  "words": [
+   [
+    "around",
+    22.85
+   ],
+   [
+    "midnight",
+    23.22
+   ],
+   [
+    "it",
+    23.71
+   ],
+   [
+    "rolls",
+    23.84
+   ],
+   [
+    "toward",
+    24.14
+   ],
+   [
+    "the",
+    24.51
+   ],
+   [
+    "hostages",
+    24.7
+   ]
+  ]
+ },
+ {
+  "s": 26.07,
+  "e": 27.15,
+  "text": "Two sentries stop it.",
+  "words": [
+   [
+    "two",
+    26.07
+   ],
+   [
+    "sentries",
+    26.26
+   ],
+   [
+    "stop",
+    26.77
+   ],
+   [
+    "it",
+    27.03
+   ]
+  ]
+ },
+ {
+  "s": 27.44,
+  "e": 28.26,
+  "text": "The story goes,",
+  "words": [
+   [
+    "the",
+    27.44
+   ],
+   [
+    "story",
+    27.65
+   ],
+   [
+    "goes",
+    27.99
+   ]
+  ]
+ },
+ {
+  "s": 28.34,
+  "e": 29.68,
+  "text": "Amin had just switched to white.",
+  "words": [
+   [
+    "amin",
+    28.34
+   ],
+   [
+    "had",
+    28.55
+   ],
+   [
+    "just",
+    28.7
+   ],
+   [
+    "switched",
+    28.91
+   ],
+   [
+    "to",
+    29.32
+   ],
+   [
+    "white",
+    29.43
+   ]
+  ]
+ },
+ {
+  "s": 29.87,
+  "e": 30.33,
+  "text": "Shots.",
+  "words": [
+   [
+    "shots",
+    29.87
+   ]
+  ]
+ },
+ {
+  "s": 30.47,
+  "e": 33.84,
+  "text": "But in 53 minutes, 102 hostages get out.",
+  "words": [
+   [
+    "but",
+    30.47
+   ],
+   [
+    "in",
+    30.79
+   ],
+   [
+    "53",
+    31.01
+   ],
+   [
+    "minutes",
+    31.23
+   ],
+   [
+    "102",
+    31.99
+   ],
+   [
+    "hostages",
+    32.32
+   ],
+   [
+    "get",
+    33.19
+   ],
+   [
+    "out",
+    33.51
+   ]
+  ]
+ },
+ {
+  "s": 34.29,
+  "e": 34.96,
+  "text": "Four died.",
+  "words": [
+   [
+    "four",
+    34.29
+   ],
+   [
+    "died",
+    34.63
+   ]
+  ]
+ },
+ {
+  "s": 35.08,
+  "e": 36.96,
+  "text": "So did dozens of Ugandan soldiers.",
+  "words": [
+   [
+    "so",
+    35.08
+   ],
+   [
+    "did",
+    35.22
+   ],
+   [
+    "dozens",
+    35.42
+   ],
+   [
+    "of",
+    35.82
+   ],
+   [
+    "ugandan",
+    35.96
+   ],
+   [
+    "soldiers",
+    36.43
+   ]
+  ]
+ },
+ {
+  "s": 37.45,
+  "e": 38.69,
+  "text": "Israel called it a rescue.",
+  "words": [
+   [
+    "israel",
+    37.45
+   ],
+   [
+    "called",
+    37.8
+   ],
+   [
+    "it",
+    38.16
+   ],
+   [
+    "a",
+    38.28
+   ],
+   [
+    "rescue",
+    38.33
+   ]
+  ]
+ },
+ {
+  "s": 39.33,
+  "e": 40.61,
+  "text": "Uganda called it aggression.",
+  "words": [
+   [
+    "uganda",
+    39.33
+   ],
+   [
+    "called",
+    39.65
+   ],
+   [
+    "it",
+    39.97
+   ],
+   [
+    "aggression",
+    40.08
+   ]
+  ]
+ },
+ {
+  "s": 41.41,
+  "e": 42.75,
+  "text": "Would you have trusted that paint?",
+  "words": [
+   [
+    "would",
+    41.41
+   ],
+   [
+    "you",
+    41.65
+   ],
+   [
+    "have",
+    41.79
+   ],
+   [
+    "trusted",
+    41.99
+   ],
+   [
+    "that",
+    42.32
+   ],
+   [
+    "paint",
+    42.51
+   ]
+  ]
+ }
+]
