@@ -146,6 +146,19 @@ earn watch hours, so retention decides every choice.
   camera and spotlight move together (call `film.focus` with every `film.cam`); give items a negative t_in so frame 0
   shows the finished hook; raise a DotField's `z` above the print it fills; halve `film.look["grain"]`. Prints are
   drawn illustrations marked ILLUSTRATION unless Wikimedia is reachable.
+- **Gates (Ashu, Dec 14 2026; borrowed from KeyFrame's pre-flight / art-direction / validator agents, MIT):**
+  1. *Look sheet first:* before any story.js, write `$W/LOOK.md` (one screen): palette hex values and what each ink
+     means, fonts, character rules (sizes, outfits per side), map colours per country, what a chapter card, a stamp
+     and a quiet (deaths) card look like, and 3 things never to draw. Every chapter writer (you or a subagent) gets
+     it with the kit, so all chapters keep one look.
+  2. *Pre-flight the script* before voicing: `python3 explainer/scripts/preflight_script.py long $W/ch*/script.txt`
+     (mid-line tags that would be spoken, word budget, [beat] density, repeated phrasing). Fix every FAIL.
+  3. *Pre-flight every built chapter* before its full render: `node explainer/scripts/preflight.js $W/chN/out.render.html`
+     (page or draw errors in any scene, unknown sound names, near-flat frames at cuts, scenes over 15 s). ~20 s per
+     chapter instead of losing a 15-minute render. Fix every FAIL; look at the warned times.
+  4. *Validate before the drop:* `python3 explainer/scripts/validate.py $W [$W/phrases_all.json]` (decode, 20-25 min,
+     A/V length, loudness, qc.py, meta, chapters in the description, sources, hashtags, thumbnail). make_drop.py only
+     after VALIDATE PASS; put its first line in the log row (`validate`).
 - **Delivery:** encode the joined film at 1920x1080, `-crf 23 -maxrate 1300k -bufsize 2600k` (about 200-250 MB for
   22 min). make_drop.py sends long videos over 95 MB as 90 MB parts and the bot joins them.
 - Thumbnail: a `thumbnail` frame with 2-4 huge words and one clear subject in the film's look. Titles: 10 in
