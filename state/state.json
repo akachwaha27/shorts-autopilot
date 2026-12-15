@@ -472,281 +472,6 @@
       "uploaded_at": "2026-12-03T21:09:27.243962+00:00",
       "slot": "2026-12-04T00:15:00+00:00"
     },
-    "2026-12-03-102": {
-      "topic": {
-        "title": "Why can you lose two thirds of your liver and get it back? (liver regeneration: living-donor resections ~63-73% of the liver (PMC4809762); resting hepatocytes switch from quiescent to replicating after resection and return to quiescence once enough volume is restored; regains most mass within weeks and full size/function in a few months (CHLA, UPMC); remaining lobes enlarge (compensatory growth) rather than regrowing the removed lobe's shape; living donor and recipient both end up with full-size livers; Greek myth: an eagle ate Prometheus's liver each day and it grew back each night)",
-        "format": "animated",
-        "angle": "kawaii-anime"
-      },
-      "package": {
-        "title": "Why Can You Lose 2/3 of Your Liver? \ud83d\ude2e",
-        "description": "Why can your liver grow back after losing two thirds of itself? Liver regeneration explained: how resting liver cells wake up and split, why the leftover part swells instead of rebuilding the missing piece, and why living liver donors get theirs back.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #science #liver\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#humanbody",
-          "#science",
-          "#liver"
-        ],
-        "tags": [
-          "liver regeneration",
-          "liver grows back",
-          "can your liver regrow",
-          "living liver donor",
-          "human body facts",
-          "Prometheus liver",
-          "liver cells",
-          "how the liver works",
-          "regrow an organ",
-          "biology shorts",
-          "science shorts",
-          "anime explainer",
-          "Zorbly"
-        ],
-        "category": "27",
-        "pinned_comment": "Did the ancient Greeks know the liver grows back, or was the Prometheus myth a lucky guess? \ud83e\udd85",
-        "thumbnail_text": "IT GROWS BACK",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Why can you lose two thirds of your liver and get it back?\nYour liver cells usually rest.\nBut lose a chunk,\nand they wake up and start splitting.\nIn a few months, it's full size again.\nBut it cheats.\nIt never rebuilds the missing piece.\nThe leftover part swells up\nuntil it's the exact size your body needs,\nthen the cells stop.\nThat's why a living donor can give part of their liver\nand both people end up with a full-size one.\nAncient Greeks told of an eagle\neating Prometheus's liver every day,\nand it grew back every night.\nSo did they know, or was it a lucky guess?",
-        "key_facts": [
-          "Living liver donors have about 63-73% of the liver removed (PMC4809762)",
-          "After surgery, resting liver cells (hepatocytes) start dividing, then stop once enough volume is restored",
-          "Most of the lost mass returns within weeks; full size and function in a few months",
-          "The leftover lobes enlarge; the removed piece's shape is not rebuilt",
-          "Donor and recipient livers both regrow to normal volume",
-          "Greek myth: an eagle ate Prometheus's liver daily and it regrew overnight"
-        ],
-        "voice": "am_fenrir",
-        "format": "animated",
-        "style": "kawaii-anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261203-liver-regrow",
-      "redos": 0,
-      "updated": "2026-12-03T21:09:32.840173+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-03",
-        "name": "2026-12-03-102.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-03",
-        "name": "2026-12-03-102-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,880\nWhy can you lose two thirds of your liver and get it back?\n\n2\n00:00:03,370 --> 00:00:04,950\nYour liver cells usually rest.\n\n3\n00:00:05,410 --> 00:00:06,200\nBut lose a chunk,\n\n4\n00:00:06,200 --> 00:00:08,030\nand they wake up and start splitting.\n\n5\n00:00:08,460 --> 00:00:10,430\nIn a few months, it's full size again.\n\n6\n00:00:10,880 --> 00:00:11,630\nBut it cheats.\n\n7\n00:00:11,990 --> 00:00:13,720\nIt never rebuilds the missing piece.\n\n8\n00:00:14,070 --> 00:00:15,580\nThe leftover part swells up\n\n9\n00:00:15,650 --> 00:00:18,200\nuntil it's the exact size your body needs,\n\n10\n00:00:18,410 --> 00:00:19,600\nthen the cells stop.\n\n11\n00:00:19,990 --> 00:00:22,770\nThat's why a living donor can give part of their liver\n\n12\n00:00:22,900 --> 00:00:25,400\nand both people end up with a full-size one.\n\n13\n00:00:25,820 --> 00:00:27,640\nAncient Greeks told of an eagle\n\n14\n00:00:27,700 --> 00:00:29,940\neating Prometheus's liver every day,\n\n15\n00:00:30,190 --> 00:00:31,770\nand it grew back every night.\n\n16\n00:00:32,150 --> 00:00:34,300\nSo did they know, or was it a lucky guess?\n\n",
-      "tg_msg": 1281,
-      "approved_by": "auto",
-      "description_full": "Why can your liver grow back after losing two thirds of itself? Liver regeneration explained: how resting liver cells wake up and split, why the leftover part swells instead of rebuilding the missing piece, and why living liver donors get theirs back.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #science #liver\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #humanbody #science #liver\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/MHDiQEXYs_k",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "Facebook": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-03T21:09:32.840193+00:00",
-      "slot": "2026-12-04T02:15:00+00:00"
-    },
-    "2026-12-03-103": {
-      "topic": {
-        "title": "Why can't you forget an unfinished task? (Zeigarnik effect: anecdote of a waiter remembering unpaid orders and forgetting them once paid (often credited to Kurt Lewin, may be apocryphal); Bluma Zeigarnik, Psychologische Forschung 1927: ~22 short tasks, about half interrupted, interrupted tasks recalled roughly twice as often; Ghibellini & Meier 2025 meta-analysis (Humanities & Social Sciences Communications): no universal memory advantage for unfinished tasks, but a robust tendency to resume them (Ovsiankina effect); Masicampo & Baumeister 2011 JPSP 'Consider it done!': making a specific plan removed intrusive thoughts from unfulfilled goals)",
-        "format": "animated",
-        "angle": "kawaii-anime"
-      },
-      "package": {
-        "title": "Why Can't You Forget Unfinished Tasks? \ud83e\udde0",
-        "description": "Why can't you stop thinking about an unfinished task? It's called the Zeigarnik effect, and the 1927 experiment behind it, plus what newer research says and the simple fix.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #psychology #brain #humanbody\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#psychology",
-          "#brain",
-          "#humanbody"
-        ],
-        "tags": [
-          "zeigarnik effect",
-          "why can't i stop thinking about unfinished tasks",
-          "unfinished tasks",
-          "bluma zeigarnik",
-          "ovsiankina effect",
-          "psychology facts",
-          "brain facts",
-          "human body facts",
-          "procrastination",
-          "to do list",
-          "make a plan",
-          "science shorts",
-          "kawaii animation",
-          "memory"
-        ],
-        "category": "27",
-        "pinned_comment": "What's the one unfinished task living rent-free in your head right now? \ud83d\udc47",
-        "thumbnail_text": "STUCK ON REPEAT",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Why can't you forget the task you never finished?\nThe story goes, a waiter remembered every unpaid order.\nBut once the bill was paid, it vanished.\nIn nineteen twenty-seven,\nBluma Zeigarnik tested it.\nShe gave people twenty-two quick tasks\nand stopped half of them halfway.\nLater, they recalled the unfinished ones roughly twice as often.\nBut here's the catch.\nA twenty twenty-five review says the boost doesn't always show up.\nWhat does hold up is the itch to go back and finish.\nThe fix? Write down a plan.\nOne study found a plan quiets the nagging,\nbefore anything is done.\nSo which task is stuck in your head right now?\n",
-        "key_facts": [
-          "Waiter anecdote: unpaid orders remembered, paid ones forgotten (story often told about Kurt Lewin; may be apocryphal)",
-          "Bluma Zeigarnik, 1927: ~22 short tasks, about half interrupted; interrupted tasks recalled roughly twice as often",
-          "Ghibellini & Meier 2025 meta-analysis: memory advantage not universal; tendency to resume unfinished tasks holds (Ovsiankina effect)",
-          "Masicampo & Baumeister 2011: making a specific plan eliminated intrusive thoughts from unfulfilled goals"
-        ],
-        "voice": "bm_george",
-        "format": "animated",
-        "style": "kawaii-anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261203-unfinished-tasks",
-      "redos": 0,
-      "updated": "2026-12-03T21:09:38.120585+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-03",
-        "name": "2026-12-03-103.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-03",
-        "name": "2026-12-03-103-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,900\nWhy can't you forget the task you never finished?\n\n2\n00:00:03,470 --> 00:00:07,220\nThe story goes, a waiter remembered every unpaid order.\n\n3\n00:00:07,680 --> 00:00:10,100\nBut once the bill was paid, it vanished.\n\n4\n00:00:10,450 --> 00:00:11,860\nIn nineteen twenty-seven,\n\n5\n00:00:12,180 --> 00:00:13,930\nBluma Zeigarnik tested it.\n\n6\n00:00:14,400 --> 00:00:16,620\nShe gave people twenty-two quick tasks\n\n7\n00:00:16,940 --> 00:00:18,610\nand stopped half of them halfway.\n\n8\n00:00:19,070 --> 00:00:23,130\nLater, they recalled the unfinished ones roughly twice as often.\n\n9\n00:00:23,600 --> 00:00:24,870\nBut here's the catch.\n\n10\n00:00:25,200 --> 00:00:29,270\nA twenty twenty-five review says the boost doesn't always show up.\n\n11\n00:00:29,670 --> 00:00:32,790\nWhat does hold up is the itch to go back and finish.\n\n12\n00:00:33,190 --> 00:00:35,110\nThe fix? Write down a plan.\n\n13\n00:00:35,530 --> 00:00:38,010\nOne study found a plan quiets the nagging,\n\n14\n00:00:38,350 --> 00:00:39,710\nbefore anything is done.\n\n15\n00:00:40,130 --> 00:00:42,740\nSo which task is stuck in your head right now?\n\n",
-      "tg_msg": 1282,
-      "approved_by": "auto",
-      "description_full": "Why can't you stop thinking about an unfinished task? It's called the Zeigarnik effect, and the 1927 experiment behind it, plus what newer research says and the simple fix.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #psychology #brain #humanbody\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #psychology #brain #humanbody\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/1iDZpWD1hy8",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "Facebook": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-03T21:09:38.120605+00:00",
-      "slot": "2026-12-04T17:15:00+00:00"
-    },
-    "2026-12-03-104": {
-      "topic": {
-        "title": "Why escaping North Korea is so hard (DMZ 250 km long, 4 km wide, mined, fenced, guarded, so escapees cross the Tumen/Yalu river into China (wading in summer, over the ice in winter); China treats them as illegal economic migrants and forcibly returns those it catches under a 1986 border treaty (HRW: at least 406 returned since 2024); the real route is a ~3,000-mile trip through China to Southeast Asia (LiNK); arrivals in the South: 2,900+ in 2009, 63 in H1 2026 (Unification Ministry via AFP/The Star); North Korea added fences, cameras and sand strips that record footprints)",
-        "format": "animated",
-        "angle": "kawaii-anime"
-      },
-      "package": {
-        "title": "Why Can't North Koreans Cross 4 km South? \ud83d\udea7",
-        "description": "Why is escaping North Korea so hard, and why do defectors travel 3,000 miles through China instead of crossing the 4 km DMZ?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #northkorea #history #geography\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#northkorea",
-          "#history",
-          "#geography"
-        ],
-        "tags": [
-          "escaping north korea",
-          "north korea escape",
-          "north korean defectors",
-          "dmz",
-          "korean demilitarized zone",
-          "tumen river",
-          "north korea china border",
-          "why is escaping north korea so hard",
-          "defector route southeast asia",
-          "north korea explained",
-          "history shorts",
-          "anime history",
-          "geography explained"
-        ],
-        "category": "27",
-        "pinned_comment": "Only 63 people reached South Korea in the first half of 2026, down from 2,900+ in 2009. What do you think makes the biggest difference: the fences, the cameras, or China sending people back?",
-        "thumbnail_text": "THE LONG WAY OUT",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Why travel 3,000 miles to escape North Korea? The way south is only four kilometers across. But that's the DMZ: mines, fences, and guards on both sides. So people cross a river into China instead, wading in summer, creeping over the ice in winter. But China calls them illegal migrants, and sends back the ones it catches. So the real escape is a secret trip through China, all the way to Southeast Asia. In 2009, more than twenty-nine hundred made it. In the first half of 2026? Just sixty-three. North Korea even lays strips of sand to record footprints. So, four kilometers, or three thousand miles?",
-        "key_facts": [
-          "DMZ is about 250 km long and 4 km wide, mined, fenced and heavily guarded; escapees go through China instead (Times of Israel explainer)",
-          "Escapees typically cross the Tumen River into China, wading in summer or crossing the ice in winter (Times of Israel)",
-          "China calls unregistered North Koreans illegal economic migrants and returns them under the 1986 China-North Korea border treaty; at least 406 forcibly returned since 2024 (Human Rights Watch, Oct 2025)",
-          "LiNK describes a 3,000-mile trek through China to safety in Southeast Asia",
-          "More than 2,900 defectors reached the South in 2009; 63 in the first half of 2026 (Unification Ministry via AFP, The Star, Sep 2026)",
-          "North Korea has built fences, installed cameras and laid strips of sand that record footprints along the China border (AFP, The Star)"
-        ],
-        "voice": "af_bella",
-        "format": "animated",
-        "style": "kawaii-anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261203-north-korea-escape",
-      "redos": 0,
-      "updated": "2026-12-03T23:16:04.786311+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-03",
-        "name": "2026-12-03-104.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-03",
-        "name": "2026-12-03-104-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:03,340\nWhy travel 3,000 miles to escape North Korea?\n\n2\n00:00:03,880 --> 00:00:06,580\nThe way south is only four kilometers across.\n\n3\n00:00:06,980 --> 00:00:08,120\nBut that's the DMZ:\n\n4\n00:00:08,590 --> 00:00:11,100\nmines, fences, and guards on both sides.\n\n5\n00:00:11,470 --> 00:00:13,920\nSo people cross a river into China instead,\n\n6\n00:00:14,330 --> 00:00:15,240\nwading in summer,\n\n7\n00:00:15,600 --> 00:00:17,240\ncreeping over the ice in winter.\n\n8\n00:00:17,610 --> 00:00:19,640\nBut China calls them illegal migrants,\n\n9\n00:00:20,000 --> 00:00:21,740\nand sends back the ones it catches.\n\n10\n00:00:22,120 --> 00:00:24,750\nSo the real escape is a secret trip through China,\n\n11\n00:00:25,160 --> 00:00:26,850\nall the way to Southeast Asia.\n\n12\n00:00:27,230 --> 00:00:30,310\nIn 2009, more than twenty-nine hundred made it.\n\n13\n00:00:30,710 --> 00:00:33,060\nIn the first half of 2026?\n\n14\n00:00:33,570 --> 00:00:34,540\nJust sixty-three.\n\n15\n00:00:34,910 --> 00:00:38,540\nNorth Korea even lays strips of sand to record footprints.\n\n16\n00:00:39,010 --> 00:00:41,950\nSo, four kilometers, or three thousand miles?\n\n",
-      "tg_msg": 1284,
-      "approved_by": "auto",
-      "description_full": "Why is escaping North Korea so hard, and why do defectors travel 3,000 miles through China instead of crossing the 4 km DMZ?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #northkorea #history #geography\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #northkorea #history #geography\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/0p8bpO7VR84",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "Facebook": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-03T23:16:04.786330+00:00",
-      "slot": "2026-12-04T20:15:00+00:00"
-    },
     "2026-12-04-101": {
       "topic": {
         "title": "How did wolves become dogs, and why do dogs have puppy eyes? (domestication at least 15,000 years ago (Durham/Nature 2022 background); bolder, friendlier wolves near human camps got scraps and passed on friendliness; Kaminski et al., PNAS 2019: dissected 6 dogs and 4 grey wolves, the levator anguli oculi medialis (raises the inner eyebrow, AU101) present in all dogs, almost absent in wolves; the movement makes eyes look bigger, more infant-like and resembles a human sad face; Waller et al. 2013 shelter study: dogs that raised inner brows more were rehomed faster)",
@@ -1108,194 +833,6 @@
       },
       "uploaded_at": "2026-12-05T08:56:24.887282+00:00",
       "slot": "2026-12-05T19:15:00+00:00"
-    },
-    "2026-12-05-102": {
-      "topic": {
-        "title": "Why do parts of your brain fall asleep while you're awake? (local sleep: Vyazovskiy, Olcese, Hanlon, Nir, Cirelli & Tononi, Nature 2011: in awake but sleep-deprived rats, scattered groups of cortical neurons briefly go 'offline' like slow-wave sleep while EEG and behaviour show wakefulness; more with longer wakefulness; when motor-cortex neurons switched off just before a sugar-pellet reach, the chance of success dropped by 37.5% (NIMH); humans: Nir et al., Nature Medicine 2017, selective neuronal lapses before cognitive lapses after sleep deprivation (UCLA); Randy Gardner, 17, stayed awake 264 hours (11 days), Dec 28 1963 - Jan 8 1964 (NPR); Guinness stopped tracking sleep-deprivation records in 1996, citing harm (NPR))",
-        "format": "animated",
-        "angle": "kawaii-anime"
-      },
-      "package": {
-        "title": "Why Does Your Brain Nap While You're Awake? \ud83d\ude34",
-        "description": "Why does your brain fall asleep while you're awake? When you're sleep deprived, tiny patches of brain cells switch off for a split second, even with your eyes open.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #science #sleep\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#humanbody",
-          "#science",
-          "#sleep"
-        ],
-        "tags": [
-          "sleep deprivation",
-          "local sleep",
-          "brain naps",
-          "microsleep",
-          "why do I feel tired",
-          "staying awake",
-          "all nighter",
-          "Randy Gardner",
-          "longest time awake",
-          "neurons",
-          "sleep science",
-          "human body facts",
-          "science shorts",
-          "zorbly"
-        ],
-        "category": "27",
-        "pinned_comment": "What's the longest you've ever stayed awake? \ud83d\ude34\ud83d\udc47",
-        "thumbnail_text": "EYES OPEN",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Why do parts of your brain fall asleep while you're awake?\nIn 2011, scientists kept rats up late\nand listened to single brain cells.\nThe rats were up and moving.\nBut little patches of neurons kept switching off,\ntiny naps, a split second each.\nTheir task: grab a sugar pellet.\nWhen the movement patch dozed off right before a reach,\nthe rat's chance of success dropped by 37.5 percent.\nPeople have pushed it way further.\nIn 1964, a seventeen-year-old stayed up 264 hours.\nEleven days!\nGuinness stopped tracking the record in 1996.\nSo on your longest night awake, how much of you was really awake?",
-        "key_facts": [
-          "In sleep-deprived but awake rats, scattered groups of cortical neurons briefly switch off with slow-wave-sleep-like activity while the animal is awake (Vyazovskiy et al., Nature 2011; NIMH)",
-          "When motor-cortex neurons switched off just before a sugar-pellet reach, the chance of success dropped by 37.5% (NIMH summary of Vyazovskiy et al. 2011)",
-          "Similar neuronal lapses were recorded in sleep-deprived humans before cognitive lapses (Nir et al., Nature Medicine 2017; UCLA)",
-          "In 1963-64 a 17-year-old stayed awake 264 hours (11 days), a Guinness record at the time (NPR)",
-          "Guinness stopped tracking sleep-deprivation records in 1996, citing harmful effects (NPR)"
-        ],
-        "voice": "af_bella",
-        "format": "animated",
-        "style": "kawaii-anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261205-brain-naps",
-      "redos": 0,
-      "updated": "2026-12-05T21:54:33.215946+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-05",
-        "name": "2026-12-05-102.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-05",
-        "name": "2026-12-05-102-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,970\nWhy do parts of your brain fall asleep while you're awake?\n\n2\n00:00:03,430 --> 00:00:06,270\nIn 2011, scientists kept rats up late\n\n3\n00:00:06,350 --> 00:00:08,690\nand listened to single brain cells.\n\n4\n00:00:09,070 --> 00:00:10,310\nThe rats were up and moving.\n\n5\n00:00:10,700 --> 00:00:13,870\nBut little patches of neurons kept switching off,\n\n6\n00:00:13,930 --> 00:00:15,530\ntiny naps, a split second each.\n\n7\n00:00:15,970 --> 00:00:17,940\nTheir task: grab a sugar pellet.\n\n8\n00:00:18,350 --> 00:00:22,100\nWhen the movement patch dozed off right before a reach,\n\n9\n00:00:22,100 --> 00:00:25,510\nthe rat's chance of success dropped by 37.5 percent.\n\n10\n00:00:25,860 --> 00:00:27,320\nPeople have pushed it way further.\n\n11\n00:00:27,790 --> 00:00:33,000\nIn 1964, a seventeen-year-old stayed up 264 hours.\n\n12\n00:00:33,390 --> 00:00:34,280\nEleven days!\n\n13\n00:00:34,630 --> 00:00:37,790\nGuinness stopped tracking the record in 1996.\n\n14\n00:00:38,230 --> 00:00:41,940\nSo on your longest night awake, how much of you was really awake?\n\n",
-      "tg_msg": 1306,
-      "approved_by": "auto",
-      "description_full": "Why does your brain fall asleep while you're awake? When you're sleep deprived, tiny patches of brain cells switch off for a split second, even with your eyes open.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #science #sleep\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #humanbody #science #sleep\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/pgx8JkXT3M8",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "Facebook": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-05T21:54:33.215966+00:00",
-      "slot": "2026-12-06T00:15:00+00:00"
-    },
-    "2026-12-05-104": {
-      "topic": {
-        "title": "El Chapo's shower tunnel (Altiplano maximum-security prison, Mexico; last seen in the shower area of his cell late on 11 July 2015; the shower/toilet corner was one of the cell's surveillance blind spots (PBS NewsHour); a hole in the shower floor led to a ~10 m shaft with a ladder (Al Jazeera; CBS: three stories underground) and a tunnel of about 1.5 km (~1 mile), ~1.7 m high, with lighting and ventilation and a motorcycle on rails believed used to move tools and earth (Al Jazeera, CBS); ended in a building under construction; guards took 18 minutes to reach the cell (PBS); second escape (2001 laundry cart); recaptured 8 Jan 2016 in Los Mochis (Frontline); sentenced to life in US prison July 2019 (Jurist/CNN))",
-        "format": "animated",
-        "angle": "kawaii-anime"
-      },
-      "package": {
-        "title": "How Did El Chapo Escape Cameras 24/7? \ud83d\udebf",
-        "description": "How did El Chapo escape Mexico's toughest prison in 2015 through a hole in his shower and a mile-long tunnel with a motorcycle on rails?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #elchapo #history #truecrime\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#elchapo",
-          "#history",
-          "#truecrime"
-        ],
-        "tags": [
-          "el chapo escape",
-          "el chapo tunnel",
-          "el chapo shower",
-          "altiplano prison escape",
-          "el chapo 2015",
-          "prison escape",
-          "mile long tunnel",
-          "motorcycle tunnel",
-          "how did el chapo escape",
-          "true crime shorts",
-          "history shorts",
-          "anime history",
-          "famous escapes"
-        ],
-        "category": "27",
-        "pinned_comment": "The tunnel ran nearly a mile, with lights, air pipes and a motorbike on rails. How do you think nobody noticed the digging?",
-        "thumbnail_text": "NO BLIND SPOT",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "How do you vanish from a cell with cameras on you twenty-four seven? El Chapo's answer was his shower. July 2015, Mexico's toughest prison. The cameras saw everything except one corner, behind the shower's low wall. That night he stepped behind it and never came back. Under the floor, a ladder dropped three stories into a tunnel nearly a mile long, with lights, air pipes, and a motorcycle on rails to haul out dirt. Guards took eighteen minutes to reach the cell. He was gone. Caught six months later, he's now serving life in a U.S. prison. So how do you dig a mile toward a prison without anyone noticing?",
-        "key_facts": [
-          "Last seen in his cell's shower area late on July 11, 2015 at Altiplano prison (Al Jazeera)",
-          "Shower/toilet area was one of two surveillance blind spots; guards took 18 minutes to reach the cell (PBS NewsHour)",
-          "Hole ~10 m deep with a ladder (Al Jazeera); 'three stories underground' (CBS)",
-          "Tunnel about 1.5 km / ~1 mile, lit and ventilated, motorcycle on rails to move tools and earth (Al Jazeera, CBS)",
-          "Recaptured Jan 8, 2016 (PBS Frontline); sentenced to life in a US prison July 2019 (Jurist)"
-        ],
-        "voice": "am_michael",
-        "format": "animated",
-        "style": "kawaii-anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261205-chapo-shower",
-      "redos": 0,
-      "updated": "2026-12-13T22:59:11.405102+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-05",
-        "name": "2026-12-05-104.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-05",
-        "name": "2026-12-05-104-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:03,980\nHow do you vanish from a cell with cameras on you twenty-four seven?\n\n2\n00:00:04,480 --> 00:00:06,450\nEl Chapo's answer was his shower.\n\n3\n00:00:06,790 --> 00:00:10,430\nJuly 2015, Mexico's toughest prison.\n\n4\n00:00:10,830 --> 00:00:12,460\nThe cameras saw everything\n\n5\n00:00:12,530 --> 00:00:15,450\nexcept one corner, behind the shower's low wall.\n\n6\n00:00:15,800 --> 00:00:17,270\nThat night he stepped behind it\n\n7\n00:00:17,580 --> 00:00:18,690\nand never came back.\n\n8\n00:00:19,090 --> 00:00:22,360\nUnder the floor, a ladder dropped three stories\n\n9\n00:00:22,420 --> 00:00:24,860\ninto a tunnel nearly a mile long,\n\n10\n00:00:24,930 --> 00:00:26,200\nwith lights, air pipes,\n\n11\n00:00:26,480 --> 00:00:29,170\nand a motorcycle on rails to haul out dirt.\n\n12\n00:00:29,640 --> 00:00:32,170\nGuards took eighteen minutes to reach the cell.\n\n13\n00:00:32,610 --> 00:00:33,490\nHe was gone.\n\n14\n00:00:33,880 --> 00:00:35,060\nCaught six months later,\n\n15\n00:00:35,160 --> 00:00:37,890\nhe's now serving life in a U.S. prison.\n\n16\n00:00:38,240 --> 00:00:40,480\nSo how do you dig a mile toward a prison\n\n17\n00:00:40,890 --> 00:00:42,300\nwithout anyone noticing?\n\n",
-      "tg_msg": 1308,
-      "approved_by": "auto",
-      "description_full": "How did El Chapo escape Mexico's toughest prison in 2015 through a hole in his shower and a mile-long tunnel with a motorcycle on rails?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #elchapo #history #truecrime\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #elchapo #history #truecrime\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/RUnfcXMQGGE",
-          "private"
-        ],
-        "Instagram": [
-          "https://www.instagram.com/reel/Dg6AUgHzvZZ/",
-          "published"
-        ],
-        "Facebook": [
-          "https://www.facebook.com/reel/4879048562323593",
-          "published"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-05T21:54:46.402255+00:00",
-      "slot": "2026-12-06T15:15:00+00:00",
-      "crosspost_tries": {
-        "Instagram": 1,
-        "Facebook": 1
-      },
-      "crosspost_done": "2026-12-13T22:59:11.405085+00:00"
     },
     "2026-12-06-101": {
       "topic": {
@@ -4051,12 +3588,12 @@
         "format": "long",
         "style": "Halftone Dossier (1914 case-file palette)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261214-ww1-how-it-started",
       "redos": 0,
-      "updated": "2026-12-14T10:28:58.467003+00:00",
+      "updated": "2026-12-15T08:02:08.726166+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Halftone Dossier (1914 case-file palette) style). Voice: Kokoro text-to-speech."
       ],
@@ -4071,7 +3608,228 @@
         "name": "2026-12-14-102-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:05,480\nOn a summer morning in 1914, a driver took one wrong turn.\n\n2\n00:00:05,730 --> 00:00:07,720\nHe stopped the car to back up.\n\n3\n00:00:07,900 --> 00:00:11,410\nAnd that single wrong turn started the First World War.\n\n4\n00:00:12,290 --> 00:00:13,210\nSeriously.\n\n5\n00:00:13,530 --> 00:00:19,150\nA wrong turn. Then a stalled car. Then a teenager with a pistol, standing outside a deli.\n\n6\n00:00:19,280 --> 00:00:22,970\nAnd within six weeks, the great empires of Europe were at war.\n\n7\n00:00:23,440 --> 00:00:25,830\nToday we're going to see how that happened.\n\n8\n00:00:26,030 --> 00:00:32,940\nHow a family argument, a pile of secret promises and one terrible afternoon dragged in the whole world.\n\n9\n00:00:33,060 --> 00:00:39,010\nAnd stick around, because the number plate on that car hides the creepiest coincidence in history.\n\n10\n00:00:39,920 --> 00:00:40,940\nWe'll get there.\n\n11\n00:00:41,030 --> 00:00:43,660\nBut first, we need to go back. Way back.\n\n12\n00:00:44,070 --> 00:00:45,930\nTo a palace full of mirrors.\n\n13\n00:00:46,260 --> 00:00:52,370\nIt's 1871, and Prussia has just crushed France in a short, sharp war.\n\n14\n00:00:52,500 --> 00:00:56,560\nSo the Prussian king walks into the Palace of Versailles, outside Paris,\n\n15\n00:00:56,970 --> 00:00:58,660\nthe French king's old palace,\n\n16\n00:00:59,020 --> 00:01:02,190\nand declares himself Emperor of a brand new country.\n\n17\n00:01:02,680 --> 00:01:03,570\nGermany.\n\n18\n00:01:03,830 --> 00:01:07,350\nIn France's own house. In France's own hall of mirrors.\n\n19\n00:01:08,120 --> 00:01:08,830\nRude.\n\n20\n00:01:09,120 --> 00:01:13,050\nGermany also took two French regions, Alsace and Lorraine.\n\n21\n00:01:13,170 --> 00:01:15,400\nAnd France never, ever forgot it.\n\n22\n00:01:15,940 --> 00:01:18,910\nThe man behind all this was Otto von Bismarck,\n\n23\n00:01:19,440 --> 00:01:22,670\nthe chancellor with the big moustache and the bigger plans.\n\n24\n00:01:23,150 --> 00:01:26,270\nBismarck knew one thing. France wanted revenge.\n\n25\n00:01:26,360 --> 00:01:32,190\nAnd Germany sat right in the middle of Europe, with France on one side and Russia on the other.\n\n26\n00:01:32,890 --> 00:01:35,460\nHis nightmare was a war on two fronts.\n\n27\n00:01:35,590 --> 00:01:37,530\nSo Bismarck became a juggler.\n\n28\n00:01:38,100 --> 00:01:45,360\nHe signed a deal with Austria-Hungary. Then a deal with Russia. Then a secret deal that made sure both deals worked.\n\n29\n00:01:45,930 --> 00:01:49,710\nKeep France alone. Keep Russia friendly. Keep everybody guessing.\n\n30\n00:01:49,830 --> 00:01:52,190\nAnd for almost twenty years, it worked.\n\n31\n00:01:53,050 --> 00:01:54,950\nThen a new emperor showed up.\n\n32\n00:01:55,160 --> 00:02:00,460\nIn 1888, Wilhelm the Second became the German Kaiser.\n\n33\n00:02:00,990 --> 00:02:06,910\nHe was twenty-nine, he loved uniforms, and he really, really wanted to be taken seriously.\n\n34\n00:02:07,110 --> 00:02:10,970\nAnd Wilhelm did not want an old man telling him what to do.\n\n35\n00:02:11,140 --> 00:02:14,950\nSo in 1890, he fired Bismarck.\n\n36\n00:02:15,900 --> 00:02:19,130\nThe juggler was gone. And the balls started dropping.\n\n37\n00:02:19,540 --> 00:02:23,100\nThat same year, Germany let its deal with Russia run out.\n\n38\n00:02:23,670 --> 00:02:26,620\nRussia, now lonely, went looking for a new friend.\n\n39\n00:02:26,790 --> 00:02:28,670\nAnd it found one. France.\n\n40\n00:02:29,270 --> 00:02:34,490\nBismarck's nightmare had come true. Germany now had enemies on both sides.\n\n41\n00:02:34,690 --> 00:02:36,500\nNow here's the strange part.\n\n42\n00:02:36,810 --> 00:02:39,710\nThe man who ruled Russia, Tsar Nicholas the Second,\n\n43\n00:02:40,070 --> 00:02:43,080\nand the man who would soon rule Britain, King George the Fifth,\n\n44\n00:02:43,460 --> 00:02:44,270\nwere cousins.\n\n45\n00:02:44,390 --> 00:02:47,640\nAnd Kaiser Wilhelm was related to both of them.\n\n46\n00:02:47,940 --> 00:02:51,850\nWilhelm and George were both grandsons of Queen Victoria.\n\n47\n00:02:52,540 --> 00:02:55,910\nThey wrote each other letters. They went to each other's weddings.\n\n48\n00:02:56,140 --> 00:02:59,970\nWilhelm and Nicholas signed their telegrams Willy and Nicky.\n\n49\n00:03:00,960 --> 00:03:06,750\nEurope was basically one big family. And it was about to have the worst family argument ever.\n\n50\n00:03:06,920 --> 00:03:10,120\nBecause Wilhelm wanted what his British cousins had.\n\n51\n00:03:10,800 --> 00:03:13,970\nAn empire. Colonies. And above all, a navy.\n\n52\n00:03:14,150 --> 00:03:16,780\nSo Germany started building battleships.\n\n53\n00:03:16,950 --> 00:03:20,380\nBritain, an island that depended on its navy, panicked.\n\n54\n00:03:20,740 --> 00:03:24,660\nIn 1906, Britain launched a monster called the Dreadnought,\n\n55\n00:03:25,090 --> 00:03:29,310\na battleship so powerful it made every other ship look old overnight.\n\n56\n00:03:29,490 --> 00:03:32,990\nSo Germany built dreadnoughts too. Then Britain built more.\n\n57\n00:03:33,190 --> 00:03:35,230\nBuild one. Build two. Build ten.\n\n58\n00:03:35,420 --> 00:03:37,320\nAn arms race, out at sea.\n\n59\n00:03:37,500 --> 00:03:43,330\nAnd Britain, which had stayed out of European alliances for years, started making friends too.\n\n60\n00:03:43,850 --> 00:03:48,730\nFirst France, in 1904. Then Russia, in 1907.\n\n61\n00:03:48,920 --> 00:03:51,130\nSo now Europe had two teams.\n\n62\n00:03:51,640 --> 00:03:55,660\nOn one side, Germany and Austria-Hungary, with Italy on paper.\n\n63\n00:03:55,990 --> 00:03:58,780\nOn the other side, France, Russia and Britain.\n\n64\n00:03:59,160 --> 00:04:02,990\nEvery country said its alliances were there to keep the peace.\n\n65\n00:04:03,120 --> 00:04:06,930\nBut they also meant one small fight could pull everyone in.\n\n66\n00:04:07,840 --> 00:04:10,100\nEurope had become a powder keg.\n\n67\n00:04:10,600 --> 00:04:12,500\nAll it needed was a spark.\n\n68\n00:04:12,690 --> 00:04:16,030\nAnd the spark was waiting in a place called the Balkans.\n\n69\n00:04:20,216 --> 00:04:21,846\nMeet Austria-Hungary.\n\n70\n00:04:22,086 --> 00:04:26,186\nOn the map, it was huge. The second biggest country in Europe.\n\n71\n00:04:26,316 --> 00:04:28,646\nBut inside, it was a crowded house.\n\n72\n00:04:29,206 --> 00:04:34,076\nGermans, Hungarians, Czechs, Poles, Croats, Serbs, Italians, and more.\n\n73\n00:04:34,496 --> 00:04:38,336\nA dozen peoples. A dozen languages. One very old emperor.\n\n74\n00:04:38,446 --> 00:04:43,416\nFranz Joseph had been on the throne since 1848.\n\n75\n00:04:43,826 --> 00:04:47,226\nThat's sixty-six years by 1914.\n\n76\n00:04:48,006 --> 00:04:53,616\nHe'd lost his brother, his son and his wife, and he still sat at his desk at five every morning.\n\n77\n00:04:53,736 --> 00:04:57,416\nAnd many of the peoples inside his empire wanted out.\n\n78\n00:04:57,786 --> 00:05:01,476\nJust to the south sat a small, proud kingdom. Serbia.\n\n79\n00:05:01,966 --> 00:05:05,046\nSerbia had won its independence from the Ottoman Empire,\n\n80\n00:05:05,486 --> 00:05:12,196\nand it dreamed of uniting the South Slavs, the Serbs, Croats and Bosnians, into one big country.\n\n81\n00:05:12,486 --> 00:05:15,756\nMany of those people lived inside Austria-Hungary.\n\n82\n00:05:15,856 --> 00:05:19,176\nSo when Serbia dreamed big, Vienna had nightmares.\n\n83\n00:05:19,676 --> 00:05:23,616\nIn 1908, Austria-Hungary grabbed Bosnia for good.\n\n84\n00:05:24,216 --> 00:05:29,146\nSerbia was furious. Russia, Serbia's big Slavic friend, was furious too.\n\n85\n00:05:29,316 --> 00:05:33,006\nBut Germany stood behind Austria, and Russia backed down.\n\n86\n00:05:33,876 --> 00:05:38,666\nRussia was embarrassed. And it promised itself: next time, we don't back down.\n\n87\n00:05:38,766 --> 00:05:43,986\nThen came the Balkan Wars, in 1912 and 1913.\n\n88\n00:05:44,276 --> 00:05:47,446\nSerbia fought, won, and almost doubled in size.\n\n89\n00:05:47,996 --> 00:05:52,936\nNow Vienna was really worried. Serbia was growing. And it was right next door.\n\n90\n00:05:53,406 --> 00:05:56,986\nMeanwhile, in Belgrade, a secret society was meeting.\n\n91\n00:05:57,556 --> 00:06:00,766\nIts official name was Unification or Death.\n\n92\n00:06:00,946 --> 00:06:02,956\nEveryone else called it the Black Hand.\n\n93\n00:06:03,176 --> 00:06:06,296\nIt was run by the head of Serbian military intelligence,\n\n94\n00:06:06,596 --> 00:06:09,576\na colonel the others called Apis. The bee.\n\n95\n00:06:09,776 --> 00:06:15,026\nAnd the Black Hand had one goal. Bring the Serbs of Austria-Hungary into a greater Serbia,\n\n96\n00:06:15,336 --> 00:06:16,186\nby any means.\n\n97\n00:06:16,626 --> 00:06:19,876\nThey found willing recruits among young Bosnian Serbs,\n\n98\n00:06:20,246 --> 00:06:22,966\nstudents who called their movement Young Bosnia.\n\n99\n00:06:23,056 --> 00:06:27,326\nAnd one of them was a skinny nineteen year old called Gavrilo Princip.\n\n100\n00:06:28,306 --> 00:06:29,916\nNow, meet the target.\n\n101\n00:06:30,136 --> 00:06:34,986\nArchduke Franz Ferdinand, the emperor's nephew, and next in line to the throne.\n\n102\n00:06:35,156 --> 00:06:39,616\nHe had a famous temper, a famous moustache, and a hobby of hunting\n\n103\n00:06:39,786 --> 00:06:43,426\nthat historians count in the hundreds of thousands of animals.\n\n104\n00:06:44,296 --> 00:06:46,626\nHe kept count. Of course he did.\n\n105\n00:06:46,756 --> 00:06:49,406\nBut he also fell in love with the wrong woman.\n\n106\n00:06:49,566 --> 00:06:56,096\nSophie Chotek was a countess, which sounds fancy, but at the Habsburg court, it was not fancy enough.\n\n107\n00:06:56,756 --> 00:06:59,626\nThe emperor allowed the marriage, but with rules.\n\n108\n00:07:00,056 --> 00:07:06,166\nTheir children could never inherit the throne. At court she walked at the back. At dinner she sat far away.\n\n109\n00:07:06,306 --> 00:07:14,256\nBut on army trips, she could ride beside him. So in June 1914, he went to inspect the army in Bosnia.\n\n110\n00:07:14,446 --> 00:07:15,676\nAnd he brought Sophie.\n\n111\n00:07:15,966 --> 00:07:19,526\nThe final stop of the trip was the city of Sarajevo.\n\n112\n00:07:19,736 --> 00:07:22,046\nThe date was June the twenty-eighth.\n\n113\n00:07:22,726 --> 00:07:28,016\nFor the Serbs, it was a national day, the anniversary of a famous medieval battle.\n\n114\n00:07:28,306 --> 00:07:31,666\nFor Franz Ferdinand and Sophie, it was something else.\n\n115\n00:07:32,456 --> 00:07:34,296\nTheir wedding anniversary.\n\n116\n00:07:34,616 --> 00:07:38,506\nSix young men with bombs and pistols were waiting along the river.\n\n117\n00:07:39,176 --> 00:07:41,086\nWhat could possibly go wrong?\n\n118\n00:07:45,282 --> 00:07:50,402\nSunday, June the twenty-eighth, 1914. Ten in the morning.\n\n119\n00:07:50,962 --> 00:07:54,272\nSix cars roll along the river in Sarajevo.\n\n120\n00:07:54,782 --> 00:07:59,102\nThe weather is lovely, so the roof of the Archduke's car is folded down.\n\n121\n00:07:59,882 --> 00:08:03,182\nWhich is great for waving. And terrible for security.\n\n122\n00:08:03,532 --> 00:08:08,072\nThere are only about a hundred and twenty police for a city full of crowds.\n\n123\n00:08:08,412 --> 00:08:11,482\nThe route was printed in the newspaper, days before.\n\n124\n00:08:11,612 --> 00:08:15,642\nSo everyone knows where the cars will be. Including the six assassins.\n\n125\n00:08:15,812 --> 00:08:19,632\nThe car drives past the first one. He freezes. Does nothing.\n\n126\n00:08:19,912 --> 00:08:22,312\nPast the second one. He does nothing either.\n\n127\n00:08:22,392 --> 00:08:25,832\nThen it reaches the third. Nedeljko \u010cabrinovi\u0107.\n\n128\n00:08:26,082 --> 00:08:30,092\nHe knocks the cap off his bomb against a lamp post, and throws it.\n\n129\n00:08:30,432 --> 00:08:32,852\nThe driver sees it coming and speeds up.\n\n130\n00:08:33,092 --> 00:08:36,902\nThe bomb bounces off the folded roof, rolls into the road,\n\n131\n00:08:37,262 --> 00:08:40,892\nand explodes under the next car, injuring around twenty people.\n\n132\n00:08:41,522 --> 00:08:45,162\n\u010cabrinovi\u0107 swallows his poison and jumps into the river.\n\n133\n00:08:46,112 --> 00:08:49,082\nBut the poison is old, and only makes him sick.\n\n134\n00:08:49,252 --> 00:08:52,852\nAnd the river, in a dry summer, is only a few inches deep.\n\n135\n00:08:53,142 --> 00:08:57,102\nHe lands in the mud. The crowd grabs him. The police drag him away.\n\n136\n00:08:57,262 --> 00:09:00,942\nThe motorcade races on, straight past the other assassins.\n\n137\n00:09:01,372 --> 00:09:03,202\nThe plot has failed.\n\n138\n00:09:03,462 --> 00:09:07,962\nAt the town hall, the mayor starts his welcome speech, as if nothing happened.\n\n139\n00:09:08,252 --> 00:09:09,942\nThe Archduke cuts him off.\n\n140\n00:09:10,772 --> 00:09:14,052\nSo this is how you welcome your guests? With bombs?\n\n141\n00:09:14,552 --> 00:09:16,732\nNow the big question. Do we leave?\n\n142\n00:09:17,292 --> 00:09:20,072\nThe governor, General Potiorek, says it's safe.\n\n143\n00:09:20,432 --> 00:09:24,572\nThe Archduke decides to visit the injured officers in hospital first.\n\n144\n00:09:24,782 --> 00:09:27,162\nSophie insists on coming with him.\n\n145\n00:09:27,262 --> 00:09:33,352\nSo the plan changes. Instead of turning into the old town, the cars will go straight along the river.\n\n146\n00:09:33,512 --> 00:09:37,082\nThere's just one problem. Nobody tells the driver.\n\n147\n00:09:37,282 --> 00:09:39,582\nHis name was Leopold Lojka.\n\n148\n00:09:40,052 --> 00:09:45,982\nAt the Latin Bridge, he does what the old plan said. He turns right, into Franz Joseph Street.\n\n149\n00:09:46,422 --> 00:09:48,842\nPotiorek shouts. Wrong way! Stop!\n\n150\n00:09:49,362 --> 00:09:53,552\nLojka hits the brakes. The car stops. He starts to back up.\n\n151\n00:09:53,652 --> 00:09:56,012\nAnd it stops right in front of a deli.\n\n152\n00:09:56,292 --> 00:09:58,982\nStanding outside is Gavrilo Princip.\n\n153\n00:09:59,432 --> 00:10:02,242\nYou might have heard he'd gone in to buy a sandwich.\n\n154\n00:10:02,532 --> 00:10:05,892\nThat bit is almost certainly a myth, invented decades later.\n\n155\n00:10:06,002 --> 00:10:11,252\nBut the rest is true. After the plot failed, he'd wandered off, down this very street.\n\n156\n00:10:11,402 --> 00:10:15,482\nAnd now, the car he'd come to find is stopped, a few steps away.\n\n157\n00:10:15,722 --> 00:10:18,162\nHe steps forward. He fires twice.\n\n158\n00:10:18,322 --> 00:10:22,702\nThe first shot hits Sophie. The second hits Franz Ferdinand in the neck.\n\n159\n00:10:22,832 --> 00:10:27,672\nThen Franz Ferdinand says, Sophie, don't die. Stay alive for our children.\n\n160\n00:10:27,992 --> 00:10:30,482\nWithin the hour, both of them were dead.\n\n161\n00:10:30,572 --> 00:10:34,012\nBecause he's under twenty, he can't be sentenced to death.\n\n162\n00:10:34,292 --> 00:10:40,152\nHe'll get twenty years in prison, and he'll die of tuberculosis there, in 1918.\n\n163\n00:10:40,532 --> 00:10:45,882\nTwo shots, on a street corner, in a city most Europeans couldn't find on a map.\n\n164\n00:10:46,532 --> 00:10:51,172\nOn its own, it was a terrible crime. Leaders had been assassinated before.\n\n165\n00:10:51,942 --> 00:10:56,772\nKings, presidents, even an empress. None of them had started a world war.\n\n166\n00:10:56,852 --> 00:10:58,402\nSo why did this one?\n\n167\n00:11:02,482 --> 00:11:07,772\nIn Vienna, the leaders of Austria-Hungary had their answer before the funerals were over.\n\n168\n00:11:08,012 --> 00:11:10,892\nSerbia did this. Serbia must be punished.\n\n169\n00:11:11,442 --> 00:11:15,502\nTheir guns and bombs had come from Belgrade, from the Black Hand.\n\n170\n00:11:15,752 --> 00:11:20,942\nHow much the Serbian government knew is still argued about by historians today.\n\n171\n00:11:21,182 --> 00:11:22,972\nFor Vienna, it didn't matter.\n\n172\n00:11:23,392 --> 00:11:26,302\nHere was the excuse to crush Serbia once and for all.\n\n173\n00:11:26,502 --> 00:11:31,142\nThere was just one catch. If Austria attacked Serbia, Russia might defend it.\n\n174\n00:11:31,312 --> 00:11:33,842\nAnd Austria couldn't fight Russia alone.\n\n175\n00:11:33,952 --> 00:11:39,792\nSo on July the fifth, Austria sent a messenger to Berlin, to ask the Kaiser one question.\n\n176\n00:11:40,652 --> 00:11:43,452\nIf Russia gets involved, have you got our back?\n\n177\n00:11:44,002 --> 00:11:48,062\nAnd Germany said yes. Whatever you decide, we'll stand by you.\n\n178\n00:11:48,552 --> 00:11:50,852\nHistorians call it the blank cheque.\n\n179\n00:11:50,972 --> 00:11:54,212\nThen, believe it or not, everyone went on holiday.\n\n180\n00:11:54,442 --> 00:11:57,142\nThe Kaiser sailed off on his yacht to Norway.\n\n181\n00:11:57,512 --> 00:12:03,242\nAustria's top general went on leave. And half of its soldiers were sent home to bring in the harvest.\n\n182\n00:12:03,442 --> 00:12:07,972\nBehind the curtains, Austria was writing a letter Serbia could never accept.\n\n183\n00:12:08,312 --> 00:12:11,502\nOn July the twenty-third, the letter was delivered.\n\n184\n00:12:11,712 --> 00:12:15,842\nAn ultimatum. Ten demands. Forty-eight hours to answer.\n\n185\n00:12:15,992 --> 00:12:19,042\nShut down newspapers. Ban anti-Austrian groups.\n\n186\n00:12:19,132 --> 00:12:23,882\nAnd let Austrian officials into Serbia to help run the investigation.\n\n187\n00:12:24,092 --> 00:12:27,202\nSerbia's reply came just before the deadline.\n\n188\n00:12:28,032 --> 00:12:30,392\nAnd it said yes. To almost all of it.\n\n189\n00:12:30,632 --> 00:12:35,602\nOnly the demand to let Austrian officials work inside Serbia, they refused.\n\n190\n00:12:35,782 --> 00:12:41,842\nWhen the Kaiser came home and read the answer, he wrote on it that every reason for war was now gone.\n\n191\n00:12:42,632 --> 00:12:46,072\nToo late. Austria had already cut off diplomatic ties.\n\n192\n00:12:46,612 --> 00:12:50,412\nOn July the twenty-eighth, exactly one month after Sarajevo,\n\n193\n00:12:50,752 --> 00:12:53,252\nAustria-Hungary declared war on Serbia.\n\n194\n00:12:53,582 --> 00:12:54,752\nBy telegram.\n\n195\n00:12:54,862 --> 00:12:58,252\nAnd now the alliances started falling like dominoes.\n\n196\n00:12:58,832 --> 00:13:02,592\nRussia ordered its army to mobilise, to protect Serbia.\n\n197\n00:13:02,742 --> 00:13:07,492\nAnd here's the thing about Russia. It was gigantic, and slow to get moving.\n\n198\n00:13:07,602 --> 00:13:10,912\nSo Russia started early, and that terrified Germany.\n\n199\n00:13:11,522 --> 00:13:14,942\nMeanwhile, Willy and Nicky were sending each other telegrams,\n\n200\n00:13:15,362 --> 00:13:17,662\nPlease stop. You stop first. I can't stop, you stop.\n\n201\n00:13:18,422 --> 00:13:19,492\nIt didn't work.\n\n202\n00:13:19,702 --> 00:13:23,072\nOn August the first, Germany declared war on Russia.\n\n203\n00:13:23,302 --> 00:13:26,452\nOn August the third, it declared war on France.\n\n204\n00:13:26,572 --> 00:13:30,172\nAnd on August the fourth, German troops marched into Belgium.\n\n205\n00:13:30,562 --> 00:13:37,292\nBelgium was neutral. Britain had promised to protect it, in a treaty from 1839.\n\n206\n00:13:37,462 --> 00:13:43,192\nThe German chancellor reportedly couldn't believe Britain would go to war over a scrap of paper.\n\n207\n00:13:43,642 --> 00:13:46,692\nThat night, Britain declared war on Germany.\n\n208\n00:13:46,892 --> 00:13:53,982\nSo, in just thirty-seven days, a murder on a street corner had turned into a war between five great powers.\n\n209\n00:13:54,102 --> 00:13:59,092\nAnd every side told its people the same thing. We're the ones defending ourselves.\n\n210\n00:13:59,362 --> 00:14:04,042\nAustria said it was punishing terror. Russia said it was protecting a Slavic brother.\n\n211\n00:14:04,252 --> 00:14:08,562\nGermany said it was standing by its ally and surrounded by enemies.\n\n212\n00:14:08,872 --> 00:14:13,272\nFrance said it had been attacked. Britain said it was defending little Belgium.\n\n213\n00:14:13,372 --> 00:14:15,822\nAnd crowds in every capital cheered.\n\n214\n00:14:16,712 --> 00:14:20,652\nQuick pause. This is Part One of Zorbly's World War One story,\n\n215\n00:14:20,992 --> 00:14:23,082\nand Part Two is already on the way.\n\n216\n00:14:23,582 --> 00:14:28,642\nIf you want to see how this war actually ended, hit subscribe, so you don't miss it.\n\n217\n00:14:28,832 --> 00:14:31,652\nBecause the generals all promised one thing.\n\n218\n00:14:32,152 --> 00:14:34,682\nThe boys will be home by Christmas.\n\n219\n00:14:38,815 --> 00:14:43,295\nGermany had a plan for exactly this. It had been working on it for years.\n\n220\n00:14:43,635 --> 00:14:47,395\nIt was named after an old general, Alfred von Schlieffen.\n\n221\n00:14:48,095 --> 00:14:51,955\nRussia is huge and slow. It will take weeks to get ready.\n\n222\n00:14:52,045 --> 00:14:55,835\nSo hit France first. Hard. Fast. Knock it out in about six weeks.\n\n223\n00:14:55,935 --> 00:15:00,055\nThen put the whole army on trains, and race east to fight Russia.\n\n224\n00:15:00,965 --> 00:15:04,025\nTwo enemies. One at a time. What could go wrong?\n\n225\n00:15:04,605 --> 00:15:08,465\nThere was one problem. The French border was lined with forts.\n\n226\n00:15:08,655 --> 00:15:11,425\nSo the plan went around them. Through Belgium.\n\n227\n00:15:11,655 --> 00:15:15,795\nA giant right hook, swinging through Belgium and down onto Paris.\n\n228\n00:15:16,085 --> 00:15:21,015\nOn August the fourth, the Germans crossed the border, expecting to stroll through.\n\n229\n00:15:21,415 --> 00:15:22,975\nBelgium fought back.\n\n230\n00:15:23,265 --> 00:15:26,365\nThe city of Li\u00e8ge was ringed by twelve forts.\n\n231\n00:15:26,695 --> 00:15:31,375\nIt took them about eleven days, and in the end, they needed monster siege guns,\n\n232\n00:15:31,735 --> 00:15:37,145\nhowitzers so big they had to be moved in pieces, firing shells that weighed nearly a ton.\n\n233\n00:15:38,035 --> 00:15:43,155\nEleven days doesn't sound like much. But this plan was running on a stopwatch.\n\n234\n00:15:43,565 --> 00:15:48,955\nAs the German army pushed on, it also took terrible revenge on Belgian towns.\n\n235\n00:15:49,435 --> 00:15:56,125\nHistorians estimate around six and a half thousand civilians in Belgium and France were killed that autumn.\n\n236\n00:15:56,295 --> 00:16:01,755\nNewspapers around the world reported it, and it turned many neutral people against Germany.\n\n237\n00:16:02,005 --> 00:16:05,395\nMeanwhile, France had a plan too. Plan Seventeen.\n\n238\n00:16:05,705 --> 00:16:12,685\nForget Belgium. Charge straight into Alsace and Lorraine, and take back what we lost in 1871.\n\n239\n00:16:12,795 --> 00:16:15,355\nAnd the French soldiers charged in style.\n\n240\n00:16:15,855 --> 00:16:18,665\nBright blue coats. And bright red trousers.\n\n241\n00:16:19,485 --> 00:16:22,255\nVery smart. Also, very easy to see.\n\n242\n00:16:22,665 --> 00:16:28,115\nThe French generals believed attack was everything, that courage would beat machine guns.\n\n243\n00:16:28,455 --> 00:16:29,485\nIt didn't.\n\n244\n00:16:29,675 --> 00:16:37,215\nOn August the twenty-second, 1914, about twenty-seven thousand French soldiers were killed in a single day.\n\n245\n00:16:37,585 --> 00:16:41,115\nIt is still the deadliest day in French military history.\n\n246\n00:16:41,605 --> 00:16:44,605\nFurther north, a small British army had landed.\n\n247\n00:16:45,015 --> 00:16:50,185\nAbout eighty thousand men, tiny next to the giant armies of France and Germany.\n\n248\n00:16:50,495 --> 00:16:56,405\nThe story goes that the Kaiser called it a contemptible little army. He probably never said it.\n\n249\n00:16:56,925 --> 00:16:59,865\nThey started calling themselves the Old Contemptibles.\n\n250\n00:17:00,035 --> 00:17:05,555\nAt the Belgian town of Mons, they slowed the Germans down, and then they had to retreat too.\n\n251\n00:17:05,645 --> 00:17:07,895\nAnd then, a surprise. Out east.\n\n252\n00:17:08,405 --> 00:17:12,175\nRussia had mobilised much faster than anyone expected.\n\n253\n00:17:12,655 --> 00:17:17,235\nTwo Russian armies marched into Germany's eastern corner, East Prussia.\n\n254\n00:17:18,095 --> 00:17:22,255\nGermany panicked, and pulled soldiers out of France to send them east.\n\n255\n00:17:22,585 --> 00:17:27,545\nAt Tannenberg, at the end of August, the Germans surrounded one of the Russian armies,\n\n256\n00:17:27,925 --> 00:17:30,255\nand took around ninety thousand prisoners.\n\n257\n00:17:30,745 --> 00:17:36,355\nA huge German win. But those extra soldiers were missing from the right hook in France.\n\n258\n00:17:37,045 --> 00:17:41,795\nBy early September, the Germans were less than fifty kilometres from Paris.\n\n259\n00:17:42,345 --> 00:17:45,645\nThe French government packed its bags and moved to Bordeaux.\n\n260\n00:17:45,905 --> 00:17:47,745\nParis was about to fall.\n\n261\n00:17:47,905 --> 00:17:51,805\nUnless somebody found a few thousand more soldiers. Fast.\n\n262\n00:17:55,948 --> 00:17:58,168\nHere's what the Germans didn't know.\n\n263\n00:17:58,748 --> 00:18:00,778\nTheir right hook had a hole in it.\n\n264\n00:18:01,058 --> 00:18:06,578\nThe German First Army, the one closest to Paris, had swung east of the city instead of around it,\n\n265\n00:18:07,008 --> 00:18:11,268\nAnd as it marched, a gap opened between it and the Second Army next to it.\n\n266\n00:18:11,428 --> 00:18:13,998\nA gap about fifty kilometres wide.\n\n267\n00:18:14,238 --> 00:18:20,448\nFrench planes spotted it. So did the old general in charge of defending Paris, Joseph Gallieni.\n\n268\n00:18:21,378 --> 00:18:23,348\nAnd Gallieni had an idea.\n\n269\n00:18:23,968 --> 00:18:29,248\nThe French commander, General Joffre, was a big, calm man who never, ever skipped lunch.\n\n270\n00:18:30,088 --> 00:18:35,008\nEven in the middle of the biggest crisis in French history. Lunch. Every day.\n\n271\n00:18:35,128 --> 00:18:40,638\nBut he saw the gap too, and on September the fifth, he turned the whole French army around,\n\n272\n00:18:40,858 --> 00:18:41,638\nand attacked.\n\n273\n00:18:42,288 --> 00:18:45,748\nThis was the First Battle of the Marne, named after the river.\n\n274\n00:18:46,288 --> 00:18:51,088\nAbout two million soldiers, fighting along a front of about two hundred kilometres.\n\n275\n00:18:51,268 --> 00:18:55,228\nAnd Gallieni needed to rush more men to the front. Right now.\n\n276\n00:18:55,908 --> 00:18:58,658\nThere weren't enough trains. There weren't enough trucks.\n\n277\n00:18:59,538 --> 00:19:01,288\nBut Paris had taxis.\n\n278\n00:19:01,458 --> 00:19:06,608\nSo on the night of September the sixth, the army requisitioned the taxis of Paris.\n\n279\n00:19:06,828 --> 00:19:10,828\nHundreds of little red Renault cabs, five soldiers in each,\n\n280\n00:19:11,188 --> 00:19:14,378\nrattling out of the city in the dark, towards the guns.\n\n281\n00:19:14,768 --> 00:19:17,748\nThey carried about five thousand men to the front.\n\n282\n00:19:18,658 --> 00:19:22,138\nAnd when the drivers got back to Paris, they read their meters,\n\n283\n00:19:22,428 --> 00:19:23,938\nand sent the army the bill.\n\n284\n00:19:24,088 --> 00:19:29,848\nNow, honestly? Five thousand men, in a battle of two million, didn't decide very much.\n\n285\n00:19:30,278 --> 00:19:36,028\nMost reinforcements came by train, and many of the taxi soldiers were kept in reserve.\n\n286\n00:19:36,148 --> 00:19:40,318\nBut it gave France a legend, at the exact moment it needed one.\n\n287\n00:19:40,538 --> 00:19:43,168\nThe real damage was done in the gap.\n\n288\n00:19:43,458 --> 00:19:48,568\nFrench and British troops pushed into it, and the German armies risked being cut apart.\n\n289\n00:19:49,048 --> 00:19:53,968\nAt German headquarters, the commander, Helmuth von Moltke, was falling apart.\n\n290\n00:19:54,298 --> 00:19:57,688\nOn September the ninth, the Germans began to retreat.\n\n291\n00:19:58,338 --> 00:20:03,228\nThe story goes that Moltke told the Kaiser, Your Majesty, we have lost the war.\n\n292\n00:20:03,588 --> 00:20:06,938\nHe probably never said it, but he was replaced within days.\n\n293\n00:20:07,118 --> 00:20:11,388\nThe Germans pulled back to the next river, the Aisne, and did something new.\n\n294\n00:20:12,078 --> 00:20:12,988\nThey dug.\n\n295\n00:20:13,238 --> 00:20:16,248\nThey dug trenches, and put machine guns in them.\n\n296\n00:20:16,428 --> 00:20:20,618\nSo each side tried to go around the other, further and further north.\n\n297\n00:20:20,918 --> 00:20:23,688\nDig. Run north. Dig again. Run north again.\n\n298\n00:20:23,828 --> 00:20:26,498\nHistorians call it the Race to the Sea.\n\n299\n00:20:26,598 --> 00:20:29,918\nAnd by the end of October, the race had run out of land.\n\n300\n00:20:30,078 --> 00:20:33,998\nA line of trenches now ran all the way from the North Sea coast in Belgium\n\n301\n00:20:34,328 --> 00:20:36,698\nto the mountains of Switzerland.\n\n302\n00:20:36,898 --> 00:20:40,598\nMore than seven hundred kilometres of holes in the ground.\n\n303\n00:20:41,128 --> 00:20:43,128\nThe six-week plan was dead.\n\n304\n00:20:43,278 --> 00:20:46,788\nAnd nobody, on either side, knew how to break the line.\n\n305\n00:20:50,848 --> 00:20:52,748\nWelcome to the Western Front.\n\n306\n00:20:53,378 --> 00:20:58,148\nTwo lines of trenches, facing each other across a strip of torn-up ground.\n\n307\n00:20:58,758 --> 00:21:01,328\nThe soldiers called it no man's land.\n\n308\n00:21:01,988 --> 00:21:07,778\nIn some places it was hundreds of metres wide. In others, you could hear the enemy talking.\n\n309\n00:21:07,998 --> 00:21:10,458\nLife in a trench was mostly waiting.\n\n310\n00:21:10,748 --> 00:21:14,508\nMud. Rain. Rats. Lice. Cold tea. Bad biscuits. More mud.\n\n311\n00:21:14,648 --> 00:21:17,598\nAnd all the while, the shelling never really stopped.\n\n312\n00:21:18,378 --> 00:21:22,288\nSo, how was everyone doing on that promise? Home by Christmas?\n\n313\n00:21:22,898 --> 00:21:25,598\nChristmas Eve, 1914.\n\n314\n00:21:25,898 --> 00:21:30,048\nIn parts of the line in Belgium, British soldiers saw something strange.\n\n315\n00:21:30,408 --> 00:21:34,088\nLittle lights, appearing along the top of the German trenches.\n\n316\n00:21:34,358 --> 00:21:37,028\nChristmas trees, with candles on them.\n\n317\n00:21:37,118 --> 00:21:40,238\nThen they heard singing. Stille Nacht. Silent Night.\n\n318\n00:21:40,788 --> 00:21:42,128\nThe British sang back.\n\n319\n00:21:42,958 --> 00:21:47,388\nThen somebody did the craziest thing you could do in a war. He climbed out.\n\n320\n00:21:47,558 --> 00:21:49,118\nAnd nobody shot him.\n\n321\n00:21:49,308 --> 00:21:54,408\nOn Christmas Day, along stretches of the front, soldiers met in no man's land.\n\n322\n00:21:54,948 --> 00:21:58,928\nThey shook hands. Swapped cigarettes, chocolate, buttons, even their caps.\n\n323\n00:21:59,108 --> 00:22:03,328\nAnd in a few places, letters home say, there was a kick-about with a football.\n\n324\n00:22:03,618 --> 00:22:08,988\nHistorians think tens of thousands of men took part, maybe up to a hundred thousand.\n\n325\n00:22:09,878 --> 00:22:11,958\nThe generals were not amused.\n\n326\n00:22:12,168 --> 00:22:14,868\nIt was never allowed to happen on this scale again.\n\n327\n00:22:15,058 --> 00:22:19,448\nAnd it would not be over by Christmas. Not that Christmas, or the next three.\n\n328\n00:22:20,118 --> 00:22:22,828\nThe war would last more than four years.\n\n329\n00:22:23,498 --> 00:22:25,768\nIt would pull in countries from every continent,\n\n330\n00:22:26,158 --> 00:22:31,208\nfrom the Ottoman Empire to Japan, from Canada to India to the United States.\n\n331\n00:22:31,488 --> 00:22:35,468\nAround nine million soldiers would die, and millions of civilians.\n\n332\n00:22:35,748 --> 00:22:40,948\nFour empires would collapse. Germany. Austria-Hungary. Russia. The Ottomans.\n\n333\n00:22:41,148 --> 00:22:45,758\nAnd the peace that ended it would help start the next war, twenty years later.\n\n334\n00:22:45,868 --> 00:22:48,698\nSo, did one wrong turn really start all of that?\n\n335\n00:22:49,608 --> 00:22:50,898\nNot on its own.\n\n336\n00:22:51,178 --> 00:22:56,198\nThe alliances, the arms race, the empires and their fears were the powder keg.\n\n337\n00:22:56,548 --> 00:22:58,808\nThe wrong turn was just the match.\n\n338\n00:22:58,918 --> 00:23:00,828\nBut it was a very strange match.\n\n339\n00:23:00,988 --> 00:23:03,108\nRemember the Archduke's car?\n\n340\n00:23:03,678 --> 00:23:07,928\nIt's in a museum in Vienna, still wearing its original number plate.\n\n341\n00:23:08,888 --> 00:23:12,188\nA. Then three straight strokes. Then one, one, eight.\n\n342\n00:23:12,448 --> 00:23:15,488\nNow forget it's a number plate. Just count the marks.\n\n343\n00:23:16,028 --> 00:23:18,658\nOne, one. One, one. One, eight.\n\n344\n00:23:19,218 --> 00:23:22,718\nThe war finally ended with an armistice, a ceasefire,\n\n345\n00:23:22,988 --> 00:23:25,828\nat eleven in the morning, on the eleventh of November,\n\n346\n00:23:25,998 --> 00:23:27,148\nnineteen eighteen.\n\n347\n00:23:27,948 --> 00:23:31,098\nA for armistice. Eleven, eleven, eighteen.\n\n348\n00:23:31,668 --> 00:23:35,858\nIt's a coincidence, of course. But it's the creepiest one in history.\n\n349\n00:23:36,178 --> 00:23:40,168\nIn Part Two, we'll see how the generals tried to break that line,\n\n350\n00:23:40,258 --> 00:23:44,598\nwith poison gas, giant battles, and a machine nobody had ever seen.\n\n351\n00:23:44,698 --> 00:23:48,148\nAnd if you want to see what happened twenty years later,\n\n352\n00:23:48,148 --> 00:23:52,968\nthe story of how World War Two began is right here, in Zorbly Explains Part One.\n\n353\n00:23:53,258 --> 00:23:56,148\nSubscribe, and I'll see you on the Western Front.\n",
-      "tg_msg": 1462
+      "tg_msg": 1462,
+      "approved_by": "auto",
+      "description_full": "How did one wrong turn in Sarajevo start World War 1? This animated history documentary explains how World War One started: the alliances, the assassination of Archduke Franz Ferdinand, the July Crisis, the Schlieffen Plan, the Battle of the Marne and the Christmas truce of 1914.\n\n0:00 One wrong turn\n0:40 Chapter 1: A Very Awkward Family\n4:17 Chapter 2: The Powder Keg\n7:42 Chapter 3: Sarajevo\n10:59 Chapter 4: Thirty-Seven Days\n14:35 Chapter 5: Six Weeks to Paris\n17:53 Chapter 6: The Taxis of the Marne\n20:48 Chapter 7: Over by Christmas\n\nSources:\nhttps://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand\nhttps://en.wikipedia.org/wiki/July_Crisis\nhttps://www.hgm.at/en/visit-our-museums/museum-of-military-history/exhibitions/the-sarajevo-assassination\nhttps://www.smithsonianmag.com/history/curses-archduke-franz-ferdinand-and-his-astounding-death-car-27381052/\nhttps://www.smithsonianmag.com/history/fleet-taxis-did-not-really-save-paris-germans-during-world-war-i-180952140/\nhttps://en.wikipedia.org/wiki/Deadliest_single_days_of_World_War_I\n\nNumbers are the commonly cited figures from these sources; where historians disagree we say so. The sandwich story and some famous quotes are flagged as myths or doubtful. Watch WW2 - Zorbly Explains (Part 1) on the channel next. Animated in the Halftone Dossier style (1914 case-file palette).\n\n#ww1 #history #documentary\n\nFollow Zorbly AI for a new Short every day.\n\n#ww1 #history #documentary\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Halftone Dossier (1914 case-file palette) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/4WMoaFmZkiU",
+          "private \u00b7 thumbnail \u2705"
+        ]
+      },
+      "uploaded_at": "2026-12-15T08:02:08.726182+00:00",
+      "slot": "2026-12-15T17:15:00+00:00"
+    },
+    "2026-12-15-101": {
+      "topic": {
+        "title": "Why are cats scared of cucumbers? (Doki Doki clip, 10 May 2015, 2.2M+ views within six months, started the Cats vs Cucumbers meme; compilations 1.9M in a week (Know Your Meme); popular snake theory (Jill Goldman via National Geographic) vs Cornell Feline Health Center's Dr Pamela Perry: 'Cats don't have a natural fear of snakes', they react to something new appearing suddenly; cucumbers usually placed by the food dish where cats feel safe (Pam Johnson-Bennett via NatGeo); banana precursor clips 2010/2015 (Know Your Meme); the scare can cause lasting stress, link fear to the food bowl or owner (Cornell))",
+        "format": "animated",
+        "angle": "Ukiyo-e Woodblock (Edo interior prints: pale-blue, ochre/shoji, sage, dusty-vermilion and dusk grounds, tatami, gold kasumi wipes; a calico house cat with a red collar and bell; no neon)"
+      },
+      "package": {
+        "title": "Why Does 1 Cucumber Scare Your Cat? \ud83e\udd52",
+        "description": "Why are cats scared of cucumbers? It isn't the snake look: a cat behaviorist at Cornell says cats react to something new appearing out of nowhere, usually right behind the food bowl where they feel safe.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #cats #catbehavior #animalfacts\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#cats",
+          "#catbehavior",
+          "#animalfacts"
+        ],
+        "tags": [
+          "why are cats scared of cucumbers",
+          "cats vs cucumbers",
+          "cat cucumber",
+          "cat scared of cucumber",
+          "cat behavior",
+          "why do cats jump at cucumbers",
+          "cat startle",
+          "cats and snakes",
+          "cat facts",
+          "animal facts",
+          "pet facts",
+          "ukiyo-e animation",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Be honest: would your cat jump, or just sniff it? \ud83e\udd52\ud83d\udc31\ud83d\udc47",
+        "thumbnail_text": "WHY THE JUMP?",
+        "hook_text": "Your cat was never scared of the cucumber.",
+        "primary_keyword": "",
+        "script": "Your cat was never scared of the cucumber. It's scared of what the cucumber did. In twenty fifteen, one clip of a cat leaping got two million views, and everyone started sneaking cucumbers behind cats. The popular theory? It looks like a snake. But Cornell's cat behaviorist isn't buying it. Cats have no built-in fear of snakes. The real trigger is that it wasn't there a second ago. And where does it appear? Behind the food bowl, the one spot a cat feels safe enough to look away. A banana gets the same jump. Vets say the scare can stick. Even to you. So would your cat jump, or just sniff it?",
+        "key_facts": [
+          "The Cats vs Cucumbers meme began with a Doki Doki clip uploaded 10 May 2015 that passed 2.2 million views (Know Your Meme)",
+          "Cornell Feline Health Center behaviorist Dr Pamela Perry: cats don't have a natural fear of snakes; they react to something new appearing suddenly",
+          "Cucumbers are usually placed near the food dish, where cats expect to be safe (Pam Johnson-Bennett via National Geographic)",
+          "Earlier clips showed cats startled the same way by bananas (Know Your Meme)",
+          "The prank can cause lasting stress; cats may link the fear to the food bowl or the owner (Cornell)"
+        ],
+        "voice": "af_heart",
+        "format": "animated",
+        "style": "Ukiyo-e Woodblock (Edo interior prints: pale-blue, ochre/shoji, sage, dusty-vermilion and dusk grounds, tatami, gold kasumi wipes; a calico house cat with a red collar and bell; no neon)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261214-cat-cucumber",
+      "redos": 0,
+      "updated": "2026-12-15T07:56:15.951158+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Ukiyo-e Woodblock (Edo interior prints: pale-blue, ochre/shoji, sage, dusty-vermilion and dusk grounds, tatami, gold kasumi wipes; a calico house cat with a red collar and bell; no neon) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-15",
+        "name": "2026-12-15-101.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-15",
+        "name": "2026-12-15-101-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,480\nYour cat was never scared of the cucumber.\n\n2\n00:00:03,440 --> 00:00:05,130\nIt's scared of what the cucumber did.\n\n3\n00:00:05,280 --> 00:00:09,150\nIn twenty fifteen, one clip of a cat leaping got two million views,\n\n4\n00:00:09,530 --> 00:00:12,350\nand everyone started sneaking cucumbers behind cats.\n\n5\n00:00:12,540 --> 00:00:14,740\nThe popular theory? It looks like a snake.\n\n6\n00:00:15,700 --> 00:00:18,180\nBut Cornell's cat behaviorist isn't buying it.\n\n7\n00:00:18,350 --> 00:00:20,330\nCats have no built-in fear of snakes.\n\n8\n00:00:20,600 --> 00:00:23,700\nThe real trigger is that it wasn't there a second ago.\n\n9\n00:00:23,870 --> 00:00:26,370\nAnd where does it appear? Behind the food bowl,\n\n10\n00:00:26,570 --> 00:00:29,020\nthe one spot a cat feels safe enough to look away.\n\n11\n00:00:29,610 --> 00:00:31,160\nA banana gets the same jump.\n\n12\n00:00:31,370 --> 00:00:33,710\nVets say the scare can stick. Even to you.\n\n13\n00:00:34,680 --> 00:00:36,660\nSo would your cat jump, or just sniff it?\n\n",
+      "tg_msg": 1464
+    },
+    "2026-12-15-102": {
+      "topic": {
+        "title": "Why is there no green mammal? (mammals have one colour-producing pigment, melanin: black, brown, grey, reddish-ginger; fur is too simple for structural colour (Matthew Shawkey, Ghent, via Live Science); birds/reptiles/amphibians make green with yellow pigment (carotenoids/pteridines) over structures that scatter blue (Discover Wildlife); mammals spent 100M+ years mostly nocturnal under dinosaurs, 2025 Science study of Jurassic/Cretaceous mammal fossils found brown/grey melanosomes (Live Science); sloths look green from Trichophilus algae growing in their hair grooves; most mammals are dichromats, so an orange tiger appears green to deer (Fennell, Talas et al., J. R. Soc. Interface 2019, Bristol))",
+        "format": "animated",
+        "angle": "16-Bit Pixel Odyssey (sunlit rainforest day palette: moss, fern, warm haze, bark brown; grey-blue Cretaceous night; jungle-teal RPG windows; no neon)"
+      },
+      "package": {
+        "title": "Why Are 6,000 Mammals Never Green? \ud83d\udc12",
+        "description": "Why are there no green mammals? Fur only makes melanin (black, brown, grey and ginger), birds and frogs fake green with yellow pigment over blue-scattering structures, sloths only look green because algae grows in their hair, and to a deer an orange tiger already looks green.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #animalfacts #science\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#animals",
+          "#animalfacts",
+          "#science"
+        ],
+        "tags": [
+          "why are there no green mammals",
+          "green mammals",
+          "why aren't mammals green",
+          "melanin",
+          "animal colors",
+          "why are tigers orange",
+          "tiger looks green to deer",
+          "sloth algae",
+          "structural color",
+          "why are frogs green",
+          "animal facts",
+          "mammals",
+          "dichromatic vision",
+          "nocturnal bottleneck"
+        ],
+        "category": "27",
+        "pinned_comment": "Name ONE green mammal. Sloths don't count \ud83e\udda5\ud83d\udc47",
+        "thumbnail_text": "IMPOSSIBLE COLOUR?",
+        "hook_text": "You'll never see a green mammal. Not one.",
+        "primary_keyword": "",
+        "script": "You'll never see a green mammal. Not one. Frogs go green. Parrots. Lizards. So why not a single monkey? Fur only has one pigment: melanin. Black, brown, grey, ginger. That's the whole paint box. Birds cheat. They put yellow pigment over feathers that scatter blue light. Yellow plus blue looks green. Fur is too simple for that trick. Early mammals hid from dinosaurs at night for a hundred million years, where bright colours were pointless. What about sloths? That green is algae, growing in their hair. Honestly? Mammals don't even need green. To a deer, an orange tiger looks green. So can you name one green mammal? Sloths don't count.",
+        "key_facts": [
+          "Mammals have just one colour-producing pigment, melanin; its absence gives white patches (Matthew Shawkey, Ghent University, Live Science)",
+          "Fur can't produce the nanoscale patterns needed for structural colour (Live Science)",
+          "Birds and reptiles mostly make green with a yellow pigment over microscopic structures that scatter blue light (Discover Wildlife)",
+          "Mammals spent over 100 million years mostly active at night while dinosaurs ruled; a 2025 Science study found six Jurassic/Cretaceous mammal fossils were all brown or grey (Live Science)",
+          "Sloths' green comes from algae (mainly Trichophilus) growing in grooves in their hair (Discover Wildlife, Live Science)",
+          "Tiger fur appears green to dichromatic prey such as deer, which can't tell orange from green (Fennell, Talas et al., J. R. Soc. Interface 2019; University of Bristol)"
+        ],
+        "voice": "am_fenrir",
+        "format": "animated",
+        "style": "16-Bit Pixel Odyssey (sunlit rainforest day palette: moss, fern, warm haze, bark brown; grey-blue Cretaceous night; jungle-teal RPG windows; no neon)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261214-green-mammals",
+      "redos": 0,
+      "updated": "2026-12-15T07:56:24.508631+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (16-Bit Pixel Odyssey (sunlit rainforest day palette: moss, fern, warm haze, bark brown; grey-blue Cretaceous night; jungle-teal RPG windows; no neon) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-15",
+        "name": "2026-12-15-102.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-15",
+        "name": "2026-12-15-102-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,410\nYou'll never see a green mammal. Not one.\n\n2\n00:00:02,930 --> 00:00:04,770\nFrogs go green. Parrots. Lizards.\n\n3\n00:00:04,860 --> 00:00:06,270\nSo why not a single monkey?\n\n4\n00:00:06,950 --> 00:00:09,330\nFur only has one pigment: melanin.\n\n5\n00:00:09,780 --> 00:00:12,780\nBlack, brown, grey, ginger. That's the whole paint box.\n\n6\n00:00:12,920 --> 00:00:13,760\nBirds cheat.\n\n7\n00:00:13,970 --> 00:00:17,000\nThey put yellow pigment over feathers that scatter blue light.\n\n8\n00:00:17,570 --> 00:00:19,080\nYellow plus blue looks green.\n\n9\n00:00:19,260 --> 00:00:21,020\nFur is too simple for that trick.\n\n10\n00:00:21,380 --> 00:00:25,460\nEarly mammals hid from dinosaurs at night for a hundred million years,\n\n11\n00:00:25,720 --> 00:00:27,560\nwhere bright colours were pointless.\n\n12\n00:00:27,850 --> 00:00:28,820\nWhat about sloths?\n\n13\n00:00:29,800 --> 00:00:31,820\nThat green is algae, growing in their hair.\n\n14\n00:00:32,180 --> 00:00:34,420\nHonestly? Mammals don't even need green.\n\n15\n00:00:34,770 --> 00:00:36,990\nTo a deer, an orange tiger looks green.\n\n16\n00:00:37,830 --> 00:00:40,890\nSo can you name one green mammal? Sloths don't count.\n\n",
+      "tg_msg": 1465
+    },
+    "2026-12-15-103": {
+      "topic": {
+        "title": "Battle of the Tennis Court, Kohima (April-May 1944: ~15,000 men of the Japanese 31st Division (Lt Gen Sato) advanced from Burma under Operation U-Go to take Kohima and the road to the Dimapur base; ~1,500 defenders incl. 446 Royal West Kents held the ridge (Kohima Museum); the front line ran across Deputy Commissioner Charles Pawsey's tennis court, 8 Apr - 13 May; grenades thrown across it, a soldier's diary: 'the nearest approach to a snowball fight that could be imagined' (Forces News); relief 18 April, then stalemate; 13 May 1944 a Grant tank of 149th RAC was hauled up onto the court and fired into bunkers from <20 yards, breaking the deadlock (Wikipedia); road to Imphal reopened 22 June, Japanese withdrew; court now marked by white concrete lines in Kohima War Cemetery (CWGC/Wikipedia))",
+        "format": "animated",
+        "angle": "Flat-Vector Science (misty Naga-hills palette: grey-blue sky, sage and moss ridges, earth brown, faded slate court, khaki; serious, no neon)"
+      },
+      "package": {
+        "title": "Why Was a Tennis Court the Front Line in 1944? \ud83c\udfbe",
+        "description": "The Battle of the Tennis Court at Kohima, 1944: how a British official's tennis court in northeast India became the World War 2 front line, with grenades thrown across it until a tank was hauled onto the court.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #ww2 #history #kohima\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#ww2",
+          "#history",
+          "#kohima"
+        ],
+        "tags": [
+          "battle of kohima",
+          "battle of the tennis court",
+          "kohima 1944",
+          "kohima tennis court",
+          "ww2 india",
+          "burma campaign",
+          "operation u-go",
+          "imphal and kohima",
+          "grant tank kohima",
+          "kohima war cemetery",
+          "ww2 history shorts",
+          "history shorts",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Can you name a stranger battlefield than a tennis court? \ud83c\udfbe Best answer gets pinned.",
+        "thumbnail_text": "24 M APART",
+        "hook_text": "In 1944, two armies fought across a tennis court.",
+        "primary_keyword": "",
+        "script": "In 1944, two armies fought across a tennis court. Kohima, northeast India. Some 15,000 Japanese troops came to take the road into India. About 1,500 defenders blocked it. And the front line? A British official's tennis court. One army on each baseline. Barely 24 meters apart. Grenades flew across it. One soldier compared it to a snowball fight. Weeks of stalemate. On May 13th, a tank was hauled up the hill, onto the court. The line broke. And the march on India stalled. Today its lines are marked in white concrete, inside a war cemetery. Can you name a stranger battlefield than a tennis court?",
+        "key_facts": [
+          "About 1,500 defenders held Kohima against about 15,000 troops of the Japanese 31st Division (Kohima Museum).",
+          "Japan's Operation U-Go aimed to invade India; Kohima controlled the road to the Dimapur supply base (Forces News).",
+          "The front line ran across the Deputy Commissioner's tennis court from 8 April to 13 May 1944 (Wikipedia: Battle of the Tennis Court).",
+          "Grenades were thrown across the court; one soldier's diary called it 'the nearest approach to a snowball fight that could be imagined' (Forces News).",
+          "A tennis court is 23.77 m (about 24 m) long, baseline to baseline (ITF standard).",
+          "On 13 May 1944 a Grant tank was brought up onto the court and broke the deadlock (Wikipedia).",
+          "The court is now marked by white concrete lines in the Kohima War Cemetery (Wikipedia / CWGC)."
+        ],
+        "voice": "bm_george",
+        "format": "animated",
+        "style": "Flat-Vector Science (misty Naga-hills palette: grey-blue sky, sage and moss ridges, earth brown, faded slate court, khaki; serious, no neon)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261214-kohima-court",
+      "redos": 0,
+      "updated": "2026-12-15T07:56:35.547563+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Flat-Vector Science (misty Naga-hills palette: grey-blue sky, sage and moss ridges, earth brown, faded slate court, khaki; serious, no neon) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-15",
+        "name": "2026-12-15-103.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-15",
+        "name": "2026-12-15-103-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:03,770\nIn 1944, two armies fought across a tennis court.\n\n2\n00:00:04,300 --> 00:00:05,790\nKohima, northeast India.\n\n3\n00:00:06,070 --> 00:00:10,350\nSome 15,000 Japanese troops came to take the road into India.\n\n4\n00:00:10,590 --> 00:00:12,880\nAbout 1,500 defenders blocked it.\n\n5\n00:00:13,700 --> 00:00:14,830\nAnd the front line?\n\n6\n00:00:15,450 --> 00:00:17,230\nA British official's tennis court.\n\n7\n00:00:17,590 --> 00:00:19,310\nOne army on each baseline.\n\n8\n00:00:19,460 --> 00:00:21,730\nBarely 24 meters apart.\n\n9\n00:00:22,050 --> 00:00:23,710\nGrenades flew across it.\n\n10\n00:00:24,020 --> 00:00:26,810\nOne soldier compared it to a snowball fight.\n\n11\n00:00:27,570 --> 00:00:28,890\nWeeks of stalemate.\n\n12\n00:00:29,200 --> 00:00:32,870\nOn May 13th, a tank was hauled up the hill, onto the court.\n\n13\n00:00:33,040 --> 00:00:35,830\nThe line broke. And the march on India stalled.\n\n14\n00:00:36,120 --> 00:00:40,500\nToday its lines are marked in white concrete, inside a war cemetery.\n\n15\n00:00:40,830 --> 00:00:44,110\nCan you name a stranger battlefield than a tennis court?\n\n",
+      "tg_msg": 1466
     }
   },
   "history": [
@@ -4150,7 +3908,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-12-14",
+  "cleanup_day": "2026-12-15",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -4383,9 +4141,12 @@
     "drop/20261213-wisdom-teeth": "2026-12-13-103",
     "drop/20261213-ww2-part2": "2026-12-13-104",
     "drop/20261213-moldy-bread": "2026-12-14-101",
-    "drop/20261214-ww1-how-it-started": "2026-12-14-102"
+    "drop/20261214-ww1-how-it-started": "2026-12-14-102",
+    "drop/20261214-cat-cucumber": "2026-12-15-101",
+    "drop/20261214-green-mammals": "2026-12-15-102",
+    "drop/20261214-kohima-court": "2026-12-15-103"
   },
-  "refs_day": "2026-12-14",
+  "refs_day": "2026-12-15",
   "carousel_day": "2026-12-13",
   "xpost_tries": {
     "2026-11-17-101": {
@@ -4407,11 +4168,7 @@
     "2026-10-29-104": {},
     "2026-11-01-105": {},
     "2026-11-06-101": {},
-    "2026-11-02-105": {},
-    "2026-11-16-101": {
-      "Instagram": 2,
-      "Facebook": 1
-    }
+    "2026-11-02-105": {}
   },
   "xpost_archive": {
     "2026-11-18-101": "2026-12-08T03:38:47.815858+00:00",
@@ -4448,19 +4205,19 @@
     "2026-11-02-105": "file missing: Command '['gh', 'release', 'download', 'videos-2026-11-02', '-p', '2026-11-02-10",
     "2026-11-22-103": "2026-12-13T23:00:30.654397+00:00",
     "2026-11-22-105": "2026-12-13T23:02:59.236468+00:00",
-    "2026-11-23-101": "2026-12-14T05:22:48.324315+00:00"
+    "2026-11-23-101": "2026-12-14T05:22:48.324315+00:00",
+    "2026-11-16-101": "2026-12-15T08:01:59.962220+00:00"
   },
   "xpost_slots": {
-    "2026-12-12": [
-      "06:30",
-      "17:00"
-    ],
     "2026-12-13": [
       "06:30"
     ],
     "2026-12-14": [
       "03:30"
+    ],
+    "2026-12-15": [
+      "06:30"
     ]
   },
-  "xpost_backlog_last": "2026-12-14T05:12:58.897022+00:00"
+  "xpost_backlog_last": "2026-12-15T08:02:00.000296+00:00"
 }
