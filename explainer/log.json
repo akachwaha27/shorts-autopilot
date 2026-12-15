@@ -3484,5 +3484,26 @@
   "sheet_id": null,
   "drop": "drop/20261214-kohima-court",
   "storyboard": "skipped (unattended run)"
+ },
+ {
+  "date": "2026-12-14",
+  "id": "20261214-cat-cucumber",
+  "kind": "short",
+  "style": "Ukiyo-e Woodblock (Edo interior prints: pale-blue, ochre/shoji, sage, dusty-vermilion and dusk grounds, tatami, gold kasumi wipes; a calico house cat with a red collar and bell; no neon)",
+  "topic": "Why are cats scared of cucumbers? (Doki Doki clip, 10 May 2015, 2.2M+ views within six months, started the Cats vs Cucumbers meme; compilations 1.9M in a week (Know Your Meme); popular snake theory (Jill Goldman via National Geographic) vs Cornell Feline Health Center's Dr Pamela Perry: 'Cats don't have a natural fear of snakes', they react to something new appearing suddenly; cucumbers usually placed by the food dish where cats feel safe (Pam Johnson-Bennett via NatGeo); banana precursor clips 2010/2015 (Know Your Meme); the scare can cause lasting stress, link fear to the food bowl or owner (Cornell))",
+  "title": "Why Does 1 Cucumber Scare Your Cat? 🥒",
+  "seconds": 37.7,
+  "words": 112,
+  "voice": "af_heart",
+  "proven_by": "Doki Doki (YouTube, 10 May 2015): cat startled by a cucumber, 2.2M+ views within six months; MrFunnyMals 'cats vs cucumbers' compilation 1.9M+ views in one week (Know Your Meme, checked 2026-12-14). vidIQ not used. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly winners' 'Why does ... your ...?' question with a number (title.py 100) on a relatable pet behaviour (lessons: pet behaviour from the animal's view wins); turn: popular snake theory -> Cornell says no -> surprise behind the food bowl; either/or comment question looping to the hook's leap",
+  "hook_score": 42,
+  "title_score": 100,
+  "first_frame": "Finished calico cat frozen mid-leap, arched and bristling, hissing over a cucumber on tatami next to its red food bowl (Fuji print on a pale-blue bokashi wall), red startle lines around the cucumber; 'WHY THE JUMP?' cartouche at full size and opacity",
+  "qc": "QC PASS (short, 37.7s): -16.2 LUFS, true peak -4.0 dBTP, frozen 0.0%, sentence pauses 0.15-0.97 s stdev 0.35",
+  "loudness": "-16.2 LUFS / -4.0 dBTP (measured, not heard)",
+  "sheet_id": null,
+  "style_sample": null,
+  "note": "no storyboard step (unattended run); 19:37 slot -> animal explainer"
  }
 ]

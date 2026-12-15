@@ -1,0 +1,541 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.48,
+  "text": "Your cat was never scared of the cucumber.",
+  "words": [
+   [
+    "your",
+    0.25
+   ],
+   [
+    "cat",
+    0.51
+   ],
+   [
+    "was",
+    0.71
+   ],
+   [
+    "never",
+    0.91
+   ],
+   [
+    "scared",
+    1.23
+   ],
+   [
+    "of",
+    1.63
+   ],
+   [
+    "the",
+    1.76
+   ],
+   [
+    "cucumber",
+    1.95
+   ]
+  ]
+ },
+ {
+  "s": 3.44,
+  "e": 5.13,
+  "text": "It's scared of what the cucumber did.",
+  "words": [
+   [
+    "its",
+    3.44
+   ],
+   [
+    "scared",
+    3.62
+   ],
+   [
+    "of",
+    3.96
+   ],
+   [
+    "what",
+    4.08
+   ],
+   [
+    "the",
+    4.31
+   ],
+   [
+    "cucumber",
+    4.49
+   ],
+   [
+    "did",
+    4.95
+   ]
+  ]
+ },
+ {
+  "s": 5.28,
+  "e": 9.15,
+  "text": "In twenty fifteen, one clip of a cat leaping got two million views,",
+  "words": [
+   [
+    "in",
+    5.28
+   ],
+   [
+    "twenty",
+    5.43
+   ],
+   [
+    "fifteen",
+    5.86
+   ],
+   [
+    "one",
+    6.38
+   ],
+   [
+    "clip",
+    6.59
+   ],
+   [
+    "of",
+    6.89
+   ],
+   [
+    "a",
+    7.03
+   ],
+   [
+    "cat",
+    7.11
+   ],
+   [
+    "leaping",
+    7.32
+   ],
+   [
+    "got",
+    7.84
+   ],
+   [
+    "two",
+    8.05
+   ],
+   [
+    "million",
+    8.27
+   ],
+   [
+    "views",
+    8.79
+   ]
+  ]
+ },
+ {
+  "s": 9.53,
+  "e": 12.35,
+  "text": "and everyone started sneaking cucumbers behind cats.",
+  "words": [
+   [
+    "and",
+    9.53
+   ],
+   [
+    "everyone",
+    9.72
+   ],
+   [
+    "started",
+    10.22
+   ],
+   [
+    "sneaking",
+    10.66
+   ],
+   [
+    "cucumbers",
+    11.16
+   ],
+   [
+    "behind",
+    11.73
+   ],
+   [
+    "cats",
+    12.1
+   ]
+  ]
+ },
+ {
+  "s": 12.54,
+  "e": 14.74,
+  "text": "The popular theory? It looks like a snake.",
+  "words": [
+   [
+    "the",
+    12.54
+   ],
+   [
+    "popular",
+    12.74
+   ],
+   [
+    "theory",
+    13.21
+   ],
+   [
+    "it",
+    13.61
+   ],
+   [
+    "looks",
+    13.74
+   ],
+   [
+    "like",
+    14.07
+   ],
+   [
+    "a",
+    14.34
+   ],
+   [
+    "snake",
+    14.41
+   ]
+  ]
+ },
+ {
+  "s": 15.7,
+  "e": 18.18,
+  "text": "But Cornell's cat behaviorist isn't buying it.",
+  "words": [
+   [
+    "but",
+    15.7
+   ],
+   [
+    "cornells",
+    15.9
+   ],
+   [
+    "cat",
+    16.44
+   ],
+   [
+    "behaviorist",
+    16.64
+   ],
+   [
+    "isnt",
+    17.37
+   ],
+   [
+    "buying",
+    17.64
+   ],
+   [
+    "it",
+    18.04
+   ]
+  ]
+ },
+ {
+  "s": 18.35,
+  "e": 20.33,
+  "text": "Cats have no built-in fear of snakes.",
+  "words": [
+   [
+    "cats",
+    18.35
+   ],
+   [
+    "have",
+    18.62
+   ],
+   [
+    "no",
+    18.9
+   ],
+   [
+    "builtin",
+    19.03
+   ],
+   [
+    "fear",
+    19.51
+   ],
+   [
+    "of",
+    19.78
+   ],
+   [
+    "snakes",
+    19.92
+   ]
+  ]
+ },
+ {
+  "s": 20.6,
+  "e": 23.7,
+  "text": "The real trigger is that it wasn't there a second ago.",
+  "words": [
+   [
+    "the",
+    20.6
+   ],
+   [
+    "real",
+    20.82
+   ],
+   [
+    "trigger",
+    21.11
+   ],
+   [
+    "is",
+    21.63
+   ],
+   [
+    "that",
+    21.78
+   ],
+   [
+    "it",
+    22.07
+   ],
+   [
+    "wasnt",
+    22.22
+   ],
+   [
+    "there",
+    22.59
+   ],
+   [
+    "a",
+    22.96
+   ],
+   [
+    "second",
+    23.03
+   ],
+   [
+    "ago",
+    23.48
+   ]
+  ]
+ },
+ {
+  "s": 23.87,
+  "e": 26.37,
+  "text": "And where does it appear? Behind the food bowl,",
+  "words": [
+   [
+    "and",
+    23.87
+   ],
+   [
+    "where",
+    24.07
+   ],
+   [
+    "does",
+    24.41
+   ],
+   [
+    "it",
+    24.68
+   ],
+   [
+    "appear",
+    24.81
+   ],
+   [
+    "behind",
+    25.22
+   ],
+   [
+    "the",
+    25.62
+   ],
+   [
+    "food",
+    25.83
+   ],
+   [
+    "bowl",
+    26.1
+   ]
+  ]
+ },
+ {
+  "s": 26.57,
+  "e": 29.02,
+  "text": "the one spot a cat feels safe enough to look away.",
+  "words": [
+   [
+    "the",
+    26.57
+   ],
+   [
+    "one",
+    26.76
+   ],
+   [
+    "spot",
+    26.95
+   ],
+   [
+    "a",
+    27.2
+   ],
+   [
+    "cat",
+    27.26
+   ],
+   [
+    "feels",
+    27.45
+   ],
+   [
+    "safe",
+    27.76
+   ],
+   [
+    "enough",
+    28.02
+   ],
+   [
+    "to",
+    28.39
+   ],
+   [
+    "look",
+    28.52
+   ],
+   [
+    "away",
+    28.77
+   ]
+  ]
+ },
+ {
+  "s": 29.61,
+  "e": 31.16,
+  "text": "A banana gets the same jump.",
+  "words": [
+   [
+    "a",
+    29.61
+   ],
+   [
+    "banana",
+    29.68
+   ],
+   [
+    "gets",
+    30.1
+   ],
+   [
+    "the",
+    30.38
+   ],
+   [
+    "same",
+    30.59
+   ],
+   [
+    "jump",
+    30.88
+   ]
+  ]
+ },
+ {
+  "s": 31.37,
+  "e": 33.71,
+  "text": "Vets say the scare can stick. Even to you.",
+  "words": [
+   [
+    "vets",
+    31.37
+   ],
+   [
+    "say",
+    31.66
+   ],
+   [
+    "the",
+    31.88
+   ],
+   [
+    "scare",
+    32.1
+   ],
+   [
+    "can",
+    32.47
+   ],
+   [
+    "stick",
+    32.69
+   ],
+   [
+    "even",
+    33.05
+   ],
+   [
+    "to",
+    33.35
+   ],
+   [
+    "you",
+    33.49
+   ]
+  ]
+ },
+ {
+  "s": 34.68,
+  "e": 36.66,
+  "text": "So would your cat jump, or just sniff it?",
+  "words": [
+   [
+    "so",
+    34.68
+   ],
+   [
+    "would",
+    34.81
+   ],
+   [
+    "your",
+    35.13
+   ],
+   [
+    "cat",
+    35.38
+   ],
+   [
+    "jump",
+    35.57
+   ],
+   [
+    "or",
+    35.83
+   ],
+   [
+    "just",
+    35.95
+   ],
+   [
+    "sniff",
+    36.21
+   ],
+   [
+    "it",
+    36.53
+   ]
+  ]
+ }
+]
