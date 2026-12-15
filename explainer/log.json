@@ -3505,5 +3505,67 @@
   "sheet_id": null,
   "style_sample": null,
   "note": "no storyboard step (unattended run); 19:37 slot -> animal explainer"
+ },
+ {
+  "date": "2026-12-15",
+  "id": "20261215-cold-war-bear",
+  "kind": "long",
+  "format": "story",
+  "style": "Mid-century Cartoon (1950s print palette: powder blue vs tomato)",
+  "topic": "The Cold War 1945-1963, framed by the Duluth bear / Volk Field false alarm of 25 October 1962 (Elbe, Great Seal bug, Berlin Airlift, Korea, H-bomb, Sputnik, Project A119, Khrushchev and Disneyland, U-2, Bay of Pigs, Berlin Wall, Checkpoint Charlie, Tsar Bomba, Cuban Missile Crisis, Maultsby, Anderson, B-59 / Arkhipov, hotline)",
+  "title": "How a Bear Almost Started World War 3",
+  "seconds": 1406.3,
+  "words": 3532,
+  "voice": "bm_george",
+  "voice_speed": 1.08,
+  "series": "Zorbly Explains Cold War",
+  "part": 1,
+  "chapters": [
+   [
+    0,
+    "A bear at the fence"
+   ],
+   [
+    73.99,
+    "Chapter 1: Friends for Five Minutes"
+   ],
+   [
+    192.8,
+    "Chapter 2: The City That Was an Island"
+   ],
+   [
+    390.6,
+    "Chapter 3: Duck and Cover"
+   ],
+   [
+    581.6,
+    "Chapter 4: Beep"
+   ],
+   [
+    782.0,
+    "Chapter 5: The Wall"
+   ],
+   [
+    990.5,
+    "Chapter 6: Thirteen Days"
+   ],
+   [
+    1179.87,
+    "Chapter 7: Black Saturday"
+   ]
+  ],
+  "proven_by": "OverSimplified: The Cold War - OverSimplified (Part 1) (70M views, glasp.co Dec 15 2026) https://www.youtube.com/watch?v=I79TpDe3t2g",
+  "recipe": "OverSimplified-style history format with our own script and 1950s-print look: cold open on the strangest true fact finished at t=0 (a bear on the fence), left unfinished and paid off in chapter 6; one question asked at 0:53 and answered in the last minute; a new picture every ~2.7 s; subscribe ask at 7:00-ish inside a joke; every chapter ends on a turn",
+  "title_score": 100,
+  "thumbnail_text": "WRONG ALARM",
+  "validate": "VALIDATE PASS (long, 1406.3s)",
+  "qc": "QC PASS (long, 1406.3s): frozen 0.0%, sentence pauses 0.08-3.97 s stdev 0.54 (long gaps = chapter cards)",
+  "loudness": "-15.9 LUFS integrated, -1.4 dBTP true peak (measured on final.mp4, not heard)",
+  "music": "music_bed.py per chapter: curious (1), playful (2,4), serious (3,5), tense (6,7)",
+  "first_frame": "finished bear clinging to the top of a base fence at night, 'A BEAR.' headline",
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "drop": "drop/20261215-cold-war-bear",
+  "notes": "New mid-century kit (kit_a/b/c.js) with real Natural Earth borders; ch1 by the lead, ch2-7 by 3 subagents; 529 scenes; two 1080p renders at ~7 fps each. vidIQ had 1 credit: proven_by via glasp.co and the reference transcript could not be read. Titanic (bank) skipped: no page confirmed a 10M+ view count."
  }
 ]
