@@ -3699,5 +3699,29 @@
   "style_sample": null,
   "drop": "drop/20261216-french-revolution",
   "notes": "New engraving kit written from scratch (the Lemo library was not used: its clone was blocked this run). ch1 by the lead, ch2-7 by 3 subagents; 556 scenes; two renders at ~6-7 fps each. vidIQ had 1 credit: proven_by via outlierkit.com; the reference transcript could not be read."
+ },
+ {
+  "date": "2026-12-16",
+  "id": "20261216-donut-body",
+  "kind": "short",
+  "style": "Flat-Vector Science (bakery palette: mustard, brick coral, deep teal, cream, plum; no neon)",
+  "topic": "How many holes does the human body have? (topology: a hole must go all the way through; ears end at the eardrum, pores are blind pits; mouth, anus, 2 nostrils and 4 lacrimal puncta = 8 openings of one connected tunnel, so 7 holes, like a straw's 2 openings = 1 hole; tears drain via the puncta into the nose, so crying makes it run)",
+  "title": "How Can You Be a Donut With 7 Holes? 🍩",
+  "seconds": 37.1,
+  "words": 110,
+  "voice": "af_heart (speed 1.06)",
+  "proven_by": "Vsauce: How Many Holes Does a Human Have? (15.6M views per rosetta.to, checked 2026-12-16) https://www.youtube.com/watch?v=egEraZP9yXQ. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zack D. Films / Kurzgesagt Shorts shape: absurd true claim about YOU in line one ('You're not a person. You're a donut'), 'How can you...' title with one number and one emoji; turn = ears and pores don't count; do-it-now beat (find the dot in your eyelid); ends on an A/B argument (pants: 2 or 3?)",
+  "first_frame": "Finished frosted donut with curly hair, eyes, arms and sneakers, seven see-through holes, filling the frame on a mustard sunburst, 'YOU, BASICALLY' at full size; it is already walking and waving",
+  "hook": "You're not a person. You're a donut with seven holes.",
+  "hook_score": 43,
+  "title_score": 100,
+  "qc": "QC PASS (short, 37.1s): -16.2 LUFS, true peak -3.5 dBTP, frozen 0.0%, sentence pauses 0.09-0.78s stdev 0.25",
+  "loudness": "-16.2 LUFS / -3.5 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop": "drop/20261216-donut-body",
+  "storyboard": "skipped (unattended run)",
+  "sheet_id": "S158",
+  "notes": "no storyboard step (unattended run); 5:37 slot -> human body; sheet row S001 (train tracks) not used (not animal/body, not proven); vidIQ out of credits, view count from rosetta.to"
  }
 ]

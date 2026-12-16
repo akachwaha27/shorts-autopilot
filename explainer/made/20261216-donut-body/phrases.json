@@ -1,0 +1,540 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.9,
+  "text": "You're not a person. You're a donut with seven holes.",
+  "words": [
+   [
+    "youre",
+    0.25
+   ],
+   [
+    "not",
+    0.58
+   ],
+   [
+    "a",
+    0.78
+   ],
+   [
+    "person",
+    0.85
+   ],
+   [
+    "youre",
+    1.24
+   ],
+   [
+    "a",
+    1.57
+   ],
+   [
+    "donut",
+    1.64
+   ],
+   [
+    "with",
+    1.97
+   ],
+   [
+    "seven",
+    2.23
+   ],
+   [
+    "holes",
+    2.56
+   ]
+  ]
+ },
+ {
+  "s": 3.57,
+  "e": 4.8,
+  "text": "Nope, ears don't count.",
+  "words": [
+   [
+    "nope",
+    3.57
+   ],
+   [
+    "ears",
+    3.86
+   ],
+   [
+    "dont",
+    4.15
+   ],
+   [
+    "count",
+    4.43
+   ]
+  ]
+ },
+ {
+  "s": 5.09,
+  "e": 7.59,
+  "text": "A real hole goes in one side and out the other.",
+  "words": [
+   [
+    "a",
+    5.09
+   ],
+   [
+    "real",
+    5.16
+   ],
+   [
+    "hole",
+    5.43
+   ],
+   [
+    "goes",
+    5.71
+   ],
+   [
+    "in",
+    5.99
+   ],
+   [
+    "one",
+    6.13
+   ],
+   [
+    "side",
+    6.34
+   ],
+   [
+    "and",
+    6.62
+   ],
+   [
+    "out",
+    6.82
+   ],
+   [
+    "the",
+    7.03
+   ],
+   [
+    "other",
+    7.24
+   ]
+  ]
+ },
+ {
+  "s": 7.81,
+  "e": 9.99,
+  "text": "Ears hit a wall. Pores? Just pits.",
+  "words": [
+   [
+    "ears",
+    7.81
+   ],
+   [
+    "hit",
+    8.16
+   ],
+   [
+    "a",
+    8.42
+   ],
+   [
+    "wall",
+    8.51
+   ],
+   [
+    "pores",
+    8.86
+   ],
+   [
+    "just",
+    9.29
+   ],
+   [
+    "pits",
+    9.64
+   ]
+  ]
+ },
+ {
+  "s": 10.75,
+  "e": 13.26,
+  "text": "Your mouth, though? That tunnel goes all the way through.",
+  "words": [
+   [
+    "your",
+    10.75
+   ],
+   [
+    "mouth",
+    10.97
+   ],
+   [
+    "though",
+    11.25
+   ],
+   [
+    "that",
+    11.58
+   ],
+   [
+    "tunnel",
+    11.81
+   ],
+   [
+    "goes",
+    12.14
+   ],
+   [
+    "all",
+    12.37
+   ],
+   [
+    "the",
+    12.53
+   ],
+   [
+    "way",
+    12.7
+   ],
+   [
+    "through",
+    12.87
+   ]
+  ]
+ },
+ {
+  "s": 13.59,
+  "e": 14.85,
+  "text": "Both nostrils join it.",
+  "words": [
+   [
+    "both",
+    13.59
+   ],
+   [
+    "nostrils",
+    13.87
+   ],
+   [
+    "join",
+    14.43
+   ],
+   [
+    "it",
+    14.71
+   ]
+  ]
+ },
+ {
+  "s": 15.13,
+  "e": 18.35,
+  "text": "Pull down your eyelid, and find the tiny dot in the corner.",
+  "words": [
+   [
+    "pull",
+    15.13
+   ],
+   [
+    "down",
+    15.41
+   ],
+   [
+    "your",
+    15.69
+   ],
+   [
+    "eyelid",
+    15.97
+   ],
+   [
+    "and",
+    16.39
+   ],
+   [
+    "find",
+    16.6
+   ],
+   [
+    "the",
+    16.88
+   ],
+   [
+    "tiny",
+    17.09
+   ],
+   [
+    "dot",
+    17.37
+   ],
+   [
+    "in",
+    17.58
+   ],
+   [
+    "the",
+    17.72
+   ],
+   [
+    "corner",
+    17.93
+   ]
+  ]
+ },
+ {
+  "s": 18.97,
+  "e": 20.4,
+  "text": "It's a drain. You have four.",
+  "words": [
+   [
+    "its",
+    18.97
+   ],
+   [
+    "a",
+    19.18
+   ],
+   [
+    "drain",
+    19.25
+   ],
+   [
+    "you",
+    19.61
+   ],
+   [
+    "have",
+    19.83
+   ],
+   [
+    "four",
+    20.11
+   ]
+  ]
+ },
+ {
+  "s": 20.89,
+  "e": 24.22,
+  "text": "Tears slide down them into your nose, so crying makes it run.",
+  "words": [
+   [
+    "tears",
+    20.89
+   ],
+   [
+    "slide",
+    21.24
+   ],
+   [
+    "down",
+    21.58
+   ],
+   [
+    "them",
+    21.86
+   ],
+   [
+    "into",
+    22.14
+   ],
+   [
+    "your",
+    22.42
+   ],
+   [
+    "nose",
+    22.69
+   ],
+   [
+    "so",
+    22.97
+   ],
+   [
+    "crying",
+    23.11
+   ],
+   [
+    "makes",
+    23.53
+   ],
+   [
+    "it",
+    23.87
+   ],
+   [
+    "run",
+    24.01
+   ]
+  ]
+ },
+ {
+  "s": 24.99,
+  "e": 27.36,
+  "text": "That's eight openings. One connected tunnel.",
+  "words": [
+   [
+    "thats",
+    24.99
+   ],
+   [
+    "eight",
+    25.32
+   ],
+   [
+    "openings",
+    25.65
+   ],
+   [
+    "one",
+    26.17
+   ],
+   [
+    "connected",
+    26.37
+   ],
+   [
+    "tunnel",
+    26.96
+   ]
+  ]
+ },
+ {
+  "s": 27.45,
+  "e": 29.37,
+  "text": "But a straw has two openings, one hole.",
+  "words": [
+   [
+    "but",
+    27.45
+   ],
+   [
+    "a",
+    27.64
+   ],
+   [
+    "straw",
+    27.7
+   ],
+   [
+    "has",
+    28.02
+   ],
+   [
+    "two",
+    28.21
+   ],
+   [
+    "openings",
+    28.41
+   ],
+   [
+    "one",
+    28.92
+   ],
+   [
+    "hole",
+    29.11
+   ]
+  ]
+ },
+ {
+  "s": 29.5,
+  "e": 30.92,
+  "text": "So eight openings make seven.",
+  "words": [
+   [
+    "so",
+    29.5
+   ],
+   [
+    "eight",
+    29.62
+   ],
+   [
+    "openings",
+    29.92
+   ],
+   [
+    "make",
+    30.39
+   ],
+   [
+    "seven",
+    30.63
+   ]
+  ]
+ },
+ {
+  "s": 31.07,
+  "e": 33.21,
+  "text": "Squish you like clay, and hello, donut.",
+  "words": [
+   [
+    "squish",
+    31.07
+   ],
+   [
+    "you",
+    31.5
+   ],
+   [
+    "like",
+    31.71
+   ],
+   [
+    "clay",
+    31.99
+   ],
+   [
+    "and",
+    32.28
+   ],
+   [
+    "hello",
+    32.49
+   ],
+   [
+    "donut",
+    32.85
+   ]
+  ]
+ },
+ {
+  "s": 33.99,
+  "e": 36.09,
+  "text": "A pair of pants: two holes, or three?",
+  "words": [
+   [
+    "a",
+    33.99
+   ],
+   [
+    "pair",
+    34.07
+   ],
+   [
+    "of",
+    34.38
+   ],
+   [
+    "pants",
+    34.54
+   ],
+   [
+    "two",
+    34.93
+   ],
+   [
+    "holes",
+    35.16
+   ],
+   [
+    "or",
+    35.55
+   ],
+   [
+    "three",
+    35.7
+   ]
+  ]
+ }
+]
