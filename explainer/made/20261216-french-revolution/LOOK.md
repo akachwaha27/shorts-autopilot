@@ -1,0 +1,8 @@
+# LOOK: "How 1 Banknote Caught a King" (18th-century hand-coloured copperplate print)
+- Ink line + automatic hatched shadow on the lower left of every shape (S() does it) + watercolour wash a little off-register, on laid paper. Skies and walls carry engraver's horizontal rules. No gradients, glow, neon, drop shadows beyond shadow().
+- Inks: paper #F1E6CC, ink #2B1E18. KING / royalty = muted royal blue (C.roy) + gold. REVOLUTION / danger = madder red (C.red). THE PEOPLE = brown, green, straw. MONEY = gold. Church = plum. Night = C.night. Third Estate deputies = black coats.
+- One ground colour per scene, change it every scene: set() rooms (panel, hang, rays), day(), night(), map(), or a bold rays ground for a punchline.
+- Type: IM Fell English SC headlines (big), Newsreader 700 labels (tag/txt), Pinyon Script only for handwriting, dates on chapter plates, signatures. Few words, huge. (Fell numerals are old-style: for a key number use px 200+.)
+- People: man() only. Hero scale 1.9-2.3 (feet y 1050-1230), bust 3.2-3.8 (y ~1500-1600: head centre is 355*s above y), groups 1.2-1.6, crowd() 0.9-1.1. Louis = 'king' (blue coat, red sash, white wig, big nose, no hat); in the escape he is 'valet' (brown coat, grey wig, round black hat). Marie Antoinette = 'queen' (rose gown, tall wig, feathers); in the escape 'governess' (dark dress and bonnet).
+- Maps: map()/mapShot, France royal pale blue, red dashed route, gold-and-rose compass. Deaths: sombre() card with the candle, {quiet:true}, no jokes, no bodies.
+- Never draw: blood, bodies, heads, wounds, the guillotine in use (only an empty platform far away, or drums); a known artwork or film character; modern objects.

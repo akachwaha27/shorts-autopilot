@@ -3637,5 +3637,67 @@
   "storyboard": "skipped (unattended run)",
   "sheet_id": "S157",
   "notes": "no storyboard step (unattended run); 19:37 slot -> animal explainer; sheet row S001 (train tracks) not used (not animal/body, not proven); style from pick.py; view count from content/reference_signals.json"
+ },
+ {
+  "date": "2026-12-16",
+  "id": "20261216-french-revolution",
+  "kind": "long",
+  "format": "story",
+  "style": "Copperplate Engraving (hand-coloured 18th-century print: royal blue vs madder red)",
+  "topic": "The French Revolution 1774-1794, framed by the flight to Varennes and the 50-livre assignat (debt and American war, balloon sheep, three estates, Necker and Calonne, diamond necklace affair, 1788 hail and bread, Estates-General, Tennis Court Oath, Bastille and the diary, August 4, Declaration of Rights, Women's March, Varennes, August 10, Valmy, trial of Louis XVI, calendar, Terror, Napoleon tease)",
+  "title": "How 1 Banknote Caught the King of France",
+  "seconds": 1374.3,
+  "words": 3715,
+  "voice": "bm_george",
+  "voice_speed": 1.1,
+  "series": "Zorbly Explains French Revolution",
+  "part": 1,
+  "chapters": [
+   [
+    0,
+    "Caught by his own money"
+   ],
+   [
+    77.47,
+    "Chapter 1: A King With No Money"
+   ],
+   [
+    186.23,
+    "Chapter 2: The People Who Never Paid"
+   ],
+   [
+    392.87,
+    "Chapter 3: Bread, Hats and Tennis"
+   ],
+   [
+    573.27,
+    "Chapter 4: The Prison With Seven People"
+   ],
+   [
+    752.83,
+    "Chapter 5: Seven Thousand Women"
+   ],
+   [
+    943.53,
+    "Chapter 6: The Least Secret Escape in France"
+   ],
+   [
+    1136.17,
+    "Chapter 7: A Little Too Late"
+   ]
+  ],
+  "proven_by": "OverSimplified: The French Revolution - OverSimplified (Part 1) (51.0M views, outlierkit.com Dec 15 2026) https://www.youtube.com/watch?v=8qRZcXIODNU",
+  "recipe": "OverSimplified-style history format with our own script and an 18th-century-print look: the strangest true fact finished at t=0 (a disguised king next to the banknote with his face), left unfinished and paid off in chapter 6; one question asked at 0:52 and answered in the last minute by the same banknote; a new picture every ~2.5 s; subscribe ask inside a bread joke at the midpoint; every chapter ends on a turn",
+  "title_score": 100,
+  "thumbnail_text": "NICE DISGUISE",
+  "validate": "VALIDATE PASS (long, 1374.3s)",
+  "qc": "QC PASS (long, 1374.3s): frozen 0.0% in every chapter",
+  "loudness": "-15.9 LUFS integrated, -1.5 dBTP true peak (measured on final.mp4, not heard)",
+  "music": "music_bed.py per chapter: curious (1), playful (2,3), tense (4,6), serious (5,7)",
+  "first_frame": "Louis disguised as a valet, sweating, beside the 50-livre note with his own portrait, 'SAME NOSE.' headline",
+  "storyboard": "none (unattended run)",
+  "style_sample": null,
+  "drop": "drop/20261216-french-revolution",
+  "notes": "New engraving kit written from scratch (the Lemo library was not used: its clone was blocked this run). ch1 by the lead, ch2-7 by 3 subagents; 556 scenes; two renders at ~6-7 fps each. vidIQ had 1 credit: proven_by via outlierkit.com; the reference transcript could not be read."
  }
 ]
