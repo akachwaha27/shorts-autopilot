@@ -1,0 +1,536 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.82,
+  "text": "You'd panic. This piranha just lost half its teeth.",
+  "words": [
+   [
+    "youd",
+    0.25
+   ],
+   [
+    "panic",
+    0.51
+   ],
+   [
+    "this",
+    0.83
+   ],
+   [
+    "piranha",
+    1.09
+   ],
+   [
+    "just",
+    1.54
+   ],
+   [
+    "lost",
+    1.79
+   ],
+   [
+    "half",
+    2.05
+   ],
+   [
+    "its",
+    2.31
+   ],
+   [
+    "teeth",
+    2.5
+   ]
+  ]
+ },
+ {
+  "s": 3.05,
+  "e": 5.21,
+  "text": "One whole side. Top and bottom. Gone.",
+  "words": [
+   [
+    "one",
+    3.05
+   ],
+   [
+    "whole",
+    3.28
+   ],
+   [
+    "side",
+    3.67
+   ],
+   [
+    "top",
+    3.97
+   ],
+   [
+    "and",
+    4.21
+   ],
+   [
+    "bottom",
+    4.44
+   ],
+   [
+    "gone",
+    4.9
+   ]
+  ]
+ },
+ {
+  "s": 5.32,
+  "e": 7.13,
+  "text": "You lose a tooth, you get one gap.",
+  "words": [
+   [
+    "you",
+    5.32
+   ],
+   [
+    "lose",
+    5.54
+   ],
+   [
+    "a",
+    5.83
+   ],
+   [
+    "tooth",
+    5.9
+   ],
+   [
+    "you",
+    6.27
+   ],
+   [
+    "get",
+    6.48
+   ],
+   [
+    "one",
+    6.7
+   ],
+   [
+    "gap",
+    6.92
+   ]
+  ]
+ },
+ {
+  "s": 8.06,
+  "e": 11.05,
+  "text": "But piranha teeth lock together, like puzzle pieces.",
+  "words": [
+   [
+    "but",
+    8.06
+   ],
+   [
+    "piranha",
+    8.27
+   ],
+   [
+    "teeth",
+    8.76
+   ],
+   [
+    "lock",
+    9.1
+   ],
+   [
+    "together",
+    9.38
+   ],
+   [
+    "like",
+    9.94
+   ],
+   [
+    "puzzle",
+    10.22
+   ],
+   [
+    "pieces",
+    10.63
+   ]
+  ]
+ },
+ {
+  "s": 11.65,
+  "e": 12.65,
+  "text": "One long saw blade.",
+  "words": [
+   [
+    "one",
+    11.65
+   ],
+   [
+    "long",
+    11.85
+   ],
+   [
+    "saw",
+    12.12
+   ],
+   [
+    "blade",
+    12.32
+   ]
+  ]
+ },
+ {
+  "s": 12.84,
+  "e": 15.77,
+  "text": "So one tooth can't just leave. The whole side goes.",
+  "words": [
+   [
+    "so",
+    12.84
+   ],
+   [
+    "one",
+    12.99
+   ],
+   [
+    "tooth",
+    13.22
+   ],
+   [
+    "cant",
+    13.59
+   ],
+   [
+    "just",
+    13.89
+   ],
+   [
+    "leave",
+    14.2
+   ],
+   [
+    "the",
+    14.57
+   ],
+   [
+    "whole",
+    14.8
+   ],
+   [
+    "side",
+    15.17
+   ],
+   [
+    "goes",
+    15.47
+   ]
+  ]
+ },
+ {
+  "s": 15.87,
+  "e": 18.33,
+  "text": "And the next set is already hiding in the jaw,",
+  "words": [
+   [
+    "and",
+    15.87
+   ],
+   [
+    "the",
+    16.08
+   ],
+   [
+    "next",
+    16.28
+   ],
+   [
+    "set",
+    16.55
+   ],
+   [
+    "is",
+    16.76
+   ],
+   [
+    "already",
+    16.9
+   ],
+   [
+    "hiding",
+    17.37
+   ],
+   [
+    "in",
+    17.78
+   ],
+   [
+    "the",
+    17.92
+   ],
+   [
+    "jaw",
+    18.13
+   ]
+  ]
+ },
+ {
+  "s": 18.78,
+  "e": 20.87,
+  "text": "wearing the old teeth like little hats.",
+  "words": [
+   [
+    "wearing",
+    18.78
+   ],
+   [
+    "the",
+    19.24
+   ],
+   [
+    "old",
+    19.43
+   ],
+   [
+    "teeth",
+    19.63
+   ],
+   [
+    "like",
+    19.96
+   ],
+   [
+    "little",
+    20.22
+   ],
+   [
+    "hats",
+    20.61
+   ]
+  ]
+ },
+ {
+  "s": 21.06,
+  "e": 22.34,
+  "text": "The other side keeps biting.",
+  "words": [
+   [
+    "the",
+    21.06
+   ],
+   [
+    "other",
+    21.23
+   ],
+   [
+    "side",
+    21.51
+   ],
+   [
+    "keeps",
+    21.73
+   ],
+   [
+    "biting",
+    22.01
+   ]
+  ]
+ },
+ {
+  "s": 23.28,
+  "e": 25.3,
+  "text": "Five days later? Brand-new blade.",
+  "words": [
+   [
+    "five",
+    23.28
+   ],
+   [
+    "days",
+    23.59
+   ],
+   [
+    "later",
+    23.9
+   ],
+   [
+    "brandnew",
+    24.29
+   ],
+   [
+    "blade",
+    24.91
+   ]
+  ]
+ },
+ {
+  "s": 25.82,
+  "e": 29.2,
+  "text": "Scientists suspected it, but never found one half toothless.",
+  "words": [
+   [
+    "scientists",
+    25.82
+   ],
+   [
+    "suspected",
+    26.49
+   ],
+   [
+    "it",
+    27.1
+   ],
+   [
+    "but",
+    27.24
+   ],
+   [
+    "never",
+    27.44
+   ],
+   [
+    "found",
+    27.78
+   ],
+   [
+    "one",
+    28.12
+   ],
+   [
+    "half",
+    28.32
+   ],
+   [
+    "toothless",
+    28.59
+   ]
+  ]
+ },
+ {
+  "s": 29.38,
+  "e": 31.7,
+  "text": "So they scanned ninety-three piranhas and cousins.",
+  "words": [
+   [
+    "so",
+    29.38
+   ],
+   [
+    "they",
+    29.49
+   ],
+   [
+    "scanned",
+    29.71
+   ],
+   [
+    "ninetythree",
+    30.1
+   ],
+   [
+    "piranhas",
+    30.71
+   ],
+   [
+    "and",
+    31.15
+   ],
+   [
+    "cousins",
+    31.32
+   ]
+  ]
+ },
+ {
+  "s": 32.68,
+  "e": 34.75,
+  "text": "Spare teeth. Loaded on one side.",
+  "words": [
+   [
+    "spare",
+    32.68
+   ],
+   [
+    "teeth",
+    33.1
+   ],
+   [
+    "loaded",
+    33.51
+   ],
+   [
+    "on",
+    34.0
+   ],
+   [
+    "one",
+    34.17
+   ],
+   [
+    "side",
+    34.42
+   ]
+  ]
+ },
+ {
+  "s": 35.57,
+  "e": 38.97,
+  "text": "So what would you pick: one gap at a time, or half your smile?",
+  "words": [
+   [
+    "so",
+    35.57
+   ],
+   [
+    "what",
+    35.72
+   ],
+   [
+    "would",
+    36.02
+   ],
+   [
+    "you",
+    36.39
+   ],
+   [
+    "pick",
+    36.61
+   ],
+   [
+    "one",
+    36.9
+   ],
+   [
+    "gap",
+    37.12
+   ],
+   [
+    "at",
+    37.34
+   ],
+   [
+    "a",
+    37.49
+   ],
+   [
+    "time",
+    37.57
+   ],
+   [
+    "or",
+    37.86
+   ],
+   [
+    "half",
+    38.01
+   ],
+   [
+    "your",
+    38.3
+   ],
+   [
+    "smile",
+    38.6
+   ]
+  ]
+ }
+]

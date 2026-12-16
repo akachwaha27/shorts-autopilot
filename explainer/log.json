@@ -3613,5 +3613,29 @@
   "drop": "drop/20261215-entebbe-mercedes",
   "storyboard": "skipped (unattended run)",
   "notes": "12:37 ET story-bank slot: first bank item not yet made. Neutral: both sides' descriptions, deaths stated factually and not as the hook, no blood, Amin shown only as a capped silhouette."
+ },
+ {
+  "date": "2026-12-15",
+  "id": "20261215-piranha-teeth",
+  "kind": "short",
+  "style": "16-Bit Pixel Odyssey (tea-coloured Amazon palette: amber, olive, umber, steel and rust; terracotta RPG windows; no neon)",
+  "topic": "Why piranhas lose half their teeth at once (neighbouring teeth interlock peg-and-socket into a saw-like blade; all teeth on one side of the head, upper and lower, are replaced together; new set forms in the jaw with the old teeth worn like hats; ~5-day one-sided gap; museum specimens had never shown a missing block; 93 CT-scanned specimens of 40 piranha/pacu species, Kolmann et al. 2019)",
+  "title": "Why Can't a Piranha Lose Just 1 Tooth? 🐟",
+  "seconds": 40.0,
+  "words": 109,
+  "voice": "af_bella (speed 1.06)",
+  "proven_by": "Zack D. Films: How Piranhas Replace Their Teeth (1,172,859 views, content/reference_signals.json 2026-12-15) https://www.youtube.com/watch?v=8R5i8MVBIJE. Script, visuals and title are Zorbly's own.",
+  "recipe": "MinuteEarth Shorts 8.4x 'Why Don't Blue Whales Eat Fish?': a 'Why can't/don't <animal> <ordinary thing>?' title, plus a number and one emoji; hook puts the viewer in the fish's place ('You'd panic.') then states the odd fact; turn = your one gap vs their linked blade; ends on an A/B pick that loops to the half-toothed hook",
+  "first_frame": "Finished head-on piranha filling the frame in amber river water, mouth wide open with teeth on one side only and bare gums on the other, lost teeth tumbling down, 'HALF A SMILE?' at full size; mouth, body, teeth and camera move from frame 0",
+  "hook": "You'd panic. This piranha just lost half its teeth.",
+  "hook_score": 44,
+  "title_score": 100,
+  "qc": "QC PASS (short, 40.0s): -16.1 LUFS, true peak -3.7 dBTP, frozen 0.0%, sentence pauses 0.10-0.98s stdev 0.34",
+  "loudness": "-16.1 LUFS / -3.7 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop": "drop/20261215-piranha-teeth",
+  "storyboard": "skipped (unattended run)",
+  "sheet_id": "S157",
+  "notes": "no storyboard step (unattended run); 19:37 slot -> animal explainer; sheet row S001 (train tracks) not used (not animal/body, not proven); style from pick.py; view count from content/reference_signals.json"
  }
 ]

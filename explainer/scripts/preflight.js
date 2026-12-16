@@ -18,7 +18,7 @@ const SOUNDS = new Set([...fs.readFileSync(path.join(__dirname, '..', 'lib', 'so
     await page.goto('file://' + path.resolve(f)); await page.evaluate(() => window.READY).catch(() => {});
     const info = await page.evaluate(() => {
       const out = { D: window.DURATION, beats: (window.BEATS || []).map((b) => [b.id, b.s, b.e]), sounds: [], soundErr: null, frames: [] };
-      try { const k = { play: (n) => out.sounds.push(n), tone: () => {}, bed: () => {}, noise: () => {} }; if (window.scoreSound) window.scoreSound(k); } catch (e) { out.soundErr = e.message; }
+      try { const k = { play: (n) => out.sounds.push(n), tone: () => {}, bed: () => {}, noise: () => {}, withMinor: (f) => f() }; if (window.scoreSound) window.scoreSound(k); } catch (e) { out.soundErr = e.message; }
       const cv = document.getElementById('cv'), ctx = cv.getContext('2d', { willReadFrequently: true }), sm = document.createElement('canvas'); sm.width = 96; sm.height = 54; const sc = sm.getContext('2d', { willReadFrequently: true });
       const probe = (t) => { try { window.seek(t); } catch (e) { return { t, err: e.message }; } sc.drawImage(cv, 0, 0, 96, 54); const d = sc.getImageData(0, 0, 96, 54).data; let s = 0, s2 = 0, n = 0; for (let i = 0; i < d.length; i += 4) { const v = 0.3 * d[i] + 0.59 * d[i + 1] + 0.11 * d[i + 2]; s += v; s2 += v * v; n++; } const m = s / n; return { t, sd: Math.sqrt(Math.max(0, s2 / n - m * m)) }; };
       const ts = [0]; for (const b of out.beats) { ts.push(b[1] + 0.08, (b[1] + b[2]) / 2); } ts.push(Math.max(0, (window.DURATION || 1) - 0.1));
