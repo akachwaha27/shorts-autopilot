@@ -3723,5 +3723,28 @@
   "storyboard": "skipped (unattended run)",
   "sheet_id": "S158",
   "notes": "no storyboard step (unattended run); 5:37 slot -> human body; sheet row S001 (train tracks) not used (not animal/body, not proven); vidIQ out of credits, view count from rosetta.to"
+ },
+ {
+  "date": "2026-12-16",
+  "id": "20261216-dmz-jeep",
+  "kind": "short",
+  "style": "Copperplate Engraving (cold November steel-engraving palette: blue-grey sky, khaki, dead-leaf rust, ochre; serious, no neon)",
+  "topic": "The soldier who drove across the DMZ (13 Nov 2017, Joint Security Area: Oh Chong-song, 24, sped a jeep past a checkpoint; it stuck in a ditch yards from the line; he ran; four guards fired about 40 rounds, at least five hit; one guard briefly crossed the line and turned back; rescued after ~40 min by South Korean soldiers; survived; UN Command: two armistice violations by the North; says he would have fired too)",
+  "title": "How Did a Soldier Flee North Korea in 4 Minutes? 🚙",
+  "seconds": 44.2,
+  "words": 111,
+  "voice": "bm_george (speed 1.14)",
+  "proven_by": "Ashu's proven story bank (The soldier who drove across the DMZ); the UN Command footage was carried worldwide by AP, NPR, ABC, NBC and CNN in Nov 2017. Exact 1M+ YouTube view count NOT confirmed this run: vidIQ had 1 credit left and web search returned no YouTube counts. Script, visuals and title are Zorbly's own.",
+  "recipe": "12:37 story slot: 'How did ... in 4 minutes?' (number + clear subject), second-person stakes hook, turn = the chaser crosses the border too, ends on a forgive-them question",
+  "first_frame": "Finished olive jeep head-on filling the frame, front wheel down in a dark ditch, worried driver at the wheel, white border post in front; 'ONE BAD DITCH' at full size; wheel spins, dirt and leaves fly from frame 0",
+  "hook": "You're yards from freedom, and your jeep gets stuck.",
+  "hook_score": 42,
+  "title_score": 98,
+  "qc": "QC PASS (short, 44.2s): -16.1 LUFS, true peak -3.7 dBTP, frozen 0.0%, sentence pauses 0.13-0.96s stdev 0.31",
+  "loudness": "-16.1 LUFS / -3.7 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop": "drop/20261216-dmz-jeep",
+  "storyboard": "skipped (unattended run)",
+  "notes": "12:37 ET story-bank slot: first bank item not yet made. Remaining bank items: The Math Olympiad escape, New Coke (2 left: add more proven stories). Neutral and non-graphic; Oh used only facts he made public himself."
  }
 ]
