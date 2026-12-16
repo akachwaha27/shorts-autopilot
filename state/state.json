@@ -378,95 +378,6 @@
     }
   },
   "videos": {
-    "2026-12-04-101": {
-      "topic": {
-        "title": "How did wolves become dogs, and why do dogs have puppy eyes? (domestication at least 15,000 years ago (Durham/Nature 2022 background); bolder, friendlier wolves near human camps got scraps and passed on friendliness; Kaminski et al., PNAS 2019: dissected 6 dogs and 4 grey wolves, the levator anguli oculi medialis (raises the inner eyebrow, AU101) present in all dogs, almost absent in wolves; the movement makes eyes look bigger, more infant-like and resembles a human sad face; Waller et al. 2013 shelter study: dogs that raised inner brows more were rehomed faster)",
-        "format": "animated",
-        "angle": "kawaii-anime"
-      },
-      "package": {
-        "title": "How Did Your Dog Get Puppy Eyes? \ud83e\udd7a",
-        "description": "How did wolves turn into dogs, and why can your dog make puppy eyes when wolves can't? Dogs evolved an inner-eyebrow muscle that wolves almost don't have.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #dogs #animals #science\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#dogs",
-          "#animals",
-          "#science"
-        ],
-        "tags": [
-          "why do dogs have puppy eyes",
-          "puppy dog eyes",
-          "how did wolves become dogs",
-          "dog evolution",
-          "wolf vs dog",
-          "dog eyebrow muscle",
-          "levator anguli oculi medialis",
-          "dog domestication",
-          "dog facts",
-          "why dogs look sad",
-          "animal facts",
-          "zorbly"
-        ],
-        "category": "27",
-        "pinned_comment": "Be honest: has your dog ever used puppy eyes to get your food? \ud83e\udd7a",
-        "thumbnail_text": "THE SECRET EYEBROW",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Wolves can't really do puppy eyes. Your dog can. Why? At least fifteen thousand years ago, some wolves started hanging around human camps. The shy ones kept their distance. The bold, friendly ones got the scraps. Generation after generation, friendly wolves had friendlier pups, and slowly, wolves became dogs. Then in 2019, scientists dissected six dogs and four wolves. Every dog had a muscle that lifts the inner eyebrow. The wolves barely had one. That tiny lift makes eyes look big and sad, like a baby's. And in one shelter study, dogs that did it more got adopted faster. So did we tame dogs, or did dogs tame us?",
-        "key_facts": [
-          "Dogs were domesticated from wolves at least 15,000 years ago (Durham University / Nature 2022)",
-          "Kaminski et al. 2019 (PNAS) dissected six dogs and four grey wolves; the inner-brow-raising muscle (LAOM) was in all dogs and almost absent in wolves (National Geographic; PNAS)",
-          "The inner brow raise makes the eyes look bigger and more infant-like and resembles a human sad expression (PNAS 2019)",
-          "A 2013 shelter study found dogs that raised their inner brows more were adopted faster (National Geographic)"
-        ],
-        "voice": "am_michael",
-        "format": "animated",
-        "style": "kawaii-anime"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261204-puppy-eyes",
-      "redos": 0,
-      "updated": "2026-12-04T18:08:09.549456+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-04",
-        "name": "2026-12-04-101.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-04",
-        "name": "2026-12-04-101-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:02,230\nWolves can't really do puppy eyes.\n\n2\n00:00:02,610 --> 00:00:03,810\nYour dog can. Why?\n\n3\n00:00:04,330 --> 00:00:06,110\nAt least fifteen thousand years ago,\n\n4\n00:00:06,590 --> 00:00:09,350\nsome wolves started hanging around human camps.\n\n5\n00:00:09,720 --> 00:00:11,550\nThe shy ones kept their distance.\n\n6\n00:00:12,030 --> 00:00:14,330\nThe bold, friendly ones got the scraps.\n\n7\n00:00:14,770 --> 00:00:16,410\nGeneration after generation,\n\n8\n00:00:16,830 --> 00:00:18,820\nfriendly wolves had friendlier pups,\n\n9\n00:00:19,170 --> 00:00:21,520\nand slowly, wolves became dogs.\n\n10\n00:00:21,930 --> 00:00:27,060\nThen in 2019, scientists dissected six dogs and four wolves.\n\n11\n00:00:27,530 --> 00:00:30,440\nEvery dog had a muscle that lifts the inner eyebrow.\n\n12\n00:00:30,790 --> 00:00:32,290\nThe wolves barely had one.\n\n13\n00:00:32,750 --> 00:00:35,320\nThat tiny lift makes eyes look big and sad,\n\n14\n00:00:35,690 --> 00:00:36,560\nlike a baby's.\n\n15\n00:00:36,980 --> 00:00:38,330\nAnd in one shelter study,\n\n16\n00:00:38,760 --> 00:00:41,230\ndogs that did it more got adopted faster.\n\n17\n00:00:41,640 --> 00:00:42,870\nSo did we tame dogs,\n\n18\n00:00:43,030 --> 00:00:44,440\nor did dogs tame us?\n\n",
-      "tg_msg": 1298,
-      "approved_by": "auto",
-      "description_full": "How did wolves turn into dogs, and why can your dog make puppy eyes when wolves can't? Dogs evolved an inner-eyebrow muscle that wolves almost don't have.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #dogs #animals #science\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #dogs #animals #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (kawaii-anime style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/HNrKD0x8EYk",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "Facebook": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-04T18:08:09.549471+00:00",
-      "slot": "2026-12-05T00:15:00+00:00"
-    },
     "2026-12-06-102": {
       "topic": {
         "title": "Why are some people mosquito magnets? (De Obaldia, Vosshall et al., Cell 2022, Rockefeller University: 64 participants wore nylon stockings on their forearms for six hours; Aedes aegypti chose between pairs in a two-choice olfactometer; Subject 33 was over 100 times more attractive than the least attractive subject (Subject 19) and ~4x the next most attractive; magnets had much higher carboxylic acid levels in skin sebum; rankings stayed stable over time (three-year study per Rockefeller); diet and soap changes did not appear to matter (Scientific American); Orco-mutant mosquitoes (a key smell co-receptor gene) still told high from low attractors (Rockefeller))",
@@ -740,206 +651,6 @@
       },
       "uploaded_at": "2026-12-07T03:39:21.528446+00:00",
       "slot": "2026-12-08T00:15:00+00:00"
-    },
-    "2026-12-07-101": {
-      "topic": {
-        "title": "Why is it so hard to swat a fly? (Healy et al., Animal Behaviour 2013, Trinity College Dublin: flies perceive light flickering up to four times faster than humans (Andrew Jackson via SBS/AAP), so motion looks slower to them; Card & Dickinson, Current Biology 28 Aug 2008, Caltech: high-speed video of Drosophila, the whole escape from spotting the swatter to the jump takes about 100 ms; flies plan before take-off, repositioning the middle legs and leaning by threat direction, then jump away; Dickinson: aim a bit forward of the fly to anticipate where it will jump)",
-        "format": "animated",
-        "angle": "Flat-Vector Science (warm kitchen palette)"
-      },
-      "package": {
-        "title": "How Does a Fly Dodge You in 0.1 Seconds? \ud83e\udeb0",
-        "description": "Why is it so hard to swat a fly? Flies see your swat in slow motion and plan their escape jump in about a tenth of a second.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animalfacts #insects #science\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#animalfacts",
-          "#insects",
-          "#science"
-        ],
-        "tags": [
-          "why is it so hard to swat a fly",
-          "how flies dodge swatters",
-          "fly swatter",
-          "flies see in slow motion",
-          "fly escape",
-          "housefly",
-          "fruit fly escape 100 milliseconds",
-          "caltech fly study",
-          "how to swat a fly",
-          "animal facts shorts",
-          "insect facts",
-          "science shorts",
-          "zorbly"
-        ],
-        "category": "27",
-        "pinned_comment": "Be honest: how many swings does it take you to get one fly? \ud83e\udeb0",
-        "thumbnail_text": "NOT TODAY, HUMAN",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Why do you always miss the fly? It sees your swat in slow motion. Its eyes take in flicker up to four times faster than yours. So your lightning-fast hand? Basically a sloth. And the fly's already got a plan. Caltech filmed flies with high-speed cameras. In about a tenth of a second, a fly spots the swatter, shifts its legs, leans away, and launches the other way. Before your hand even lands. So what's the trick? Don't aim at the fly. Aim a little ahead of it, right where it's about to jump. Or just open a window. Seriously. So be honest, how many swings does it take you?",
-        "key_facts": [
-          "Flies can perceive light flickering up to four times faster than humans (Healy et al. 2013, Animal Behaviour; Trinity College Dublin; Andrew Jackson quoted by SBS/AAP)",
-          "Card & Dickinson (Caltech), Current Biology, 28 Aug 2008: high-speed video of fruit flies; escape from first sighting of the swatter to the jump takes about 100 ms",
-          "Before take-off flies move their middle legs and lean depending on where the threat comes from, then jump away (ScienceDaily/Caltech)",
-          "Dickinson's advice: aim a bit forward of the fly to anticipate where it will jump (ScienceDaily/Caltech)"
-        ],
-        "voice": "af_heart (speed 1.08)",
-        "format": "animated",
-        "style": "Flat-Vector Science (warm kitchen palette)"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261207-fly-swat",
-      "redos": 0,
-      "updated": "2026-12-11T07:14:27.025349+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Flat-Vector Science (warm kitchen palette) style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-07",
-        "name": "2026-12-07-101.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-07",
-        "name": "2026-12-07-101-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:01,690\nWhy do you always miss the fly?\n\n2\n00:00:02,240 --> 00:00:04,090\nIt sees your swat in slow motion.\n\n3\n00:00:04,780 --> 00:00:08,040\nIts eyes take in flicker up to four times faster than yours.\n\n4\n00:00:08,160 --> 00:00:09,600\nSo your lightning-fast hand?\n\n5\n00:00:10,390 --> 00:00:11,590\nBasically a sloth.\n\n6\n00:00:11,680 --> 00:00:13,250\nAnd the fly's already got a plan.\n\n7\n00:00:13,400 --> 00:00:15,840\nCaltech filmed flies with high-speed cameras.\n\n8\n00:00:16,730 --> 00:00:19,300\nIn about a tenth of a second, a fly spots the swatter,\n\n9\n00:00:19,650 --> 00:00:20,460\nshifts its legs,\n\n10\n00:00:20,610 --> 00:00:20,940\nleans away,\n\n11\n00:00:20,940 --> 00:00:22,410\nand launches the other way.\n\n12\n00:00:22,530 --> 00:00:24,050\nBefore your hand even lands.\n\n13\n00:00:24,140 --> 00:00:25,130\nSo what's the trick?\n\n14\n00:00:25,580 --> 00:00:26,740\nDon't aim at the fly.\n\n15\n00:00:27,220 --> 00:00:28,150\nAim a little ahead of it,\n\n16\n00:00:28,380 --> 00:00:29,670\nright where it's about to jump.\n\n17\n00:00:29,830 --> 00:00:31,090\nOr just open a window.\n\n18\n00:00:32,000 --> 00:00:32,770\nSeriously.\n\n19\n00:00:32,920 --> 00:00:35,330\nSo be honest, how many swings does it take you?\n\n",
-      "tg_msg": 1323,
-      "approved_by": "auto",
-      "description_full": "Why is it so hard to swat a fly? Flies see your swat in slow motion and plan their escape jump in about a tenth of a second.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animalfacts #insects #science\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #animalfacts #insects #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Flat-Vector Science (warm kitchen palette) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/SJ4G-bi3htw",
-          "private"
-        ],
-        "Instagram": [
-          "https://www.instagram.com/reel/DgzKrvOIM6p/",
-          "published"
-        ],
-        "Facebook": [
-          "https://www.facebook.com/reel/1025660959978048",
-          "published"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-07T14:11:13.600958+00:00",
-      "slot": "2026-12-08T17:15:00+00:00",
-      "crosspost_tries": {
-        "Instagram": 2,
-        "Facebook": 1
-      },
-      "crosspost_done": "2026-12-11T07:14:27.025333+00:00"
-    },
-    "2026-12-07-102": {
-      "topic": {
-        "title": "How does an elephant trunk work? (no bones; an estimated 90,000 muscle fascicles, muscles push against each other for rigidity and form joints (Longren, Eigen, Brecht et al., Current Biology, 26 Sep 2023, via Phys.org); Georgia Tech, Schulz et al., 'Suction feeding by elephants', J. R. Soc. Interface 2021: Kelly, a 34-year-old African savanna elephant at Zoo Atlanta, sucked up about 3 litres of water a second (~24 shower heads, Smithsonian); nostrils dilate up to 30%, nasal volume up to +64%; elephants were given a tortilla chip and the applied force measured (Georgia Tech))",
-        "format": "animated",
-        "angle": "16-Bit Pixel Odyssey (warm savanna palette)"
-      },
-      "package": {
-        "title": "How Does a Nose With 90,000 Muscles Work? \ud83d\udc18",
-        "description": "How does an elephant trunk work with no bones? About 90,000 muscle bundles let it bend anywhere, lift one tortilla chip without cracking it, and suck up 3 liters of water a second.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animalfacts #elephant #science\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#animalfacts",
-          "#elephant",
-          "#science"
-        ],
-        "tags": [
-          "how does an elephant trunk work",
-          "elephant trunk",
-          "elephant trunk muscles",
-          "elephant trunk no bones",
-          "elephant facts",
-          "elephant drinking water",
-          "elephant tortilla chip",
-          "georgia tech elephant study",
-          "animal facts shorts",
-          "pixel art animation",
-          "science shorts",
-          "zorbly"
-        ],
-        "category": "27",
-        "pinned_comment": "If you had a trunk for a day, what would you grab first? \ud83d\udc18",
-        "thumbnail_text": "THIS IS A NOSE",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Imagine your nose had ninety thousand muscle bundles, and no bones. That's an elephant's trunk. The muscles squeeze against each other, so it can bend anywhere, like it grows a new elbow whenever it wants. And it's gentle. It can pick up one tortilla chip without cracking it. Then it turns into a vacuum. Georgia Tech scientists filmed a zoo elephant named Kelly. Her trunk sucked up three liters of water a second. That's like twenty-four shower heads, running backwards. Her nostrils even stretch to fit more. So it's a nose, a hand, and a straw. Yours just sneezes. So if you had a trunk for a day, what would you grab first?",
-        "key_facts": [
-          "An elephant trunk has no bones; muscles push against each other to provide rigidity and form joints (Phys.org on Longren et al., Current Biology 2023)",
-          "An estimated 90,000 muscle fascicles in the elephant trunk (Phys.org, Sep 2023)",
-          "Elephants were given a tortilla chip and the applied force measured; the trunk can handle delicate objects (Georgia Tech)",
-          "Kelly, a 34-year-old African savanna elephant at Zoo Atlanta, sucked up about 3 liters of water per second, like 24 shower heads (Smithsonian / Georgia Tech, J. R. Soc. Interface 2021)",
-          "Nostrils dilate up to 30%, expanding nasal volume by 64% (Georgia Tech)"
-        ],
-        "voice": "am_fenrir (speed 1.08)",
-        "format": "animated",
-        "style": "16-Bit Pixel Odyssey (warm savanna palette)"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261207-elephant-trunk",
-      "redos": 0,
-      "updated": "2026-12-10T04:04:53.075832+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (16-Bit Pixel Odyssey (warm savanna palette) style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-07",
-        "name": "2026-12-07-102.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-07",
-        "name": "2026-12-07-102-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:03,930\nImagine your nose had ninety thousand muscle bundles, and no bones.\n\n2\n00:00:04,590 --> 00:00:05,830\nThat's an elephant's trunk.\n\n3\n00:00:06,780 --> 00:00:08,600\nThe muscles squeeze against each other,\n\n4\n00:00:08,660 --> 00:00:09,960\nso it can bend anywhere,\n\n5\n00:00:10,020 --> 00:00:12,080\nlike it grows a new elbow whenever it wants.\n\n6\n00:00:12,260 --> 00:00:13,170\nAnd it's gentle.\n\n7\n00:00:13,360 --> 00:00:16,040\nIt can pick up one tortilla chip without cracking it.\n\n8\n00:00:16,800 --> 00:00:18,130\nThen it turns into a vacuum.\n\n9\n00:00:18,330 --> 00:00:21,260\nGeorgia Tech scientists filmed a zoo elephant named Kelly.\n\n10\n00:00:21,440 --> 00:00:23,820\nHer trunk sucked up three liters of water a second.\n\n11\n00:00:24,790 --> 00:00:27,330\nThat's like twenty-four shower heads, running backwards.\n\n12\n00:00:27,500 --> 00:00:29,570\nHer nostrils even stretch to fit more.\n\n13\n00:00:29,740 --> 00:00:31,350\nSo it's a nose, a hand, and a straw.\n\n14\n00:00:31,920 --> 00:00:33,010\nYours just sneezes.\n\n15\n00:00:33,200 --> 00:00:36,160\nSo if you had a trunk for a day, what would you grab first?\n\n",
-      "tg_msg": 1327,
-      "approved_by": "auto",
-      "description_full": "How does an elephant trunk work with no bones? About 90,000 muscle bundles let it bend anywhere, lift one tortilla chip without cracking it, and suck up 3 liters of water a second.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animalfacts #elephant #science\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #animalfacts #elephant #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (16-Bit Pixel Odyssey (warm savanna palette) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/17svm5Dr3LQ",
-          "private"
-        ],
-        "Instagram": [
-          "https://www.instagram.com/reel/DgwQMjOOeVG/",
-          "published"
-        ],
-        "Facebook": [
-          "https://www.facebook.com/reel/1523505549643364",
-          "published"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-08T03:43:06.423446+00:00",
-      "slot": "2026-12-08T20:15:00+00:00",
-      "crosspost_tries": {
-        "Instagram": 3,
-        "Facebook": 1
-      },
-      "crosspost_done": "2026-12-10T04:04:53.075814+00:00",
-      "carousel": {
-        "Instagram": [
-          "https://www.instagram.com/p/DgwQbZMmGji/",
-          "published"
-        ],
-        "Facebook": [
-          "https://www.facebook.com/1390070587532874_122105917035570293",
-          "published"
-        ]
-      }
     },
     "2026-12-08-101": {
       "topic": {
@@ -3546,12 +3257,12 @@
         "format": "animated",
         "style": "Flat-Vector Science (bakery palette: mustard, brick coral, deep teal, cream, plum; no neon)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261216-donut-body",
       "redos": 0,
-      "updated": "2026-12-16T14:50:26.983024+00:00",
+      "updated": "2026-12-16T22:14:28.902891+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Flat-Vector Science (bakery palette: mustard, brick coral, deep teal, cream, plum; no neon) style). Voice: Kokoro text-to-speech."
       ],
@@ -3566,7 +3277,29 @@
         "name": "2026-12-16-103-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,900\nYou're not a person. You're a donut with seven holes.\n\n2\n00:00:03,570 --> 00:00:04,800\nNope, ears don't count.\n\n3\n00:00:05,090 --> 00:00:07,590\nA real hole goes in one side and out the other.\n\n4\n00:00:07,810 --> 00:00:09,990\nEars hit a wall. Pores? Just pits.\n\n5\n00:00:10,750 --> 00:00:13,260\nYour mouth, though? That tunnel goes all the way through.\n\n6\n00:00:13,590 --> 00:00:14,850\nBoth nostrils join it.\n\n7\n00:00:15,130 --> 00:00:18,350\nPull down your eyelid, and find the tiny dot in the corner.\n\n8\n00:00:18,970 --> 00:00:20,400\nIt's a drain. You have four.\n\n9\n00:00:20,890 --> 00:00:24,220\nTears slide down them into your nose, so crying makes it run.\n\n10\n00:00:24,990 --> 00:00:27,360\nThat's eight openings. One connected tunnel.\n\n11\n00:00:27,450 --> 00:00:29,370\nBut a straw has two openings, one hole.\n\n12\n00:00:29,500 --> 00:00:30,920\nSo eight openings make seven.\n\n13\n00:00:31,070 --> 00:00:33,210\nSquish you like clay, and hello, donut.\n\n14\n00:00:33,990 --> 00:00:36,090\nA pair of pants: two holes, or three?\n\n",
-      "tg_msg": 1496
+      "tg_msg": 1496,
+      "approved_by": "auto",
+      "description_full": "How many holes does the human body have? By the math of topology you have just seven, because your mouth, nostrils and four tiny tear drains all join one tunnel, which makes you a donut with 7 holes.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #humanbody #science #bodyfacts\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #humanbody #science #bodyfacts\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Flat-Vector Science (bakery palette: mustard, brick coral, deep teal, cream, plum; no neon) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/DODH-xO1H4U",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-16T22:14:28.902907+00:00",
+      "slot": "2026-12-17T17:15:00+00:00"
     },
     "2026-12-16-104": {
       "topic": {
@@ -3623,12 +3356,12 @@
         "format": "long",
         "style": "Copperplate Engraving (hand-coloured 18th-century print: royal blue vs madder red)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261216-french-revolution",
       "redos": 0,
-      "updated": "2026-12-16T14:50:49.469578+00:00",
+      "updated": "2026-12-16T22:14:44.633108+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Copperplate Engraving (hand-coloured 18th-century print: royal blue vs madder red) style). Voice: Kokoro text-to-speech."
       ],
@@ -3643,7 +3376,90 @@
         "name": "2026-12-16-104-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:05,570\nIn June 1791, the King of France was caught by a banknote.\n\n2\n00:00:06,060 --> 00:00:08,510\nHis own banknote. With his own face on it.\n\n3\n00:00:08,720 --> 00:00:12,560\nIt's a warm evening, in a tiny town near the edge of France.\n\n4\n00:00:13,260 --> 00:00:17,080\nA giant yellow and black coach is waiting for fresh horses.\n\n5\n00:00:17,280 --> 00:00:22,140\nInside, there's a Russian baroness, with two little girls, a governess, and a valet.\n\n6\n00:00:23,010 --> 00:00:25,510\nExcept one of the little girls is a boy.\n\n7\n00:00:25,920 --> 00:00:28,380\nThe governess is Marie Antoinette.\n\n8\n00:00:28,540 --> 00:00:33,170\nAnd the valet, in the brown coat and the grey wig? That's King Louis the Sixteenth.\n\n9\n00:00:33,730 --> 00:00:38,380\nHe used to be the most powerful man in France. Tonight, he's running away from it.\n\n10\n00:00:38,550 --> 00:00:40,740\nHe's about fifty miles from safety.\n\n11\n00:00:40,850 --> 00:00:45,860\nAnd then the local postmaster looks at the valet's face. And at the money in his hand.\n\n12\n00:00:46,050 --> 00:00:47,660\nAnd back at the valet.\n\n13\n00:00:48,290 --> 00:00:49,810\nWe'll come back to that coach.\n\n14\n00:00:50,490 --> 00:00:52,100\nFirst, the real question.\n\n15\n00:00:52,390 --> 00:00:56,400\nHow does a king end up in a servant's coat, hiding from his own people?\n\n16\n00:00:57,090 --> 00:00:58,850\nBy the end of this, you'll know.\n\n17\n00:00:59,460 --> 00:01:06,290\nThere'll be a flying sheep, a missing necklace, a famous prison with almost nobody in it, and a tennis court full of furious lawyers.\n\n18\n00:01:06,500 --> 00:01:10,190\nThere'll be thousands of women, with two cannons and one question.\n\n19\n00:01:10,350 --> 00:01:16,600\nAnd on the worst day of his life so far, the king will write a single word in his diary. It's a terrible choice.\n\n20\n00:01:17,570 --> 00:01:19,180\nBut it starts in a palace.\n\n21\n00:01:19,390 --> 00:01:24,810\nVersailles, 1774. Louis becomes king at nineteen.\n\n22\n00:01:25,430 --> 00:01:29,150\nHe's shy. He loves hunting, and maps, and taking locks apart.\n\n23\n00:01:29,550 --> 00:01:35,830\nHis wife's from Austria, which spent centuries being France's enemy. Plenty of people never forgive her for that.\n\n24\n00:01:36,270 --> 00:01:42,110\nLouis is in charge of about twenty-seven million people. And he answers to nobody but God.\n\n25\n00:01:42,470 --> 00:01:43,860\nOn paper, anyway.\n\n26\n00:01:43,990 --> 00:01:51,030\nAnd France looks amazing. In 1783, two brothers bring a hot-air balloon to Versailles.\n\n27\n00:01:51,550 --> 00:01:57,590\nNobody knows if you can survive up there. So the first passengers are a sheep, a duck, and a rooster.\n\n28\n00:01:57,840 --> 00:02:00,970\nThey fly for eight minutes, and come down in the woods.\n\n29\n00:02:01,750 --> 00:02:05,350\nThe sheep's fine. The king gives it a home in the royal zoo.\n\n30\n00:02:05,740 --> 00:02:10,070\nHonestly, it's got better job security than anyone else in the palace.\n\n31\n00:02:10,169 --> 00:02:12,830\nBecause under all that gold, France is broke.\n\n32\n00:02:13,520 --> 00:02:20,440\nHow broke? By the 1780s, about half of everything the government spends goes on one thing.\n\n33\n00:02:20,600 --> 00:02:21,490\nInterest.\n\n34\n00:02:21,750 --> 00:02:24,650\nNot paying off the debt. Just the interest on it.\n\n35\n00:02:24,950 --> 00:02:28,890\nThe royal family, the palace, the parties? About six percent.\n\n36\n00:02:29,030 --> 00:02:34,100\nSo what cost so much? Wars. And the last one was on the other side of an ocean.\n\n37\n00:02:34,250 --> 00:02:39,240\nWhen America fights Britain for its freedom, France sends ships, soldiers and guns.\n\n38\n00:02:39,920 --> 00:02:43,570\nIt costs more than a billion livres. Most of it's borrowed.\n\n39\n00:02:44,410 --> 00:02:48,550\nAnd it works! America wins. France gets a thank-you, and the bill.\n\n40\n00:02:49,110 --> 00:02:55,440\nNow, look at that again. A king who answers to nobody has just paid for a revolution against a king.\n\n41\n00:02:55,660 --> 00:02:57,200\nWhat could possibly go wrong?\n\n42\n00:02:57,780 --> 00:03:01,150\nSo somebody in France has to start paying more tax.\n\n43\n00:03:01,350 --> 00:03:04,920\nAnd that's when people take a good look at who isn't paying any.\n\n44\n00:03:08,880 --> 00:03:12,210\nFrance is sorted into three groups. They're called estates.\n\n45\n00:03:12,550 --> 00:03:16,900\nThe First Estate is the Church. The Second Estate is the nobles.\n\n46\n00:03:17,580 --> 00:03:22,480\nThe nobles get swords, silk, and the best seats. They also get out of the main tax.\n\n47\n00:03:22,810 --> 00:03:26,370\nPut them together, and they're about two people in every hundred.\n\n48\n00:03:26,610 --> 00:03:31,360\nThe Third Estate is everybody else. Farmers, bakers, doctors, lawyers.\n\n49\n00:03:32,340 --> 00:03:34,210\nGuess who's paying for everything.\n\n50\n00:03:34,480 --> 00:03:41,160\nThe Church doesn't pay normal taxes. It gives the king a gift instead, and it decides how big the gift is.\n\n51\n00:03:41,500 --> 00:03:43,370\nTry that one with your landlord.\n\n52\n00:03:43,460 --> 00:03:48,060\nSo where's the extra money going to come from? Louis asks his finance ministers.\n\n53\n00:03:48,630 --> 00:03:56,670\nFirst there's Necker, a Swiss banker. In 1781, he does something shocking. He publishes the king's accounts.\n\n54\n00:03:57,080 --> 00:04:01,520\nEveryone's thrilled. The book says the king is ten million livres in profit!\n\n55\n00:04:02,420 --> 00:04:04,060\nIt just leaves out the war.\n\n56\n00:04:04,190 --> 00:04:07,340\nThen there's Calonne, and he finally tells the truth.\n\n57\n00:04:07,930 --> 00:04:17,640\nIn 1787, he gathers the most important men in the country, mostly nobles and bishops, and asks them to please tax themselves.\n\n58\n00:04:18,470 --> 00:04:19,649\nThey'd rather not.\n\n59\n00:04:19,839 --> 00:04:23,810\nSo he's gone too. And he leaves with a nickname. Monsieur Deficit.\n\n60\n00:04:23,940 --> 00:04:27,100\nBut the public's already found someone better to blame.\n\n61\n00:04:27,320 --> 00:04:32,050\nMarie Antoinette is young, foreign, and very fond of dresses and card games.\n\n62\n00:04:32,490 --> 00:04:37,940\nShe does spend a lot. But she didn't break France. Remember, the whole court is six percent.\n\n63\n00:04:38,120 --> 00:04:40,750\nAnd no, she never said \"let them eat cake.\"\n\n64\n00:04:41,140 --> 00:04:46,620\nA philosopher wrote that line down when she was about nine years old, and living in Austria.\n\n65\n00:04:47,100 --> 00:04:51,550\nNobody even printed it under her name until about fifty years after her death.\n\n66\n00:04:51,640 --> 00:04:59,040\nBut in 1785, something happens that wrecks her reputation for good. And she isn't even in the room.\n\n67\n00:04:59,250 --> 00:05:02,130\nTwo jewellers have a necklace they can't sell.\n\n68\n00:05:02,640 --> 00:05:07,760\nIt's got six hundred and forty-seven diamonds, and it costs about as much as a warship.\n\n69\n00:05:08,020 --> 00:05:13,340\nThey offer it to the queen. She turns them down, and says France needs ships more than necklaces.\n\n70\n00:05:14,250 --> 00:05:15,920\nEnter a con artist.\n\n71\n00:05:16,210 --> 00:05:19,990\nHer name's Jeanne de la Motte. And she's found the perfect target.\n\n72\n00:05:20,530 --> 00:05:25,560\nCardinal Rohan is rich, and the queen can't stand him. He'd do anything to fix that.\n\n73\n00:05:26,160 --> 00:05:33,240\nJeanne tells him the queen secretly wants the necklace. She even shows him letters, signed \"Marie Antoinette of France.\"\n\n74\n00:05:34,050 --> 00:05:37,310\nQueens only sign their first name. He doesn't notice.\n\n75\n00:05:37,980 --> 00:05:44,500\nHe does want to meet her, though. So one night, in the palace gardens, in the dark, a lady in white hands him a rose.\n\n76\n00:05:44,740 --> 00:05:49,500\nIt isn't the queen. It's a woman they've hired, because she looks a bit like her.\n\n77\n00:05:49,910 --> 00:05:53,820\nThe cardinal's convinced. He gets the necklace, and he hands it over.\n\n78\n00:05:54,300 --> 00:05:58,320\nWithin days, it's in pieces, and the diamonds are on their way to London.\n\n79\n00:05:58,530 --> 00:06:02,370\nWhen the jewellers ask the queen for their money, the whole thing explodes.\n\n80\n00:06:02,750 --> 00:06:08,480\nThe king has the cardinal arrested at Versailles, in his bright red robes, in front of everyone.\n\n81\n00:06:08,740 --> 00:06:13,260\nThere's a huge trial. The cardinal's found not guilty, and the crowd cheers.\n\n82\n00:06:13,340 --> 00:06:17,980\nBecause if he believed it, people say, then the queen must be just that kind of woman.\n\n83\n00:06:18,900 --> 00:06:22,490\nShe lost her good name over a necklace she never even touched.\n\n84\n00:06:22,590 --> 00:06:26,130\nSo the king's got no money, and the queen's got no friends.\n\n85\n00:06:26,230 --> 00:06:31,560\nAnd then, in the summer of 1788, the sky falls in.\n\n86\n00:06:35,520 --> 00:06:40,150\nJuly the thirteenth, 1788. It starts to hail.\n\n87\n00:06:40,820 --> 00:06:45,110\nOne traveller writes that some of the stones are as large as a bottle.\n\n88\n00:06:45,290 --> 00:06:49,110\nThey flatten the wheat all around Paris, just before the harvest.\n\n89\n00:06:49,230 --> 00:06:55,470\nThen comes the coldest winter in decades. In Paris, it freezes for fifty-seven days in a row.\n\n90\n00:06:56,430 --> 00:06:57,760\nAnd that means bread.\n\n91\n00:06:58,010 --> 00:07:03,620\nBread isn't a side dish here. It's dinner. A worker in Paris normally spends half his pay on it.\n\n92\n00:07:03,870 --> 00:07:09,040\nBy the spring of 1789, it's as much as ninety percent.\n\n93\n00:07:09,310 --> 00:07:13,420\nYou work all day. You buy a loaf. And that's it. That's your day.\n\n94\n00:07:13,580 --> 00:07:18,480\nSo Louis does something no French king has done for a hundred and seventy-five years.\n\n95\n00:07:18,900 --> 00:07:25,420\nHe calls a giant meeting of all three estates. And he asks the whole country to write down its complaints.\n\n96\n00:07:26,200 --> 00:07:27,420\nNever ask that.\n\n97\n00:07:27,650 --> 00:07:30,210\nHe gets more than twenty-five thousand lists.\n\n98\n00:07:30,380 --> 00:07:33,550\nIn May, over eleven hundred men turn up at Versailles.\n\n99\n00:07:34,090 --> 00:07:39,860\nThe nobles come in silk, with feathers in their hats. The Third Estate's told to wear plain black.\n\n100\n00:07:40,160 --> 00:07:43,200\nIt looks like a party that got gatecrashed by a funeral.\n\n101\n00:07:43,380 --> 00:07:48,180\nNecker's back, and he's going to fix everything with a speech. It's three hours long.\n\n102\n00:07:48,950 --> 00:07:53,830\nAfter thirty minutes, he loses his voice. Somebody else has to read the rest.\n\n103\n00:07:53,980 --> 00:07:56,230\nBut the real fight is about voting.\n\n104\n00:07:56,700 --> 00:08:02,220\nEach estate gets one vote. So the Church and the nobles get two, and everybody else gets one.\n\n105\n00:08:02,910 --> 00:08:06,780\nNinety-eight percent of the country loses, every single time.\n\n106\n00:08:07,130 --> 00:08:10,330\nThe Third Estate says no. Count heads, not hats.\n\n107\n00:08:10,870 --> 00:08:12,840\nThey argue about it for six weeks.\n\n108\n00:08:13,040 --> 00:08:18,760\nAnd then, on June the seventeenth, they stop asking. They call themselves the National Assembly.\n\n109\n00:08:19,190 --> 00:08:22,750\nWe're not a part of the nation, they say. We are the nation.\n\n110\n00:08:23,100 --> 00:08:28,370\nThree days later, they come to work, and the door's locked. There are soldiers outside.\n\n111\n00:08:28,760 --> 00:08:31,700\nThey're afraid the king's about to send in the army.\n\n112\n00:08:31,800 --> 00:08:36,669\nSo one of them, a doctor, has an idea. There's an indoor tennis court down the road.\n\n113\n00:08:36,860 --> 00:08:38,940\nHis name is Doctor Guillotin.\n\n114\n00:08:39,929 --> 00:08:42,190\nYes. That Guillotin. We'll get to that.\n\n115\n00:08:42,850 --> 00:08:47,210\nNearly six hundred men squeeze into a tennis court. There aren't any chairs.\n\n116\n00:08:47,340 --> 00:08:51,760\nAnd they swear an oath. They won't split up until France has a constitution.\n\n117\n00:08:52,100 --> 00:08:56,240\nFive hundred and seventy-six of them say yes. One says no.\n\n118\n00:08:56,660 --> 00:08:57,700\nThere's always one.\n\n119\n00:08:57,930 --> 00:09:03,060\nHe's called Joseph Martin-Dauch, and he won't swear to anything the king hasn't approved.\n\n120\n00:09:03,280 --> 00:09:07,460\nThe next day, they want to come back. But the king's brother has booked the court.\n\n121\n00:09:08,260 --> 00:09:11,630\nThat's his plan to stop a revolution. He's booked the court.\n\n122\n00:09:11,950 --> 00:09:17,750\nIt doesn't work. A week later, Louis gives in, and tells the nobles and the clergy to join them.\n\n123\n00:09:18,100 --> 00:09:21,760\nVersailles goes wild. People shout \"Long live the king!\"\n\n124\n00:09:21,990 --> 00:09:26,040\nIt took two months, and a lot of shouting. And it looks like it's all over.\n\n125\n00:09:26,130 --> 00:09:29,910\nBut around Paris, soldiers are arriving. Thousands of them.\n\n126\n00:09:30,060 --> 00:09:31,950\nAnd nobody will say why.\n\n127\n00:09:35,920 --> 00:09:39,280\nOn July the eleventh, Louis fires Necker. Again.\n\n128\n00:09:39,760 --> 00:09:43,250\nNecker's the one minister ordinary people actually like.\n\n129\n00:09:43,690 --> 00:09:49,850\nWhen Paris finds out, it's a Sunday. The caf\u00e9s are packed. And to them, it can only mean one thing.\n\n130\n00:09:50,340 --> 00:09:52,640\nThe soldiers are coming for us.\n\n131\n00:09:53,270 --> 00:09:58,750\nA young writer climbs onto a caf\u00e9 table, and shouts for everyone to arm themselves.\n\n132\n00:09:59,060 --> 00:10:04,240\nThat night, they burn the city's tollgates, where every sack of food gets taxed on its way in.\n\n133\n00:10:05,040 --> 00:10:06,990\nThen they go looking for weapons.\n\n134\n00:10:07,170 --> 00:10:14,310\nOn the morning of July the fourteenth, they walk into a home for old soldiers, and walk out with around thirty thousand muskets.\n\n135\n00:10:14,500 --> 00:10:17,420\nThere's just one problem. They've got no gunpowder.\n\n136\n00:10:17,580 --> 00:10:19,080\nBut they know who does.\n\n137\n00:10:19,390 --> 00:10:25,360\nThe Bastille. Eight towers, in the middle of Paris, and two hundred and fifty barrels of powder inside.\n\n138\n00:10:25,940 --> 00:10:31,860\nIt's the most feared building in France. The king can lock you up in there with just a letter. No trial.\n\n139\n00:10:32,050 --> 00:10:34,540\nIn people's heads, the dungeons are full.\n\n140\n00:10:35,350 --> 00:10:36,950\nThere are seven people in it.\n\n141\n00:10:37,520 --> 00:10:43,190\nFour forgers, two men who are mentally ill, and a young nobleman whose own family asked for it.\n\n142\n00:10:43,380 --> 00:10:49,050\nThe governor has a little over a hundred men. He's got two days of food, and no water supply.\n\n143\n00:10:49,390 --> 00:10:53,270\nHe talks to the crowd for hours. They want the powder. He's stalling.\n\n144\n00:10:53,430 --> 00:10:56,820\nThen somebody fires. To this day, nobody agrees who.\n\n145\n00:10:57,410 --> 00:11:03,170\nNearly a hundred of the attackers are killed. The governor surrenders, and the crowd kills him too.\n\n146\n00:11:03,510 --> 00:11:06,990\nMeanwhile, at Versailles, the king opens his diary.\n\n147\n00:11:07,190 --> 00:11:12,680\nAnd next to July the fourteenth, 1789, he writes one word.\n\n148\n00:11:13,470 --> 00:11:14,260\nNothing.\n\n149\n00:11:14,550 --> 00:11:18,920\nTo be fair to him, it's a hunting diary. It means he didn't catch anything.\n\n150\n00:11:19,100 --> 00:11:20,760\nBut still. What a day to write it.\n\n151\n00:11:20,920 --> 00:11:25,800\nThe story goes that a duke tells him the news. \"Is it a revolt?\" asks the king.\n\n152\n00:11:26,580 --> 00:11:28,620\n\"No, sire. It's a revolution.\"\n\n153\n00:11:28,720 --> 00:11:34,000\nAnd what happens to the Bastille? Within days, about a thousand workers are taking it apart.\n\n154\n00:11:34,670 --> 00:11:38,870\nThe builder in charge is called Palloy, and he's got an eye for business.\n\n155\n00:11:39,320 --> 00:11:44,820\nHe has little model Bastilles made out of the stones, and offers one to every region in France.\n\n156\n00:11:45,030 --> 00:11:47,360\nHe invented the revolution gift shop.\n\n157\n00:11:47,550 --> 00:11:53,790\nOne of those models went to George Washington. So did the key. It's still hanging in his house in Virginia.\n\n158\n00:11:54,430 --> 00:12:02,100\nBy the way, if you're enjoying this, subscribe. It's free, which is more than you could say for bread in 1789.\n\n159\n00:12:02,260 --> 00:12:04,520\nSo now Paris belongs to the people.\n\n160\n00:12:04,850 --> 00:12:11,750\nThree days later, Louis goes there himself. They hand him a ribbon. Red and blue for Paris, and soon, white for the king.\n\n161\n00:12:12,290 --> 00:12:15,360\nHe pins it to his hat. He does his best to smile.\n\n162\n00:12:16,170 --> 00:12:18,670\nFor one afternoon, everybody's friends.\n\n163\n00:12:18,820 --> 00:12:21,920\nBut out in the countryside, a rumour's going around.\n\n164\n00:12:22,220 --> 00:12:25,900\nIt says the nobles are sending bandits to burn the harvest.\n\n165\n00:12:26,380 --> 00:12:31,530\nThere aren't any bandits. But millions of people are about to pick up a pitchfork.\n\n166\n00:12:35,480 --> 00:12:39,460\nAll over France, village bells start ringing. The bandits are coming!\n\n167\n00:12:40,060 --> 00:12:43,000\nPeople grab whatever's in the barn, and they wait.\n\n168\n00:12:43,860 --> 00:12:45,130\nNobody comes.\n\n169\n00:12:45,300 --> 00:12:49,480\nBut now there's a whole village standing in a field, armed, and annoyed.\n\n170\n00:12:49,680 --> 00:12:51,880\nSo they march on the nearest castle.\n\n171\n00:12:51,990 --> 00:12:55,840\nAnd mostly, they aren't after the gold. They want the paperwork.\n\n172\n00:12:56,490 --> 00:13:01,200\nThe old records, that say which farmer owes what to which lord. They burn them.\n\n173\n00:13:01,840 --> 00:13:05,310\nIf nobody can read the bill, nobody has to pay it.\n\n174\n00:13:05,920 --> 00:13:12,520\nIn Versailles, the Assembly panics. And on August the fourth, it has the strangest night in French politics.\n\n175\n00:13:12,760 --> 00:13:17,640\nAt eight in the evening, a nobleman stands up, and offers to give up his privileges.\n\n176\n00:13:17,820 --> 00:13:21,360\nThen another one does it. And suddenly, it's a competition.\n\n177\n00:13:21,540 --> 00:13:27,800\nPrivate hunting rights? Gone. Church taxes? Gone. Private courts, free labour, tax breaks? Gone, gone, gone.\n\n178\n00:13:27,960 --> 00:13:34,510\nOne marquis passes a note to the front. These people, he says, aren't in their right minds. Stop the meeting.\n\n179\n00:13:35,470 --> 00:13:37,230\nNobody stops the meeting.\n\n180\n00:13:37,480 --> 00:13:42,890\nBy two in the morning, they've torn up a system that lasted for centuries. In six hours.\n\n181\n00:13:43,150 --> 00:13:48,470\nThree weeks later, they write down what comes next. The Declaration of the Rights of Man.\n\n182\n00:13:48,670 --> 00:13:52,690\nMen are born free, it says, and they stay free, with equal rights.\n\n183\n00:13:53,510 --> 00:13:56,350\nAnd it does mean men. Women don't get a vote.\n\n184\n00:13:56,440 --> 00:14:01,170\nAnd in France's colonies, hundreds of thousands of people are still enslaved.\n\n185\n00:14:01,680 --> 00:14:06,220\nThere's one more problem. The king hasn't agreed to any of it. He's stalling again.\n\n186\n00:14:06,370 --> 00:14:10,030\nAnd bread's still too expensive. You can't eat a declaration.\n\n187\n00:14:10,140 --> 00:14:14,340\nSo on October the fifth, the women of Paris run out of patience.\n\n188\n00:14:15,010 --> 00:14:20,720\nIt starts in the markets. By mid-morning, there are up to seven thousand of them outside City Hall.\n\n189\n00:14:20,910 --> 00:14:23,940\nThey help themselves to weapons. And two cannons.\n\n190\n00:14:24,080 --> 00:14:28,870\nThen they start walking to Versailles. It's thirteen miles, and it's pouring with rain.\n\n191\n00:14:28,970 --> 00:14:31,730\nAnd they've got one question. When will we have bread?\n\n192\n00:14:32,590 --> 00:14:35,190\nThe king's out hunting. Of course he is.\n\n193\n00:14:35,370 --> 00:14:39,370\nHe hurries back. He meets a few of the women, and he promises them bread.\n\n194\n00:14:39,570 --> 00:14:42,450\nAnd that night, he finally signs the Declaration.\n\n195\n00:14:42,680 --> 00:14:48,060\nIt could've ended there. But just before dawn, part of the crowd finds a way into the palace.\n\n196\n00:14:48,580 --> 00:14:53,320\nTwo of the guards are killed. The queen gets out of her bedroom just in time.\n\n197\n00:14:53,640 --> 00:14:56,850\nIn the morning, the courtyard's full, and they want to see her.\n\n198\n00:14:56,990 --> 00:14:59,260\nSo she steps out onto the balcony.\n\n199\n00:14:59,500 --> 00:15:05,290\nNext to her is Lafayette, the hero of the American war. He bows, and he kisses her hand.\n\n200\n00:15:06,050 --> 00:15:08,960\nAnd the crowd, which came here hating her, cheers.\n\n201\n00:15:09,160 --> 00:15:12,170\nBut there's one last demand. You're coming home with us.\n\n202\n00:15:12,320 --> 00:15:18,930\nSo that afternoon, the royal family gets into a coach, and around sixty thousand people walk them to Paris.\n\n203\n00:15:19,360 --> 00:15:22,470\nThere are wagons full of flour. And the crowd's singing.\n\n204\n00:15:23,040 --> 00:15:26,880\nWe're bringing back the baker, the baker's wife, and the baker's boy!\n\n205\n00:15:27,280 --> 00:15:30,120\nLouis will never live at Versailles again.\n\n206\n00:15:30,650 --> 00:15:35,340\nHis new home's an old palace in the middle of Paris, with guards at every door.\n\n207\n00:15:35,510 --> 00:15:38,360\nHe's still the king. He just isn't allowed to leave.\n\n208\n00:15:39,280 --> 00:15:42,220\nSo, very quietly, he starts planning to leave.\n\n209\n00:15:46,180 --> 00:15:48,770\nFor over a year and a half, Louis plays along.\n\n210\n00:15:49,400 --> 00:15:52,520\nHe smiles. He signs things. He wears the ribbon.\n\n211\n00:15:52,610 --> 00:15:58,400\nBut then the revolution takes over the Church, and for Louis, who's deeply religious, that's too far.\n\n212\n00:15:58,750 --> 00:16:05,440\nAt Easter in 1791, he tries to go to his country house, just outside the city.\n\n213\n00:16:06,080 --> 00:16:09,300\nA crowd surrounds the coach, and they won't let it move.\n\n214\n00:16:09,440 --> 00:16:13,970\nSo now he knows. He isn't a king in a palace. He's a prisoner in one.\n\n215\n00:16:14,450 --> 00:16:20,200\nThe escape plan comes from a Swedish count called Axel von Fersen, who's devoted to the queen.\n\n216\n00:16:20,840 --> 00:16:25,750\nIt's a good plan. Two small, fast coaches. Split the family up. Go like the wind.\n\n217\n00:16:26,670 --> 00:16:28,910\nThe queen says no. We go together.\n\n218\n00:16:29,040 --> 00:16:32,480\nSo instead, they get a giant one. It needs six horses.\n\n219\n00:16:33,110 --> 00:16:38,600\nIt's yellow and black, with white velvet seats. And three bodyguards, in bright yellow coats.\n\n220\n00:16:38,760 --> 00:16:40,320\nIt's basically a parade.\n\n221\n00:16:40,530 --> 00:16:48,320\nThe children's real governess plays the baroness. The queen plays the governess. The king's the valet, and his name's Monsieur Durand.\n\n222\n00:16:48,600 --> 00:16:54,200\nOn June the twentieth, around midnight, Louis walks out of his own palace, dressed as a servant.\n\n223\n00:16:54,300 --> 00:16:57,060\nThen the queen sneaks out. And she gets lost.\n\n224\n00:16:57,980 --> 00:17:00,580\nFor half an hour. Right next to her own house.\n\n225\n00:17:01,170 --> 00:17:04,410\nBy the time they leave Paris, it's nearly two in the morning.\n\n226\n00:17:04,579 --> 00:17:08,920\nAnd as the sun comes up, the king starts to relax. A bit too much.\n\n227\n00:17:09,530 --> 00:17:14,670\nHe leaves the blinds open. At the stops, he gets out, and chats with the locals.\n\n228\n00:17:14,849 --> 00:17:17,170\nHe's on the run, and he's making small talk.\n\n229\n00:17:17,280 --> 00:17:21,869\nThen a wheel hits a stone post, and the harness snaps. That's more time gone.\n\n230\n00:17:22,099 --> 00:17:29,680\nFurther on, there are soldiers waiting to protect him. But he's hours late, so their officer gives up, and takes them into the woods.\n\n231\n00:17:30,230 --> 00:17:32,450\nLouis gets there. The road's empty.\n\n232\n00:17:32,540 --> 00:17:38,100\nWhich brings us back to a tiny town called Sainte-Menehould, at about eight in the evening.\n\n233\n00:17:38,460 --> 00:17:43,040\nThe postmaster's name is Jean-Baptiste Drouet. He used to be a soldier.\n\n234\n00:17:43,480 --> 00:17:47,480\nHe looks at the governess, and he thinks, I've seen that lady before.\n\n235\n00:17:47,660 --> 00:17:49,330\nThen he looks at the valet.\n\n236\n00:17:49,700 --> 00:17:54,970\nFrance has brand new paper money. And on the fifty-livre note, there's a portrait of the king.\n\n237\n00:17:55,910 --> 00:17:57,760\nSame nose. Same chin.\n\n238\n00:17:57,980 --> 00:18:01,620\nThat's how Drouet told it, anyway. And he told it to everyone.\n\n239\n00:18:02,030 --> 00:18:04,800\nHe doesn't say a word. He lets the coach go.\n\n240\n00:18:04,990 --> 00:18:07,700\nThen word arrives from Paris. The king's missing.\n\n241\n00:18:07,800 --> 00:18:09,590\nAnd Drouet gets on a horse.\n\n242\n00:18:09,820 --> 00:18:15,610\nHe knows these woods. He takes the short cut, in the dark, while the coach goes round by the road.\n\n243\n00:18:15,960 --> 00:18:22,790\nNext stop is a little town called Varennes. It's nearly eleven at night, and the coach has stopped to look for fresh horses.\n\n244\n00:18:23,230 --> 00:18:27,540\nThere's only one bridge. And next to it, there's a cart full of furniture.\n\n245\n00:18:28,320 --> 00:18:30,830\nDrouet and his friends roll it across.\n\n246\n00:18:31,010 --> 00:18:35,800\nSo that's what stops the King of France. Not an army. Somebody's old chairs.\n\n247\n00:18:36,160 --> 00:18:41,320\nThey're taken upstairs, over a little shop. And he's still saying he's Monsieur Durand.\n\n248\n00:18:41,500 --> 00:18:45,400\nSo the town sends for an old man who once lived at Versailles.\n\n249\n00:18:45,620 --> 00:18:48,490\nHe walks in. He looks up. And he says, \"Sire.\"\n\n250\n00:18:48,570 --> 00:18:50,480\nAnd Louis stops pretending.\n\n251\n00:18:50,700 --> 00:18:54,830\nHe's thirty-one miles from safety. And he'll never be this close again.\n\n252\n00:18:58,820 --> 00:19:03,960\nIt takes days to bring him back, with thousands of armed people walking beside the coach.\n\n253\n00:19:04,650 --> 00:19:08,830\nIn Paris, there are signs up. Don't cheer the king. And don't insult him.\n\n254\n00:19:08,930 --> 00:19:14,160\nSo he rides into his own capital, past enormous crowds, in total silence.\n\n255\n00:19:14,290 --> 00:19:19,360\nAnd that night, in his diary, he sums it up. Five nights spent outside Paris.\n\n256\n00:19:19,590 --> 00:19:24,250\nNow, the Assembly tries to save him. It announces that the king was kidnapped!\n\n257\n00:19:25,080 --> 00:19:27,170\nUnfortunately, he'd left a letter.\n\n258\n00:19:27,740 --> 00:19:32,930\nIt explains that he left on purpose, and everything he can't stand about the revolution.\n\n259\n00:19:33,100 --> 00:19:38,320\nAnd something breaks. People used to blame the ministers, or the nobles, or the queen.\n\n260\n00:19:38,770 --> 00:19:40,270\nNow, they blame him.\n\n261\n00:19:40,520 --> 00:19:46,530\nIn April 1792, France goes to war with Austria, and it goes badly.\n\n262\n00:19:47,080 --> 00:19:53,010\nThat summer, the enemy commander sends Paris a warning. Touch the king, and we'll destroy your city.\n\n263\n00:19:53,810 --> 00:19:56,430\nIt's meant to protect him. It does the opposite.\n\n264\n00:19:56,710 --> 00:20:00,820\nOn August the tenth, more than twenty thousand people attack the palace.\n\n265\n00:20:01,200 --> 00:20:04,450\nAbout eight hundred people are killed in one day.\n\n266\n00:20:04,680 --> 00:20:13,170\nThe king's locked in a tower. And in September, with the enemy closing in, crowds break into the prisons, and kill more than a thousand people.\n\n267\n00:20:13,300 --> 00:20:18,700\nThen, on September the twentieth, the French army makes its stand, at a village called Valmy.\n\n268\n00:20:19,330 --> 00:20:22,850\nIt's just a few miles from the town where Drouet looked at that banknote.\n\n269\n00:20:23,060 --> 00:20:29,000\nThe French don't run. The invasion stops. And the very next day, France gets rid of its kings.\n\n270\n00:20:29,890 --> 00:20:32,850\nWhich leaves a question. What do you do with a spare one?\n\n271\n00:20:33,510 --> 00:20:39,840\nThen, in November, a locksmith comes forward. He knows about a secret iron safe, hidden in a palace wall.\n\n272\n00:20:40,100 --> 00:20:45,530\nInside are the king's private letters. And they show he's been working against the revolution.\n\n273\n00:20:46,010 --> 00:20:49,190\nThe king who loved locks is undone by one.\n\n274\n00:20:49,750 --> 00:20:55,450\nThey put him on trial. Is he guilty? Six hundred and ninety-three say yes. Nobody says no.\n\n275\n00:20:55,640 --> 00:20:58,640\nThen they vote on the punishment, all through the night.\n\n276\n00:20:59,120 --> 00:21:01,810\nOne vote for death comes from his own cousin.\n\n277\n00:21:02,670 --> 00:21:06,680\nAnd one comes from a new politician, called Jean-Baptiste Drouet.\n\n278\n00:21:07,220 --> 00:21:11,480\nIt's three hundred and eighty-seven to three hundred and thirty-four.\n\n279\n00:21:12,090 --> 00:21:20,800\nOn January the twenty-first, 1793, Louis tells the crowd that he dies innocent. Then the drums drown him out.\n\n280\n00:21:21,090 --> 00:21:22,530\nHe was thirty-eight.\n\n281\n00:21:22,820 --> 00:21:27,590\nRemember Doctor Guillotin, from the tennis court? He was against the death penalty.\n\n282\n00:21:27,840 --> 00:21:33,050\nHe didn't even invent the machine. His family hated the name so much, they changed theirs.\n\n283\n00:21:33,190 --> 00:21:36,840\nAnd the revolution keeps going. It even restarts time itself.\n\n284\n00:21:37,260 --> 00:21:40,260\nA new calendar. Ten-day weeks. Clocks with ten hours.\n\n285\n00:21:41,220 --> 00:21:44,940\nIt turns out nobody likes waiting ten days for a day off.\n\n286\n00:21:45,110 --> 00:21:48,470\nAnd then it turns on its own people. They call it the Terror.\n\n287\n00:21:48,690 --> 00:21:55,530\nAround seventeen thousand are executed, Marie Antoinette among them, and about ten thousand more die in prison.\n\n288\n00:21:55,830 --> 00:22:03,570\nIt ends in July 1794, when the man most people blame for it, Robespierre, is executed too.\n\n289\n00:22:03,710 --> 00:22:06,490\nSo, how does a king end up in a servant's coat?\n\n290\n00:22:07,160 --> 00:22:09,870\nIt wasn't the cake. It wasn't even the necklace.\n\n291\n00:22:10,100 --> 00:22:14,300\nIt was money. He ran out of it, so he had to ask his people for help.\n\n292\n00:22:14,460 --> 00:22:20,440\nThey said yes. They just wanted a say in return. And every time, he gave it to them a little too late.\n\n293\n00:22:20,600 --> 00:22:26,110\nAnd in the end, it was money that found him. One small piece of paper, with his face on it.\n\n294\n00:22:26,860 --> 00:22:33,490\nBut that other piece of paper, the one about rights? France never threw it away. It's still part of its law today.\n\n295\n00:22:33,580 --> 00:22:40,220\nAnd the king's empty chair? Somebody's going to want it. He's a young artillery officer, and his name's Napoleon.\n\n296\n00:22:40,400 --> 00:22:43,170\nThat's the next one, so subscribe, and you won't miss it.\n\n297\n00:22:43,320 --> 00:22:48,450\nAnd if you want to see how one wrong turn started a world war, that story is right here.\n\n",
-      "tg_msg": 1497
+      "tg_msg": 1497,
+      "approved_by": "auto",
+      "description_full": "How did one banknote catch the King of France? This animated French Revolution documentary follows Louis XVI and Marie Antoinette from Versailles and the storming of the Bastille to the failed escape to Varennes in 1791, when a postmaster recognised the king from the face on his own money.\n\n0:00 Caught by his own money\n1:17 Chapter 1: A King With No Money\n3:06 Chapter 2: The People Who Never Paid\n6:32 Chapter 3: Bread, Hats and Tennis\n9:33 Chapter 4: The Prison With Seven People\n12:32 Chapter 5: Seven Thousand Women\n15:43 Chapter 6: The Least Secret Escape in France\n18:56 Chapter 7: A Little Too Late\n\nSources:\nhttps://www.worldhistory.org/Flight%5Fto%5FVarennes/\nhttps://www.revolution.chnm.org/d/313\nhttps://www.worldhistory.org/Storming_of_the_Bastille\nhttps://www.worldhistory.org/Women's_March_on_Versailles/\nhttps://alphahistory.com/frenchrevolution/harvest-failures/\nhttps://www.worldhistory.org/article/2085/trial-and-execution-of-louis-xvi\n\nThe banknote story is Drouet's own account to the National Assembly; some historians treat it with care, and the film says it is his version. Death tolls are historians' estimates. Characters, scenes and the jokes on signs are original illustrations. Watch \"How One Wrong Turn Started World War 1\" on the channel next. Animated in the style of an 18th-century hand-coloured engraving.\n\n#frenchrevolution #history #documentary\n\nFollow Zorbly AI for a new Short every day.\n\n#frenchrevolution #history #documentary\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Copperplate Engraving (hand-coloured 18th-century print: royal blue vs madder red) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/aGtd6lvaqHA",
+          "private \u00b7 thumbnail \u2705"
+        ]
+      },
+      "uploaded_at": "2026-12-16T22:14:44.633127+00:00",
+      "slot": "2026-12-17T20:15:00+00:00"
+    },
+    "2026-12-16-105": {
+      "topic": {
+        "title": "The soldier who drove across the DMZ (13 Nov 2017, Joint Security Area: Oh Chong-song, 24, sped a jeep past a checkpoint; it stuck in a ditch yards from the line; he ran; four guards fired about 40 rounds, at least five hit; one guard briefly crossed the line and turned back; rescued after ~40 min by South Korean soldiers; survived; UN Command: two armistice violations by the North; says he would have fired too)",
+        "format": "animated",
+        "angle": "Copperplate Engraving (cold November steel-engraving palette: blue-grey sky, khaki, dead-leaf rust, ochre; serious, no neon)"
+      },
+      "package": {
+        "title": "How Did a Soldier Flee North Korea in 4 Minutes? \ud83d\ude99",
+        "description": "How did a North Korean soldier escape across the DMZ in 2017? Oh Chong-song drove a jeep at the Joint Security Area, got stuck in a ditch, and ran for South Korea under fire.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #history #northkorea #truestory\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#history",
+          "#northkorea",
+          "#truestory"
+        ],
+        "tags": [
+          "north korea escape",
+          "north korean defector",
+          "dmz escape",
+          "oh chong-song",
+          "joint security area",
+          "panmunjom",
+          "dmz jeep escape",
+          "2017 defector",
+          "how to escape north korea",
+          "korean border",
+          "history shorts",
+          "true story",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "He says he'd have pulled the trigger too. Could you forgive the men who shot you? \ud83d\udc47",
+        "thumbnail_text": "ONE BAD DITCH",
+        "hook_text": "You're yards from freedom, and your jeep gets stuck.",
+        "primary_keyword": "",
+        "script": "You're yards from freedom, and your jeep gets stuck. Four armed guards are behind you. November 2017. A North Korean soldier named Oh blows past a checkpoint at full speed. That morning, he says, he had no plan to leave. Then one wheel drops in a ditch. So he runs. About forty shots. At least five hit him. He makes it across. But one guard chases so hard, he crosses the border too. He stops, spins, and bolts back. Oh lies in the leaves forty minutes, until South Korean soldiers drag him out. He survived. The men who shot him? He says he'd have done the same. Could you forgive them?",
+        "key_facts": [
+          "13 Nov 2017, Joint Security Area; the UN Command video runs about four minutes from the jeep's first appearance to the crossing (AP).",
+          "He passed a North Korean checkpoint at full speed (ABC News).",
+          "The jeep stuck in a ditch yards from the demarcation line (NBC News, NPR).",
+          "Four soldiers fired about 40 rounds with handguns and AK-47s, per South Korea (AP).",
+          "He was hit at least five times (NBC News, ABC News).",
+          "One pursuer ran across the line, then turned back (NPR, AP); the UN Command said the crossing and the shots across the border broke the armistice (NPR).",
+          "South Korean soldiers crawled in and dragged him out about 40 minutes later, seen on infrared footage (AP, NPR).",
+          "He said he had no thought of going South that morning, and that in the guards' place he would have done the same (NBC News).",
+          "North Korea's official media had not reported the defection a week later (Philadelphia Inquirer)."
+        ],
+        "voice": "bm_george (speed 1.14)",
+        "format": "animated",
+        "style": "Copperplate Engraving (cold November steel-engraving palette: blue-grey sky, khaki, dead-leaf rust, ochre; serious, no neon)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261216-dmz-jeep",
+      "redos": 0,
+      "updated": "2026-12-16T22:13:02.416287+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Copperplate Engraving (cold November steel-engraving palette: blue-grey sky, khaki, dead-leaf rust, ochre; serious, no neon) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-16",
+        "name": "2026-12-16-105.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-16",
+        "name": "2026-12-16-105-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,870\nYou're yards from freedom, and your jeep gets stuck.\n\n2\n00:00:03,690 --> 00:00:05,980\nFour armed guards are behind you.\n\n3\n00:00:06,170 --> 00:00:09,650\nNovember 2017. A North Korean soldier named Oh\n\n4\n00:00:09,710 --> 00:00:12,120\nblows past a checkpoint at full speed.\n\n5\n00:00:12,250 --> 00:00:14,600\nThat morning, he says, he had no plan to leave.\n\n6\n00:00:14,770 --> 00:00:16,870\nThen one wheel drops in a ditch.\n\n7\n00:00:17,750 --> 00:00:18,850\nSo he runs.\n\n8\n00:00:19,070 --> 00:00:21,300\nAbout forty shots. At least five hit him.\n\n9\n00:00:21,450 --> 00:00:22,950\nHe makes it across.\n\n10\n00:00:23,910 --> 00:00:27,470\nBut one guard chases so hard, he crosses the border too.\n\n11\n00:00:28,010 --> 00:00:30,020\nHe stops, spins, and bolts back.\n\n12\n00:00:30,200 --> 00:00:32,310\nOh lies in the leaves forty minutes,\n\n13\n00:00:32,680 --> 00:00:35,190\nuntil South Korean soldiers drag him out.\n\n14\n00:00:35,650 --> 00:00:36,740\nHe survived.\n\n15\n00:00:37,030 --> 00:00:38,420\nThe men who shot him?\n\n16\n00:00:38,910 --> 00:00:41,000\nHe says he'd have done the same.\n\n17\n00:00:41,960 --> 00:00:43,280\nCould you forgive them?\n\n",
+      "tg_msg": 1506
     }
   },
   "history": [
@@ -3964,7 +3780,8 @@
     "drop/20261215-entebbe-mercedes": "2026-12-16-101",
     "drop/20261215-piranha-teeth": "2026-12-16-102",
     "drop/20261216-donut-body": "2026-12-16-103",
-    "drop/20261216-french-revolution": "2026-12-16-104"
+    "drop/20261216-french-revolution": "2026-12-16-104",
+    "drop/20261216-dmz-jeep": "2026-12-16-105"
   },
   "refs_day": "2026-12-16",
   "carousel_day": "2026-12-13",
