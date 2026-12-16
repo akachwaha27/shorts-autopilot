@@ -3635,7 +3635,7 @@
         "format": "animated",
         "style": "Napkin Sketch (planner's-table palette: white, kraft and slate-blue napkins, warm-black marker, brick red, khaki, cardboard brown; serious, no neon)"
       },
-      "status": "awaiting_approval",
+      "status": "approved",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261215-entebbe-mercedes",
@@ -3655,7 +3655,9 @@
         "name": "2026-12-16-101-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:03,010\nYou paint one white car black to save a hundred lives.\n\n2\n00:00:03,780 --> 00:00:04,470\nWrong color.\n\n3\n00:00:04,750 --> 00:00:09,820\nIn July 1976, hijackers hold 106 hostages at Entebbe airport, Uganda.\n\n4\n00:00:09,990 --> 00:00:10,850\nIsrael's plan?\n\n5\n00:00:11,480 --> 00:00:13,250\nFake President Idi Amin's motorcade.\n\n6\n00:00:13,670 --> 00:00:14,460\nHe rides in a black Mercedes,\n\n7\n00:00:14,550 --> 00:00:16,630\nso commandos paint a white one.\n\n8\n00:00:16,730 --> 00:00:18,040\nCardboard plates, little flags.\n\n9\n00:00:18,340 --> 00:00:20,530\nThey fly it 2,500 miles,\n\n10\n00:00:20,660 --> 00:00:22,400\nskimming the Red Sea under radar.\n\n11\n00:00:22,850 --> 00:00:25,190\nAround midnight, it rolls toward the hostages.\n\n12\n00:00:26,070 --> 00:00:27,150\nTwo sentries stop it.\n\n13\n00:00:27,440 --> 00:00:28,260\nThe story goes,\n\n14\n00:00:28,340 --> 00:00:29,680\nAmin had just switched to white.\n\n15\n00:00:29,870 --> 00:00:30,330\nShots.\n\n16\n00:00:30,470 --> 00:00:33,840\nBut in 53 minutes, 102 hostages get out.\n\n17\n00:00:34,290 --> 00:00:34,960\nFour died.\n\n18\n00:00:35,080 --> 00:00:36,960\nSo did dozens of Ugandan soldiers.\n\n19\n00:00:37,450 --> 00:00:38,690\nIsrael called it a rescue.\n\n20\n00:00:39,330 --> 00:00:40,610\nUganda called it aggression.\n\n21\n00:00:41,410 --> 00:00:42,750\nWould you have trusted that paint?\n\n",
-      "tg_msg": 1481
+      "tg_msg": 1481,
+      "approved_by": "auto",
+      "quota_note": "2026-12-16"
     },
     "2026-12-16-102": {
       "topic": {
@@ -3704,7 +3706,7 @@
         "format": "animated",
         "style": "16-Bit Pixel Odyssey (tea-coloured Amazon palette: amber, olive, umber, steel and rust; terracotta RPG windows; no neon)"
       },
-      "status": "awaiting_approval",
+      "status": "approved",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261215-piranha-teeth",
@@ -3724,7 +3726,9 @@
         "name": "2026-12-16-102-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,820\nYou'd panic. This piranha just lost half its teeth.\n\n2\n00:00:03,050 --> 00:00:05,210\nOne whole side. Top and bottom. Gone.\n\n3\n00:00:05,320 --> 00:00:07,130\nYou lose a tooth, you get one gap.\n\n4\n00:00:08,060 --> 00:00:11,050\nBut piranha teeth lock together, like puzzle pieces.\n\n5\n00:00:11,650 --> 00:00:12,650\nOne long saw blade.\n\n6\n00:00:12,840 --> 00:00:15,770\nSo one tooth can't just leave. The whole side goes.\n\n7\n00:00:15,870 --> 00:00:18,330\nAnd the next set is already hiding in the jaw,\n\n8\n00:00:18,780 --> 00:00:20,870\nwearing the old teeth like little hats.\n\n9\n00:00:21,060 --> 00:00:22,340\nThe other side keeps biting.\n\n10\n00:00:23,280 --> 00:00:25,300\nFive days later? Brand-new blade.\n\n11\n00:00:25,820 --> 00:00:29,200\nScientists suspected it, but never found one half toothless.\n\n12\n00:00:29,380 --> 00:00:31,700\nSo they scanned ninety-three piranhas and cousins.\n\n13\n00:00:32,680 --> 00:00:34,750\nSpare teeth. Loaded on one side.\n\n14\n00:00:35,570 --> 00:00:38,970\nSo what would you pick: one gap at a time, or half your smile?\n\n",
-      "tg_msg": 1482
+      "tg_msg": 1482,
+      "approved_by": "auto",
+      "quota_note": "2026-12-16"
     }
   },
   "history": [
@@ -4074,11 +4078,7 @@
     "2026-10-31-104": {},
     "2026-11-05-103": {},
     "2026-10-02-1": {},
-    "2026-11-02-101": {},
-    "2026-11-11-105": {
-      "Instagram": 1,
-      "Facebook": 1
-    }
+    "2026-11-02-101": {}
   },
   "xpost_archive": {
     "2026-11-18-101": "2026-12-08T03:38:47.815858+00:00",
@@ -4125,7 +4125,8 @@
     "2026-11-05-103": "file missing: Command '['gh', 'release', 'download', 'videos-2026-11-05', '-p', '2026-11-05-10",
     "2026-10-02-1": "file missing: Command '['gh', 'release', 'download', 'videos-2026-10-02', '-p', '2026-10-02-1-",
     "2026-11-02-101": "file missing: Command '['gh', 'release', 'download', 'videos-2026-11-02', '-p', '2026-11-02-10",
-    "2026-12-01-103": "2026-12-16T03:38:33.178777+00:00"
+    "2026-12-01-103": "2026-12-16T03:38:33.178777+00:00",
+    "2026-11-11-105": "2026-12-16T06:59:39.354008+00:00"
   },
   "xpost_slots": {
     "2026-12-14": [
@@ -4135,8 +4136,9 @@
       "06:30"
     ],
     "2026-12-16": [
-      "03:30"
+      "03:30",
+      "06:30"
     ]
   },
-  "xpost_backlog_last": "2026-12-16T03:35:48.573082+00:00"
+  "xpost_backlog_last": "2026-12-16T06:59:39.401604+00:00"
 }
