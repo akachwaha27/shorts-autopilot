@@ -1,0 +1,547 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.41,
+  "text": "You can't escape North Korea in a taxi.",
+  "words": [
+   [
+    "you",
+    0.25
+   ],
+   [
+    "cant",
+    0.47
+   ],
+   [
+    "escape",
+    0.75
+   ],
+   [
+    "north",
+    1.19
+   ],
+   [
+    "korea",
+    1.54
+   ],
+   [
+    "in",
+    1.9
+   ],
+   [
+    "a",
+    2.05
+   ],
+   [
+    "taxi",
+    2.12
+   ]
+  ]
+ },
+ {
+  "s": 3.18,
+  "e": 4.53,
+  "text": "This teenager took two.",
+  "words": [
+   [
+    "this",
+    3.18
+   ],
+   [
+    "teenager",
+    3.46
+   ],
+   [
+    "took",
+    4.03
+   ],
+   [
+    "two",
+    4.32
+   ]
+  ]
+ },
+ {
+  "s": 4.82,
+  "e": 7.54,
+  "text": "It's twenty sixteen, the Math Olympiad in Hong Kong.",
+  "words": [
+   [
+    "its",
+    4.82
+   ],
+   [
+    "twenty",
+    5.02
+   ],
+   [
+    "sixteen",
+    5.42
+   ],
+   [
+    "the",
+    5.88
+   ],
+   [
+    "math",
+    6.08
+   ],
+   [
+    "olympiad",
+    6.35
+   ],
+   [
+    "in",
+    6.88
+   ],
+   [
+    "hong",
+    7.01
+   ],
+   [
+    "kong",
+    7.28
+   ]
+  ]
+ },
+ {
+  "s": 7.91,
+  "e": 9.79,
+  "text": "He wins silver, for the fourth year running.",
+  "words": [
+   [
+    "he",
+    7.91
+   ],
+   [
+    "wins",
+    8.02
+   ],
+   [
+    "silver",
+    8.23
+   ],
+   [
+    "for",
+    8.56
+   ],
+   [
+    "the",
+    8.72
+   ],
+   [
+    "fourth",
+    8.88
+   ],
+   [
+    "year",
+    9.2
+   ],
+   [
+    "running",
+    9.42
+   ]
+  ]
+ },
+ {
+  "s": 10.58,
+  "e": 12.95,
+  "text": "But he's watched. No smartphone. No passport.",
+  "words": [
+   [
+    "but",
+    10.58
+   ],
+   [
+    "hes",
+    10.78
+   ],
+   [
+    "watched",
+    10.98
+   ],
+   [
+    "no",
+    11.46
+   ],
+   [
+    "smartphone",
+    11.59
+   ],
+   [
+    "no",
+    12.27
+   ],
+   [
+    "passport",
+    12.41
+   ]
+  ]
+ },
+ {
+  "s": 13.13,
+  "e": 15.07,
+  "text": "So the next day, he slips out of the dorm",
+  "words": [
+   [
+    "so",
+    13.13
+   ],
+   [
+    "the",
+    13.25
+   ],
+   [
+    "next",
+    13.44
+   ],
+   [
+    "day",
+    13.69
+   ],
+   [
+    "he",
+    13.88
+   ],
+   [
+    "slips",
+    14.0
+   ],
+   [
+    "out",
+    14.32
+   ],
+   [
+    "of",
+    14.5
+   ],
+   [
+    "the",
+    14.63
+   ],
+   [
+    "dorm",
+    14.82
+   ]
+  ]
+ },
+ {
+  "s": 15.07,
+  "e": 16.57,
+  "text": "and grabs a cab to the airport.",
+  "words": [
+   [
+    "and",
+    15.07
+   ],
+   [
+    "grabs",
+    15.25
+   ],
+   [
+    "a",
+    15.57
+   ],
+   [
+    "cab",
+    15.63
+   ],
+   [
+    "to",
+    15.82
+   ],
+   [
+    "the",
+    15.94
+   ],
+   [
+    "airport",
+    16.13
+   ]
+  ]
+ },
+ {
+  "s": 17.53,
+  "e": 19.54,
+  "text": "Not to fly. To find a South Korean.",
+  "words": [
+   [
+    "not",
+    17.53
+   ],
+   [
+    "to",
+    17.76
+   ],
+   [
+    "fly",
+    17.92
+   ],
+   [
+    "to",
+    18.15
+   ],
+   [
+    "find",
+    18.31
+   ],
+   [
+    "a",
+    18.62
+   ],
+   [
+    "south",
+    18.69
+   ],
+   [
+    "korean",
+    19.08
+   ]
+  ]
+ },
+ {
+  "s": 19.95,
+  "e": 22.11,
+  "text": "At an airline desk, he says where he's from.",
+  "words": [
+   [
+    "at",
+    19.95
+   ],
+   [
+    "an",
+    20.08
+   ],
+   [
+    "airline",
+    20.21
+   ],
+   [
+    "desk",
+    20.67
+   ],
+   [
+    "he",
+    20.93
+   ],
+   [
+    "says",
+    21.06
+   ],
+   [
+    "where",
+    21.32
+   ],
+   [
+    "hes",
+    21.65
+   ],
+   [
+    "from",
+    21.84
+   ]
+  ]
+ },
+ {
+  "s": 22.67,
+  "e": 23.76,
+  "text": "Staff ring the consulate.",
+  "words": [
+   [
+    "staff",
+    22.67
+   ],
+   [
+    "ring",
+    22.93
+   ],
+   [
+    "the",
+    23.14
+   ],
+   [
+    "consulate",
+    23.29
+   ]
+  ]
+ },
+ {
+  "s": 24.56,
+  "e": 26.46,
+  "text": "The answer? They're not allowed to fetch him.",
+  "words": [
+   [
+    "the",
+    24.56
+   ],
+   [
+    "answer",
+    24.72
+   ],
+   [
+    "theyre",
+    25.04
+   ],
+   [
+    "not",
+    25.37
+   ],
+   [
+    "allowed",
+    25.53
+   ],
+   [
+    "to",
+    25.91
+   ],
+   [
+    "fetch",
+    26.02
+   ],
+   [
+    "him",
+    26.29
+   ]
+  ]
+ },
+ {
+  "s": 26.63,
+  "e": 28.48,
+  "text": "So, taxi number two. Alone.",
+  "words": [
+   [
+    "so",
+    26.63
+   ],
+   [
+    "taxi",
+    26.81
+   ],
+   [
+    "number",
+    27.18
+   ],
+   [
+    "two",
+    27.74
+   ],
+   [
+    "alone",
+    28.02
+   ]
+  ]
+ },
+ {
+  "s": 28.68,
+  "e": 29.74,
+  "text": "He made it to the door.",
+  "words": [
+   [
+    "he",
+    28.68
+   ],
+   [
+    "made",
+    28.81
+   ],
+   [
+    "it",
+    29.05
+   ],
+   [
+    "to",
+    29.18
+   ],
+   [
+    "the",
+    29.3
+   ],
+   [
+    "door",
+    29.49
+   ]
+  ]
+ },
+ {
+  "s": 29.91,
+  "e": 32.6,
+  "text": "Then two months inside, before he could fly to Seoul.",
+  "words": [
+   [
+    "then",
+    29.91
+   ],
+   [
+    "two",
+    30.16
+   ],
+   [
+    "months",
+    30.36
+   ],
+   [
+    "inside",
+    30.74
+   ],
+   [
+    "before",
+    31.13
+   ],
+   [
+    "he",
+    31.51
+   ],
+   [
+    "could",
+    31.64
+   ],
+   [
+    "fly",
+    31.96
+   ],
+   [
+    "to",
+    32.15
+   ],
+   [
+    "seoul",
+    32.28
+   ]
+  ]
+ },
+ {
+  "s": 33.39,
+  "e": 34.99,
+  "text": "Would you get in that second taxi?",
+  "words": [
+   [
+    "would",
+    33.39
+   ],
+   [
+    "you",
+    33.69
+   ],
+   [
+    "get",
+    33.86
+   ],
+   [
+    "in",
+    34.04
+   ],
+   [
+    "that",
+    34.16
+   ],
+   [
+    "second",
+    34.4
+   ],
+   [
+    "taxi",
+    34.75
+   ]
+  ]
+ }
+]

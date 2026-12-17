@@ -3818,5 +3818,27 @@
   "style_sample": null,
   "drop": "drop/20261217-cat-face",
   "storyboard": "skipped (unattended run)"
+ },
+ {
+  "date": "2026-12-17",
+  "id": "20261217-math-taxi",
+  "kind": "short",
+  "style": "16-Bit Pixel Odyssey (humid Hong Kong dusk palette: brick-red cab, silver roof, jade-grey hills, dusty peach sky, slate windows; no neon)",
+  "topic": "The Math Olympiad escape (Ri Jong-yol, July 2016: North Korean IMO silver medallist 2013, 2014, 2015 and 2016; the day after the Hong Kong contest he slipped out of the HKUST dorm, took a taxi to Hong Kong International Airport hoping to find South Koreans and told a South Korean airline counter he was North Korean; staff called the consulate, whose diplomats could not collect him, so he took a second taxi to the consulate; about two months inside (17 Jul to 24 Sep; FactWire says about 80 days), then Seoul on a new passport)",
+  "title": "How Did 1 Teen Escape North Korea in 2 Taxis? 🚕",
+  "seconds": 36.0,
+  "words": 110,
+  "voice": "am_fenrir (speed 1.06)",
+  "proven_by": "YouTube video LHhy4E9Hhmg on the same story (1.3M views per magica.com's Nov 2025 summary page; appears to be BlackFiles, 'The Prodigy Who Escaped North Korea'). Not re-checked on YouTube (fetch limited, vidIQ has 1 credit). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zack D-style paradox hook (claim, then 'took two'), 21 shots in 36 s, yellow word-synced captions, 'How Did 1 ... in 2 ...' title with numbers, RPG yes/no choice as the comment question",
+  "first_frame": "A worried teenager with a medal ribbon fills the back window of a big red Hong Kong taxi, 'NO PASSPORT' at full size above; street, car and sweat drop move from frame 0",
+  "hook": "You can't escape North Korea in a taxi. This teenager took two.",
+  "hook_score": 42,
+  "title_score": 98,
+  "qc": "QC PASS (short, 36.0s): -16.2 LUFS, true peak -2.9 dBTP, frozen 0.0%, sentence pauses 0.17-0.96s stdev 0.28",
+  "loudness": "-16.2 LUFS / -2.9 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop": "drop/20261217-math-taxi",
+  "storyboard": "skipped (unattended run)"
  }
 ]
