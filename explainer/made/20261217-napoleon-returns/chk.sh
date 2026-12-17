@@ -1,0 +1,1 @@
+W=$(cd $(dirname $0); pwd); bash $W/rekit.sh >/dev/null; bash $W/build.sh $1 >/dev/null; bash $W/cuts.sh $1 > $W/$1/cuts.txt 2>&1; grep -m3 "pageerror\|scenes" $W/$1/cuts.txt; awk '/s /{if($2+0>6.5) print "LONG",$0}' $W/$1/cuts.txt

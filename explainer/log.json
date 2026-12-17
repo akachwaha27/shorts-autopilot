@@ -3770,5 +3770,30 @@
   "drop": "drop/20261216-cat-shower",
   "storyboard": "skipped (unattended run)",
   "engine": "three.js 0.160 (MIT, npm) inside the canvas harness"
+ },
+ {
+  "date": "2026-12-17",
+  "id": "20261217-napoleon-returns",
+  "kind": "long",
+  "format": "story",
+  "style": "Cut-Paper Diorama (cut-paper toy theatre: deep blue vs brick red on warm construction paper)",
+  "topic": "Napoleon's rise and fall 1769-1821, framed by the standoff at Laffrey on 7 March 1815 (Corsica, Toulon, Josephine and the pug, Italy and Arcole, Egypt, 18-19 Brumaire, Code, slavery reinstated and Haiti, Louisiana, the mule, coronation, Trafalgar, Austerlitz, Tilsit, the rabbits, Spain, Russia 1812, Leipzig, Elba, the Hundred Days, Waterloo, St Helena)",
+  "title": "How Napoleon Took France Back in 20 Days",
+  "seconds": 1410.5,
+  "words": 3720,
+  "voice": "bm_george (speed 1.1)",
+  "proven_by": "OverSimplified: The Napoleonic Wars - OverSimplified (Part 1) (69.0M views, outlierkit.com Dec 16 2026) https://www.youtube.com/watch?v=zqllxbPWKNI",
+  "recipe": "OverSimplified-style history format with our own script and a cut-paper toy-theatre look: the strangest moment finished at t=0 (a man in a grey coat daring an army to shoot), left unfinished and paid off in chapter 6, then mirrored at Waterloo in chapter 7 (this time they fire); one question ('why did nobody pull the trigger?') answered in the last minute; a new picture every ~2.5 s; subscribe ask inside the rabbit joke at the midpoint; every chapter ends on a turn",
+  "first_frame": "Finished cut-paper Napoleon in the grey coat, arms wide, a battalion's muskets pointed at him, 'GO ON. SHOOT.' at full size; everything already moving",
+  "hook": "In March 1815, Napoleon walked up to an army and told it to shoot him.",
+  "hook_score": 40,
+  "title_score": 100,
+  "validate": "VALIDATE PASS (long, 1410.5s)",
+  "qc": "QC PASS (long, 1410.5s): -15.9 LUFS, true peak -1.4 dBTP",
+  "loudness": "-15.9 LUFS / -1.4 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop": "drop/20261217-napoleon-returns",
+  "storyboard": "skipped (unattended run)",
+  "notes": "7 chapters, 573 scenes; vidIQ had 1 credit, so the reference transcript was not read and views come from outlierkit.com"
  }
 ]
