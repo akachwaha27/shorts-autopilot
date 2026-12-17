@@ -1,0 +1,540 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.5,
+  "text": "Why can't your cat tell your face from a stranger's?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "cant",
+    0.42
+   ],
+   [
+    "your",
+    0.64
+   ],
+   [
+    "cat",
+    0.87
+   ],
+   [
+    "tell",
+    1.04
+   ],
+   [
+    "your",
+    1.26
+   ],
+   [
+    "face",
+    1.49
+   ],
+   [
+    "from",
+    1.72
+   ],
+   [
+    "a",
+    1.94
+   ],
+   [
+    "strangers",
+    2.0
+   ]
+  ]
+ },
+ {
+  "s": 2.96,
+  "e": 5.75,
+  "text": "Twelve cats and twelve beagles each got their own human.",
+  "words": [
+   [
+    "twelve",
+    2.96
+   ],
+   [
+    "cats",
+    3.32
+   ],
+   [
+    "and",
+    3.56
+   ],
+   [
+    "twelve",
+    3.75
+   ],
+   [
+    "beagles",
+    4.11
+   ],
+   [
+    "each",
+    4.53
+   ],
+   [
+    "got",
+    4.78
+   ],
+   [
+    "their",
+    4.96
+   ],
+   [
+    "own",
+    5.26
+   ],
+   [
+    "human",
+    5.44
+   ]
+  ]
+ },
+ {
+  "s": 5.88,
+  "e": 7.47,
+  "text": "Two hours a day, for six months.",
+  "words": [
+   [
+    "two",
+    5.88
+   ],
+   [
+    "hours",
+    6.08
+   ],
+   [
+    "a",
+    6.41
+   ],
+   [
+    "day",
+    6.48
+   ],
+   [
+    "for",
+    6.68
+   ],
+   [
+    "six",
+    6.88
+   ],
+   [
+    "months",
+    7.08
+   ]
+  ]
+ },
+ {
+  "s": 7.58,
+  "e": 9.83,
+  "text": "Then, the quiz. Your human, or some stranger?",
+  "words": [
+   [
+    "then",
+    7.58
+   ],
+   [
+    "the",
+    7.85
+   ],
+   [
+    "quiz",
+    8.05
+   ],
+   [
+    "your",
+    8.31
+   ],
+   [
+    "human",
+    8.57
+   ],
+   [
+    "or",
+    8.9
+   ],
+   [
+    "some",
+    9.04
+   ],
+   [
+    "stranger",
+    9.3
+   ]
+  ]
+ },
+ {
+  "s": 10.31,
+  "e": 12.88,
+  "text": "The dogs picked right eighty-eight percent of the time.",
+  "words": [
+   [
+    "the",
+    10.31
+   ],
+   [
+    "dogs",
+    10.49
+   ],
+   [
+    "picked",
+    10.71
+   ],
+   [
+    "right",
+    11.05
+   ],
+   [
+    "eightyeight",
+    11.34
+   ],
+   [
+    "percent",
+    11.97
+   ],
+   [
+    "of",
+    12.36
+   ],
+   [
+    "the",
+    12.48
+   ],
+   [
+    "time",
+    12.65
+   ]
+  ]
+ },
+ {
+  "s": 13.8,
+  "e": 15.3,
+  "text": "The cats? Fifty-five.",
+  "words": [
+   [
+    "the",
+    13.8
+   ],
+   [
+    "cats",
+    14.08
+   ],
+   [
+    "fiftyfive",
+    14.45
+   ]
+  ]
+ },
+ {
+  "s": 15.49,
+  "e": 16.59,
+  "text": "Basically a coin flip.",
+  "words": [
+   [
+    "basically",
+    15.49
+   ],
+   [
+    "a",
+    16.04
+   ],
+   [
+    "coin",
+    16.1
+   ],
+   [
+    "flip",
+    16.35
+   ]
+  ]
+ },
+ {
+  "s": 16.86,
+  "e": 19.04,
+  "text": "Show them a cat they knew? Ninety-one.",
+  "words": [
+   [
+    "show",
+    16.86
+   ],
+   [
+    "them",
+    17.17
+   ],
+   [
+    "a",
+    17.47
+   ],
+   [
+    "cat",
+    17.54
+   ],
+   [
+    "they",
+    17.77
+   ],
+   [
+    "knew",
+    18.07
+   ],
+   [
+    "ninetyone",
+    18.37
+   ]
+  ]
+ },
+ {
+  "s": 19.89,
+  "e": 22.72,
+  "text": "So their roommate? Unforgettable. You? Some guy.",
+  "words": [
+   [
+    "so",
+    19.89
+   ],
+   [
+    "their",
+    20.04
+   ],
+   [
+    "roommate",
+    20.41
+   ],
+   [
+    "unforgettable",
+    21.01
+   ],
+   [
+    "you",
+    21.97
+   ],
+   [
+    "some",
+    22.2
+   ],
+   [
+    "guy",
+    22.49
+   ]
+  ]
+ },
+ {
+  "s": 23.06,
+  "e": 25.0,
+  "text": "Across a big room, you're a blur anyway.",
+  "words": [
+   [
+    "across",
+    23.06
+   ],
+   [
+    "a",
+    23.44
+   ],
+   [
+    "big",
+    23.51
+   ],
+   [
+    "room",
+    23.7
+   ],
+   [
+    "youre",
+    23.96
+   ],
+   [
+    "a",
+    24.28
+   ],
+   [
+    "blur",
+    24.35
+   ],
+   [
+    "anyway",
+    24.61
+   ]
+  ]
+ },
+ {
+  "s": 25.89,
+  "e": 27.1,
+  "text": "But your cat does know you.",
+  "words": [
+   [
+    "but",
+    25.89
+   ],
+   [
+    "your",
+    26.06
+   ],
+   [
+    "cat",
+    26.29
+   ],
+   [
+    "does",
+    26.46
+   ],
+   [
+    "know",
+    26.69
+   ],
+   [
+    "you",
+    26.92
+   ]
+  ]
+ },
+ {
+  "s": 27.29,
+  "e": 30.39,
+  "text": "Cats perk up at their owner's voice, and sniff strangers longer.",
+  "words": [
+   [
+    "cats",
+    27.29
+   ],
+   [
+    "perk",
+    27.54
+   ],
+   [
+    "up",
+    27.78
+   ],
+   [
+    "at",
+    27.9
+   ],
+   [
+    "their",
+    28.02
+   ],
+   [
+    "owners",
+    28.32
+   ],
+   [
+    "voice",
+    28.69
+   ],
+   [
+    "and",
+    28.99
+   ],
+   [
+    "sniff",
+    29.17
+   ],
+   [
+    "strangers",
+    29.48
+   ],
+   [
+    "longer",
+    30.02
+   ]
+  ]
+ },
+ {
+  "s": 31.32,
+  "e": 33.99,
+  "text": "You're not a face. You're a smell that opens cans.",
+  "words": [
+   [
+    "youre",
+    31.32
+   ],
+   [
+    "not",
+    31.68
+   ],
+   [
+    "a",
+    31.9
+   ],
+   [
+    "face",
+    31.97
+   ],
+   [
+    "youre",
+    32.26
+   ],
+   [
+    "a",
+    32.62
+   ],
+   [
+    "smell",
+    32.69
+   ],
+   [
+    "that",
+    33.05
+   ],
+   [
+    "opens",
+    33.34
+   ],
+   [
+    "cans",
+    33.7
+   ]
+  ]
+ },
+ {
+  "s": 34.38,
+  "e": 36.99,
+  "text": "If you shaved your head tonight, would your cat notice?",
+  "words": [
+   [
+    "if",
+    34.38
+   ],
+   [
+    "you",
+    34.5
+   ],
+   [
+    "shaved",
+    34.68
+   ],
+   [
+    "your",
+    35.03
+   ],
+   [
+    "head",
+    35.27
+   ],
+   [
+    "tonight",
+    35.51
+   ],
+   [
+    "would",
+    35.92
+   ],
+   [
+    "your",
+    36.22
+   ],
+   [
+    "cat",
+    36.45
+   ],
+   [
+    "notice",
+    36.63
+   ]
+  ]
+ }
+]
