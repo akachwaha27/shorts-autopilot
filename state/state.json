@@ -3612,12 +3612,12 @@
         "format": "animated",
         "style": "16-Bit Pixel Odyssey (humid Hong Kong dusk palette: brick-red cab, silver roof, jade-grey hills, dusty peach sky, slate windows; no neon)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261217-math-taxi",
       "redos": 0,
-      "updated": "2026-12-17T19:01:46.473289+00:00",
+      "updated": "2026-12-17T23:41:51.564341+00:00",
       "credits": [
         "Animation: code-drawn in Claude (16-Bit Pixel Odyssey (humid Hong Kong dusk palette: brick-red cab, silver roof, jade-grey hills, dusty peach sky, slate windows; no neon) style). Voice: Kokoro text-to-speech."
       ],
@@ -3632,7 +3632,29 @@
         "name": "2026-12-17-104-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,410\nYou can't escape North Korea in a taxi.\n\n2\n00:00:03,180 --> 00:00:04,530\nThis teenager took two.\n\n3\n00:00:04,820 --> 00:00:07,540\nIt's twenty sixteen, the Math Olympiad in Hong Kong.\n\n4\n00:00:07,910 --> 00:00:09,790\nHe wins silver, for the fourth year running.\n\n5\n00:00:10,580 --> 00:00:12,950\nBut he's watched. No smartphone. No passport.\n\n6\n00:00:13,130 --> 00:00:15,070\nSo the next day, he slips out of the dorm\n\n7\n00:00:15,070 --> 00:00:16,570\nand grabs a cab to the airport.\n\n8\n00:00:17,530 --> 00:00:19,540\nNot to fly. To find a South Korean.\n\n9\n00:00:19,950 --> 00:00:22,110\nAt an airline desk, he says where he's from.\n\n10\n00:00:22,670 --> 00:00:23,760\nStaff ring the consulate.\n\n11\n00:00:24,560 --> 00:00:26,460\nThe answer? They're not allowed to fetch him.\n\n12\n00:00:26,630 --> 00:00:28,480\nSo, taxi number two. Alone.\n\n13\n00:00:28,680 --> 00:00:29,740\nHe made it to the door.\n\n14\n00:00:29,910 --> 00:00:32,600\nThen two months inside, before he could fly to Seoul.\n\n15\n00:00:33,390 --> 00:00:34,990\nWould you get in that second taxi?\n\n",
-      "tg_msg": 1521
+      "tg_msg": 1521,
+      "approved_by": "auto",
+      "description_full": "How did a North Korean math champion escape during the 2016 Math Olympiad in Hong Kong? He took one taxi to the airport to find South Koreans, then a second one alone to their consulate.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #northkorea #math #history\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #northkorea #math #history\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (16-Bit Pixel Odyssey (humid Hong Kong dusk palette: brick-red cab, silver roof, jade-grey hills, dusty peach sky, slate windows; no neon) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/Y8IAoc-2dZ8",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-17T23:41:51.564358+00:00",
+      "slot": "2026-12-19T00:15:00+00:00"
     }
   },
   "history": [
@@ -4045,7 +4067,8 @@
     "2026-12-04-103": "2026-12-16T14:58:28.877684+00:00",
     "2026-12-01-101": "2026-12-17T02:49:37.009402+00:00",
     "2026-11-30-101": "2026-12-17T15:54:41.373348+00:00",
-    "2026-11-30-102": "2026-12-17T15:56:01.358880+00:00"
+    "2026-11-30-102": "2026-12-17T15:56:01.358880+00:00",
+    "2026-11-29-103": "2026-12-17T23:41:47.693088+00:00"
   },
   "xpost_slots": {
     "2026-12-15": [
