@@ -1,0 +1,525 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.14,
+  "text": "Why does your cat watch you shower like you're about to die?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "does",
+    0.43
+   ],
+   [
+    "your",
+    0.68
+   ],
+   [
+    "cat",
+    0.93
+   ],
+   [
+    "watch",
+    1.11
+   ],
+   [
+    "you",
+    1.42
+   ],
+   [
+    "shower",
+    1.6
+   ],
+   [
+    "like",
+    1.97
+   ],
+   [
+    "youre",
+    2.22
+   ],
+   [
+    "about",
+    2.52
+   ],
+   [
+    "to",
+    2.83
+   ],
+   [
+    "die",
+    2.95
+   ]
+  ]
+ },
+ {
+  "s": 3.61,
+  "e": 7.16,
+  "text": "Wet fur gets heavy, so a soaked cat probably feels helpless.",
+  "words": [
+   [
+    "wet",
+    3.61
+   ],
+   [
+    "fur",
+    3.83
+   ],
+   [
+    "gets",
+    4.05
+   ],
+   [
+    "heavy",
+    4.35
+   ],
+   [
+    "so",
+    4.72
+   ],
+   [
+    "a",
+    4.87
+   ],
+   [
+    "soaked",
+    4.94
+   ],
+   [
+    "cat",
+    5.38
+   ],
+   [
+    "probably",
+    5.61
+   ],
+   [
+    "feels",
+    6.2
+   ],
+   [
+    "helpless",
+    6.57
+   ]
+  ]
+ },
+ {
+  "s": 7.27,
+  "e": 11.16,
+  "text": "Its wild ancestors came from dry country, and rarely swam.",
+  "words": [
+   [
+    "its",
+    7.27
+   ],
+   [
+    "wild",
+    7.52
+   ],
+   [
+    "ancestors",
+    7.85
+   ],
+   [
+    "came",
+    8.59
+   ],
+   [
+    "from",
+    8.92
+   ],
+   [
+    "dry",
+    9.25
+   ],
+   [
+    "country",
+    9.5
+   ],
+   [
+    "and",
+    10.08
+   ],
+   [
+    "rarely",
+    10.33
+   ],
+   [
+    "swam",
+    10.83
+   ]
+  ]
+ },
+ {
+  "s": 12.08,
+  "e": 14.74,
+  "text": "And you? You walk into a storm. On purpose.",
+  "words": [
+   [
+    "and",
+    12.08
+   ],
+   [
+    "you",
+    12.33
+   ],
+   [
+    "you",
+    12.58
+   ],
+   [
+    "walk",
+    12.83
+   ],
+   [
+    "into",
+    13.16
+   ],
+   [
+    "a",
+    13.5
+   ],
+   [
+    "storm",
+    13.58
+   ],
+   [
+    "on",
+    13.99
+   ],
+   [
+    "purpose",
+    14.16
+   ]
+  ]
+ },
+ {
+  "s": 15.14,
+  "e": 17.0,
+  "text": "Nobody's proven it's guarding you.",
+  "words": [
+   [
+    "nobodys",
+    15.14
+   ],
+   [
+    "proven",
+    15.62
+   ],
+   [
+    "its",
+    16.04
+   ],
+   [
+    "guarding",
+    16.25
+   ],
+   [
+    "you",
+    16.8
+   ]
+  ]
+ },
+ {
+  "s": 17.13,
+  "e": 21.31,
+  "text": "But in one study, two in three cats were securely attached to their human.",
+  "words": [
+   [
+    "but",
+    17.13
+   ],
+   [
+    "in",
+    17.34
+   ],
+   [
+    "one",
+    17.48
+   ],
+   [
+    "study",
+    17.7
+   ],
+   [
+    "two",
+    18.05
+   ],
+   [
+    "in",
+    18.26
+   ],
+   [
+    "three",
+    18.41
+   ],
+   [
+    "cats",
+    18.76
+   ],
+   [
+    "were",
+    19.04
+   ],
+   [
+    "securely",
+    19.33
+   ],
+   [
+    "attached",
+    19.89
+   ],
+   [
+    "to",
+    20.46
+   ],
+   [
+    "their",
+    20.6
+   ],
+   [
+    "human",
+    20.96
+   ]
+  ]
+ },
+ {
+  "s": 22.23,
+  "e": 23.71,
+  "text": "Here's the part that stings.",
+  "words": [
+   [
+    "heres",
+    22.23
+   ],
+   [
+    "the",
+    22.57
+   ],
+   [
+    "part",
+    22.77
+   ],
+   [
+    "that",
+    23.04
+   ],
+   [
+    "stings",
+    23.3
+   ]
+  ]
+ },
+ {
+  "s": 23.95,
+  "e": 27.35,
+  "text": "Your cat rubs its cheeks on you, so you smell like family.",
+  "words": [
+   [
+    "your",
+    23.95
+   ],
+   [
+    "cat",
+    24.25
+   ],
+   [
+    "rubs",
+    24.48
+   ],
+   [
+    "its",
+    24.78
+   ],
+   [
+    "cheeks",
+    25.01
+   ],
+   [
+    "on",
+    25.46
+   ],
+   [
+    "you",
+    25.61
+   ],
+   [
+    "so",
+    25.84
+   ],
+   [
+    "you",
+    25.99
+   ],
+   [
+    "smell",
+    26.22
+   ],
+   [
+    "like",
+    26.6
+   ],
+   [
+    "family",
+    26.9
+   ]
+  ]
+ },
+ {
+  "s": 27.86,
+  "e": 30.23,
+  "text": "You just rinsed that off. With coconut.",
+  "words": [
+   [
+    "you",
+    27.86
+   ],
+   [
+    "just",
+    28.09
+   ],
+   [
+    "rinsed",
+    28.4
+   ],
+   [
+    "that",
+    28.86
+   ],
+   [
+    "off",
+    29.16
+   ],
+   [
+    "with",
+    29.39
+   ],
+   [
+    "coconut",
+    29.69
+   ]
+  ]
+ },
+ {
+  "s": 31.01,
+  "e": 32.4,
+  "text": "Which may explain this.",
+  "words": [
+   [
+    "which",
+    31.01
+   ],
+   [
+    "may",
+    31.38
+   ],
+   [
+    "explain",
+    31.6
+   ],
+   [
+    "this",
+    32.11
+   ]
+  ]
+ },
+ {
+  "s": 32.63,
+  "e": 33.75,
+  "text": "Rub. Rub. Rub.",
+  "words": [
+   [
+    "rub",
+    32.63
+   ],
+   [
+    "rub",
+    33.0
+   ],
+   [
+    "rub",
+    33.38
+   ]
+  ]
+ },
+ {
+  "s": 34.03,
+  "e": 35.21,
+  "text": "There. You're family again.",
+  "words": [
+   [
+    "there",
+    34.03
+   ],
+   [
+    "youre",
+    34.31
+   ],
+   [
+    "family",
+    34.59
+   ],
+   [
+    "again",
+    34.93
+   ]
+  ]
+ },
+ {
+  "s": 36.12,
+  "e": 38.87,
+  "text": "So does your cat wait at the door, or come right in?",
+  "words": [
+   [
+    "so",
+    36.12
+   ],
+   [
+    "does",
+    36.26
+   ],
+   [
+    "your",
+    36.54
+   ],
+   [
+    "cat",
+    36.82
+   ],
+   [
+    "wait",
+    37.03
+   ],
+   [
+    "at",
+    37.31
+   ],
+   [
+    "the",
+    37.46
+   ],
+   [
+    "door",
+    37.67
+   ],
+   [
+    "or",
+    37.95
+   ],
+   [
+    "come",
+    38.09
+   ],
+   [
+    "right",
+    38.37
+   ],
+   [
+    "in",
+    38.73
+   ]
+  ]
+ }
+]

@@ -1,0 +1,2 @@
+cd /home/claude/xwork/20261216-cat-shower && python3 mk.py && cat three.js kit.js > pre.js && cd /home/claude/shorts-autopilot/explainer && node scripts/build.js examples/ice-in-the-desert/shell-9x16.html $OLDPWD/story.js $OLDPWD/out.html --pre $OLDPWD/pre.js
+[ -n "$1" ] && rm -f $OLDPWD/out/shot_* && node scripts/render.js $OLDPWD/out.render.html $OLDPWD/out --w 1080 --h 1920 --test $1 && cd $OLDPWD/out && montage $(ls shot_*.jpg | sort -t_ -k2 -g) -resize 400x -tile ${2:-5}x -geometry +6+6 sheet.jpg

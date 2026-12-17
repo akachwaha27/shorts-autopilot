@@ -3746,5 +3746,29 @@
   "drop": "drop/20261216-dmz-jeep",
   "storyboard": "skipped (unattended run)",
   "notes": "12:37 ET story-bank slot: first bank item not yet made. Remaining bank items: The Math Olympiad escape, New Coke (2 left: add more proven stories). Neutral and non-graphic; Oh used only facts he made public himself."
+ },
+ {
+  "date": "2026-12-16",
+  "id": "20261216-cat-shower",
+  "kind": "short",
+  "style": "Low-Poly Faceted (real-time 3D; terracotta, sage, cream and mustard palette; no neon)",
+  "topic": "Why does your cat watch you shower? (wet fur gets waterlogged and cumbersome, probably leaving cats feeling vulnerable (Jennifer Vonk); African wildcat ancestors lived in dry country and rarely swam (Kristyn Vitale); guarding is an owner theory, not proven; 2019 Oregon State study: about 65% of cats securely attached; cats rub scent glands on you to build a communal scent, which washing removes, hedged as 'may explain' the rub afterwards)",
+  "title": "Why Does Your Cat Watch You Shower? 🚿",
+  "seconds": 39.9,
+  "words": 108,
+  "voice": "am_michael (speed 1.06)",
+  "proven_by": "ZawPolyShorts: Your Cat Thinks You're Weak When You Shower (jf-TfhS02Vo, 20.4M views, vidIQ Dec 5 2026, in explainer/viral-recipes.md). Script, visuals and title are Zorbly's own.",
+  "recipe": "viral-recipes.md A: everyday pet behaviour seen from the cat's side, 24 shots in 40 s with a visual gag on each, plain 'Why does your cat...' title, yellow word-synced captions, ends on an A/B question that loops to frame 0",
+  "first_frame": "Seen from inside the shower: a finished faceted grey cat with huge amber eyes and both paws on the tub rim stares at you through falling water, 'ARE YOU OKAY?!' at full size; drops fall and the camera pushes in from frame 0",
+  "hook": "Why does your cat watch you shower like you're about to die?",
+  "hook_score": 52,
+  "title_score": 94,
+  "sheet_id": "S159",
+  "qc": "QC PASS (short, 39.9s): -16.1 LUFS, true peak -3.0 dBTP, frozen 0.0%, sentence pauses 0.11-0.92s stdev 0.30",
+  "loudness": "-16.1 LUFS / -3.0 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop": "drop/20261216-cat-shower",
+  "storyboard": "skipped (unattended run)",
+  "engine": "three.js 0.160 (MIT, npm) inside the canvas harness"
  }
 ]
