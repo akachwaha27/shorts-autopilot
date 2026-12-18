@@ -206,6 +206,24 @@ the rotating documentary styles).
 - Deliver through the same path: final.mp4 + meta.json (`kind`, `style`, `engine: "stickman-video-director"`, `proven_by`, `recipe`),
   qc.py / validate.py, `make_drop.py`, log.json, stories.json (documentaries) and explainer/made/<id>/ (text files only).
 
+## Retention and reward: every video (Ashu, Dec 18 2026)
+Keep the viewer rewarded the whole way through. Check these in the script and again on the test frames; note in the log row
+(`retention_plan`) where each one lands.
+- **Novelty every few seconds** (already in the rules): a new picture every 1-1.5 s in Shorts, 2.5-4.5 s in documentaries.
+- **Open loop at 0 s, closed at the end**: the hook asks something the video only answers in its last seconds. Documentaries
+  also open a smaller loop in each chapter and close it inside that chapter.
+- **Mid-point reward (Shorts)**: at 50-70 % of the runtime put the biggest surprise: the twist, the funniest gag or the most
+  surprising fact, with a hit sound and a camera punch-in. Never let the middle be the calm part.
+- **Escalation (documentaries)**: every chapter builds to ONE peak in its last 30-45 s: the biggest picture, sound and reveal of
+  that chapter (a slower push-in, music swells, then a beat of silence before the turn). The film's single biggest peak is in
+  the last 20 %, where it answers the cold open.
+- **Reward for finishing**: the last 2-3 s always give something extra: a final twist, a callback to the opening gag, or a teaser
+  of the next video. Never end on a plain summary or a fade.
+- **Seamless loop (Shorts)**: the last frame flows straight into the first: same set and framing, the last line or action
+  leading back into the opening one, so a replay feels continuous (replays count as views).
+- **Measure**: when a Studio retention export exists (content/retention/<youtube_id>.csv), the weekly review names the exact
+  second viewers leave and what was on screen there; the next videos fix that pattern, and the finding goes into lessons.md.
+
 ## Sound: every action makes the sound it would really make (Ashu, Dec 18 2026)
 Applies to every video (Shorts, Stickman, documentaries). Worked example: `explainer/made/20261218-stickman-alarm-sample/`
 (`sound.py`, `sound.md`).

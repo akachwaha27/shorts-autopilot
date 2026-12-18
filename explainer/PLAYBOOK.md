@@ -26,6 +26,11 @@ answers the cold open · 20-22 aftermath plus a tease of the next part, end scre
 A visual change every 4-8 s; open loops; a chapter card every 3-4 min; a callback joke; moving maps and counters;
 reaction lines ("Yep. That actually happened."); never a still frame over 0.5 s.
 
+## Reward map (Dec 18 2026; full rule in STUDIO.md "Retention and reward")
+Shorts: hook loop at 0 s -> biggest twist/gag at 50-70 % -> extra twist or callback in the last 2-3 s -> last frame flows into
+the first. Documentaries: a small loop opened and closed in every chapter, each chapter peaks in its last 30-45 s, the
+biggest peak in the last 20 % answers the cold open, end on a twist or a teaser of the next film.
+
 ## CTAs
 Shorts: end on one question that loops back to the hook. Documentaries: one subscribe ask at the midpoint tied to
 the series; end on "the story of X is right here"; pinned question on every video.
