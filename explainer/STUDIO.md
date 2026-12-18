@@ -192,10 +192,40 @@ the rotating documentary styles).
   sources, the war/crime/disaster rules, and every gate in "Daily documentaries" (look sheet, script pre-flight, validate.py).
   Voice: Kokoro via scripts/tts.py (free) unless the chosen style's own reference says no narration (B10 defaults to none: for a
   documentary keep narration).
+- **The daily Stickman Short is a WORDLESS physical-comedy Short (Ashu, Dec 18 2026)**, after the reference
+  @avenuanimations "failed strategies of mosquito!" (youtube.com/shorts/ipxkqTZj6P8): a grey round-head stickman with big
+  white eyes, thick limbs, mitten hands and oval feet in a flat muted room; one relatable everyday conflict with an escalating
+  gag and a payoff that loops; a hard cut every 1-2 s and a new camera setup on almost every shot (wide, Dutch extreme
+  close-up, macro on the eyes, overhead POV, low-angle villain/hero, object flying at the lens, wide payoff), continuous camera
+  drift and living characters (breathing, blinks, squash and stretch); no narration and no captions, only a small white title
+  badge at the top from frame 0; sound effects for every action plus a comedy music bed (see "Sound"). 12-20 s. Never draw-on.
+  Worked example (Ashu approved the look): `explainer/made/20261218-stickman-alarm-sample/story.js` + `sound.py`. Use your
+  own premise every day, never the reference's gags.
 - **Frame 0** (Shorts monetization rule A): B9 draws ideas stroke by stroke, so start on a FINISHED first drawing plus the 2-4 word
   hook (draw-on begins from the next idea), and test t = 0, 0.3, 1.0 like every Short.
 - Deliver through the same path: final.mp4 + meta.json (`kind`, `style`, `engine: "stickman-video-director"`, `proven_by`, `recipe`),
   qc.py / validate.py, `make_drop.py`, log.json, stories.json (documentaries) and explainer/made/<id>/ (text files only).
+
+## Sound: every action makes the sound it would really make (Ashu, Dec 18 2026)
+Applies to every video (Shorts, Stickman, documentaries). Worked example: `explainer/made/20261218-stickman-alarm-sample/`
+(`sound.py`, `sound.md`).
+- **Spot first.** Before mixing, list every on-screen action with its time and the sound it would REALLY make: the object, its
+  material and the force (a hand slamming a plastic alarm clock = punch + plastic clack + wood thump of the nightstand; a lamp
+  falling = soft hit + metal base + glass bulb). Layer 2-3 recordings for big hits (impact + material + surface). Keep that spot
+  list in `made/<id>/sound.md`.
+- **Recordings first.** Use the free, licensed library bundled with stickman-video-director (890 files, 825 CC0: Kenney impacts,
+  punches, wood/glass/metal/plastic/cloth foley, swishes, boings, laughs, room tones, stingers, 31 music tracks). Clone it as in
+  "Stickman videos", then `node scripts/audio-library.mjs search <word>` / `list --kind music` and
+  `export --ids a,b,c --out $W/lib` (copies the files, their license evidence and CREDITS.md). Synthesize ONLY what has no
+  recording, modelled on the real source (see sound.py: mechanical alarm bell, snore, trumpet, air-rush whoosh). The
+  lib/sound.js beeps (pop, ding, blip, whoosh...) are small UI accents only, never stand-ins for real objects.
+- **Music that fits and reacts.** Choose a track whose mood fits the story (comedy: Fluffing a Duck, Monkeys Spinning Monkeys,
+  Sneaky Snitch, Merry Go; suspense: Decisions, Investigations; history: Teller of the Tales, Five Armies; or music_bed.py).
+  Duck it under big sound moments, cut it to a beat of silence right after the punchline hit, bring it back on the next beat.
+  Kevin MacLeod tracks are CC BY: put the credit line from CREDITS.md in the description.
+- **Check by numbers** (we cannot listen): measure every spotted event (0.25 s RMS from the mix); each key action must be
+  clearly audible (within ~10 dB of the loudest event; short library swishes need a longer synthesized air-rush under them);
+  then qc.py. vidIQ's sound-effect search is free, but its files cannot be downloaded in the sandbox.
 
 ## Get better every run (Ashu, Dec 5 2026)
 - Before building, read `explainer/lessons.md` and apply every lesson that fits this video.
