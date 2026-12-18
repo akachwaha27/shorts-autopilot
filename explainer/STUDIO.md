@@ -164,6 +164,39 @@ earn watch hours, so retention decides every choice.
 - Thumbnail: a `thumbnail` frame with 2-4 huge words and one clear subject in the film's look. Titles: 10 in
   proven shapes ("How X...", "Why X...", "The X That Y"), scored with tools/yt_skill/title.py, under 60 characters.
 
+## Stickman videos (Ashu, Dec 18 2026)
+Ashu added the **Stickman Video Director** skill (github.com/doorlessai/stickman-video-director, MIT): one Stickman Short EVERY day
+(its own scheduled task, "Zorbly Stickman Short", a 4th Short on top of the 3 explainer Shorts) and a Stickman documentary on
+**Monday, Wednesday and Friday** (the "Zorbly daily documentary" run, by the America/New_York date of the run; the other days keep
+the rotating documentary styles).
+- **Get it at run time, never vendor it**: `git clone -q --depth 1 https://github.com/doorlessai/stickman-video-director /home/claude/stickman-video-director`
+  (or `git pull`), then `cd .../skills/directing-stickman-videos && npm i --no-audit --no-fund && node scripts/autopilot.mjs doctor`.
+  Its assets are ~720 MB: never copy them, its scripts or its example art into this repo (made/<id>/ keeps only our small text files).
+- **Read** its `SKILL.md`, `references/mode-execution-boundaries.md` and the reference file(s) for the chosen style before planning;
+  its docs are partly Chinese, which is fine. Use its kits, checks and acceptance lists (style-check, caption-check, action review,
+  stroke-schedule check for B9, delivery checks). **Skip its user-approval stops** (unattended run, like the cinematic-film engine):
+  make the routine choices yourself, keep every visual and audio check, and never treat a test as publishing approval: Ashu's
+  Telegram Publish button is the gate.
+- **Allowed styles (Ashu, Dec 18 2026): A1-A10, B4, B5, B6, B8, B9, B10.** Not B1, B2, B3, B7.
+  - Free (default): **B9 Whiteboard** (pure code, `scripts/b9_sketch_kit.py`), **B10 Slice of Life** (local layered scenes),
+    **B5 Character Explainer** with an original stick host drawn in code, **B6** only with a bundled, reviewed character pack,
+    **B8 Greek Mythology** only for Greek-myth stories and only with exact poses from the bundled approved Olympian cast sheet.
+  - Paid generation (A1-A10 need a video model; B4 and any NEW B6/B8 art need an image model): use them only when a connected
+    generator (Fal, higgsfield, Everygen, vidIQ) ALREADY has enough credits for the whole video, with a quote first. Never buy
+    credits or enter payment details; never exceed the credits on hand; record `credits_used` in meta.json and the log row. If credits
+    are short, fall back to a free style rather than shipping a half-made video.
+  - Rotate: never the same Stickman style twice in a row within its kind (check the `style` of the last Stickman rows in log.json);
+    log style as `Stickman <ID> <name>` (e.g. `Stickman B9 Whiteboard`).
+- **Our rules still win on format and content**: Shorts are 9:16 1080x1920, 30-45 s, proven topic (1M+ views), Why/How title, hook
+  in the first 3 s, the comment question at the end; documentaries are 16:9 1920x1080, 20-25 min, proven story (10M+), chapters,
+  sources, the war/crime/disaster rules, and every gate in "Daily documentaries" (look sheet, script pre-flight, validate.py).
+  Voice: Kokoro via scripts/tts.py (free) unless the chosen style's own reference says no narration (B10 defaults to none: for a
+  documentary keep narration).
+- **Frame 0** (Shorts monetization rule A): B9 draws ideas stroke by stroke, so start on a FINISHED first drawing plus the 2-4 word
+  hook (draw-on begins from the next idea), and test t = 0, 0.3, 1.0 like every Short.
+- Deliver through the same path: final.mp4 + meta.json (`kind`, `style`, `engine: "stickman-video-director"`, `proven_by`, `recipe`),
+  qc.py / validate.py, `make_drop.py`, log.json, stories.json (documentaries) and explainer/made/<id>/ (text files only).
+
 ## Get better every run (Ashu, Dec 5 2026)
 - Before building, read `explainer/lessons.md` and apply every lesson that fits this video.
 - Check how the last videos did: in `archive/videos.json`, compare Zorbly's top 10 and bottom 10 public videos of your
