@@ -3655,6 +3655,76 @@
       },
       "uploaded_at": "2026-12-17T23:41:51.564358+00:00",
       "slot": "2026-12-19T00:15:00+00:00"
+    },
+    "2026-12-18-101": {
+      "topic": {
+        "title": "Why dirty bar soap still cleans your hands (Heinze & Yackovich, Epidemiology and Infection 1988: bars inoculated with E. coli and P. aeruginosa to ~4.4x10^5 CFU, about 70x the levels reported on used bars; 16 panelists washed normally; none had detectable test bacteria on their hands. Soap molecules: water-loving head, grease-loving tail; tails pull oil and the germs on it off skin into micelles that water rinses away)",
+        "format": "animated",
+        "angle": "Flat-Vector Science (bathroom-tile palette: sea-glass mint, lavender, peach, butter yellow, navy ink; cartoon germs, tadpole soap molecules; no neon)"
+      },
+      "package": {
+        "title": "Why Can't 70x Germs Get on Your Hands? \ud83e\uddfc",
+        "description": "Is dirty bar soap safe? In a 1988 study, bars loaded with 70 times the usual germs still left 16 people's hands free of them, because soap lifts germs off with the grease and lather.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #soap #germs #handwashing\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#soap",
+          "#germs",
+          "#handwashing"
+        ],
+        "tags": [
+          "is bar soap dirty",
+          "is dirty soap safe",
+          "does bar soap have germs",
+          "bar soap vs liquid soap",
+          "how does soap work",
+          "how soap kills germs",
+          "soap molecules",
+          "micelles",
+          "hand washing science",
+          "germs on soap",
+          "body facts",
+          "science explained",
+          "germs",
+          "hygiene facts",
+          "animated science"
+        ],
+        "category": "27",
+        "pinned_comment": "Bar soap or pump bottle: which one is grosser? \ud83e\uddfc",
+        "thumbnail_text": "GERMY SOAP",
+        "hook_text": "Your soap is crawling with germs. Even with seventy times more, your hands come out clean. Why?",
+        "primary_keyword": "",
+        "script": "Your soap is crawling with germs. Even with seventy times more, your hands come out clean. Why? In nineteen eighty-eight, scientists loaded bars with that many. Sixteen people washed with them. Not one hand picked the germs up. Soap molecules are tiny tadpoles. Heads love water. Tails hate it, and grab grease. Germs ride on your skin's grease. Tails rip the grease off and trap it in tiny bubbles. Water grabs the heads and flushes it away. The bar's germs? Stuck in that first lather. Gone too. So what's grosser: the bar, or the pump you touch with dirty hands?",
+        "key_facts": [
+          "1988 study (Heinze & Yackovich, Epidemiol. Infect. 101:135-142): bars inoculated to ~4.4x10^5 CFU of E. coli and P. aeruginosa, about 70 times the levels reported on used soap bars",
+          "16 panelists washed with the inoculated bars; none had detectable levels of either test bacterium on their hands",
+          "Soap molecules have a hydrophilic head and a hydrophobic (grease-loving) tail; they lift oil and dirt from skin and trap it in micelles that water rinses away (Yale Medicine, Live Science)",
+          "'Tadpole' is an analogy for the head-and-tail shape; the 'first lather' line is the simple explanation for why germs on the bar surface rinse away"
+        ],
+        "voice": "af_heart (speed 1.06)",
+        "format": "animated",
+        "style": "Flat-Vector Science (bathroom-tile palette: sea-glass mint, lavender, peach, butter yellow, navy ink; cartoon germs, tadpole soap molecules; no neon)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261217-soap-germs",
+      "redos": 0,
+      "updated": "2026-12-18T02:43:41.340217+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Flat-Vector Science (bathroom-tile palette: sea-glass mint, lavender, peach, butter yellow, navy ink; cartoon germs, tadpole soap molecules; no neon) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-18",
+        "name": "2026-12-18-101.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-18",
+        "name": "2026-12-18-101-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:01,920\nYour soap is crawling with germs.\n\n2\n00:00:02,320 --> 00:00:05,780\nEven with seventy times more, your hands come out clean. Why?\n\n3\n00:00:06,260 --> 00:00:09,330\nIn nineteen eighty-eight, scientists loaded bars with that many.\n\n4\n00:00:09,500 --> 00:00:11,070\nSixteen people washed with them.\n\n5\n00:00:12,070 --> 00:00:13,730\nNot one hand picked the germs up.\n\n6\n00:00:13,950 --> 00:00:16,020\nSoap molecules are tiny tadpoles.\n\n7\n00:00:16,650 --> 00:00:19,430\nHeads love water. Tails hate it, and grab grease.\n\n8\n00:00:20,020 --> 00:00:21,730\nGerms ride on your skin's grease.\n\n9\n00:00:22,320 --> 00:00:25,110\nTails rip the grease off and trap it in tiny bubbles.\n\n10\n00:00:25,250 --> 00:00:27,440\nWater grabs the heads and flushes it away.\n\n11\n00:00:28,210 --> 00:00:31,240\nThe bar's germs? Stuck in that first lather. Gone too.\n\n12\n00:00:32,120 --> 00:00:35,760\nSo what's grosser: the bar, or the pump you touch with dirty hands?\n\n",
+      "tg_msg": 1526
     }
   },
   "history": [
@@ -3733,7 +3803,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-12-17",
+  "cleanup_day": "2026-12-18",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -3980,9 +4050,10 @@
     "drop/20261216-cat-shower": "2026-12-17-101",
     "drop/20261217-napoleon-returns": "2026-12-17-102",
     "drop/20261217-cat-face": "2026-12-17-103",
-    "drop/20261217-math-taxi": "2026-12-17-104"
+    "drop/20261217-math-taxi": "2026-12-17-104",
+    "drop/20261217-soap-germs": "2026-12-18-101"
   },
-  "refs_day": "2026-12-17",
+  "refs_day": "2026-12-18",
   "carousel_day": "2026-12-13",
   "xpost_tries": {
     "2026-11-17-101": {
@@ -4068,7 +4139,8 @@
     "2026-12-01-101": "2026-12-17T02:49:37.009402+00:00",
     "2026-11-30-101": "2026-12-17T15:54:41.373348+00:00",
     "2026-11-30-102": "2026-12-17T15:56:01.358880+00:00",
-    "2026-11-29-103": "2026-12-17T23:41:47.693088+00:00"
+    "2026-11-29-103": "2026-12-17T23:41:47.693088+00:00",
+    "2026-11-29-102": "2026-12-18T02:45:19.064026+00:00"
   },
   "xpost_slots": {
     "2026-12-15": [
