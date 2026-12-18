@@ -3912,5 +3912,32 @@
   "drop": "drop/20261218-hollow-mask",
   "storyboard": "skipped (unattended run)",
   "sheet_id": "S162"
+ },
+ {
+  "date": "2026-12-18",
+  "id": "20261218-new-coke",
+  "kind": "short",
+  "style": "Data Storytelling (1985 soda-fountain paper palette: cream, cola-brown ink, cherry red and denim blue pencil leads, caramel, bottle green; generic cans, no logos; no neon)",
+  "topic": "New Coke (1985): Coca-Cola announced a new, sweeter formula on April 23, 1985, its first formula change in 99 years, after taste tests with nearly 200,000 consumers (Coca-Cola; History.com says 190,000 blind tests) in which people preferred it; Coke's lead over Pepsi had slipped for 15 straight years; hotline calls rose from 400 a day to 1,500 a day by June; some people hoarded the old drink: a San Antonio man bought $1,000 worth; a letter addressed to 'Chief Dodo, The Coca-Cola Company' was delivered to CEO Roberto Goizueta; protest signs in Atlanta read 'We want the real thing'; Pepsi gave its employees the day off and ran ads saying the other guy blinked (History.com); the original returned as Coca-Cola Classic on July 11, 1985, 79 days later (Coca-Cola).",
+  "title": "How Did New Coke Fail in Just 79 Days? 🥤",
+  "seconds": 40.9,
+  "words": 110,
+  "voice": "af_heart (speed 1.06)",
+  "proven_by": "Curious Wolf: The \"New Coke\" (Short, 2,461,764 views) https://www.youtube.com/watch?v=ZE9qpgwbF5E; also Our Future: Coca-Cola Tried to Beat Pepsi With 'New Coke' But It Backfired Horribly (Short, 1,872,463 views) https://www.youtube.com/watch?v=fvadGJTWBAo (vidIQ search, Dec 18 2026). Script, visuals and title are Zorbly's own.",
+  "recipe": "Story-bank one-liner + the channel's Why/How question shape: open on the paradox (a winner people hated) with the finished winning can at t=0; one chart per line; 'How Did X Fail in Just N Days?' (title.py 100); ends on a 'would you have hated it too?' comment question looping to the hook",
+  "first_frame": "A large, finished red soda can labelled NEW with a gold '1st' rosette, centred on cream chart paper inside a field of 200 blue taster dots (1 dot = 1,000 people), red pencil hovering, with 'THE WINNER?' at full size above",
+  "hook": "Why would you hate a soda that won almost 200,000 taste tests?",
+  "hook_score": 56,
+  "title_score": 100,
+  "qc": "QC PASS (short, 40.9s): -16.0 LUFS, true peak -3.6 dBTP, frozen 0.0%, sentence pauses 0.13-0.94s stdev 0.27",
+  "loudness": "-16.0 LUFS / -3.6 dBTP (measured, not heard)",
+  "style_sample": null,
+  "engine": "canvas harness + Lemo-Opuscar dataviz engine (MIT)",
+  "music": "Jaunty Gumption - Kevin MacLeod (CC BY 4.0)",
+  "sound": "library recordings (CC0) spotted in sound.md + harness accents",
+  "drop": "drop/20261218-new-coke",
+  "storyboard": "skipped (unattended run)",
+  "sheet_id": null,
+  "notes": "12:37 ET story-bank slot: New Coke, the last bank item (the Dec 13 New Coke 3D sample was an unpublished test). The story bank is now empty: refill it with proven stories."
  }
 ]
