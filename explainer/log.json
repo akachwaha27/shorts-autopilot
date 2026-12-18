@@ -3889,5 +3889,28 @@
   "drop": "drop/20261218-american-revolution",
   "storyboard": "skipped (unattended run)",
   "notes": "7 chapters, 483 scenes; new flat-vector restyle of the Napoleon kit; 3 subagents wrote ch2-7; vidIQ had 1 credit, so the reference transcript was not read (view count from outlierkit.com)"
+ },
+ {
+  "date": "2026-12-18",
+  "id": "20261218-hollow-mask",
+  "kind": "short",
+  "style": "Copperplate Engraving (plaster-cast gallery palette: oxblood, slate, sage, ochre walls; cream plaster mask; aged brass; no neon)",
+  "topic": "Why can't you see that a hollow mask is hollow? (hollow-face illusion: a concave mask looks like a normal convex face; top-down knowledge that faces are convex overrides shading and two-eye stereo depth cues (Gregory, The Intelligent Eye, 1970; Wikipedia: Hollow-Face illusion); you see it even when you know it's hollow; a rotating hollow mask appears to turn the opposite way and its eyes seem to follow you (Discover, 'The Hollow Mask Illusion: Beyond Charlie Chaplin'); Hill & Johnston, Perception 2007 36(2):199-223: ambiguous data plus a general convexity bias, strengthened by familiar upright orientation, so an upside-down hollow face fools you less)",
+  "title": "Why Can't You See This Mask Is Hollow? 🎭",
+  "seconds": 38.6,
+  "words": 110,
+  "voice": "am_michael (speed 1.06)",
+  "proven_by": "Zack D. Films: How The Hollow Mask Illusion Works (6,154,801 views in 2.3 days, published 2026-12-15) https://www.youtube.com/watch?v=MCgVP8OKo5c. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zack D. Films 'The Question' Shorts (6.1M hollow mask, 6.1M moms finding things this week): plain Why/How body-brain question; Zorbly's 'Why can't you...' + 'you' shape (title.py 94); new angle on the subject: spin direction, eyes that follow, upside-down weakness; ends on a which-way-is-it-spinning comment question looping to the spinning hook mask",
+  "first_frame": "A large, finished engraved plaster mask (its hollow side, which reads as a face) on a brass rod and plinth in an oxblood gallery, swaying and glancing around, with 'IT'S INSIDE OUT' at full size above",
+  "hook": "Why won't your brain let you see this mask is hollow?",
+  "hook_score": 46,
+  "title_score": 94,
+  "qc": "QC PASS (short, 38.6s): -16.1 LUFS, true peak -2.8 dBTP, frozen 0.0%, sentence pauses 0.08-0.96s stdev 0.29",
+  "loudness": "-16.1 LUFS / -2.8 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop": "drop/20261218-hollow-mask",
+  "storyboard": "skipped (unattended run)",
+  "sheet_id": "S162"
  }
 ]
