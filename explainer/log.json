@@ -3939,5 +3939,24 @@
   "storyboard": "skipped (unattended run)",
   "sheet_id": null,
   "notes": "12:37 ET story-bank slot: New Coke, the last bank item (the Dec 13 New Coke 3D sample was an unpublished test). The story bank is now empty: refill it with proven stories."
+ },
+ {
+  "date": "2026-12-18",
+  "id": "20261218-stickman-pickle-jar",
+  "kind": "short",
+  "style": "Stickman Wordless Comedy",
+  "engine": "zorbly-stickman",
+  "topic": "me vs a pickle jar that won't open (wordless physical comedy)",
+  "title": "me vs a pickle jar: 5 tries, 0 wins 🥒",
+  "seconds": 16.0,
+  "words": 0,
+  "proven_by": "nobody sausage 'trying to open a jar..' 7.18M https://www.youtube.com/shorts/pNkb3C5F2Wg; Son Siblings 'Anime vs The Unbreakable Jar' 13.2M https://www.youtube.com/shorts/seykD-ds48Y (vidIQ, Dec 18 2026)",
+  "recipe": "me vs <everyday object>; 5 escalating attempts; mid-point body-spin gag; jar wins (lid bonks him, re-seals); knuckle-crack loop",
+  "retention_plan": "0 s glare + badge (open loop: will it open?); new shot every 1-2 s (10 setups); mid-point reward 7.6-8.75 s spin (48-55%); 11.5 slam + lid at lens; reward for finishing: lid bonks him and screws itself shut at 14.3 + silence beat; last 1 s = knuckle crack of 0 s (seamless loop)",
+  "sound": "library foley for every action (Kenney/Owlish/rubberduck/bart/joedeshon/supergeek CC0) + synth knuckle pops, strain, steam, spoon snap, vacuum pop, spin whooshes, lid threads; music Monkeys Spinning Monkeys (CC BY) ducked/out on slam/silent after final click; all key events within 10 dB of the SLAM",
+  "title_score": 100,
+  "credits_used": 0,
+  "qc": "QC PASS (short, 16.0s) -16.0 LUFS, -3.5 dBTP, frozen 0.0%",
+  "drop": "drop/20261218-stickman-pickle-jar"
  }
 ]
