@@ -1,5 +1,5 @@
 {
-  "tg_offset": 40455562,
+  "tg_offset": 40455563,
   "batches": {
     "2026-10-22": {
       "topics": [
@@ -3975,12 +3975,12 @@
         "format": "animated",
         "style": "Data Storytelling (1985 soda-fountain paper palette: cream, cola-brown ink, cherry red and denim blue pencil leads, caramel, bottle green; generic cans, no logos; no neon)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261218-new-coke",
       "redos": 0,
-      "updated": "2026-12-18T18:56:33.016448+00:00",
+      "updated": "2026-12-18T23:26:13.168997+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Data Storytelling (1985 soda-fountain paper palette: cream, cola-brown ink, cherry red and denim blue pencil leads, caramel, bottle green; generic cans, no logos; no neon) style). Voice: Kokoro text-to-speech."
       ],
@@ -3995,7 +3995,117 @@
         "name": "2026-12-18-104-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:04,250\nWhy would you hate a soda that won almost 200,000 taste tests?\n\n2\n00:00:04,820 --> 00:00:07,670\nIt's 1985, and Pepsi keeps catching up.\n\n3\n00:00:07,800 --> 00:00:11,960\nSo Coca-Cola swaps its ninety-nine-year-old recipe for a sweeter one.\n\n4\n00:00:12,530 --> 00:00:14,500\nIn blind tests, people preferred it.\n\n5\n00:00:15,440 --> 00:00:16,470\nThen they found out.\n\n6\n00:00:16,680 --> 00:00:20,680\nCalls to Coke's hotline jumped from four hundred a day to fifteen hundred.\n\n7\n00:00:20,830 --> 00:00:25,090\nOne man in San Antonio spent a thousand dollars hoarding the old stuff.\n\n8\n00:00:25,730 --> 00:00:28,430\nA letter to \"Chief Dodo\" actually reached the boss.\n\n9\n00:00:28,620 --> 00:00:30,880\nAnd Pepsi? It gave its workers the day off.\n\n10\n00:00:31,180 --> 00:00:33,950\nSeventy-nine days later, the old Coke came back.\n\n11\n00:00:34,740 --> 00:00:37,470\nNobody wanted a better taste. They wanted their Coke.\n\n12\n00:00:37,640 --> 00:00:39,900\nSo would you have hated it too? Tell me below.\n\n",
-      "tg_msg": 1537
+      "tg_msg": 1537,
+      "approved_by": "auto",
+      "description_full": "Why did America hate New Coke, the sweeter Coca-Cola that won almost 200,000 taste tests in 1985, so much that the old recipe came back 79 days later?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #newcoke #history #cocacola\n\nMusic: \"Jaunty Gumption\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: Kenney, OwlishMedia, StarNinjas, artisticdude (CC0).\nSources: https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever | https://www.history.com/news/why-coca-cola-new-coke-flopped\nAnimated in the Data Storytelling style.\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #newcoke #history #cocacola\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Data Storytelling (1985 soda-fountain paper palette: cream, cola-brown ink, cherry red and denim blue pencil leads, caramel, bottle green; generic cans, no logos; no neon) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/o9y1eL6XPUo",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-18T23:26:13.169012+00:00",
+      "slot": "2026-12-20T00:15:00+00:00"
+    },
+    "2026-12-18-105": {
+      "topic": {
+        "title": "me vs a pickle jar that won't open (wordless physical comedy): twist, hot tap (jar squirts out like soap), wooden spoon (snaps), twisting so hard he spins, slam pops the lid, the lid bonks him and screws itself back on; he cracks his knuckles again (loop)",
+        "format": "animated",
+        "angle": "Stickman Wordless Comedy"
+      },
+      "package": {
+        "title": "me vs a pickle jar: 5 tries, 0 wins \ud83e\udd52",
+        "description": "When the pickle jar won't open no matter what you try: hot water, a spoon, pure spinning rage... and the jar still wins.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: Kenney, OwlishMedia, rubberduck, artisticdude, bart, EZduzziteh, joedeshon, supergeek (CC0).\n\n#shorts #stickman #relatable #funny\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#stickman",
+          "#relatable",
+          "#funny"
+        ],
+        "tags": [
+          "pickle jar",
+          "jar won't open",
+          "opening a jar",
+          "stickman animation",
+          "stickman comedy",
+          "funny animation",
+          "relatable",
+          "relatable animation",
+          "me vs",
+          "kitchen fail",
+          "animation memes",
+          "wordless animation",
+          "zorbly"
+        ],
+        "category": "23",
+        "pinned_comment": "What's YOUR trick for a jar that won't open? \ud83e\udd52\ud83d\udc47",
+        "thumbnail_text": "5 TRIES",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "(wordless) badge: me vs a pickle jar",
+        "key_facts": [
+          "Original wordless stickman comedy; no narration, no captions."
+        ],
+        "voice": "Kokoro",
+        "format": "animated",
+        "style": "Stickman Wordless Comedy"
+      },
+      "status": "published",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261218-stickman-pickle-jar",
+      "redos": 0,
+      "updated": "2026-12-18T23:26:54.086566+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-18",
+        "name": "2026-12-18-105.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-18",
+        "name": "2026-12-18-105-thumb.jpg"
+      },
+      "srt": null,
+      "tg_msg": 1541,
+      "approved_by": "you",
+      "publish_now": false,
+      "description_full": "When the pickle jar won't open no matter what you try: hot water, a spoon, pure spinning rage... and the jar still wins.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: Kenney, OwlishMedia, rubberduck, artisticdude, bart, EZduzziteh, joedeshon, supergeek (CC0).\n\n#shorts #stickman #relatable #funny\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #stickman #relatable #funny\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review and approved by the channel owner.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/a8DYMMAPmIs",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-18T23:26:54.086586+00:00",
+      "slot": "2026-12-20T02:15:00+00:00"
     }
   },
   "history": [
@@ -4325,7 +4435,8 @@
     "drop/20261217-soap-germs": "2026-12-18-101",
     "drop/20261218-american-revolution": "2026-12-18-102",
     "drop/20261218-hollow-mask": "2026-12-18-103",
-    "drop/20261218-new-coke": "2026-12-18-104"
+    "drop/20261218-new-coke": "2026-12-18-104",
+    "drop/20261218-stickman-pickle-jar": "2026-12-18-105"
   },
   "refs_day": "2026-12-18",
   "carousel_day": "2026-12-13",
@@ -4430,7 +4541,8 @@
     "2026-10-31-105": "file missing: Command '['gh', 'release', 'download', 'videos-2026-10-31', '-p', '2026-10-31-10",
     "2026-10-29-103": "file missing: Command '['gh', 'release', 'download', 'videos-2026-10-29', '-p', '2026-10-29-10",
     "2026-11-07-101": "file missing: Command '['gh', 'release', 'download', 'videos-2026-11-07', '-p', '2026-11-07-10",
-    "2026-11-09-103": "2026-12-18T18:58:19.118315+00:00"
+    "2026-11-09-103": "2026-12-18T18:58:19.118315+00:00",
+    "2026-11-28-103": "2026-12-18T23:28:02.744258+00:00"
   },
   "xpost_slots": {
     "2026-12-16": [
