@@ -1,0 +1,486 @@
+[
+ {
+  "s": 0.25,
+  "e": 1.92,
+  "text": "Your soap is crawling with germs.",
+  "words": [
+   [
+    "your",
+    0.25
+   ],
+   [
+    "soap",
+    0.5
+   ],
+   [
+    "is",
+    0.75
+   ],
+   [
+    "crawling",
+    0.87
+   ],
+   [
+    "with",
+    1.37
+   ],
+   [
+    "germs",
+    1.61
+   ]
+  ]
+ },
+ {
+  "s": 2.32,
+  "e": 5.78,
+  "text": "Even with seventy times more, your hands come out clean. Why?",
+  "words": [
+   [
+    "even",
+    2.32
+   ],
+   [
+    "with",
+    2.61
+   ],
+   [
+    "seventy",
+    2.9
+   ],
+   [
+    "times",
+    3.4
+   ],
+   [
+    "more",
+    3.76
+   ],
+   [
+    "your",
+    4.05
+   ],
+   [
+    "hands",
+    4.34
+   ],
+   [
+    "come",
+    4.7
+   ],
+   [
+    "out",
+    4.99
+   ],
+   [
+    "clean",
+    5.2
+   ],
+   [
+    "why",
+    5.56
+   ]
+  ]
+ },
+ {
+  "s": 6.26,
+  "e": 9.33,
+  "text": "In nineteen eighty-eight, scientists loaded bars with that many.",
+  "words": [
+   [
+    "in",
+    6.26
+   ],
+   [
+    "nineteen",
+    6.37
+   ],
+   [
+    "eightyeight",
+    6.84
+   ],
+   [
+    "scientists",
+    7.48
+   ],
+   [
+    "loaded",
+    8.06
+   ],
+   [
+    "bars",
+    8.41
+   ],
+   [
+    "with",
+    8.64
+   ],
+   [
+    "that",
+    8.87
+   ],
+   [
+    "many",
+    9.1
+   ]
+  ]
+ },
+ {
+  "s": 9.5,
+  "e": 11.07,
+  "text": "Sixteen people washed with them.",
+  "words": [
+   [
+    "sixteen",
+    9.5
+   ],
+   [
+    "people",
+    9.91
+   ],
+   [
+    "washed",
+    10.26
+   ],
+   [
+    "with",
+    10.61
+   ],
+   [
+    "them",
+    10.84
+   ]
+  ]
+ },
+ {
+  "s": 12.07,
+  "e": 13.73,
+  "text": "Not one hand picked the germs up.",
+  "words": [
+   [
+    "not",
+    12.07
+   ],
+   [
+    "one",
+    12.26
+   ],
+   [
+    "hand",
+    12.45
+   ],
+   [
+    "picked",
+    12.71
+   ],
+   [
+    "the",
+    13.09
+   ],
+   [
+    "germs",
+    13.28
+   ],
+   [
+    "up",
+    13.6
+   ]
+  ]
+ },
+ {
+  "s": 13.95,
+  "e": 16.02,
+  "text": "Soap molecules are tiny tadpoles.",
+  "words": [
+   [
+    "soap",
+    13.95
+   ],
+   [
+    "molecules",
+    14.25
+   ],
+   [
+    "are",
+    14.91
+   ],
+   [
+    "tiny",
+    15.13
+   ],
+   [
+    "tadpoles",
+    15.43
+   ]
+  ]
+ },
+ {
+  "s": 16.65,
+  "e": 19.43,
+  "text": "Heads love water. Tails hate it, and grab grease.",
+  "words": [
+   [
+    "heads",
+    16.65
+   ],
+   [
+    "love",
+    17.01
+   ],
+   [
+    "water",
+    17.31
+   ],
+   [
+    "tails",
+    17.67
+   ],
+   [
+    "hate",
+    18.04
+   ],
+   [
+    "it",
+    18.33
+   ],
+   [
+    "and",
+    18.48
+   ],
+   [
+    "grab",
+    18.7
+   ],
+   [
+    "grease",
+    18.99
+   ]
+  ]
+ },
+ {
+  "s": 20.02,
+  "e": 21.73,
+  "text": "Germs ride on your skin's grease.",
+  "words": [
+   [
+    "germs",
+    20.02
+   ],
+   [
+    "ride",
+    20.35
+   ],
+   [
+    "on",
+    20.61
+   ],
+   [
+    "your",
+    20.74
+   ],
+   [
+    "skins",
+    21.01
+   ],
+   [
+    "grease",
+    21.34
+   ]
+  ]
+ },
+ {
+  "s": 22.32,
+  "e": 25.11,
+  "text": "Tails rip the grease off and trap it in tiny bubbles.",
+  "words": [
+   [
+    "tails",
+    22.32
+   ],
+   [
+    "rip",
+    22.66
+   ],
+   [
+    "the",
+    22.85
+   ],
+   [
+    "grease",
+    23.05
+   ],
+   [
+    "off",
+    23.45
+   ],
+   [
+    "and",
+    23.65
+   ],
+   [
+    "trap",
+    23.85
+   ],
+   [
+    "it",
+    24.12
+   ],
+   [
+    "in",
+    24.25
+   ],
+   [
+    "tiny",
+    24.38
+   ],
+   [
+    "bubbles",
+    24.65
+   ]
+  ]
+ },
+ {
+  "s": 25.25,
+  "e": 27.44,
+  "text": "Water grabs the heads and flushes it away.",
+  "words": [
+   [
+    "water",
+    25.25
+   ],
+   [
+    "grabs",
+    25.57
+   ],
+   [
+    "the",
+    25.89
+   ],
+   [
+    "heads",
+    26.09
+   ],
+   [
+    "and",
+    26.41
+   ],
+   [
+    "flushes",
+    26.6
+   ],
+   [
+    "it",
+    27.05
+   ],
+   [
+    "away",
+    27.18
+   ]
+  ]
+ },
+ {
+  "s": 28.21,
+  "e": 31.24,
+  "text": "The bar's germs? Stuck in that first lather. Gone too.",
+  "words": [
+   [
+    "the",
+    28.21
+   ],
+   [
+    "bars",
+    28.43
+   ],
+   [
+    "germs",
+    28.73
+   ],
+   [
+    "stuck",
+    29.1
+   ],
+   [
+    "in",
+    29.47
+   ],
+   [
+    "that",
+    29.61
+   ],
+   [
+    "first",
+    29.91
+   ],
+   [
+    "lather",
+    30.28
+   ],
+   [
+    "gone",
+    30.72
+   ],
+   [
+    "too",
+    31.02
+   ]
+  ]
+ },
+ {
+  "s": 32.12,
+  "e": 35.76,
+  "text": "So what's grosser: the bar, or the pump you touch with dirty hands?",
+  "words": [
+   [
+    "so",
+    32.12
+   ],
+   [
+    "whats",
+    32.26
+   ],
+   [
+    "grosser",
+    32.62
+   ],
+   [
+    "the",
+    33.12
+   ],
+   [
+    "bar",
+    33.33
+   ],
+   [
+    "or",
+    33.55
+   ],
+   [
+    "the",
+    33.69
+   ],
+   [
+    "pump",
+    33.9
+   ],
+   [
+    "you",
+    34.19
+   ],
+   [
+    "touch",
+    34.4
+   ],
+   [
+    "with",
+    34.76
+   ],
+   [
+    "dirty",
+    35.04
+   ],
+   [
+    "hands",
+    35.4
+   ]
+  ]
+ }
+]

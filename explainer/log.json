@@ -3840,5 +3840,28 @@
   "style_sample": null,
   "drop": "drop/20261217-math-taxi",
   "storyboard": "skipped (unattended run)"
+ },
+ {
+  "date": "2026-12-17",
+  "id": "20261217-soap-germs",
+  "kind": "short",
+  "style": "Flat-Vector Science (bathroom-tile palette: sea-glass mint, lavender, peach, butter yellow, navy ink; cartoon germs, tadpole soap molecules; no neon)",
+  "topic": "Why dirty bar soap still cleans your hands (Heinze & Yackovich, Epidemiology and Infection 1988: bars inoculated with E. coli and P. aeruginosa to ~4.4x10^5 CFU, about 70x the levels reported on used bars; 16 panelists washed normally; none had detectable test bacteria on their hands. Soap molecules: water-loving head, grease-loving tail; tails pull oil and the germs on it off skin into micelles that water rinses away)",
+  "title": "Why Can't 70x Germs Get on Your Hands? 🧼",
+  "seconds": 36.8,
+  "words": 100,
+  "voice": "af_heart (speed 1.06)",
+  "proven_by": "Zack D. Films: Why Dirty Soap Still Cleans Your Hands (zi__hgwsAhU, 5,489,009 views in 3.3 days, content/reference_signals.json Dec 17 2026). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's best body Shorts + Zack D 'The Question' shape: gross-but-true everyday object at t=0, a real study with two numbers (70x, 16 people), one mechanism with a mascot (tadpole molecule), yellow word-synced captions, 'Why Can't 70x...' question title with a number and 'your', ends on a this-or-that comment question",
+  "first_frame": "A huge finished peach bar of soap on a lavender dish, covered edge to edge in wiggling green and purple cartoon germs, '70× THE GERMS?' at full size above; germs blink, wobble and the camera pushes from frame 0",
+  "hook": "Your soap is crawling with germs. Even with seventy times more, your hands come out clean. Why?",
+  "hook_score": 57,
+  "title_score": 100,
+  "qc": "QC PASS (short, 36.8s): -16.2 LUFS, true peak -3.4 dBTP, frozen 0.0%, sentence pauses 0.14-1.00s stdev 0.27",
+  "loudness": "-16.2 LUFS / -3.4 dBTP (measured, not heard)",
+  "style_sample": null,
+  "drop": "drop/20261217-soap-germs",
+  "storyboard": "skipped (unattended run)",
+  "sheet_id": "S161"
  }
 ]
