@@ -3863,5 +3863,31 @@
   "drop": "drop/20261217-soap-germs",
   "storyboard": "skipped (unattended run)",
   "sheet_id": "S161"
+ },
+ {
+  "date": "2026-12-18",
+  "id": "20261218-american-revolution",
+  "kind": "long",
+  "format": "story",
+  "style": "Flat-Vector Science (colonial print palette: Continental blue and buff vs redcoat red)",
+  "topic": "The American Revolution 1754-1783, framed by the Boston Tea Party paradox (the Tea Act made the tea cheaper, tax and all): Jumonville 1754, Seven Years' War debt, Proclamation Line, Stamp Act and repeal, Declaratory Act, Townshend Acts, Boston Massacre and Adams' defence, Tea Act and Tea Party, Intolerable Acts, First Continental Congress, Revere/Dawes/Prescott, Lexington and Concord, Washington chosen, Bunker Hill, Olive Branch, Knox's guns, Common Sense, the Declaration, New York 1776, Paine's Crisis, Trenton, Princeton, Saratoga, the French alliance, Valley Forge, von Steuben, Charleston, Arnold, Yorktown, Treaty of Paris, Washington resigns",
+  "title": "How 342 Chests of Tea Started the American Revolution",
+  "seconds": 1384.1,
+  "words": 3320,
+  "voice": "bm_george (speed 1.05)",
+  "proven_by": "OverSimplified: The American Revolution - OverSimplified (Part 1) (64.0M views, outlierkit.com Dec 17 2026) https://www.youtube.com/watch?v=gzALIXcY4pg",
+  "recipe": "OverSimplified-style history format with our own script and a new flat-vector colonial look: the strangest true moment finished at t=0 (342 chests of the CHEAPEST tea dumped), left as an open question and paid off in the last minute (it was never about the price), a new picture every ~2.6 s, subscribe ask inside the Knox cannon joke at the midpoint, every chapter ends on a turn, last line points to the French Revolution film",
+  "first_frame": "Finished flat-vector Boston harbour at night: a man holding a tea chest overhead, chests falling into the sea, a British ship, 'THE CHEAPEST TEA IN AMERICA' on screen",
+  "hook": "On the night of December 16th, 1773, a crowd of men climbed onto three ships in Boston harbour, and threw 342 chests of tea into the sea.",
+  "hook_score": 40,
+  "title_score": 98,
+  "thumbnail_text": "TOO CHEAP?",
+  "validate": "VALIDATE PASS (long, 1384.1s)",
+  "qc": "QC PASS (long, 1384.1s): -15.9 LUFS, true peak -1.5 dBTP; every chapter 0.0% frozen",
+  "loudness": "-15.9 LUFS / -1.5 dBTP (measured, not heard)",
+  "style_sample": "None",
+  "drop": "drop/20261218-american-revolution",
+  "storyboard": "skipped (unattended run)",
+  "notes": "7 chapters, 483 scenes; new flat-vector restyle of the Napoleon kit; 3 subagents wrote ch2-7; vidIQ had 1 credit, so the reference transcript was not read (view count from outlierkit.com)"
  }
 ]
