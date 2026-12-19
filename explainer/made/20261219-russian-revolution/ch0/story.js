@@ -1,0 +1,15 @@
+PH = __PH__; DURATION = 24;
+const CASTA = ['nicholas', 'nicholascrown', 'nicholasyoung', 'alexandra', 'alexei', 'rasputin', 'lenin', 'leninyoung', 'leninwig', 'trotsky', 'kerensky', 'kornilov'];
+const CASTB = ['marx', 'gapon', 'kaiser', 'german', 'japanese', 'alex3', 'stolypin', 'krupskaya', 'yusupov', 'churchill', 'minister', 'sasha'];
+const CASTC = ['peasant1', 'peasant2', 'baba', 'baba2', 'worker1', 'worker2', 'worker3', 'womanw', 'rsoldier', 'rsoldier2', 'rofficer', 'cadet', 'wsoldier', 'rsailor', 'redguard', 'duchess'];
+const row = (ctx, list, y, s) => list.forEach((w, i) => { man(ctx, w, 100 + i * (1720 / (list.length - 1)), y, s, { armR: i % 3 ? 'talk' : 'point', mouth: 'talk' }); txt(ctx, w, 100 + i * (1720 / (list.length - 1)), y + 30, 22); });
+sc(0, (ctx, t) => { winter(ctx, t, { flakes: 20 }); row(ctx, CASTA, 1000, 0.95); });
+sc(3, (ctx, t) => { day(ctx, t, { sky: '#C9B9A6', floor: C.greenL }); row(ctx, CASTB, 1000, 0.95); });
+sc(6, (ctx, t) => { set(ctx, '#D9C9AA', '#A88B6A'); row(ctx, CASTC, 1000, 0.75); });
+sc(9, (ctx, t) => { winter(ctx, t, { flakes: 30 }); winterPalace(ctx, 960, 760, 0.9, { flag: 'rus' }); train(ctx, 1500, 1040, 0.45, { sealed: true, label: 'ZURICH', v: 1 }); armouredCar(ctx, 300, 1040, 0.5); });
+sc(12, (ctx, t) => { day(ctx, t, { sky: '#A9BFC2' }); sea(ctx, 700, t); cruiser(ctx, 700, 820, 0.8, { name: 'AURORA', flag: 'rus', flash: 0.8 }); fishingBoat(ctx, 1550, 900, 0.7); izba(ctx, 1600, 600, 0.5); });
+sc(15, (ctx, t) => { set(ctx, '#E8DCC2', '#9C7B5A'); giftSet(ctx, 400, 600, 0.9); samovar(ctx, 900, 600, 0.9); eagle(ctx, 1300, 350, 0.9); icon(ctx, 1650, 420, 1); telegram(ctx, 700, 850, 700, 'THE LITTLE ONE|WILL NOT DIE', 1); ticket(ctx, 1450, 850, 0.8, 'TOILET', C.goldL, 'ONE VISIT'); calPage(ctx, 1750, 820, 0.5, 'OCTOBER', 25); protest(ctx, 200, 820, 0.8, 'BREAD!'); });
+sc(18, (ctx, t, lt, s) => { mapShot(ctx, lt, s, 'empire', 'europe14', { fill: Object.assign(EMP(), ENEMIES14, { jpn: C.navy }), labels: [[60, 60, 'RUSSIAN EMPIRE', 70]] }, (cam) => { mapRoute(ctx, cam, TRAINROUTE, lt / 3); }); });
+sc(21, (ctx, t, lt) => { factory(ctx, 500, 900, 0.8); tauride(ctx, 1300, 900, 0.6); bed(ctx, 900, 1040, 0.6); rpole(ctx, 1800, 1000, 0.6, 'red'); cakes(ctx, 1500, 1040, 0.6); bottle(ctx, 100, 1040, 0.8); filmCam(ctx, 250, 1040, 0.7); big(ctx, 'ONE SIXTH', 960, 200, 160, 1); chip(ctx, 'PETROGRAD, 1917'); tag(ctx, 'THE TSAR', 1500, 300); stamp(ctx, 'ABDICATED', 1500, 480, 1); });
+chapterOpen(1, 'The Germ|on the Train', '1917', { at: 23.5 });
+kitExport({});

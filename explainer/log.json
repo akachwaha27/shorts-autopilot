@@ -3984,5 +3984,62 @@
   "retention_plan": "open loop at 0 s (why only 2 arms? a fish is to blame) closed at 34-37 s; new picture every 1-2.6 s with word punches; mid-point reward 'SAME FISH' hit + music silence at 18.3 s (49%), bigger twist (robot third thumb, 98%) at 27-34 s; loop: last 0.55 s snaps back to the four-armed hook frame",
   "sheet_id": null,
   "note": "no storyboard step (unattended run); 19:37 slot -> body/animal; sheet row S001 (train tracks) not used (not animal/body lane); script 108 words per the monetization rule (85-110), preflight_script's 110-135 budget FAIL overridden; hookscore stayed 43 after 10 rewrites (best of them kept)"
+ },
+ {
+  "date": "2026-12-19",
+  "id": "20261219-russian-revolution",
+  "kind": "long",
+  "style": "Watercolor Brush (ink and wash, winter Petrograd palette: imperial green and gold vs revolution red)",
+  "topic": "The Russian Revolution 1894-1918, framed by Lenin's sealed train of April 1917 (Germany sends its enemy's most dangerous man home; Churchill's 'plague germ'): the empire and serfdom, Alexander II and III, Nicholas II, Khodynka, Lenin's brother, Marx, Bolsheviks vs Mensheviks, Russo-Japanese War, Dogger Bank, Tsushima, Bloody Sunday, 1905 and the Duma, Alexei and Rasputin, WW1, Tannenberg, Nicholas in command, Rasputin's killing, February 1917, abdication, dual power, the sealed train, April Theses, July Days, Kornilov, October 1917, Winter Palace, Constituent Assembly, Brest-Litovsk, the Romanovs, the Kaiser's fall",
+  "title": "How 1 Train Started the Russian Revolution",
+  "seconds": 1363.1,
+  "words": 3304,
+  "proven_by": "OverSimplified: The Russian Revolution - OverSimplified (Part 1) (49,757,608 views, vidIQ Dec 19 2026) https://www.youtube.com/watch?v=Cqbleas1mmo",
+  "recipe": "OverSimplified-style history format with our own script in a new ink-and-watercolour look: the strangest true moment finished at t=0 (Germany sends its enemy's most dangerous man home in a sealed train), the question left open and paid off in the last minute (the Kaiser caught the germ too, 1 year and 2 days later), a new picture every ~3 s, subscribe ask at the midpoint tied to the train gag, every chapter ends on a turn, last line points to the Cold War film; title shape copies our 'How 1 Banknote Caught the King of France'",
+  "chapters": [
+   [
+    0,
+    "Germany sends its enemy a train"
+   ],
+   [
+    59.18,
+    "Chapter 1: The Germ on the Train"
+   ],
+   [
+    198.37,
+    "Chapter 2: The Angry Brother"
+   ],
+   [
+    387.93,
+    "Chapter 3: A Short Victorious War"
+   ],
+   [
+    564.33,
+    "Chapter 4: The Holy Man and the Great War"
+   ],
+   [
+    762.43,
+    "Chapter 5: Five Days in February"
+   ],
+   [
+    950.07,
+    "Chapter 6: The Sealed Train"
+   ],
+   [
+    1149.77,
+    "Chapter 7: The October Revolution in November"
+   ]
+  ],
+  "qc": "QC PASS (long, 1363.1s): -15.9 LUFS, true peak -1.4 dBTP, frozen 0.5%, sentence pauses 0.08-4.12s stdev 0.59",
+  "validate": "VALIDATE PASS (long, 1363.1s)",
+  "loudness": "-15.9 LUFS / -1.4 dBTP (measured, not heard)",
+  "engine": "canvas harness, 7 chapter films on one kit (kit_a-e + new kit_g Russian props; ink-and-watercolour S())",
+  "voice": "Kokoro bm_george 1.05",
+  "music": "music_bed.py (serious/tense/curious)",
+  "title_score": 98,
+  "thumbnail_text": "SENT BY HIS ENEMY",
+  "retention_plan": "open loop at 0 s (Germany sends its enemy's most dangerous man home in a sealed train: did the plan work?) closed in the last 90 s (the Kaiser fell 1 year + 2 days later); new picture every ~3 s; each chapter opens and closes its own loop and ends on a turn; subscribe ask at the midpoint (ch5, train gag); film's biggest peak in ch7 payoff; last seconds: sealed train leaving with NEXT: PART 2",
+  "drop": "drop/20261219-russian-revolution",
+  "note": "no storyboard step (unattended run); not a Stickman day (Saturday); chapters 2-7 written by subagents from the kit, LOOK.md, BRIEF.md and SHOTS.md; Lemo watercolor STYLE.md fetch was blocked, look written from our own code"
  }
 ]

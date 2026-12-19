@@ -29,7 +29,8 @@ LEMO_CFG = json.load(open(LEMO_FILE)) if os.path.exists(LEMO_FILE) else {"share"
 LEMO = LEMO_CFG.get("styles", {})
 LEMO_SHARE = float(LEMO_CFG.get("share", 0.5))
 # AK_ Removed by Ashu (Dec 5 2026): Kawaii Anime, Synthwave Outrun and every neon look (neon signs at night included).
-BANNED = {"Kawaii Anime", "kawaii-anime", "Synthwave Outrun", "Neon Sign at Night"}
+# AK_ Removed by Ashu (Dec 19 2026): 16-Bit Pixel Odyssey.
+BANNED = {"Kawaii Anime", "kawaii-anime", "Synthwave Outrun", "Neon Sign at Night", "16-Bit Pixel Odyssey"}
 for _b in BANNED:
     STYLES.pop(_b, None)
     LEMO.pop(_b, None)

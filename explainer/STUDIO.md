@@ -48,7 +48,7 @@ YouTube and Instagram. Judge every choice (topic, first frame, style, title, end
   near-duplicates.
 - Meta: Reels go to Instagram and Facebook automatically; Facebook Stars needs 500 Page followers for 30 days;
   Facebook Content Monetization is invite-only and pays more for original content.
-- **Removed styles, never use**: Kawaii Anime (and any chibi/pastel kawaii look), Synthwave Outrun, and every neon look
+- **Removed styles, never use**: 16-Bit Pixel Odyssey (and any pixel-art look; Ashu, Dec 19 2026), Kawaii Anime (and any chibi/pastel kawaii look), Synthwave Outrun, and every neon look
   (neon signs at night, glowing neon lines, magenta/cyan glow on black, grid horizons, heavy bloom). This replaces the
   Nov 24 "anime look for everything" rule.
 - **Shorts**: use the style `pick.py` returns. It now picks from all allowed styles, weighted by `style_scores`
