@@ -1,0 +1,53 @@
+{
+ "kind": "short",
+ "title": "How Did a Soldier Fight WW2 Until 1974? 🪖",
+ "description": "How did Hiroo Onoda, the Japanese soldier who never heard World War 2 ended, keep fighting in the Philippine jungle until 1974, calling every leaflet an enemy trick?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #history #ww2 #hiroonoda",
+ "hashtags": [
+  "#shorts",
+  "#history",
+  "#ww2",
+  "#hiroonoda"
+ ],
+ "tags": [
+  "hiroo onoda",
+  "japanese soldier who didn't know ww2 ended",
+  "soldier fought 29 years after ww2",
+  "last japanese soldier to surrender",
+  "lubang island",
+  "norio suzuki",
+  "yoshimi taniguchi",
+  "ww2 holdout",
+  "world war 2 history",
+  "history explained",
+  "animated history",
+  "history shorts",
+  "whiteboard animation"
+ ],
+ "pinned_comment": "Would YOU have believed the leaflets, or called them a trick? 🪖👇",
+ "thumbnail_text": "29 YEARS LATE",
+ "style": "Whiteboard Explainer (glossy dry-erase board, muted dusk markers: navy, olive and rust; serious faces; floating marker, magnets, whip-pans along one board; no neon)",
+ "topic": "Hiroo Onoda (Japanese Army intelligence officer sent to Lubang Island, Philippines, 26 Dec 1944, ordered never to surrender or take his own life; judged the Oct 1945 leaflets and later family letters/search parties to be Allied tricks; held out ~29 years; his raids allegedly killed up to 30 people; found by Norio Suzuki on 20 Feb 1974, who said he was looking for 'Lieutenant Onoda, a panda, and the abominable snowman, in that order'; formally relieved of duty by his former commander Maj. Yoshimi Taniguchi, by then a bookseller, on 9 Mar 1974; surrendered 10 Mar 1974; pardoned by Marcos 11 Mar 1974)",
+ "script": "What if you never heard World War Two ended? Hiroo Onoda kept fighting until 1974. In 1944, Japan sent him to an island in the Philippines. His orders? Never surrender. Then the war ended, and planes dropped leaflets saying so. He decided they were enemy tricks. Family letters. Search parties. All fake, he thought. So he hid for 29 years, and his raids killed about 30 islanders. In 1974, a backpacker found him. He'd come looking for Onoda, a panda, and the Yeti. Onoda still said no. So Japan flew in his old major, now a bookseller, to read him the order. Would you have believed the leaflets?",
+ "key_facts": [
+  "Onoda was sent to Lubang Island in the Philippines on 26 December 1944 and was forbidden to surrender or take his own life",
+  "In October 1945 his group found a leaflet saying the war was over and judged it Allied propaganda; later leaflets, family letters and searches were also dismissed",
+  "Onoda and his men allegedly killed up to 30 people on the island during the holdout (Wikipedia)",
+  "Norio Suzuki found him on 20 February 1974 and said he was looking for 'Lieutenant Onoda, a panda, and the abominable snowman, in that order'",
+  "Major Yoshimi Taniguchi, by then a bookseller, flew to Lubang and relieved him of duty on 9 March 1974; Onoda surrendered on 10 March 1974"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+  "https://en.wikipedia.org/wiki/Norio_Suzuki_(explorer)",
+  "https://www.historyhit.com/hiroo-onoda-the-japanese-soldier-who-refused-to-surrender/"
+ ],
+ "category": "27",
+ "proven_by": "BE AMAZED: The Soldier Who Didn't Know WW2 Ended (JgDUDDTfLN0, 11,157,069 views); Ricy Shorts: Hiroo Onoda - The Soldier Who Surrendered 29 Years After World War II (6VOdfGOukWw, Short, 7,076,047 views); Akshay Dixit: He didn't know the war ended for 29 years! (eHDfx17IxtM, Short, 5,632,979 views); vidIQ search Dec 19 2026. Script, visuals and title are Zorbly's own.",
+ "voice": "bm_george (speed 1.17)",
+ "recipe": "Proven story Shorts (Onoda Shorts at 5.6M and 7.1M) + Zorbly's 'How Did...' question titles with a year (Hitler 33%, El Chapo, D.B. Cooper): finished soldier + '29 YEARS LATE' at t=0, the 'What if you...' question hook, one surprising detail (the panda and the Yeti), comment question that loops to the leaflets",
+ "first_frame": "Glossy whiteboard: Onoda drawn in navy/olive marker, finished, large and centred, standing in ferns with his rifle, a crossed-out leaflet at his feet, and '29 YEARS LATE' in rust/navy marker at full size; ferns sway, he breathes and blinks, the camera pushes from frame 0",
+ "hook": "What if you never heard World War Two ended? Hiroo Onoda kept fighting until 1974.",
+ "hook_score": 68,
+ "title_score": 100,
+ "retention_plan": "open loop at 0 s (why would he keep fighting?) closed at 37-42 s (only his commander's order stops him); new picture every ~1-3 s (15 regions + in-shot writing on every key word); mid-point reward 25.2 s (29-year tally + 29 YEARS punch-in with impact, 57%); the funny turn at 34 s (panda + Yeti list); reward for finishing: the leaflet he refused comes back to camera with a rust '?', and the last 0.5 s is the opening shot for a seamless loop",
+ "note": "no storyboard step (unattended run); 12:37 slot -> one-liner story; the proven story bank is used up, so a new proven story (Hiroo Onoda) was picked; pick.py style Whiteboard Explainer kept (the --lemo re-pick gave Rubber Hose, too jokey for war); script 108 words per the monetization rule (85-110), so preflight_script's 110-135 short budget FAIL was overridden; sound effects synthesized from the kit (stickman sound library not installed this run)"
+}

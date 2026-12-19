@@ -4063,5 +4063,27 @@
   "loudness": "I -16.1 LUFS, LRA 2.1 LU, true peak -2.9 dBTP (measured, not heard)",
   "note": "no storyboard step (unattended run); 05:37 slot animal lane; sheet row S001 not used",
   "drop": "drop/20261219-dog-sniff"
+ },
+ {
+  "date": "2026-12-19",
+  "id": "20261219-onoda",
+  "kind": "short",
+  "style": "Whiteboard Explainer (glossy dry-erase board, muted dusk markers: navy, olive and rust; serious faces; floating marker, magnets, whip-pans along one board; no neon)",
+  "topic": "Hiroo Onoda (Japanese Army intelligence officer sent to Lubang Island, Philippines, 26 Dec 1944, ordered never to surrender or take his own life; judged the Oct 1945 leaflets and later family letters/search parties to be Allied tricks; held out ~29 years; his raids allegedly killed up to 30 people; found by Norio Suzuki on 20 Feb 1974, who said he was looking for 'Lieutenant Onoda, a panda, and the abominable snowman, in that order'; formally relieved of duty by his former commander Maj. Yoshimi Taniguchi, by then a bookseller, on 9 Mar 1974; surrendered 10 Mar 1974; pardoned by Marcos 11 Mar 1974)",
+  "title": "How Did a Soldier Fight WW2 Until 1974? 🪖",
+  "seconds": 44.9,
+  "words": 108,
+  "voice": "bm_george (speed 1.17)",
+  "proven_by": "BE AMAZED: The Soldier Who Didn't Know WW2 Ended (JgDUDDTfLN0, 11,157,069 views); Ricy Shorts: Hiroo Onoda - The Soldier Who Surrendered 29 Years After World War II (6VOdfGOukWw, Short, 7,076,047 views); Akshay Dixit: He didn't know the war ended for 29 years! (eHDfx17IxtM, Short, 5,632,979 views); vidIQ search Dec 19 2026. Script, visuals and title are Zorbly's own.",
+  "recipe": "Proven story Shorts (Onoda Shorts at 5.6M and 7.1M) + Zorbly's 'How Did...' question titles with a year (Hitler 33%, El Chapo, D.B. Cooper): finished soldier + '29 YEARS LATE' at t=0, the 'What if you...' question hook, one surprising detail (the panda and the Yeti), comment question that loops to the leaflets",
+  "retention_plan": "open loop at 0 s (why would he keep fighting?) closed at 37-42 s (only his commander's order stops him); new picture every ~1-3 s (15 regions + in-shot writing on every key word); mid-point reward 25.2 s (29-year tally + 29 YEARS punch-in with impact, 57%); the funny turn at 34 s (panda + Yeti list); reward for finishing: the leaflet he refused comes back to camera with a rust '?', and the last 0.5 s is the opening shot for a seamless loop",
+  "first_frame": "Glossy whiteboard: Onoda drawn in navy/olive marker, finished, large and centred, standing in ferns with his rifle, a crossed-out leaflet at his feet, and '29 YEARS LATE' in rust/navy marker at full size; ferns sway, he breathes and blinks, the camera pushes from frame 0",
+  "hook_score": 68,
+  "title_score": 100,
+  "sound": "synth kit (stickman library not installed); spot list in made/20261219-onoda/sound.md; music_bed.py serious",
+  "qc": "QC PASS (short, 44.9s): frozen 0.0%, pauses 0.09-0.93 s stdev 0.26",
+  "loudness": "-16.0 LUFS, true peak -3.7 dBTP (measured, not heard)",
+  "note": "no storyboard step (unattended run); 12:37 slot -> one-liner story; the proven story bank is used up, so a new proven story (Hiroo Onoda) was picked; pick.py style Whiteboard Explainer kept (the --lemo re-pick gave Rubber Hose, too jokey for war); script 108 words per the monetization rule (85-110), so preflight_script's 110-135 short budget FAIL was overridden; sound effects synthesized from the kit (stickman sound library not installed this run)",
+  "drop": "drop/20261219-onoda"
  }
 ]
