@@ -3958,5 +3958,31 @@
   "credits_used": 0,
   "qc": "QC PASS (short, 16.0s) -16.0 LUFS, -3.5 dBTP, frozen 0.0%",
   "drop": "drop/20261218-stickman-pickle-jar"
+ },
+ {
+  "date": "2026-12-18",
+  "id": "20261218-four-arms",
+  "kind": "short",
+  "style": "16-Bit Pixel Odyssey (morning-bedroom and Devonian-sunrise palette: dusty plum wall, oak desk, teal hoodie, coral sky, mint shallows, umber mud; plum RPG windows; no neon)",
+  "topic": "Why you don't have four arms: all tetrapods (land vertebrates incl. birds, bats, whales, humans) share a four-limb body plan from lobe-finned fish; Tiktaalik (~375 million years ago) had sturdy fleshy fins with wrist-like bones; bird wings and whale flippers contain the same arm bones (whale flippers have finger bones); human upper-limb buds appear in week 4 of embryonic development (around day 26); Cambridge Plasticity Lab 2024 (Science Robotics): 596 members of the public tried the robotic Third Thumb and 98% could manipulate objects with it within the first minute.",
+  "title": "Why Do You Only Have 2 Arms? 🐟",
+  "seconds": 37.4,
+  "words": 108,
+  "voice": "am_fenrir (speed 1.06)",
+  "proven_by": "Zack D. Films: How Having Four Arms Would Work (Short, 4,043,210 views, published Dec 11 2026) https://www.youtube.com/watch?v=1WCrN4aBesg (content/reference_signals.json Dec 18 2026). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's 'Why ... You/Your' body lane + Zack D's 'what if you had X' subject: impossible-body subject finished at t=0 (four-armed kid juggling), one evolutionary 'blame' twist (a fish), a real study with two numbers (596 people, 98%), yellow word-synced captions, seamless loop back to the four-armed frame, ends on a 'what would you do' comment question",
+  "first_frame": "A large, finished pixel-art kid in a teal hoodie with FOUR arms juggling a phone, donut, mug and pencil in a plum bedroom, goldfish bowl on the desk, '4 ARMS? NEVER.' at full size above; arms bob and the camera drifts from frame 0",
+  "hook": "You'll never have four arms, and a fish is to blame.",
+  "hook_score": 43,
+  "title_score": 100,
+  "qc": "QC PASS (short, 37.4s): -16.2 LUFS, true peak -3.3 dBTP, frozen 0.0%, sentence pauses 0.10-0.98s stdev 0.28",
+  "loudness": "-16.2 LUFS / -3.3 dBTP (measured, not heard)",
+  "style_sample": null,
+  "engine": "canvas harness (16-Bit Pixel Odyssey, Atlas template)",
+  "music": "Bit Quest - Kevin MacLeod (CC BY 4.0)",
+  "sound": "library foley (stickman-video-director CC0 bundle) spotted in sound.md + harness chip accents",
+  "retention_plan": "open loop at 0 s (why only 2 arms? a fish is to blame) closed at 34-37 s; new picture every 1-2.6 s with word punches; mid-point reward 'SAME FISH' hit + music silence at 18.3 s (49%), bigger twist (robot third thumb, 98%) at 27-34 s; loop: last 0.55 s snaps back to the four-armed hook frame",
+  "sheet_id": null,
+  "note": "no storyboard step (unattended run); 19:37 slot -> body/animal; sheet row S001 (train tracks) not used (not animal/body lane); script 108 words per the monetization rule (85-110), preflight_script's 110-135 budget FAIL overridden; hookscore stayed 43 after 10 rewrites (best of them kept)"
  }
 ]
