@@ -4041,5 +4041,27 @@
   "retention_plan": "open loop at 0 s (Germany sends its enemy's most dangerous man home in a sealed train: did the plan work?) closed in the last 90 s (the Kaiser fell 1 year + 2 days later); new picture every ~3 s; each chapter opens and closes its own loop and ends on a turn; subscribe ask at the midpoint (ch5, train gag); film's biggest peak in ch7 payoff; last seconds: sealed train leaving with NEXT: PART 2",
   "drop": "drop/20261219-russian-revolution",
   "note": "no storyboard step (unattended run); not a Stickman day (Saturday); chapters 2-7 written by subagents from the kit, LOOK.md, BRIEF.md and SHOTS.md; Lemo watercolor STYLE.md fetch was blocked, look written from our own code"
+ },
+ {
+  "date": "2026-12-19",
+  "id": "20261219-dog-sniff",
+  "kind": "short",
+  "style": "Flat-Vector Science (autumn dog-park palette: sage grass, terracotta, ochre, denim, plum, cream; tan pup and spotted dog, Sniff ID card gag; no neon)",
+  "topic": "Why do dogs sniff each other's butts? (two anal sacs either side of the anus release fishy trimethylamine plus propionic and butyric acid: 1976 dog/coyote study via Live Science; a study of anal-sac secretions from 10 dogs found 64 compounds differing by sex and individual: AKC; dogs detect ~1 part per trillion, 10,000-100,000x better than us: Ellen Furlong via Live Science; vomeronasal/Jacobson's organ above the roof of the mouth: AKC)",
+  "title": "Why Does Your Dog Sniff Butts? 64 Clues 🐶",
+  "seconds": 36.3,
+  "words": 104,
+  "voice": "af_bella (speed 1.06)",
+  "proven_by": "Zack D. Films: Why Dogs Sniff Each Other's Butts (uBJSXvObdGU, 3,078,226 views) and Unsolved Science: Why Do Dogs Sniff Each Other's Butts? (-IN8D85e040, 1,928,008 views since Nov 2 2026), vidIQ search Dec 19 2026. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's winning lane (relatable pet behaviour, Why + 'your' question title with a number) + viral-recipes 10M Shorts: finished subject at t=0, a cut every ~2 s, yellow word-synced captions, one real study number (64), mid-point reward at 63% (1-in-a-trillion zoom with hit), callback gag (dog with glasses checks the paperwork), ends on a 'what would a dog learn about YOU' comment question and loops to the opening shot",
+  "retention_plan": "open loop at 0 s (what is the dog reading?) closed at 15 s (business card) and 32 s (your card); new picture every ~2 s (16 shots); mid-point reward 22.9 s (1-in-a-trillion zoom + impact); reward for finishing: dog sniffs toward the viewer, then the last 0.55 s is the opening shot for a seamless loop",
+  "first_frame": "Autumn dog park: a tan pup with its nose at the rear of a big spotted dog (both finished, large, centred), 'THE SNIFF CODE' pill at full size; tails wag, nose twitches, scent squiggles drift and the camera pushes from frame 0",
+  "hook_score": 52,
+  "title_score": 98,
+  "sound": "synthesized kit foley (sniffs, collar tags, paper, impact) + music_bed playful; library install blocked this run",
+  "qc": "QC PASS (short, 36.3s) -16.1 LUFS, -2.9 dBTP, frozen 0.0%",
+  "loudness": "I -16.1 LUFS, LRA 2.1 LU, true peak -2.9 dBTP (measured, not heard)",
+  "note": "no storyboard step (unattended run); 05:37 slot animal lane; sheet row S001 not used",
+  "drop": "drop/20261219-dog-sniff"
  }
 ]
