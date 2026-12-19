@@ -4085,5 +4085,24 @@
   "loudness": "-16.0 LUFS, true peak -3.7 dBTP (measured, not heard)",
   "note": "no storyboard step (unattended run); 12:37 slot -> one-liner story; the proven story bank is used up, so a new proven story (Hiroo Onoda) was picked; pick.py style Whiteboard Explainer kept (the --lemo re-pick gave Rubber Hose, too jokey for war); script 108 words per the monetization rule (85-110), so preflight_script's 110-135 short budget FAIL was overridden; sound effects synthesized from the kit (stickman sound library not installed this run)",
   "drop": "drop/20261219-onoda"
+ },
+ {
+  "date": "2026-12-19",
+  "id": "20261219-stickman-vending-machine",
+  "kind": "short",
+  "style": "Stickman Wordless Comedy",
+  "engine": "zorbly-stickman",
+  "topic": "me vs a vending machine: snack stuck on the coil (wordless physical comedy)",
+  "title": "vending machine: 2 coins, 1 chip 🥔",
+  "seconds": 17.5,
+  "words": 0,
+  "proven_by": "Andy Bush (@bushontheradio) stuck-M&Ms vending machine clip, 4M views (The Poke, Nov 14 2024); no animated-Short view count confirmable this run (vidIQ out of credits, YouTube unreachable)",
+  "recipe": "me vs <everyday object>; stuck on the coil -> tap/shake -> 2nd bag wedges (machine laughs) -> mid-point flying kick, machine bends like rubber, lens splat; giving up drops the bags; bag of air with one chip; coin-flip loop",
+  "retention_plan": "0 s coin already mid-flip + badge (open loop: will he get his snack?); 13 setups, cut every 0.9-1.8 s; mid-point reward 8.85 s kick + 10.12 lens splat (51-58%); payoff 12.2 bags drop, extra twist 14.85 one chip + 1 s silence; last 0.4 s = the coin flip of 0 s (seamless loop)",
+  "sound": "library foley for every action (Kenney/OwlishMedia/rubberduck/bart/artisticdude/EZduzziteh/Aeva/Venn Stone CC0, Blender Foundation bounce CC BY 3.0) + synth coin ting, keypad beep, coil motor, sigh, bag burst, crunch; music Sneaky Snitch (CC BY) ducked under motor/kick, out after the splat and after the lone chip; all key events within 10 dB of the KICK",
+  "title_score": 100,
+  "credits_used": 0,
+  "qc": "QC PASS (short, 17.5s) -16.1 LUFS, -3.1 dBTP, frozen 0.0%",
+  "drop": "drop/20261219-stickman-vending-machine"
  }
 ]
