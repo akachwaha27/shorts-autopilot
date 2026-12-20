@@ -1,0 +1,58 @@
+{
+ "kind": "short",
+ "title": "How Could a Hydra Outlive You by 1,400 Years? ⏳",
+ "description": "Why doesn't a hydra die of old age? This tiny pond animal is packed with stem cells, renews its whole body about every four weeks, and one lab estimate says some could still be alive after 1,400 years.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #science #animalfacts",
+ "hashtags": [
+  "#shorts",
+  "#animals",
+  "#science",
+  "#animalfacts"
+ ],
+ "tags": [
+  "hydra",
+  "immortal animal",
+  "hydra immortality",
+  "animal that never ages",
+  "biological immortality",
+  "stem cells",
+  "hydra regeneration",
+  "abraham trembley",
+  "animals that don't age",
+  "pond animals",
+  "animal facts",
+  "science facts",
+  "why don't hydras age",
+  "animated science"
+ ],
+ "pinned_comment": "If you could stop aging like a hydra, would you? Yes or no 👇",
+ "thumbnail_text": "NEVER OLD?",
+ "style": "Pictogram Motion (pond palette: teal, duckweed green, lily rose, mud ochre, dusk violet, ink; cream and amber hydra pictogram; no neon)",
+ "topic": "Why can't a hydra die of old age? (MPIDR Dec 2015: ~1,800 hydras watched almost ten years, mortality flat at ~0.6%/yr, all cells replaced in about four weeks; Scientific American: lab estimate that 5% of a Hydra magnipapillata cohort would be alive after 1,400 years; Embryo Project ASU: Trembley cut polyps in half and into many pieces, each regrew, named it after the Hydra; Gierer et al. 1972 Nature New Biology: regeneration of hydra from reaggregated cells)",
+ "script": "Your pond hides an animal that might never die of old age. It's a hydra. About as long as your fingernail. A tube with arms. Scientists watched eighteen hundred of them for almost ten years. And the old ones didn't die faster. Their death rate stayed flat. So what's the trick? A hydra is packed with stem cells. It builds new cells nonstop and sheds the old ones off its ends. About every four weeks, it's a whole new body. In the 1740s, Abraham Trembley cut one in half. Both halves grew back. So he kept cutting. Every piece became a new hydra. In 1972, scientists broke hydras into single cells. Packed back together, the cells grew a new animal. One lab estimate: five percent still alive after fourteen hundred years. In a pond, though? Something usually eats it first. If you could stop aging like a hydra, would you?",
+ "key_facts": [
+  "Max Planck Institute for Demographic Research followed about 1,800 hydras for almost ten years; yearly mortality stayed constant at about 0.6% regardless of age (MPIDR press release, Dec 2015)",
+  "Hydra has a high number of stem cells and replaces all its cells in about four weeks (MPIDR)",
+  "Lab estimate: 5% of a Hydra magnipapillata population would still be alive after 1,400 years (Scientific American, reporting Jones et al. in Nature)",
+  "Abraham Trembley cut hydras in half and into many pieces in the 1740s; each piece regenerated a whole polyp (Embryo Project Encyclopedia, ASU)",
+  "Gierer et al. (1972) dissociated hydras into single cells, packed them together, and the aggregates regenerated whole hydras (Nature New Biology 239:98)",
+  "In the wild, hydras are eaten by predators such as fish; the lab result is about not ageing, not invulnerability (hedged in the script)"
+ ],
+ "sources": [
+  "https://www.demogr.mpg.de/en/news_press/news/press/forever_young_4396.htm",
+  "https://www.scientificamerican.com/article/this-tiny-animal-can-live-an-estimated-1400-years/",
+  "https://embryo.asu.edu/pages/abraham-trembley-1710-1784",
+  "https://doi.org/10.1038/newbio239098a0"
+ ],
+ "category": "27",
+ "proven_by": "Zack D. Films: Could A Hydra Feed A Village Forever? (canTWbiKA48, 3,483,485 views, published Dec 18 2026; content/reference_signals.json Dec 20 2026). Script, visuals and title are Zorbly's own.",
+ "voice": "am_fenrir (speed 1.06)",
+ "recipe": "Zorbly animal lane + proven subject (Zack D. Films hydra Short, 3.5M in 2 days): finished hero pictogram + 'IT DOESN'T AGE' at t=0, How/you title with a number (1,400), a new card every ~2.5 s with pops inside, mid-point reward at 60% (icon wall: every piece becomes a hydra, impact + punch), twist ending (a fish eats it first), comment question that loops to the opening shot",
+ "first_frame": "Teal grid pattern; a big cream hydra pictogram (tube body, six swaying tentacles, foot disc) centred on a pale sun disc; '1,400 YEARS?' in amber 900-weight type at full size; POND LAB HUD with tick bar; rows drift and tentacles sway from frame 0",
+ "hook": "Your pond hides an animal that might never die of old age.",
+ "hook_score": 47,
+ "title_score": 98,
+ "retention_plan": "open loop at 0 s (why doesn't it age?) closed at 17-25 s (stem cells, new body every 4 weeks) and re-opened with the 1,400-year estimate, twist at 48.7 s (eaten first); 21 cards (~2.5 s each) with pops/counters inside every 1-1.5 s; mid-point reward 32.4 s (60%: icon wall of 12 new hydras, impact + camera punch); reward for finishing: 'would you?' + the last 0.5 s is the opening shot for a seamless loop",
+ "lemo_slug": "pictogram-motion",
+ "note": "no storyboard step (unattended run); 05:37 slot -> animal lane; sheet row S001 (train tracks) not used (not animal/body); kit adapted from made/20261122-arm-hair with a new pond palette, hydra pictograms and word-synced captions on a solid band",
+ "review": "pass 1 (picture, test + final 2 s sheet): found counter titles showing the final number (1,800 / 1,400) before the count started from 0; caption band and sub/tag lines colliding; Trembley wig read as a helmet; snip pieces read as pills. fixed: 'HOW MANY?'/'HOW LONG?' before counts, titles moved up (1330) and captions to 1605, wig removed, pieces drawn as hydra stubs.\npass 2 (sound, measured): -16.1 LUFS, -3.4 dBTP, LRA 1.9; 10 s windows -19.0..-19.5 dB (flat); voice gaps -26.6..-30 dB (voice above bed); key events (cut, mid-point impact, gulp, flat-line kick, loop) -17..-24.6 dB, all within 8 dB of the loudest; no dead air > 2 s. found nothing to fix.\npass 3 (story, separate agent): found 'old ones never got weaker' unsupported (only death rate is measured), 'cells crawled back together' overstated (Gierer 1972 pelleted the cells), the title's 1,400 promise not shown until 42 s, 'NEW IN' headline reads like a shop banner, chart labels tiny. fixed: re-voiced 'And the old ones didn't die faster.' and 'Packed back together, the cells grew a new animal.', frame-0 hook text now '1,400 YEARS?', headline 'NEW IN, OLD OUT', chart labels 64 px, tag 'SAME RISK OF DYING'.\nround 2 (final.mp4): QC PASS, frame 0 and last frame match (seamless loop), counters and captions clean."
+}
