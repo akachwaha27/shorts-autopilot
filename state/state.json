@@ -4420,12 +4420,12 @@
         "format": "animated",
         "style": "Stickman Wordless Comedy"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261219-stickman-vending-machine",
       "redos": 0,
-      "updated": "2026-12-19T21:53:46.910196+00:00",
+      "updated": "2026-12-20T00:30:59.784108+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
       ],
@@ -4436,7 +4436,29 @@
       },
       "thumb": null,
       "srt": null,
-      "tg_msg": 1562
+      "tg_msg": 1562,
+      "approved_by": "auto",
+      "description_full": "When the vending machine eats your coin, your chips get stuck halfway, and the second bag gets stuck on the first... so you kick it, give up, and finally get a bag of air with one chip in it.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Bounce sound: BounceYoFrankie / Yo Frankie! (c) Blender Foundation | apricot.blender.org, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Other sound effects: Kenney, OwlishMedia, rubberduck, artisticdude, bart, EZduzziteh, Aeva, Venn Stone (CC0).\n\n#shorts #stickman #relatable #funny\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #stickman #relatable #funny\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/UbgBXCNrsdA",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-20T00:30:59.784126+00:00",
+      "slot": "2026-12-21T17:15:00+00:00"
     }
   },
   "history": [
@@ -4515,7 +4537,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-12-19",
+  "cleanup_day": "2026-12-20",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -4774,7 +4796,7 @@
     "drop/20261219-onoda": "2026-12-19-104",
     "drop/20261219-stickman-vending-machine": "2026-12-19-105"
   },
-  "refs_day": "2026-12-19",
+  "refs_day": "2026-12-20",
   "carousel_day": "2026-12-13",
   "xpost_tries": {
     "2026-11-17-101": {
@@ -4812,11 +4834,7 @@
     "2026-10-31-105": {},
     "2026-10-29-103": {},
     "2026-11-07-101": {},
-    "2026-11-06-104": {},
-    "2026-11-14-105": {
-      "Instagram": 2,
-      "Facebook": 1
-    }
+    "2026-11-06-104": {}
   },
   "xpost_archive": {
     "2026-11-18-101": "2026-12-08T03:38:47.815858+00:00",
@@ -4888,12 +4906,11 @@
     "2026-11-06-104": "file missing: Command '['gh', 'release', 'download', 'videos-2026-11-06', '-p', '2026-11-06-10",
     "2026-11-27-102": "2026-12-19T14:42:45.988678+00:00",
     "2026-11-27-103": "2026-12-19T14:43:19.698778+00:00",
-    "2026-11-27-101": "2026-12-19T21:55:06.117992+00:00"
+    "2026-11-27-101": "2026-12-19T21:55:06.117992+00:00",
+    "2026-11-14-105": "2026-12-20T00:30:56.716767+00:00",
+    "2026-11-26-103": "2026-12-20T00:32:05.186851+00:00"
   },
   "xpost_slots": {
-    "2026-12-17": [
-      "14:30"
-    ],
     "2026-12-18": [
       "14:30",
       "17:00"
@@ -4901,7 +4918,10 @@
     "2026-12-19": [
       "14:30",
       "17:00"
+    ],
+    "2026-12-20": [
+      "00:00"
     ]
   },
-  "xpost_backlog_last": "2026-12-19T18:28:29.651427+00:00"
+  "xpost_backlog_last": "2026-12-20T00:30:56.762819+00:00"
 }
