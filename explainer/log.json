@@ -4132,5 +4132,64 @@
   "storyboard": "skipped (unattended run)",
   "engine": "three.js 0.160 (MIT, npm) inside the canvas harness",
   "note": "19:37 slot animal lane; sheet row S001 (train tracks) left for another slot"
+ },
+ {
+  "date": "2026-12-20",
+  "id": "20261220-genghis-khan",
+  "kind": "long",
+  "style": "Painted Storybook (gouache, steppe palette: Tengri blue and felt cream; A8-inspired, our own code)",
+  "topic": "Genghis Khan and the Mongol Empire c.1162-1294, framed by 'afraid of dogs' (Secret History) and 'what finally stopped them?' with a domino chain: Yesugei poisoned, the Tayichiud abandon Hoelun's family, Begter, the wooden collar, Sorqan Shira, Borte and the Merkit, Toghrul and Jamukha, Jebe, 1206 kurultai, decimal army, Uyghur script, religious freedom, the war machine (spare horses, composite bow, feigned retreat, yam), Jin and Zhongdu 1215, the Otrar caravan 1218, envoys, Kyzylkum crossing, Bukhara 1220 and the Kalyan minaret, the Shah's death, Jalal al-Din at the Indus, Jebe and Subutai at the Kalka 1223, death and secret burial 1227, Ikh Khorig, Ogedei, Karakorum and the Silver Tree, the double-size cups, Legnica and Mohi 1241, Ogedei's death and the withdrawal, Mongke, Baghdad 1258, Ain Jalut 1260, Kublai, Yuan, Marco Polo, paiza, invasions of Japan 1274/1281 and the kamikaze, the four khanates",
+  "title": "Why Nobody Could Stop Genghis Khan",
+  "seconds": 1450.5,
+  "words": 3772,
+  "proven_by": "Kings and Generals: Mongols Season 1 Full - from Genghis to Kublai (13,406,841 views, vidIQ Dec 20 2026) https://www.youtube.com/watch?v=bzatw32j-i4",
+  "recipe": "Proven-story documentary with our own frame: the strangest true detail at t=0 (the khan who was afraid of dogs), a question opened in the first 45 s and answered in the last 2 min (what stopped the Mongols? their own family), a domino chain as the spine with a fast replay at the end, 7 chapters each ending on a cliffhanger, a new picture every ~2.7 s; title shape 'Why Nobody Could Stop X' (title.py 94) instead of our recent 'How 1 X...' titles to avoid a repeated template",
+  "chapters": [
+   [
+    0,
+    "Why a khan feared dogs (and what stopped the Mongols)"
+   ],
+   [
+    47.55,
+    "Chapter 1: The Boy Who Was Afraid of Dogs"
+   ],
+   [
+    202.93,
+    "Chapter 2: Brothers and Betrayals"
+   ],
+   [
+    398.57,
+    "Chapter 3: The War Machine"
+   ],
+   [
+    568.03,
+    "Chapter 4: The First Domino"
+   ],
+   [
+    783.73,
+    "Chapter 5: The Grave and the Cups"
+   ],
+   [
+    974.66,
+    "Chapter 6: Europe Holds Its Breath"
+   ],
+   [
+    1212.93,
+    "Chapter 7: The Divine Wind"
+   ]
+  ],
+  "qc": "QC PASS (long, 1450.5s): -15.9 LUFS, true peak -1.6 dBTP, frozen 0.5% (7.0 s, 12 stretches >= 0.5 s)",
+  "validate": "VALIDATE PASS (long, 1450.5s)",
+  "loudness": "-15.9 LUFS / -1.6 dBTP (measured, not heard)",
+  "engine": "canvas harness, 7 chapter films on one kit (kit_a-g + new kit_m: gouache S(), steppe/sky/bigCloud, Mongol cast + hats, horde/troops sprites, rider, region() empire maps, dominoes motif); ch2-7 written by 3 subagents from BRIEF.md",
+  "voice": "Kokoro bf_emma (speed 0.88), coin flip = female; last doc was bm_george",
+  "music": "emotion-following music_bed.py sections per chapter (curious/tense/serious/playful) with 1.5 s crossfades, 2-3 planned silences before reveals, +2.5 dB swells at peaks; library foley auto-spotted from the drawn props (hooves, fire, sea, storm, dog barks, marching) + synthesized steppe wind",
+  "title_score": "94 (title.py)",
+  "thumbnail_text": "AFRAID OF DOGS?",
+  "retention_plan": "open loop at 0 s (the khan who built the largest land empire was afraid of dogs; 'what finally stopped them?' at 0:39) closed at 22:50 (their own family's quarrels after each khan's death) + fast domino replay + dog callback; each chapter ends on a cliffhanger (20 years of betrayals / Otrar gate / they had found Europe / sending the Mongols west / the biggest prize); peaks: Sorqan Shira, 1206 kurultai, Bukhara from the wrong direction, Silver Tree, Legnica+Mohi, the typhoon; new picture every ~2.7 s (529 scenes)",
+  "fact_check": "separate agent checked all 7 scripts vs facts.md + sources before voicing: fixed Kublai 1260 order, Otrar siege 5 -> ~2 months and time order (Genghis already crossing the desert), Silver Tree tied to Mongke-era 1254 not Ogedei, rule \"from Korea\" (his family, not him), Guyuk + Mongke 1251 added, Vienna overstated -> raiders near Vienna, mixing tribes -> scattering defeated tribes, Caspian route (south/west, not around), Jebe = arrow or weapon, trade caravan not gift, 1219 succession flashback and 1259 time order, hedges (greedy governor, Shah reasons, carpet, cups, Marco Polo), death-toll ranges stated; preflight_script PASS (3,773 words: above the 3,500 word guide because this voice reads ~2.75 w/s; film 24.2 min)",
+  "review": "3 passes (review.md): picture - Poland/Hungary shields had wrong heraldry (fixed, 114 frames spliced); sound - foley only ~3 dB under the voice and a 0.16 step at the ch5 cut (foley -4.3 dB, chapter fades, re-measured); story agent - thesis line contradicted the film, Baybars was the vanguard, Silver Tree timing, THE ONLY ONE stamp (3 lines re-voiced in place, 4 scenes re-rendered and spliced), thumbnail redrawn; counters and the cold-open clause checked and left",
+  "drop": "drop/20261220-genghis-khan",
+  "note": "Not a Stickman day (Sunday). Fall of the Roman Empire skipped: no exact-story video at 10M+ (closest: Odyssey 14.2M and OSP 11.2M full-Rome histories). 2 CC BY sounds credited in the description."
  }
 ]
