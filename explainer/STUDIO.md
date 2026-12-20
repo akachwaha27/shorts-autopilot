@@ -181,7 +181,7 @@ earn watch hours, so retention decides every choice.
      exactly, and each specific gets its own visual on its word.
 - **Narrator voices (Ashu, Dec 19 2026: "for longer videos you can use different voices as well").** Rotate the narrator:
   each documentary uses a different Kokoro voice from the last documentary in explainer/log.json (record it in the log row as
-  `voice`). Good narrators: bm_george, bm_lewis, bm_daniel, bm_fable, bf_emma, bf_isabella (British storytellers), am_michael,
+  `voice`). Pick the narrator's gender at random first (Ashu, Dec 19 2026: "randomize the voice male/female"). Good narrators: bm_george, bm_lewis, bm_daniel, bm_fable, bf_emma, bf_isabella (British storytellers), am_michael,
   am_fenrir, am_onyx, am_eric, af_heart, af_bella, af_nicole. Pick one that fits the story (grave and low for war and disaster,
   warm and bright for lighter stories). Voice 20-30 s of chapter 1 first and check it reads well before voicing the rest;
   budget words from its measured words per second (bm_george ~2.4, most others ~2.5-2.7). One narrator for the whole film.
