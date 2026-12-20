@@ -96,6 +96,46 @@ the audio was mono, and the WW2 film's picture was frozen 21% of the time. These
   1.5 s, then gone); in long videos keep labels big and few.
 - No cropped or overlapping text: measure every label (ctx.measureText) and keep it inside the frame with a 40 px
   margin; map labels must not collide with markers or each other.
+**Sound human, with emotion (Ashu, Dec 19 2026: "documentaries should sound human, not AI: emotions, highs and lows, suspense,
+domino effect")**
+- *Write the emotion in*: before the script, draw each chapter's emotional curve in $W/emotion.md, one line per beat:
+  calm / curious / rising / tense / shock / quiet grief / relief / triumph / dread, with its intensity 1-5. A chapter rises
+  to ONE peak, drops to a low (a quiet, human moment) at least once, and never stays at one level for more than ~60 s.
+- *Suspense craft*: open questions the viewer wants answered (tell them something is coming before it comes: "He had no
+  idea that in nine days..."), ticking clocks (dates, countdowns, "by morning..."), withheld reveals (show the setup, cut
+  away, pay off later), dramatic irony (the viewer knows what the character doesn't), and cliffhangers at every chapter end.
+- *Domino effect*: make causality the spine. Every big event is shown as a link in a chain ("this happened, SO this
+  happened, which meant..."); name the chain on screen when it matters (a falling-dominoes visual, a chain of cards that
+  topple, a map arrow that triggers the next), and in the finale replay the whole chain fast, from the first push to the end.
+- *Performance in the script*: vary sentence length hard (a long build, then three words); use [slow] and [beat] before
+  reveals and grief, [quick] and [up] for action and chases, [soft] for intimate or sad lines; let a reveal land with a
+  silence of 0.8-1.5 s; short reaction lines in a human voice ("Think about that." "He was nineteen."). Read each chapter
+  out loud in your head; rewrite any line that sounds like a textbook or a list.
+- *Music follows the curve*: do not lay one flat bed under a chapter. Render music_bed.py segments per emotion section
+  (calm = curious/serious, rising and tense = tense, grief = serious at low level, triumph = curious/serious brighter),
+  join them with 1-2 s crossfades (ffmpeg acrossfade), cut the music to silence for ~1 s just before each big reveal,
+  bring it back on the next beat, and lift it 2-3 dB into each chapter peak. Spot real sounds on key actions (see "Sound").
+- *Picture follows the curve too*: slow push-ins and longer holds (3-5 s) in tension and grief, fast cuts (1.5-2.5 s) and
+  camera punches in action, a wide quiet shot after a shock.
+
+**Review every video several times before the drop (Ashu, Dec 19 2026: "go through it multiple times, including the sound")**
+Every Short and documentary gets at least 3 review passes on the finished file, each written to $W/review.md as
+"pass N: found / fixed":
+1. *Picture pass*: pull a frame every 2 s (Shorts) or every 6 s (documentaries) plus both sides of every cut from final.mp4
+   into contact sheets and look at all of them: cropped or overlapping text, empty or weak frames, wrong names/dates,
+   anything that does not read in one second, off-style shots.
+2. *Sound pass* (we cannot hear, so measure): loudness and true peak of the whole file and per minute (no section more than
+   ~3 LU quieter than the rest), voice always above music and effects (measure in the voice gaps and under the voice), every
+   spotted sound event clearly audible (0.25 s RMS within ~10 dB of the loudest event), music silences and swells where the
+   emotion map puts them, no clicks or cut-off words at cuts and chapter joins (check the last 0.5 s of each chapter), no
+   long dead air (> 2 s) unless it is a planned silence.
+3. *Story pass*: a separate agent (Agent tool) that did not make the video gets the frame sheets, the script and the sound
+   measurements and reviews it as a picky viewer and editor: where would you swipe away or get bored, what is confusing,
+   what feels robotic or flat, which detail is wrong. Fix every real issue.
+Fix, re-render only the parts that changed, and repeat the passes on the new file until a pass finds nothing that
+matters (at most 3 rounds for a Short, 2 full rounds for a documentary). Put the pass summary in the log row (`review`).
+After the drop, the one lesson in lessons.md comes from what the review caught.
+
 **Check before shipping** (both must pass; fix and re-render if not):
 `python3 explainer/scripts/qc.py $W/final.mp4 $W/phrases.json` (frozen picture, metronome pauses, loudness, stereo,
 decode). Put its PASS output in the log row (`qc`).
