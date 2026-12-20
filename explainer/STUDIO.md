@@ -118,6 +118,27 @@ earn watch hours, so retention decides every choice.
 - **Length:** 20-25 min = about 2,900-3,500 words (bm_george reads ~2.4 words/s; other voices ~2.6). 6-8 chapters
   of 3-4 min, each ending on a question or twist, a pattern interrupt every 60-90 s, a cold open with the strangest
   true fact on screen at t=0, a payoff that answers the opening, and a last line pointing to another Zorbly video.
+- **Good script, good details (Ashu, Dec 19 2026).** The script is the film; write it like a storyteller who did the
+  reading.
+  1. *Research first, into $W/facts.md*: 6+ sources (3+ of them historians, museums, encyclopaedias, major news or official
+     records), one line per fact with its source URL. Collect the TEXTURE, not just the outline: exact dates and places,
+     names with one telling trait each, numbers, objects, what people said or wrote (short, attributed quotes), odd true
+     details a viewer will repeat to a friend (Lenin's toilet tickets, the chalk line), each side's stated reasons, and where
+     sources disagree or a popular story is a myth.
+  2. *Plot before prose*: each chapter = one question it opens, 3-5 beats of cause and effect ("this happened, SO..., BUT..."),
+     and the turn it ends on. Every big event is explained by WHY it happened and what it changed, through the people who
+     decided it (what they wanted, what they feared), never as a list of dates.
+  3. *Detail density*: every 30-40 s of narration carries at least one concrete specific (name, number, date, place, object,
+     quote, sensory detail). Cut generic lines ("things got worse", "tensions rose", "it was a turning point") or replace them
+     with the specific that shows it. Each chapter has at least one surprising true detail and one human moment.
+  4. *Honest and clear*: hedge disputed numbers and legends in the narration ("historians think", "the legend says"); explain
+     any term the first time (soviet, Duma, serf); keep one storyline per chapter; humour comes from true details and
+     reactions, never from victims.
+  5. *Fact-check pass before voicing*: a separate agent (Agent tool) that has not seen your drafting reads every script.txt
+     against facts.md and the sources, and lists wrong or unsupported claims, missing hedges, vague lines and confusing
+     jumps; fix every one, then run preflight_script.py. Note the pass in the log row (`fact_check`).
+  6. *Details on screen*: chapter writers get facts.md with the shot list; names, dates and numbers on screen match it
+     exactly, and each specific gets its own visual on its word.
 - **Narrator voices (Ashu, Dec 19 2026: "for longer videos you can use different voices as well").** Rotate the narrator:
   each documentary uses a different Kokoro voice from the last documentary in explainer/log.json (record it in the log row as
   `voice`). Good narrators: bm_george, bm_lewis, bm_daniel, bm_fable, bf_emma, bf_isabella (British storytellers), am_michael,
