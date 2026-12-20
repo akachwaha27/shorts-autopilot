@@ -5,7 +5,7 @@ usage: python3 scripts/validate.py <workdir> [phrases.json]
 <workdir> holds final.mp4, meta.json and (for long videos) out/thumbnail.jpg. phrases.json (whole-film timing) is
 passed on to qc.py when given. One PASS/FAIL line per check; exit code 1 if anything FAILs, so a broken film never
 reaches Ashu's Telegram.
-Checks: decode, length for the kind (long 20-25 min, short <= 59 s), audio as long as the video, loudness
+Checks: decode, length for the kind (long 20-25 min, short 35-60 s), audio as long as the video, loudness
 -17..-14 LUFS and true peak <= -1 dBTP, qc.py, meta fields, title <= 60 chars, description chapters (0:00 first,
 ascending, >= 10 s apart, >= 3, inside the video, matching meta.chapters), 3-6 source URLs, hashtags,
 proven_by on long videos, thumbnail present and >= 1280x720.
@@ -40,7 +40,7 @@ def main():
         ok("length 20-25 min", 1200 <= dur <= 1500, f"{dur / 60:.2f} min")
         ok("1920x1080", vs and vs[0].get("width") == 1920 and vs[0].get("height") == 1080, f"{vs[0].get('width')}x{vs[0].get('height')}" if vs else "no video")
     else:
-        ok("length <= 59 s", dur <= 59.5, f"{dur:.1f} s")
+        ok("length 35-60 s", 35 <= dur <= 60, f"{dur:.1f} s")
     vd = float(vs[0].get("duration", dur)) if vs else 0
     ad = float(au[0].get("duration", 0)) if au else 0
     ok("audio as long as video", au and ad >= vd - 0.3, f"video {vd:.2f}s audio {ad:.2f}s")
