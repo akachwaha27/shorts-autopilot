@@ -4241,5 +4241,26 @@
   "sound": "synth kit (the stickman recorded library was cloned but auto mode blocked installing/running it); spot list in made/20261220-christmas-truce/sound.md; music_bed.py serious -> curious -> silence -> serious",
   "note": "no storyboard step (unattended run); 12:37 slot -> one-liner story; the proven story bank is used up, so a new proven story (the 1914 Christmas truce, timely 5 days before Christmas) was picked; pick.py style Flat-Vector Science with a muted winter-trench palette",
   "drop": "drop/20261220-christmas-truce"
+ },
+ {
+  "date": "2026-12-20",
+  "id": "20261220-stickman-duvet-cover",
+  "kind": "short",
+  "style": "Stickman Wordless Comedy",
+  "engine": "zorbly-stickman",
+  "topic": "me vs a duvet cover (wordless physical comedy)",
+  "title": "me vs a duvet cover: round 2 🛏️",
+  "seconds": 40.4,
+  "words": 0,
+  "proven_by": "Same relatable premise (losing a fight with a duvet cover): Joseph's Machines 'For anyone who's ever lost a fight with a duvet cover' Short, 99.6M views (https://www.youtube.com/shorts/TlWDNjxYX-c); cere campbell 'and the duvet cover' 2.6M (https://www.youtube.com/shorts/Q93l1bLmp80) (vidIQ outliers, Dec 20 2026). Our gags, character, title and shots are original (no machine/contraption gag).",
+  "recipe": "relatable 'me vs <everyday chore>' conflict; frame 0 = him holding the empty cover beside the bed, cover rippling + motion lines + badge; 6 escalating gags each with a new trick (shake -> dive inside -> blind ghost bonk + pillows -> mirror self-scare -> lasso); mid-point at 23.3 s (58%) the cover balloons into a parachute, lifts him and flumps onto the lens; false victory (perfect bed, tears of joy) flipped by his own flop shooting the duvet out; 1.8 s silence; last shot = frame 0 pose (seamless loop)",
+  "retention_plan": "0 s cover already rippling + motion lines + badge (open loop: will it ever go on?); 29 shots, cut every 1.2-1.8 s, a new camera setup almost every shot (wide, Dutch ECU, macro eyes, low-angle, inside-the-cover POV, mirror CU, overhead POV, object at the lens); new gag/trick every 3-6 s; mid-point reward 23.3-25.25 s (58-62%): CRACK, parachute lifts him, flumps onto the lens; false victory 27.0 (perfect bed); payoff 32.55 flop -> 33.25 duvet shoots out + 1.8 s silence; last 1.8 s = frame-0 pose (seamless loop)",
+  "sound": "library foley for every action (Kenney/OwlishMedia/rubberduck/artisticdude/bart/EZduzziteh/Aeva/AntumDeluge CC0; BounceYoFrankie Blender Foundation CC BY 3.0; Joe DeShon slide whistle CC BY 3.0, also reversed for the slurp) + synth fabric snaps, whip crack, inflation FWOOMP, steam hiss, rage rumble, gasp, deflate, lens air-rush; music Fluffing a Duck (CC BY) muffled inside the cover, ducked under hits, OUT after the lens flump and after the duvet lands; all 49 spotted events within 10 dB of the loudest (TOPPLE)",
+  "learned_from": "Earlier Stickman Shorts (alarm sample, pickle jar 16 s, vending machine 17.5 s) are still private with 0 views, so no public numbers or retention yet. What Ashu approved in both: 'me vs <everyday object>' premise, first gag inside 1 s, a mid-point body gag at 50-58%, a payoff where the object wins, a silence beat, and a loop to frame 0. Applied, plus his Dec 19 note (longer, 35-60 s): 40.4 s with 6 escalating gags each using a NEW method, and a false victory before the flip.",
+  "review": "pass 1 (picture, 60 test frames): fixed the dive framing, the head cropped on the lying shots (hips moved to x 640, wider zoom), dark reveal colour, small lens-shot start. pass 2 (sound): 26 events under -10 dB boosted, CRACK cut 5 dB -> all within 10 dB. pass 3 (story, separate agent): fixed static frame 0 (cover ripples + motion lines), smug face too late, cramped lasso, empty dark beat (his eyes blink in the dark now), small ejected duvet (1.35x), mirror scare with no reaction (two-shot added).",
+  "title_score": 100,
+  "credits_used": 0,
+  "qc": "QC PASS (short, 40.4s) -16.8 LUFS, -4.0 dBTP, frozen 0.0%",
+  "drop": "drop/20261220-stickman-duvet-cover"
  }
 ]
