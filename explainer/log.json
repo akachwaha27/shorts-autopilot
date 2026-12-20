@@ -4104,5 +4104,33 @@
   "credits_used": 0,
   "qc": "QC PASS (short, 17.5s) -16.1 LUFS, -3.1 dBTP, frozen 0.0%",
   "drop": "drop/20261219-stickman-vending-machine"
+ },
+ {
+  "date": "2026-12-19",
+  "id": "20261219-wombat-cubes",
+  "kind": "short",
+  "style": "Low-Poly Faceted (real-time 3D; Australian outback palette: red ochre earth, sandstone, eucalyptus blue-green, butter and peach skies, brown-grey wombat; no neon)",
+  "topic": "Why do wombats poop cubes? (up to ~100 cubes a day, ~2 cm; intestine ~10x body length; digestion up to two weeks (PBS NOVA) so faeces are nearly dry; the cube shape forms near the end of the intestine where stiffer and more elastic wall regions contract at different speeds (Yang, Hu et al., Soft Matter 2021; Smithsonian); 2019 Ig Nobel Prize in Physics; wombats see poorly, communicate by smell and leave scat on rocks and logs where cubes don't roll away (PBS NOVA, Smithsonian))",
+  "title": "Why Does a Wombat Poop Cubes? 🧊",
+  "seconds": 47.4,
+  "words": 145,
+  "voice": "af_heart (speed 1.06)",
+  "proven_by": "Zack D. Films: How Much Wombat Poop Builds A Pyramid (v3PbVGEaaZ0, 4,597,490 views) and Veritasium: Wombats Poop Cubes (iRach9lpIlg, 1,193,708 views), vidIQ search Dec 19 2026. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's animal/body lane + 'Why does...' title (channel data: Why titles lead), finished subject + 2-4 word hook at t=0, ~26 shots in 47 s, one twist (round butt) at 10 s, mid-point reward at 61% (squeeze -> BOOM -> corners), ends on an A/B comment question that loops to frame 0",
+  "retention_plan": "open loop at 0 s (how do you get cubes?) twist at 10 s (its butt is round), closed at 28.8 s (squeeze -> BOOM -> corners, mid-point reward at 61% with impact and camera punch); new picture every ~1.8 s (26 shots); reward for finishing: ball vs cube on a log, then the opening shot returns with a cube drop for a seamless loop",
+  "first_frame": "Outback at morning: a finished low-poly wombat sits large and centred behind a pile of brown poop cubes, 'NOT DICE. / 100% REAL' at full size; the camera pushes in and a cube drops onto the pile from frame 0",
+  "hook": "You've never seen poop like this: perfect cubes.",
+  "hook_score": 42,
+  "title_score": 94,
+  "sheet_id": "S163",
+  "qc": "QC PASS (short, 47.4s): -16.1 LUFS, true peak -3.7 dBTP, frozen 0.0%, sentence pauses 0.09-0.96s stdev 0.30",
+  "loudness": "-16.1 LUFS / -3.7 dBTP (measured, not heard)",
+  "review": "3 passes: picture (nose read as a mouth, flipped rear shots, cropped map/lump/cube, empty 10x shot: fixed), sound (hook plop 12 dB under the boom: raised to -22.2 dB), independent story review (spoiler cube in the tunnel, broken '?', tiny labels, counter timing, 'joke Nobel', static ending: fixed); round 2 re-checked",
+  "sound": "lib/sound.js kit foley + music_bed playful (library not used)",
+  "style_sample": null,
+  "drop": "drop/20261219-wombat-cubes",
+  "storyboard": "skipped (unattended run)",
+  "engine": "three.js 0.160 (MIT, npm) inside the canvas harness",
+  "note": "19:37 slot animal lane; sheet row S001 (train tracks) left for another slot"
  }
 ]

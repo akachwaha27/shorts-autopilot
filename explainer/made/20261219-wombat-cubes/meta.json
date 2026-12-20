@@ -1,0 +1,54 @@
+{
+ "kind": "short",
+ "title": "Why Does a Wombat Poop Cubes? 🧊",
+ "description": "Why do wombats poop cubes when their butts are round?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #animalfacts #wombat",
+ "hashtags": [
+  "#shorts",
+  "#animals",
+  "#animalfacts",
+  "#wombat"
+ ],
+ "tags": [
+  "why do wombats poop cubes",
+  "wombat poop",
+  "cube poop",
+  "square poop",
+  "wombat facts",
+  "weird animal facts",
+  "ig nobel prize",
+  "how do wombats poop cubes",
+  "australian animals",
+  "animal facts",
+  "low poly animation",
+  "wombat",
+  "animals"
+ ],
+ "pinned_comment": "Be honest: would you trade your round poop for cubes? 🟫 or ⚪",
+ "thumbnail_text": "NOT DICE",
+ "style": "Low-Poly Faceted (real-time 3D; Australian outback palette: red ochre earth, sandstone, eucalyptus blue-green, butter and peach skies, brown-grey wombat; no neon)",
+ "topic": "Why do wombats poop cubes? (up to ~100 cubes a day, ~2 cm; intestine ~10x body length; digestion up to two weeks (PBS NOVA) so faeces are nearly dry; the cube shape forms near the end of the intestine where stiffer and more elastic wall regions contract at different speeds (Yang, Hu et al., Soft Matter 2021; Smithsonian); 2019 Ig Nobel Prize in Physics; wombats see poorly, communicate by smell and leave scat on rocks and logs where cubes don't roll away (PBS NOVA, Smithsonian))",
+ "script": "You've never seen poop like this: perfect cubes. Up to a hundred a day. Meet the wombat. Chubby, Australian, and weirdly proud of it. So does it have a square butt? Nope. It's round. Just like yours. The secret is inside. Its gut is about ten times longer than its whole body. Food can take up to two weeks to get through. So the poop gets really, really dry. And near the end, the gut wall isn't even. Some parts are stiff, some are stretchy. They squeeze at different speeds, and boom. Corners. Scientists won an Ig Nobel Prize for figuring that out. But why cubes? Wombats can't see very well. They talk by smell. So they leave their poop on rocks and logs, like a little note. And a cube doesn't roll away. So be honest. Would you trade your round poop for cubes?",
+ "key_facts": [
+  "Wombats can poop up to about 100 cubes a day (Smithsonian)",
+  "Their intestine is about ten times their body length (Smithsonian)",
+  "Digestion can take up to two weeks, so the poop is very dry (PBS NOVA)",
+  "Stiff and stretchy regions of the intestine wall contract at different speeds and form the corners (Yang et al., Soft Matter 2021)",
+  "The research won the 2019 Ig Nobel Prize in Physics",
+  "Wombats have poor eyesight and use scat on rocks and logs to communicate by smell; cubes don't roll away (PBS NOVA)"
+ ],
+ "sources": [
+  "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/",
+  "https://www.pbs.org/wgbh/nova/article/wombats-poop-cubes",
+  "https://www.nationalgeographic.com/animals/article/wombat-poop-cube-why-is-it-square-shaped"
+ ],
+ "category": "27",
+ "proven_by": "Zack D. Films: How Much Wombat Poop Builds A Pyramid (v3PbVGEaaZ0, 4,597,490 views) and Veritasium: Wombats Poop Cubes (iRach9lpIlg, 1,193,708 views), vidIQ search Dec 19 2026. Script, visuals and title are Zorbly's own.",
+ "voice": "af_heart (speed 1.06)",
+ "recipe": "Zorbly's animal/body lane + 'Why does...' title (channel data: Why titles lead), finished subject + 2-4 word hook at t=0, ~26 shots in 47 s, one twist (round butt) at 10 s, mid-point reward at 61% (squeeze -> BOOM -> corners), ends on an A/B comment question that loops to frame 0",
+ "first_frame": "Outback at morning: a finished low-poly wombat sits large and centred behind a pile of brown poop cubes, 'NOT DICE. / 100% REAL' at full size; the camera pushes in and a cube drops onto the pile from frame 0",
+ "hook": "You've never seen poop like this: perfect cubes.",
+ "hook_score": 42,
+ "title_score": 94,
+ "engine": "three.js 0.160 (MIT, npm) inside the canvas harness",
+ "note": "no storyboard step (unattended run); 19:37 slot animal lane; sheet row S001 (train tracks) not used because this slot is animals/body"
+}

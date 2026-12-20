@@ -1,0 +1,708 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.59,
+  "text": "You've never seen poop like this: perfect cubes.",
+  "words": [
+   [
+    "youve",
+    0.25
+   ],
+   [
+    "never",
+    0.56
+   ],
+   [
+    "seen",
+    0.87
+   ],
+   [
+    "poop",
+    1.11
+   ],
+   [
+    "like",
+    1.36
+   ],
+   [
+    "this",
+    1.6
+   ],
+   [
+    "perfect",
+    1.85
+   ],
+   [
+    "cubes",
+    2.28
+   ]
+  ]
+ },
+ {
+  "s": 2.81,
+  "e": 4.04,
+  "text": "Up to a hundred a day.",
+  "words": [
+   [
+    "up",
+    2.81
+   ],
+   [
+    "to",
+    2.97
+   ],
+   [
+    "a",
+    3.12
+   ],
+   [
+    "hundred",
+    3.2
+   ],
+   [
+    "a",
+    3.73
+   ],
+   [
+    "day",
+    3.81
+   ]
+  ]
+ },
+ {
+  "s": 4.28,
+  "e": 7.43,
+  "text": "Meet the wombat. Chubby, Australian, and weirdly proud of it.",
+  "words": [
+   [
+    "meet",
+    4.28
+   ],
+   [
+    "the",
+    4.54
+   ],
+   [
+    "wombat",
+    4.74
+   ],
+   [
+    "chubby",
+    5.13
+   ],
+   [
+    "australian",
+    5.53
+   ],
+   [
+    "and",
+    6.19
+   ],
+   [
+    "weirdly",
+    6.38
+   ],
+   [
+    "proud",
+    6.84
+   ],
+   [
+    "of",
+    7.17
+   ],
+   [
+    "it",
+    7.3
+   ]
+  ]
+ },
+ {
+  "s": 7.62,
+  "e": 8.95,
+  "text": "So does it have a square butt?",
+  "words": [
+   [
+    "so",
+    7.62
+   ],
+   [
+    "does",
+    7.73
+   ],
+   [
+    "it",
+    7.97
+   ],
+   [
+    "have",
+    8.08
+   ],
+   [
+    "a",
+    8.31
+   ],
+   [
+    "square",
+    8.37
+   ],
+   [
+    "butt",
+    8.72
+   ]
+  ]
+ },
+ {
+  "s": 9.91,
+  "e": 11.93,
+  "text": "Nope. It's round. Just like yours.",
+  "words": [
+   [
+    "nope",
+    9.91
+   ],
+   [
+    "its",
+    10.24
+   ],
+   [
+    "round",
+    10.48
+   ],
+   [
+    "just",
+    10.88
+   ],
+   [
+    "like",
+    11.21
+   ],
+   [
+    "yours",
+    11.53
+   ]
+  ]
+ },
+ {
+  "s": 12.49,
+  "e": 13.83,
+  "text": "The secret is inside.",
+  "words": [
+   [
+    "the",
+    12.49
+   ],
+   [
+    "secret",
+    12.73
+   ],
+   [
+    "is",
+    13.2
+   ],
+   [
+    "inside",
+    13.36
+   ]
+  ]
+ },
+ {
+  "s": 14.14,
+  "e": 17.03,
+  "text": "Its gut is about ten times longer than its whole body.",
+  "words": [
+   [
+    "its",
+    14.14
+   ],
+   [
+    "gut",
+    14.34
+   ],
+   [
+    "is",
+    14.54
+   ],
+   [
+    "about",
+    14.68
+   ],
+   [
+    "ten",
+    15.01
+   ],
+   [
+    "times",
+    15.22
+   ],
+   [
+    "longer",
+    15.55
+   ],
+   [
+    "than",
+    15.96
+   ],
+   [
+    "its",
+    16.23
+   ],
+   [
+    "whole",
+    16.43
+   ],
+   [
+    "body",
+    16.76
+   ]
+  ]
+ },
+ {
+  "s": 17.2,
+  "e": 19.33,
+  "text": "Food can take up to two weeks to get through.",
+  "words": [
+   [
+    "food",
+    17.2
+   ],
+   [
+    "can",
+    17.44
+   ],
+   [
+    "take",
+    17.63
+   ],
+   [
+    "up",
+    17.87
+   ],
+   [
+    "to",
+    17.99
+   ],
+   [
+    "two",
+    18.11
+   ],
+   [
+    "weeks",
+    18.3
+   ],
+   [
+    "to",
+    18.6
+   ],
+   [
+    "get",
+    18.72
+   ],
+   [
+    "through",
+    18.91
+   ]
+  ]
+ },
+ {
+  "s": 19.42,
+  "e": 21.37,
+  "text": "So the poop gets really, really dry.",
+  "words": [
+   [
+    "so",
+    19.42
+   ],
+   [
+    "the",
+    19.56
+   ],
+   [
+    "poop",
+    19.77
+   ],
+   [
+    "gets",
+    20.05
+   ],
+   [
+    "really",
+    20.32
+   ],
+   [
+    "really",
+    20.74
+   ],
+   [
+    "dry",
+    21.16
+   ]
+  ]
+ },
+ {
+  "s": 21.49,
+  "e": 23.86,
+  "text": "And near the end, the gut wall isn't even.",
+  "words": [
+   [
+    "and",
+    21.49
+   ],
+   [
+    "near",
+    21.72
+   ],
+   [
+    "the",
+    22.02
+   ],
+   [
+    "end",
+    22.25
+   ],
+   [
+    "the",
+    22.48
+   ],
+   [
+    "gut",
+    22.71
+   ],
+   [
+    "wall",
+    22.94
+   ],
+   [
+    "isnt",
+    23.25
+   ],
+   [
+    "even",
+    23.56
+   ]
+  ]
+ },
+ {
+  "s": 24.55,
+  "e": 26.56,
+  "text": "Some parts are stiff, some are stretchy.",
+  "words": [
+   [
+    "some",
+    24.55
+   ],
+   [
+    "parts",
+    24.8
+   ],
+   [
+    "are",
+    25.12
+   ],
+   [
+    "stiff",
+    25.31
+   ],
+   [
+    "some",
+    25.62
+   ],
+   [
+    "are",
+    25.87
+   ],
+   [
+    "stretchy",
+    26.06
+   ]
+  ]
+ },
+ {
+  "s": 26.79,
+  "e": 29.47,
+  "text": "They squeeze at different speeds, and boom. Corners.",
+  "words": [
+   [
+    "they",
+    26.79
+   ],
+   [
+    "squeeze",
+    27.05
+   ],
+   [
+    "at",
+    27.49
+   ],
+   [
+    "different",
+    27.62
+   ],
+   [
+    "speeds",
+    28.19
+   ],
+   [
+    "and",
+    28.58
+   ],
+   [
+    "boom",
+    28.77
+   ],
+   [
+    "corners",
+    29.02
+   ]
+  ]
+ },
+ {
+  "s": 30.35,
+  "e": 33.7,
+  "text": "Scientists won an Ig Nobel Prize for figuring that out.",
+  "words": [
+   [
+    "scientists",
+    30.35
+   ],
+   [
+    "won",
+    31.09
+   ],
+   [
+    "an",
+    31.32
+   ],
+   [
+    "ig",
+    31.47
+   ],
+   [
+    "nobel",
+    31.61
+   ],
+   [
+    "prize",
+    31.99
+   ],
+   [
+    "for",
+    32.36
+   ],
+   [
+    "figuring",
+    32.58
+   ],
+   [
+    "that",
+    33.18
+   ],
+   [
+    "out",
+    33.48
+   ]
+  ]
+ },
+ {
+  "s": 33.85,
+  "e": 34.75,
+  "text": "But why cubes?",
+  "words": [
+   [
+    "but",
+    33.85
+   ],
+   [
+    "why",
+    34.1
+   ],
+   [
+    "cubes",
+    34.34
+   ]
+  ]
+ },
+ {
+  "s": 35.33,
+  "e": 37.82,
+  "text": "Wombats can't see very well. They talk by smell.",
+  "words": [
+   [
+    "wombats",
+    35.33
+   ],
+   [
+    "cant",
+    35.8
+   ],
+   [
+    "see",
+    36.07
+   ],
+   [
+    "very",
+    36.27
+   ],
+   [
+    "well",
+    36.54
+   ],
+   [
+    "they",
+    36.81
+   ],
+   [
+    "talk",
+    37.08
+   ],
+   [
+    "by",
+    37.35
+   ],
+   [
+    "smell",
+    37.48
+   ]
+  ]
+ },
+ {
+  "s": 37.98,
+  "e": 41.07,
+  "text": "So they leave their poop on rocks and logs, like a little note.",
+  "words": [
+   [
+    "so",
+    37.98
+   ],
+   [
+    "they",
+    38.1
+   ],
+   [
+    "leave",
+    38.36
+   ],
+   [
+    "their",
+    38.67
+   ],
+   [
+    "poop",
+    38.99
+   ],
+   [
+    "on",
+    39.24
+   ],
+   [
+    "rocks",
+    39.37
+   ],
+   [
+    "and",
+    39.68
+   ],
+   [
+    "logs",
+    39.87
+   ],
+   [
+    "like",
+    40.12
+   ],
+   [
+    "a",
+    40.38
+   ],
+   [
+    "little",
+    40.44
+   ],
+   [
+    "note",
+    40.82
+   ]
+  ]
+ },
+ {
+  "s": 42.01,
+  "e": 43.38,
+  "text": "And a cube doesn't roll away.",
+  "words": [
+   [
+    "and",
+    42.01
+   ],
+   [
+    "a",
+    42.2
+   ],
+   [
+    "cube",
+    42.26
+   ],
+   [
+    "doesnt",
+    42.51
+   ],
+   [
+    "roll",
+    42.88
+   ],
+   [
+    "away",
+    43.13
+   ]
+  ]
+ },
+ {
+  "s": 43.51,
+  "e": 46.34,
+  "text": "So be honest. Would you trade your round poop for cubes?",
+  "words": [
+   [
+    "so",
+    43.51
+   ],
+   [
+    "be",
+    43.64
+   ],
+   [
+    "honest",
+    43.77
+   ],
+   [
+    "would",
+    44.15
+   ],
+   [
+    "you",
+    44.47
+   ],
+   [
+    "trade",
+    44.67
+   ],
+   [
+    "your",
+    44.99
+   ],
+   [
+    "round",
+    45.25
+   ],
+   [
+    "poop",
+    45.57
+   ],
+   [
+    "for",
+    45.83
+   ],
+   [
+    "cubes",
+    46.02
+   ]
+  ]
+ }
+]
