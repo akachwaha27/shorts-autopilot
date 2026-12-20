@@ -11,8 +11,8 @@ The runs are unattended: no storyboard approval, no "ship it?" questions. Ashu's
 | | Short | Long |
 |---|---|---|
 | Canvas | 1080x1920 (`shell-9x16.html`) | 1920x1080 (see "Daily documentaries") |
-| Script | 110-135 words, 20-30 phrases | 420-540 words (3-4 min), 70-110 phrases |
-| Voice + tail | must end under 59 s | 3-4 min |
+| Script | 100-150 words, 20-35 phrases | 420-540 words (3-4 min), 70-110 phrases |
+| Voice + tail | 35-60 s (Ashu, Dec 19 2026) | 3-4 min |
 | Beats / scenes | 7-10 | 20-35, a new scene every 6-12 s |
 
 ## Working method: make-the-film (installed Dec 5 2026 at Ashu's request)
@@ -187,7 +187,7 @@ the rotating documentary styles).
     are short, fall back to a free style rather than shipping a half-made video.
   - Rotate: never the same Stickman style twice in a row within its kind (check the `style` of the last Stickman rows in log.json);
     log style as `Stickman <ID> <name>` (e.g. `Stickman B9 Whiteboard`).
-- **Our rules still win on format and content**: Shorts are 9:16 1080x1920, 30-45 s, proven topic (1M+ views), Why/How title, hook
+- **Our rules still win on format and content**: Shorts are 9:16 1080x1920, 35-60 s (Ashu, Dec 19 2026), proven topic (1M+ views), Why/How title, hook
   in the first 3 s, the comment question at the end; documentaries are 16:9 1920x1080, 20-25 min, proven story (10M+), chapters,
   sources, the war/crime/disaster rules, and every gate in "Daily documentaries" (look sheet, script pre-flight, validate.py).
   Voice: Kokoro via scripts/tts.py (free) unless the chosen style's own reference says no narration (B10 defaults to none: for a
@@ -198,9 +198,17 @@ the rotating documentary styles).
   gag and a payoff that loops; a hard cut every 1-2 s and a new camera setup on almost every shot (wide, Dutch extreme
   close-up, macro on the eyes, overhead POV, low-angle villain/hero, object flying at the lens, wide payoff), continuous camera
   drift and living characters (breathing, blinks, squash and stretch); no narration and no captions, only a small white title
-  badge at the top from frame 0; sound effects for every action plus a comedy music bed (see "Sound"). 12-20 s. Never draw-on.
+  badge at the top from frame 0; sound effects for every action plus a comedy music bed (see "Sound"). 35-60 s (Ashu, Dec 19 2026: "funny Stickman videos are
+  good, keep learning from them, a little longer"): a mini story in 3 acts, setup (5-8 s) -> 4-6 escalating gags, each bigger
+  and with a new tool or twist, a mid-point surprise at 50-70 % -> payoff that flips it and loops to the first frame. Never
+  pad: every 6-8 s must bring a new gag, prop or reversal. Never draw-on.
   Worked example (Ashu approved the look): `explainer/made/20261218-stickman-alarm-sample/story.js` + `sound.py`. Use your
   own premise every day, never the reference's gags.
+- **Keep learning (Ashu, Dec 19 2026: the funny Stickman Shorts work)**: before writing each Stickman Short, read the log rows and
+  made/<id>/sound.md of every earlier Stickman Short, and their public numbers in archive/videos.json (views, likes, comments,
+  and the Studio retention export when content/retention/<youtube_id>.csv exists). Write down what the best ones share (premise
+  kind, first gag time, number of gags, payoff, length) and what the weakest share, apply it, and say it in the log row
+  (`learned_from`). After the drop add ONE comedy lesson (timing, camera, sound or premise) to lessons.md.
 - **Frame 0** (Shorts monetization rule A): B9 draws ideas stroke by stroke, so start on a FINISHED first drawing plus the 2-4 word
   hook (draw-on begins from the next idea), and test t = 0, 0.3, 1.0 like every Short.
 - Deliver through the same path: final.mp4 + meta.json (`kind`, `style`, `engine: "stickman-video-director"`, `proven_by`, `recipe`),
@@ -395,7 +403,7 @@ python3 explainer/scripts/tts.py $W/script.txt $W --voice am_michael   # voice.w
 Natural mode (default since Nov 8): every whole sentence is spoken in one go, so it sounds like someone talking,
 not reading comma-chunks; phrase times are snapped to the real pauses (~0.1 s). Uses the full-quality model and adds
 light warmth and room tone. `--mode phrase` restores the old one-phrase-at-a-time voice if timing ever drifts.
-A Short must come out at 58 s or less (cut words if not). Voices: am_michael (default), af_heart (most natural,
+A Short must come out at 35-60 s (Ashu, Dec 19 2026; add or cut words to land there). Voices: am_michael (default), af_heart (most natural,
 warm female), bm_george (British storyteller, good for history), am_fenrir, af_bella, bf_emma. Speed 1.0-1.05.
 Write for the ear so it sounds human: contractions, "you", short and long sentences mixed, one aside now and then
 ("and honestly, that's kind of genius"), questions the viewer would ask. Fewer commas inside a sentence: a line

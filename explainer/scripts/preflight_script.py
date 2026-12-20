@@ -3,7 +3,7 @@
 
 usage: python3 scripts/preflight_script.py long|short <script.txt> [more script.txt ...]   (chapters of one film together)
 Checks: a direction tag that is not at the start of a line (tts.py would SPEAK it), the word budget for the kind
-(long: 2,900-3,500 words = 20-25 min with bm_george; short: 110-135), a [beat] at least every ~90 words (30-45 s),
+(long: 2,900-3,500 words = 20-25 min with bm_george; short: 100-150), a [beat] at least every ~90 words (30-45 s),
 lines too long to breathe (> 30 words), and the same 4-word phrase used 3+ times (sounds templated).
 If phrases.json files sit next to the scripts, also warns when a voiced line starts with a tag word ('beat', 'slow' ...).
 Exit code 1 on FAIL.
@@ -12,7 +12,7 @@ import json, os, re, sys
 from collections import Counter
 
 TAGS = ("beat", "quick", "slow", "soft", "up")
-BUDGET = {"long": (2900, 3500), "short": (110, 135)}
+BUDGET = {"long": (2900, 3500), "short": (100, 150)}  # AK_ Shorts 35-60 s (Ashu, Dec 19 2026)
 
 
 def main():
