@@ -247,6 +247,13 @@ the rotating documentary styles).
   make the routine choices yourself, keep every visual and audio check, and never treat a test as publishing approval: Ashu's
   Telegram Publish button is the gate.
 - **Allowed styles (Ashu, Dec 18 2026): A1-A10, B4, B5, B6, B8, B9, B10.** Not B1, B2, B3, B7.
+  - **Ashu's favourites (Dec 19 2026): A5 Historical Cartoon, A7 Rubber Hose Animation, A8 Studio Ghibli.** On Stickman days try
+    them first, in rotation, whenever a connected generator already has the credits for the whole video (quote first; same
+    paid-generation rules below). When credits are short, use a free style for that Stickman video, and on the other days
+    bring the favourite LOOKS into our own code instead: Rubber Hose (Lemo Rubber Hose / rubber-hose look: bouncy pie-eye
+    1930s cartoon, greyscale or warm sepia), Historical Cartoon (flat OverSimplified-style figures on maps, like our WW2
+    films), and a hand-painted storybook-landscape look inspired by A8 (soft painted skies, lush backgrounds, gentle
+    characters; our own designs, never copies of a studio's characters, films or shots). Kawaii/chibi pastel stays banned.
   - Free (default): **B9 Whiteboard** (pure code, `scripts/b9_sketch_kit.py`), **B10 Slice of Life** (local layered scenes),
     **B5 Character Explainer** with an original stick host drawn in code, **B6** only with a bundled, reviewed character pack,
     **B8 Greek Mythology** only for Greek-myth stories and only with exact poses from the bundled approved Olympian cast sheet.
