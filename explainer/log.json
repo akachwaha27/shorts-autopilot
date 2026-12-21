@@ -4262,5 +4262,29 @@
   "credits_used": 0,
   "qc": "QC PASS (short, 40.4s) -16.8 LUFS, -4.0 dBTP, frozen 0.0%",
   "drop": "drop/20261220-stickman-duvet-cover"
+ },
+ {
+  "date": "2026-12-20",
+  "id": "20261220-star-mole",
+  "kind": "short",
+  "style": "Copperplate Engraving (hand-coloured wetland field plate: peat, clay, moss, pond teal, star pink; no neon)",
+  "style_sample": null,
+  "topic": "How can a star-nosed mole's nose feel five times more than your hand? (star just over 1 cm across, 22 rays, ~25,000 Eimer's organs, >100,000 nerve fibers vs ~17,000 in the human hand; touches 10-13 places a second; paired 11th rays are a tactile fovea; small prey handled in 227 ms on average, 120 ms at best; Guinness fastest-eating mammal; blows and re-inhales bubbles 5-10 times a second to smell underwater: Catania 2012 PNAS, NHM London, National Geographic, Vanderbilt 2006)",
+  "title": "How Can a Nose Feel 5x More Than You Can? 👃",
+  "seconds": 53.3,
+  "words": 151,
+  "voice": "am_michael (speed 1.05)",
+  "proven_by": "Natural Habitat Shorts: star-nosed moles Short (N0GL3JWgN4s, 11,822,868 views); Zack D. Films: What If You Had A Star-Nosed Mole's Nose? (UFv5EzQ3wro, 2,473,150 views in 1.5 days, published 2026-12-19). vidIQ, Dec 20 2026",
+  "recipe": "Zorbly animal lane + subject breaking out this weekend (Zack D. Films, 2.5M in 1.5 days; 11.8M Natural Habitat Shorts): How/you question title with a number, finished head-on creature at t=0, scoreboard gag, mid-point reward (1/4-second stopwatch) at ~55%, second twist (smells underwater with bubbles), pick-one comment question that loops to the hook",
+  "retention_plan": "open loop at 0 s (a hand on its face that beats your hand); 32 shots (~1.7 s each); mid-point reward 29-32 s (55-60%: gulp, 1/4-second stopwatch with impact, grub gone in one blink); second twist at 36.5 s (smells underwater with bubbles); reward for finishing: pick-one question + last 0.55 s is the opening shot",
+  "first_frame": "Head-on star-nosed mole filling a mud burrow, 22 pink nose fingers spread wide, claws at both sides, 'HAND ON ITS FACE' in bold gold at full size; fingers wriggle from frame 0",
+  "hook": "You'd lose a touch contest to this nose. Five to one.",
+  "hook_score": 44,
+  "title_score": 98,
+  "qc": "QC PASS (short, 53.3s) -16.1 LUFS, -3.5 dBTP, frozen 0.0%, pauses 0.10-0.96 s stdev 0.24",
+  "loudness": "-16.1 LUFS integrated, -3.5 dBTP (measured, not heard)",
+  "review": "pass 1 (picture, 4 test sheets): mole eyes hidden by the star and saw-tooth fur (head redrawn, eyes above the star), frame 0 fell on a blink (white eyes), engraving-font 5 and 1 read as squiggles (bold serif numerals), grub and cheese under captions, 12-touch counter took 2 s (now one second), near-empty tunnel cut.\npass 2 (sound, measured): -16.1 LUFS, -3.5 dBTP, 10 s windows -16.0..-17.3 dB; wet foley audible in the effects track; nothing to fix.\npass 3 (story, separate agent): \"where's its sense of smell? Underwater\" implied it can't smell on land (now \"So can it smell at all? Yes. Even underwater.\"), X covered the nostrils (now on the fingers), static book page (talking cover that opens), WRONG landed too late, 'YOURS FOR A DAY' touched the edges, repeated label with the caption. All fixed, re-voiced and re-rendered.\nround 2 (final.mp4): QC PASS, sheets 0.15 s after every cut and every 1.7 s clean.",
+  "drop": "drop/20261220-star-mole",
+  "note": "no storyboard step (unattended run); 19:37 slot -> animal lane; sheet row S001 (train tracks) not used (not animal/body); engraving kit from made/20261218-hollow-mask with a new wetland palette"
  }
 ]

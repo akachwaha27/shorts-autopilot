@@ -1,0 +1,4 @@
+pass 1 (picture, 4 test sheets): mole eyes hidden by the star and saw-tooth fur (head redrawn, eyes above the star), frame 0 fell on a blink (white eyes), engraving-font 5 and 1 read as squiggles (bold serif numerals), grub and cheese under captions, 12-touch counter took 2 s (now one second), near-empty tunnel cut.
+pass 2 (sound, measured): -16.1 LUFS, -3.5 dBTP, 10 s windows -16.0..-17.3 dB; wet foley audible in the effects track; nothing to fix.
+pass 3 (story, separate agent): "where's its sense of smell? Underwater" implied it can't smell on land (now "So can it smell at all? Yes. Even underwater."), X covered the nostrils (now on the fingers), static book page (talking cover that opens), WRONG landed too late, 'YOURS FOR A DAY' touched the edges, repeated label with the caption. All fixed, re-voiced and re-rendered.
+round 2 (final.mp4): QC PASS, sheets 0.15 s after every cut and every 1.7 s clean.
