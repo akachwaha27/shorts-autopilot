@@ -1,0 +1,7 @@
+- Acoustic Kitty, CIA 1960s; hour-long op by a vet: mic in ear canal, transmitter at base of skull, thin antenna wire (Wikipedia; History.com; antenna along spine to the tail: WETA Boundary Stones, Smithsonian)
+- steered by audio tones, one for left, one for right (WETA). Walked off when bored/hungry/distracted (Smithsonian, WETA)
+- ~$20M: ex-CIA officer Victor Marchetti (Wikipedia, Smithsonian); WETA says $15M -> on-screen attribution
+- first mission: two men on a park bench in Washington DC (History.com, Wikipedia)
+- taxi: Marchetti. Disputed by Robert Wallace, ex-head of Office of Technical Service (2013): gear removed, cat "lived a long and happy life afterwards" (Wikipedia, WETA)
+- 1967 memo "Views on Trained Cats": "Cats can indeed be trained to move short distances", not practical (Smithsonian, WETA). Released 2001.
+- proven: Akshay Dixit "Project Acoustic Kitty" 8BWj9qJ1pR0 3,640,887 views; Ashwin Facts "Spy Cat" t4S_aTgVbSs 1,103,706 (vidIQ, Dec 21 2026)

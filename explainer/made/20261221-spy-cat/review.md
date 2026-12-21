@@ -1,0 +1,4 @@
+pass 1 (picture, 4 test rounds): hook text sat on the hat; line-up title over a man's face; stripe under the radio read as a mouth; cat covered the estimate note; binocular overlap was black; an invented '3 feet' label removed; sleeping eyes read as goggles. Fixed.
+pass 2 (sound, measured): meows sat 18 dB under the loudest effect because their loud part starts 0.4-0.5 s into the file; levelled by loudest 0.25 s and placed by onset. -16.1 LUFS, 10 s windows within 0.6 dB.
+pass 3 (story, separate agent): $20M is one ex-officer's estimate (now labelled at 1.3 s and on the receipt); memo quote was cherry-picked (now 'VERDICT: Not practical'); 'swears' -> 'says'; 1 s gap before 'Either way' cut; radio moved to the nape with leader lines; calendar lands on 1967 on its word. Re-voiced, re-rendered.
+round 2 (final.mp4): QC PASS; frames 0.1 s after and 0.08 s before every cut clean.

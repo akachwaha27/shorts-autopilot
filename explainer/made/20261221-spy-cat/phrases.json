@@ -1,0 +1,759 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.08,
+  "text": "Why did the CIA spend twenty million dollars on a cat?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "did",
+    0.45
+   ],
+   [
+    "the",
+    0.65
+   ],
+   [
+    "cia",
+    0.84
+   ],
+   [
+    "spend",
+    1.04
+   ],
+   [
+    "twenty",
+    1.37
+   ],
+   [
+    "million",
+    1.77
+   ],
+   [
+    "dollars",
+    2.23
+   ],
+   [
+    "on",
+    2.69
+   ],
+   [
+    "a",
+    2.82
+   ],
+   [
+    "cat",
+    2.89
+   ]
+  ]
+ },
+ {
+  "s": 3.6,
+  "e": 4.95,
+  "text": "Because who'd ever suspect one?",
+  "words": [
+   [
+    "because",
+    3.6
+   ],
+   [
+    "whod",
+    3.97
+   ],
+   [
+    "ever",
+    4.19
+   ],
+   [
+    "suspect",
+    4.41
+   ],
+   [
+    "one",
+    4.79
+   ]
+  ]
+ },
+ {
+  "s": 5.46,
+  "e": 7.24,
+  "text": "It's the 1960s.",
+  "words": [
+   [
+    "its",
+    5.46
+   ],
+   [
+    "the",
+    5.95
+   ],
+   [
+    "1960s",
+    6.43
+   ]
+  ]
+ },
+ {
+  "s": 7.47,
+  "e": 9.92,
+  "text": "A vet hides a microphone in the cat's ear,",
+  "words": [
+   [
+    "a",
+    7.47
+   ],
+   [
+    "vet",
+    7.54
+   ],
+   [
+    "hides",
+    7.77
+   ],
+   [
+    "a",
+    8.15
+   ],
+   [
+    "microphone",
+    8.23
+   ],
+   [
+    "in",
+    9.0
+   ],
+   [
+    "the",
+    9.15
+   ],
+   [
+    "cats",
+    9.38
+   ],
+   [
+    "ear",
+    9.69
+   ]
+  ]
+ },
+ {
+  "s": 10.12,
+  "e": 11.7,
+  "text": "a radio behind its head,",
+  "words": [
+   [
+    "a",
+    10.12
+   ],
+   [
+    "radio",
+    10.2
+   ],
+   [
+    "behind",
+    10.61
+   ],
+   [
+    "its",
+    11.11
+   ],
+   [
+    "head",
+    11.36
+   ]
+  ]
+ },
+ {
+  "s": 11.84,
+  "e": 13.54,
+  "text": "and an antenna down to the tail.",
+  "words": [
+   [
+    "and",
+    11.84
+   ],
+   [
+    "an",
+    12.04
+   ],
+   [
+    "antenna",
+    12.18
+   ],
+   [
+    "down",
+    12.65
+   ],
+   [
+    "to",
+    12.92
+   ],
+   [
+    "the",
+    13.06
+   ],
+   [
+    "tail",
+    13.26
+   ]
+  ]
+ },
+ {
+  "s": 14.17,
+  "e": 15.38,
+  "text": "One beep means go left.",
+  "words": [
+   [
+    "one",
+    14.17
+   ],
+   [
+    "beep",
+    14.37
+   ],
+   [
+    "means",
+    14.64
+   ],
+   [
+    "go",
+    14.98
+   ],
+   [
+    "left",
+    15.11
+   ]
+  ]
+ },
+ {
+  "s": 15.5,
+  "e": 16.56,
+  "text": "Another means go right.",
+  "words": [
+   [
+    "another",
+    15.5
+   ],
+   [
+    "means",
+    15.89
+   ],
+   [
+    "go",
+    16.17
+   ],
+   [
+    "right",
+    16.28
+   ]
+  ]
+ },
+ {
+  "s": 16.71,
+  "e": 18.65,
+  "text": "And just like that, a furry little spy.",
+  "words": [
+   [
+    "and",
+    16.71
+   ],
+   [
+    "just",
+    16.9
+   ],
+   [
+    "like",
+    17.16
+   ],
+   [
+    "that",
+    17.42
+   ],
+   [
+    "a",
+    17.68
+   ],
+   [
+    "furry",
+    17.74
+   ],
+   [
+    "little",
+    18.07
+   ],
+   [
+    "spy",
+    18.46
+   ]
+  ]
+ },
+ {
+  "s": 19.45,
+  "e": 20.39,
+  "text": "Except it's a cat.",
+  "words": [
+   [
+    "except",
+    19.45
+   ],
+   [
+    "its",
+    19.88
+   ],
+   [
+    "a",
+    20.1
+   ],
+   [
+    "cat",
+    20.17
+   ]
+  ]
+ },
+ {
+  "s": 20.66,
+  "e": 21.66,
+  "text": "Bored? It walks off.",
+  "words": [
+   [
+    "bored",
+    20.66
+   ],
+   [
+    "it",
+    20.99
+   ],
+   [
+    "walks",
+    21.12
+   ],
+   [
+    "off",
+    21.46
+   ]
+  ]
+ },
+ {
+  "s": 21.84,
+  "e": 22.95,
+  "text": "Hungry? It walks off.",
+  "words": [
+   [
+    "hungry",
+    21.84
+   ],
+   [
+    "it",
+    22.26
+   ],
+   [
+    "walks",
+    22.4
+   ],
+   [
+    "off",
+    22.74
+   ]
+  ]
+ },
+ {
+  "s": 23.15,
+  "e": 25.3,
+  "text": "Still, they drive it to a park in Washington.",
+  "words": [
+   [
+    "still",
+    23.15
+   ],
+   [
+    "they",
+    23.45
+   ],
+   [
+    "drive",
+    23.7
+   ],
+   [
+    "it",
+    24.01
+   ],
+   [
+    "to",
+    24.13
+   ],
+   [
+    "a",
+    24.25
+   ],
+   [
+    "park",
+    24.31
+   ],
+   [
+    "in",
+    24.56
+   ],
+   [
+    "washington",
+    24.68
+   ]
+  ]
+ },
+ {
+  "s": 25.53,
+  "e": 27.15,
+  "text": "The targets? Two men on a bench.",
+  "words": [
+   [
+    "the",
+    25.53
+   ],
+   [
+    "targets",
+    25.73
+   ],
+   [
+    "two",
+    26.21
+   ],
+   [
+    "men",
+    26.41
+   ],
+   [
+    "on",
+    26.61
+   ],
+   [
+    "a",
+    26.75
+   ],
+   [
+    "bench",
+    26.81
+   ]
+  ]
+ },
+ {
+  "s": 28.11,
+  "e": 30.82,
+  "text": "One ex-CIA officer said a taxi ran it over.",
+  "words": [
+   [
+    "one",
+    28.11
+   ],
+   [
+    "excia",
+    28.35
+   ],
+   [
+    "officer",
+    28.76
+   ],
+   [
+    "said",
+    29.34
+   ],
+   [
+    "a",
+    29.67
+   ],
+   [
+    "taxi",
+    29.75
+   ],
+   [
+    "ran",
+    30.08
+   ],
+   [
+    "it",
+    30.33
+   ],
+   [
+    "over",
+    30.49
+   ]
+  ]
+ },
+ {
+  "s": 31.52,
+  "e": 32.98,
+  "text": "Another says that never happened.",
+  "words": [
+   [
+    "another",
+    31.52
+   ],
+   [
+    "says",
+    31.88
+   ],
+   [
+    "that",
+    32.09
+   ],
+   [
+    "never",
+    32.3
+   ],
+   [
+    "happened",
+    32.56
+   ]
+  ]
+ },
+ {
+  "s": 33.6,
+  "e": 35.01,
+  "text": "He claims they took the gear out,",
+  "words": [
+   [
+    "he",
+    33.6
+   ],
+   [
+    "claims",
+    33.71
+   ],
+   [
+    "they",
+    34.03
+   ],
+   [
+    "took",
+    34.25
+   ],
+   [
+    "the",
+    34.47
+   ],
+   [
+    "gear",
+    34.63
+   ],
+   [
+    "out",
+    34.85
+   ]
+  ]
+ },
+ {
+  "s": 35.18,
+  "e": 37.29,
+  "text": "and the cat lived a long, happy life.",
+  "words": [
+   [
+    "and",
+    35.18
+   ],
+   [
+    "the",
+    35.41
+   ],
+   [
+    "cat",
+    35.63
+   ],
+   [
+    "lived",
+    35.86
+   ],
+   [
+    "a",
+    36.24
+   ],
+   [
+    "long",
+    36.31
+   ],
+   [
+    "happy",
+    36.61
+   ],
+   [
+    "life",
+    36.99
+   ]
+  ]
+ },
+ {
+  "s": 37.67,
+  "e": 41.16,
+  "text": "Either way, by 1967 the CIA gave up.",
+  "words": [
+   [
+    "either",
+    37.67
+   ],
+   [
+    "way",
+    38.45
+   ],
+   [
+    "by",
+    38.83
+   ],
+   [
+    "1967",
+    39.09
+   ],
+   [
+    "the",
+    39.61
+   ],
+   [
+    "cia",
+    40.0
+   ],
+   [
+    "gave",
+    40.38
+   ],
+   [
+    "up",
+    40.9
+   ]
+  ]
+ },
+ {
+  "s": 41.28,
+  "e": 43.13,
+  "text": "And their big finding, in a real memo?",
+  "words": [
+   [
+    "and",
+    41.28
+   ],
+   [
+    "their",
+    41.48
+   ],
+   [
+    "big",
+    41.79
+   ],
+   [
+    "finding",
+    41.98
+   ],
+   [
+    "in",
+    42.43
+   ],
+   [
+    "a",
+    42.56
+   ],
+   [
+    "real",
+    42.62
+   ],
+   [
+    "memo",
+    42.87
+   ]
+  ]
+ },
+ {
+  "s": 44.07,
+  "e": 46.28,
+  "text": "Cats can be trained to move short distances.",
+  "words": [
+   [
+    "cats",
+    44.07
+   ],
+   [
+    "can",
+    44.31
+   ],
+   [
+    "be",
+    44.5
+   ],
+   [
+    "trained",
+    44.62
+   ],
+   [
+    "to",
+    45.05
+   ],
+   [
+    "move",
+    45.17
+   ],
+   [
+    "short",
+    45.42
+   ],
+   [
+    "distances",
+    45.73
+   ]
+  ]
+ },
+ {
+  "s": 46.77,
+  "e": 47.8,
+  "text": "Twenty million dollars.",
+  "words": [
+   [
+    "twenty",
+    46.77
+   ],
+   [
+    "million",
+    47.08
+   ],
+   [
+    "dollars",
+    47.44
+   ]
+  ]
+ },
+ {
+  "s": 47.96,
+  "e": 49.68,
+  "text": "So what secret would your cat give away?",
+  "words": [
+   [
+    "so",
+    47.96
+   ],
+   [
+    "what",
+    48.07
+   ],
+   [
+    "secret",
+    48.28
+   ],
+   [
+    "would",
+    48.6
+   ],
+   [
+    "your",
+    48.87
+   ],
+   [
+    "cat",
+    49.09
+   ],
+   [
+    "give",
+    49.25
+   ],
+   [
+    "away",
+    49.47
+   ]
+  ]
+ }
+]

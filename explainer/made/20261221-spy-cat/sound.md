@@ -1,0 +1,112 @@
+# Sound spot list (20261221-spy-cat)
+Real recordings (stickman-video-director library: Kenney, OwlishMedia, Kerzoven cat, looneybits, artisticdude and others) over a few synth beeps and horn tones; placement in foley.py. Music: "Sneaky Snitch" Kevin MacLeod (incompetech.com), CC BY 4.0, cut to silence before the box gag, after the iris and under the memo quote.
+Measured, not heard.
+
+- 0.02s mic switch: kenney-interface/switch_001.ogg
+- 0.12s cat meow: kerzoven-cat/cat_softmew.wav
+- 1.29s coins: kenney-rpg/handleCoins2.ogg
+- 1.29s money bag lands: kenney-rpg/clothBelt.ogg
+- 1.59s coins: kenney-rpg/handleCoins.ogg
+- 1.89s coins: kenney-rpg/handleCoins2.ogg
+- 2.19s coins: kenney-rpg/handleCoins.ogg
+- 2.97s MEOW: kerzoven-cat/cat_mewpurr.wav
+- 3.5s line-up lamp: kenney-interface/switch_003.ogg
+- 4.3s camera swish: artisticdude-swishes/swish-4.wav
+- 4.39s halo bell: kenney-impact/impactBell_heavy_000.ogg
+- 5.36s tv knob: kenney-interface/switch_005.ogg
+- 6.38s tv knob: kenney-interface/switch_006.ogg
+- 6.43s tv case: kenney-impact/impactWood_medium_001.ogg
+- 7.4s table bump: kenney-impact/impactWood_light_002.ogg
+- 8.33s mic squeezed in: bart-squeak-toys/squeak toy/squeak toy - squeak1.wav
+- 9.59s mic metal: kenney-impact/impactMetal_light_001.ogg
+- 9.59s mic pops out: aeva-boing/boing.flac
+- 10.25s radio strapped on: kenney-impact/impactMetal_medium_001.ogg
+- 10.5s latch: kenney-rpg/metalLatch.ogg
+- 11.11s dial: kenney-interface/switch_002.ogg
+- 12.18s wire pulled: kenney-rpg/creak1.ogg
+- 13.36s tail tip clicks: kenney-rpg/metalClick.ogg
+- 14.34s button: kenney-interface/switch_004.ogg
+- 14.81s paw step: kenney-impact/footstep_carpet_000.ogg
+- 14.94s paw step: kenney-impact/footstep_carpet_001.ogg
+- 15.07s paw step: kenney-impact/footstep_carpet_003.ogg
+- 15.2s paw step: kenney-impact/footstep_carpet_000.ogg
+- 15.33s paw step: kenney-impact/footstep_carpet_001.ogg
+- 15.53s button: kenney-interface/switch_004.ogg
+- 15.98s paw step: kenney-impact/footstep_carpet_000.ogg
+- 16.11s paw step: kenney-impact/footstep_carpet_001.ogg
+- 16.24s paw step: kenney-impact/footstep_carpet_003.ogg
+- 16.37s paw step: kenney-impact/footstep_carpet_000.ogg
+- 16.73s shoe on street: kenney-impact/footstep_carpet_000.ogg
+- 16.98s shoe on street: kenney-impact/footstep_carpet_001.ogg
+- 17.23s shoe on street: kenney-impact/footstep_carpet_003.ogg
+- 17.48s shoe on street: kenney-impact/footstep_carpet_000.ogg
+- 18.48s sunglasses gleam: kenney-impact/impactBell_heavy_002.ogg
+- 18.7s rimshot: kevin-rimshot/kdum-keesh.wav
+- 19.27s box flops: kenney-rpg/clothBelt2.ogg
+- 19.27s box thud: kenney-impact/impactWood_heavy_001.ogg
+- 20.35s small mew: kerzoven-cat/cat_mewpurr.wav
+- 20.54s bored lids: kenney-rpg/creak2.ogg
+- 20.99s paw step: kenney-impact/footstep_carpet_000.ogg
+- 21.12s paw step: kenney-impact/footstep_carpet_001.ogg
+- 21.25s paw step: kenney-impact/footstep_carpet_003.ogg
+- 21.34s hungry meow: kerzoven-cat/cat_mewfood.wav
+- 21.38s paw step: kenney-impact/footstep_carpet_000.ogg
+- 21.51s paw step: kenney-impact/footstep_carpet_001.ogg
+- 21.64s paw step: kenney-impact/footstep_carpet_003.ogg
+- 21.76s fish swings: artisticdude-swishes/swish-2.wav
+- 22.21s paw step: kenney-impact/footstep_carpet_000.ogg
+- 22.26s leash yank: artisticdude-swishes/swish-9.wav
+- 22.32s paw step: kenney-impact/footstep_carpet_001.ogg
+- 22.43s paw step: kenney-impact/footstep_carpet_003.ogg
+- 22.54s paw step: kenney-impact/footstep_carpet_000.ogg
+- 22.65s paw step: kenney-impact/footstep_carpet_001.ogg
+- 22.76s paw step: kenney-impact/footstep_carpet_003.ogg
+- 22.87s paw step: kenney-impact/footstep_carpet_000.ogg
+- 23.07s van engine: looneybits-engine-start/generic_car_startengine.wav
+- 25.48s crickets of a whisper: cloth: kenney-rpg/cloth2.ogg
+- 26.36s binoculars: kenney-interface/switch_007.ogg
+- 27.2s van door: looneybits-car-door/door_opening.wav
+- 27.45s paw step: kenney-impact/footstep_carpet_000.ogg
+- 27.65s paw step: kenney-impact/footstep_carpet_001.ogg
+- 27.85s paw step: kenney-impact/footstep_carpet_003.ogg
+- 28.06s desk tap: kenney-impact/impactWood_medium_000.ogg
+- 29.59s taxi engine: looneybits-engine-start/generic_car_startengine_1.wav
+- 29.62s taxi horn: antum-bicycle-horn/bicycle-horn-1.wav
+- 30.77s iris shuts: kenney-rpg/doorClose_1.ogg
+- 32.28s fist on desk: kenney-impact/impactWood_heavy_003.ogg
+- 32.32s desk rattle: kenney-impact/impactPlate_light_001.ogg
+- 32.65s stamp: kenney-impact/impactPunch_heavy_001.ogg
+- 32.65s stamp paper: kenney-rpg/bookClose.ogg
+- 34.25s gear pops out: aeva-boing/boing.flac
+- 34.75s gear lands in box: kenney-rpg/metalPot1.ogg
+- 34.9s gear lands in box: kenney-impact/impactMetal_light_003.ogg
+- 35.05s gear lands in box: kenney-rpg/metalClick.ogg
+- 35.1s purr: kerzoven-cat/cat_purractive_loop.wav
+- 36.25s party cheer: expl0it3r-applause/applause-clapping-church-crowd-immersive.wav
+- 37.32s happy mew: kerzoven-cat/cat_mewpurr2.wav
+- 37.55s shrug cloth: kenney-rpg/cloth3.ogg
+- 38.73s calendar page: kenney-rpg/bookFlip1.ogg
+- 38.8s calendar page: kenney-rpg/bookFlip2.ogg
+- 38.87s calendar page: kenney-rpg/bookFlip3.ogg
+- 38.94s calendar page: kenney-rpg/bookFlip1.ogg
+- 39.01s calendar page: kenney-rpg/bookFlip2.ogg
+- 39.08s calendar page: kenney-rpg/bookFlip3.ogg
+- 39.6s file dropped: kenney-rpg/bookPlace1.ogg
+- 40.44s CANCELLED stamp: kenney-impact/impactPunch_heavy_002.ogg
+- 40.44s stamp layer: kenney-impact/impactWood_heavy_002.ogg
+- 41.69s memo slides out: kenney-rpg/bookOpen.ogg
+- 43.15s drum roll: kevin-rimshot/4-second roll.wav
+- 44.07s type hit: kenney-impact/impactPlate_medium_001.ogg
+- 44.31s type hit: kenney-impact/impactPlate_medium_001.ogg
+- 44.62s type hit: kenney-impact/impactPlate_medium_001.ogg
+- 44.99s paw step: kenney-impact/footstep_carpet_000.ogg
+- 45.13s paw step: kenney-impact/footstep_carpet_001.ogg
+- 45.27s paw step: kenney-impact/footstep_carpet_003.ogg
+- 45.41s paw step: kenney-impact/footstep_carpet_000.ogg
+- 45.55s paw step: kenney-impact/footstep_carpet_001.ogg
+- 45.95s cat flops: kenney-impact/impactSoft_heavy_001.ogg
+- 46.23s slow clap: expl0it3r-applause/applause-clapping-church-crowd-immersive.wav
+- 46.77s cash register bell: kenney-impact/impactBell_heavy_003.ogg
+- 47.44s receipt coins: kenney-rpg/handleCoins.ogg
+- 47.92s phone lifted: kenney-rpg/metalPot2.ogg
+- 49.73s last meow: kerzoven-cat/cat_softmew.wav
