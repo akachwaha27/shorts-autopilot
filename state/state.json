@@ -4777,12 +4777,12 @@
         "format": "animated",
         "style": "Stickman Wordless Comedy"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261220-stickman-duvet-cover",
       "redos": 0,
-      "updated": "2026-12-20T23:40:33.730386+00:00",
+      "updated": "2026-12-21T02:39:16.663270+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
       ],
@@ -4797,7 +4797,99 @@
         "name": "2026-12-20-105-thumb.jpg"
       },
       "srt": null,
-      "tg_msg": 1582
+      "tg_msg": 1582,
+      "approved_by": "auto",
+      "description_full": "When you try to put the duvet cover on and it fights back: the duvet slides into one lump, you climb inside, walk into the wardrobe, scare yourself in the mirror... and the moment it's finally perfect, you flop on the bed and the duvet shoots out.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut, level-shaped and briefly low-passed to the edit). Bounce sound: BounceYoFrankie / Yo Frankie! (c) Blender Foundation | apricot.blender.org, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Slide whistle: \"slide_whistle_down_01\" Joe DeShon (freesound.org/people/joedeshon/sounds/79671), CC BY 3.0 (also played reversed). Other sound effects: Kenney, OwlishMedia, rubberduck, artisticdude, bart, EZduzziteh, Aeva, AntumDeluge (CC0).\n\n#shorts #stickman #relatable #funny\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #stickman #relatable #funny\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/C1DWDNfxPqE",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-21T02:39:16.663291+00:00",
+      "slot": "2026-12-22T20:15:00+00:00"
+    },
+    "2026-12-21-101": {
+      "topic": {
+        "title": "How can a star-nosed mole's nose feel five times more than your hand? (star just over 1 cm across, 22 rays, ~25,000 Eimer's organs, >100,000 nerve fibers vs ~17,000 in the human hand; touches 10-13 places a second; paired 11th rays are a tactile fovea; small prey handled in 227 ms on average, 120 ms at best; Guinness fastest-eating mammal; blows and re-inhales bubbles 5-10 times a second to smell underwater: Catania 2012 PNAS, NHM London, National Geographic, Vanderbilt 2006)",
+        "format": "animated",
+        "angle": "Copperplate Engraving (hand-coloured wetland field plate: peat, clay, moss, pond teal, star pink; no neon)"
+      },
+      "package": {
+        "title": "How Can a Nose Feel 5x More Than You Can? \ud83d\udc43",
+        "description": "How can a star-nosed mole's nose feel five times more than your hand? Its 22 fleshy fingers carry 100,000 touch fibers, and it eats faster than any other mammal on record.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #animals #nature #science\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#animals",
+          "#nature",
+          "#science"
+        ],
+        "tags": [
+          "star nosed mole",
+          "star-nosed mole",
+          "star nosed mole nose",
+          "fastest eating mammal",
+          "weird animals",
+          "strange animals",
+          "animal facts",
+          "how moles hunt",
+          "sense of touch",
+          "animals that smell underwater",
+          "eimer's organs",
+          "nature facts",
+          "science shorts",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "You get this nose for one day: what do you touch first? \ud83d\udc31\ud83c\udf35\ud83c\udf66 \ud83d\udc47",
+        "thumbnail_text": "HAND ON ITS FACE",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "You'd lose a touch contest to this nose. Five to one. It has five times more touch nerves than your whole hand. And it's smaller than your fingertip. It belongs to a mole that can barely see. Those twenty-two wiggly fingers? They don't smell a thing. They only touch. Up to twelve spots every second, in total darkness. When something feels like food, the two tiniest fingers move in for a closer feel. Rock? Root? Grub! Found, checked and swallowed in a quarter of a second. About one blink of your eye. No mammal on record eats faster. So can it smell at all? Yes. Even underwater. The mole blows a bubble onto its dinner, then sniffs the same bubble back in. Up to ten times a second. Scientists used to think mammals couldn't smell underwater at all. If you had this nose for one day, what would you touch first?",
+        "key_facts": [
+          "22 rays, ~25,000 touch organs, 100,000 nerve fibers on a star about 1 cm across; human hand ~17,000 (NHM; Catania, PNAS 2012: five times the entire human hand).",
+          "Touches up to 10-13 places per second while searching (Catania 2012; NHM: up to 12).",
+          "The paired 11th rays at the centre are the tactile fovea (Catania 2012).",
+          "Average 227-230 ms to identify and eat small prey, fastest 120 ms; Guinness record fastest-eating mammal (NHM; Catania 2012).",
+          "Exhales bubbles onto objects and re-inhales them 5-10 times per second; it was long assumed mammals could not smell underwater (Vanderbilt 2006, Catania in Nature)."
+        ],
+        "voice": "am_michael (speed 1.05)",
+        "format": "animated",
+        "style": "Copperplate Engraving (hand-coloured wetland field plate: peat, clay, moss, pond teal, star pink; no neon)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261220-star-mole",
+      "redos": 0,
+      "updated": "2026-12-21T02:39:05.064102+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Copperplate Engraving (hand-coloured wetland field plate: peat, clay, moss, pond teal, star pink; no neon) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-21",
+        "name": "2026-12-21-101.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-21",
+        "name": "2026-12-21-101-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,330\nYou'd lose a touch contest to this nose.\n\n2\n00:00:02,490 --> 00:00:03,420\nFive to one.\n\n3\n00:00:03,720 --> 00:00:06,780\nIt has five times more touch nerves than your whole hand.\n\n4\n00:00:06,880 --> 00:00:08,410\nAnd it's smaller than your fingertip.\n\n5\n00:00:08,590 --> 00:00:10,730\nIt belongs to a mole that can barely see.\n\n6\n00:00:11,190 --> 00:00:13,190\nThose twenty-two wiggly fingers?\n\n7\n00:00:13,660 --> 00:00:14,840\nThey don't smell a thing.\n\n8\n00:00:15,530 --> 00:00:16,530\nThey only touch.\n\n9\n00:00:16,840 --> 00:00:20,140\nUp to twelve spots every second, in total darkness.\n\n10\n00:00:20,410 --> 00:00:21,830\nWhen something feels like food,\n\n11\n00:00:22,390 --> 00:00:25,340\nthe two tiniest fingers move in for a closer feel.\n\n12\n00:00:25,570 --> 00:00:26,730\nRock? Root? Grub!\n\n13\n00:00:27,690 --> 00:00:30,200\nFound, checked and swallowed in a quarter of a second.\n\n14\n00:00:30,480 --> 00:00:31,970\nAbout one blink of your eye.\n\n15\n00:00:32,480 --> 00:00:34,550\nNo mammal on record eats faster.\n\n16\n00:00:34,680 --> 00:00:35,860\nSo can it smell at all?\n\n17\n00:00:36,670 --> 00:00:38,190\nYes. Even underwater.\n\n18\n00:00:38,410 --> 00:00:40,430\nThe mole blows a bubble onto its dinner,\n\n19\n00:00:40,870 --> 00:00:42,800\nthen sniffs the same bubble back in.\n\n20\n00:00:43,290 --> 00:00:44,730\nUp to ten times a second.\n\n21\n00:00:44,830 --> 00:00:48,580\nScientists used to think mammals couldn't smell underwater at all.\n\n22\n00:00:48,800 --> 00:00:52,180\nIf you had this nose for one day, what would you touch first?\n\n",
+      "tg_msg": 1585
     }
   },
   "history": [
@@ -4876,7 +4968,7 @@
       "at": "2026-10-25T17:40:17.371797+00:00"
     }
   },
-  "cleanup_day": "2026-12-20",
+  "cleanup_day": "2026-12-21",
   "recent_voices": [
     "en-AU-WilliamMultilingualNeural",
     "en-US-EmmaMultilingualNeural",
@@ -5138,9 +5230,10 @@
     "drop/20261220-genghis-khan": "2026-12-20-102",
     "drop/20261220-hydra-immortal": "2026-12-20-103",
     "drop/20261220-christmas-truce": "2026-12-20-104",
-    "drop/20261220-stickman-duvet-cover": "2026-12-20-105"
+    "drop/20261220-stickman-duvet-cover": "2026-12-20-105",
+    "drop/20261220-star-mole": "2026-12-21-101"
   },
-  "refs_day": "2026-12-20",
+  "refs_day": "2026-12-21",
   "carousel_day": "2026-12-13",
   "xpost_tries": {
     "2026-11-17-101": {
