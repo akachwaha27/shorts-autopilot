@@ -1,0 +1,6 @@
+# Structure sheet (references studied, never copied)
+OverSimplified, "Emu War (Mini-Wars #4)" BXpu6tbFCsI, 29.0M views, 10:08. Read from its timed transcript.
+- 0:00 comic intro on Australia + sponsor to 1:20; Depression as a repeated gag 1:22-2:50; emus arrive 3:09-4:19; farmers go to the Defence Minister 4:32; two guns 5:35; first battle 6:04; dam and jam 6:53; truck 7:20; parliament 7:44; round 2 7:59; tally 8:20; mock-heroic ending + fence 8:47-9:44.
+- Rhythm: a joke every 6-10 s, dialogue sketches between characters, one running catchphrase per section; turns land on the jam, the truck, "19,000 left".
+Sam O'Nella, "The Great Emu War" QOPZQHTNUs0, 9.2M, 4:25: deadpan narration over crude stick drawings; one absurd true number per sentence.
+What we do differently: no sketches in invented voices, no catchphrases of theirs; a 22-min CAUSAL story: the promise made to 5,000 soldiers, the wheat slogan, the strike, the secession vote; the open loop "one of the two sides has disappeared, and it isn't the emus" (Campion, struck off the map in 1972); boys on bicycles as the running yardstick; real Hansard, telegram and newspaper lines voiced by a second voice; faceless cream-white stick people vs. emus with very alert eyes; restaurant motif as the running gag and last line.

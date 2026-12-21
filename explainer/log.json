@@ -4286,5 +4286,66 @@
   "review": "pass 1 (picture, 4 test sheets): mole eyes hidden by the star and saw-tooth fur (head redrawn, eyes above the star), frame 0 fell on a blink (white eyes), engraving-font 5 and 1 read as squiggles (bold serif numerals), grub and cheese under captions, 12-touch counter took 2 s (now one second), near-empty tunnel cut.\npass 2 (sound, measured): -16.1 LUFS, -3.5 dBTP, 10 s windows -16.0..-17.3 dB; wet foley audible in the effects track; nothing to fix.\npass 3 (story, separate agent): \"where's its sense of smell? Underwater\" implied it can't smell on land (now \"So can it smell at all? Yes. Even underwater.\"), X covered the nostrils (now on the fingers), static book page (talking cover that opens), WRONG landed too late, 'YOURS FOR A DAY' touched the edges, repeated label with the caption. All fixed, re-voiced and re-rendered.\nround 2 (final.mp4): QC PASS, sheets 0.15 s after every cut and every 1.7 s clean.",
   "drop": "drop/20261220-star-mole",
   "note": "no storyboard step (unattended run); 19:37 slot -> animal lane; sheet row S001 (train tracks) not used (not animal/body); engraving kit from made/20261218-hollow-mask with a new wetland palette"
+ },
+ {
+  "date": "2026-12-21",
+  "id": "20261221-emu-war",
+  "kind": "long",
+  "style": "Stickman B10 Slice of Life",
+  "topic": "The Emu War, Western Australia 1932, framed by the promise made to 5,000 soldier settlers and the riddle 'one of the two sides is gone, and it isn't the emus' (the town of Campion, struck off the map in 1972): soldier settlement, Grow More Wheat 1930, the wheat strike, the 20,000 emus, boys on bicycles, Pearce's deal, Meredith, the dam ambush and the jam, the truck, Thorby's farce question, the telegram, the second campaign (986 birds, 9,860 rounds), O'Leary's letter, bounties, the 1933 secession vote, a domino replay",
+  "title": "How Australia Lost a War to 20,000 Emus",
+  "seconds": 1322.7,
+  "words": 3712,
+  "proven_by": "OverSimplified: Emu War - OverSimplified (Mini-Wars #4) (29,026,971 views, vidIQ Dec 21 2026) https://www.youtube.com/watch?v=BXpu6tbFCsI",
+  "recipe": "Proven-story documentary with our own frame: absurd true statement at t=0 (ARMY vs BIRDS), a riddle opened at 0:28 (one side is gone, and it isn't the emus) and answered in the last 90 s, a causal chain replayed as dominoes, a running gag (the restaurant) that becomes the last line, boys on bicycles as the yardstick, a second voice for real 1932 quotes, a picture every ~2 s; title shape 'How X Lost a War to N Y' (title.py 94)",
+  "chapters": [
+   [
+    0,
+    "The war Australia lost to birds"
+   ],
+   [
+    32.18,
+    "Chapter 1: The Promise"
+   ],
+   [
+    168.7,
+    "Chapter 2: Grow More Wheat"
+   ],
+   [
+    355.87,
+    "Chapter 3: The Invasion"
+   ],
+   [
+    541.77,
+    "Chapter 4: The First Shot"
+   ],
+   [
+    713.1,
+    "Chapter 5: The Emus Fight Back"
+   ],
+   [
+    900.73,
+    "Chapter 6: The Farce"
+   ],
+   [
+    1110.63,
+    "Chapter 7: Who Won?"
+   ]
+  ],
+  "qc": "QC PASS (long, 1322.7s): -15.9 LUFS, true peak -2.7 dBTP, frozen 0.4%",
+  "validate": "VALIDATE PASS (long, 1322.7s)",
+  "loudness": "-15.9 LUFS / -2.7 dBTP (measured, not heard)",
+  "engine": "stickman-video-director (B10 grammar: faceless soft-white stick people, layered warm 2D sets, white + amber Poppins captions), drawn by our own canvas kit (made/20261221-emu-war/kit_b.js, kit_c.js); 7 chapter films; ch2-6 written by 3 subagents from BRIEF.md",
+  "credits_used": 0,
+  "paid_quote": "favourite A styles skipped: Higgsfield quote 280 credits per 40 s of video, i.e. ~9,300 credits for 22 min; vidIQ has 80 credits; Higgsfield balance tool not available, no Fal connection",
+  "voice": "Kokoro af_heart (speed 0.95), coin flip = female, last doc was bf_emma; 10 real 1932-era quotes in bm_lewis",
+  "music": "Kevin MacLeod library tracks (CC BY 4.0, credited) placed per emotion section with 1.2 s crossfades, 27 planned silences, +2.5 dB swells; foley spotted automatically from the drawn props (spot.js), Lewis gun / engine / train / emu drumming modelled",
+  "title_score": "94 (title.py)",
+  "thumbnail_text": "ARMY 0 BIRDS 1",
+  "retention_plan": "riddle opened at 0:27 (one of the two sides is gone, and it is not the emus), re-opened at 19:02, answered at 21:02 (Campion, struck off the map in 1972); restaurant gag planted at 2:40, last line of the story; peaks: dam ambush -> jam, Tanks., exactly ten bullets per bird; domino replay at 20:20; new picture every ~2 s (675 scenes)",
+  "fact_check": "separate agent, 28 notes, 24 applied before voicing (Senate vote before the harvest, vermin since 1922, bounty since the 1920s, Pearce as senator for WA, hedges); preflight_script PASS (3,712 words, voice reads 2.85 w/s)",
+  "review": "3 passes (review.md): picture - cloud path glitch (all chapters re-rendered), text over heads, clipped 5,000 caption; sound - stamps too loud, gunfire too quiet, flat one-pass loudnorm replaced by gain + limiter; story agent - 11 lines re-voiced in place, only their scenes re-rendered, outro reordered",
+  "drop": "drop/20261221-emu-war",
+  "note": "First Stickman documentary (Monday). A 20,000 Emus Short is already scheduled for Dec 26. On-screen captions are key phrases only (full captions go up as SRT)."
  }
 ]

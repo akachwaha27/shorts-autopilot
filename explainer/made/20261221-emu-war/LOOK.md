@@ -1,0 +1,10 @@
+# LOOK: Stickman B10 "Slice of Life" (warm outback branch) - The Emu War
+- People = faceless, solid soft-white stick people with round heads and a faint warm glow (stick()). NO faces ever: emotion comes from posture, tilt, hands, hops, sweat, hats. Same white for everyone.
+- Emus = the only ones with eyes: shaggy brown dome body, grey neck, black scruffy head, big orange eye (emu(), emuHead(), flock()). Running gag: the emus look mildly unimpressed (lid 0.3).
+- World = flat warm 2D illustration, thin same-hue lines, soft gradients: mood skies (gold, dry, day, dusk, dawn, night, red, grey), red-orange earth, grey-green gums, golden wheat, tin roofs, windmills.
+- Ink meanings: AMBER #F6B73C = the key word; RED #C6543B = no / stamps / crosses; dark chip #262A38 = labels and dates. White Poppins 800 with a dark edge = semantic captions (2-5 words, never the whole sentence).
+- Hats tell who is who (CAST): farmer (brown akubra, braces), dixon (green akubra, green vest), oleary (tan akubra, red braces, ginger beard), wife (bun, terracotta dress), meredith (peaked officer cap, moustache, belt), mcmurray + ohalloran + soldier (slouch hat with turned-up brim, belt), camera (teal cap back to front), pearce (navy homburg, red tie), scullin, lyons (no hat, amber tie), mp, green, senator, premier (green homburg), judge, banker (top hat), broker, reporter, boy/boy2 (flat cap on a bike), serventy (specs, field hat), clerk, london (top hat).
+- Emus per side of a frame: humans mostly left, emus right. Maps: teal sea, sand land, WA orange, wheat belt yellow.
+- Chapter card = railway nameboard in the outback with an emu strolling by. Quiet card = night paddock with one small light.
+- Motifs: RESTAURANT sign (ch1), boys on bicycles = the yardstick 27, "do the maths" chalk/caption sums, dominoes, the CAMPION nameboard.
+- Never draw: faces on people, blood, wounds, dead or falling birds, a bird being hit (use a counter, drifting feathers, dust, an empty field), a gun pointed at a person, real flags or logos, neon, pixel, chibi.

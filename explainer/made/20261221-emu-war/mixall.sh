@@ -1,0 +1,2 @@
+cd /home/claude/xwork/20261221-emu-war
+for i in $1; do while ! grep -q "DONE ch$i " render_done.txt; do sleep 5; done; python3 sound.py $i >> mix.log 2>&1; bash mixch.sh $i >> mix.log 2>&1; ffmpeg -nostdin -v info -nostats -i ch$i/final.mp4 -vn -af ebur128=peak=true:framelog=quiet -f null - 2>&1 | grep -E "I: |Peak: |LRA: " | tr '\n' ' ' >> mix.log; echo >> mix.log; echo "MIXED $i" >> mix.log; done

@@ -1,0 +1,2328 @@
+[
+ {
+  "s": 0.25,
+  "e": 4.01,
+  "text": "You're probably picturing some hopeless old fool in charge of this.",
+  "words": [
+   [
+    "youre",
+    0.25
+   ],
+   [
+    "probably",
+    0.59
+   ],
+   [
+    "picturing",
+    1.14
+   ],
+   [
+    "some",
+    1.76
+   ],
+   [
+    "hopeless",
+    2.03
+   ],
+   [
+    "old",
+    2.58
+   ],
+   [
+    "fool",
+    2.78
+   ],
+   [
+    "in",
+    3.06
+   ],
+   [
+    "charge",
+    3.19
+   ],
+   [
+    "of",
+    3.6
+   ],
+   [
+    "this",
+    3.74
+   ]
+  ]
+ },
+ {
+  "s": 4.2,
+  "e": 6.67,
+  "text": "So let me introduce the man they actually sent.",
+  "words": [
+   [
+    "so",
+    4.2
+   ],
+   [
+    "let",
+    4.33
+   ],
+   [
+    "me",
+    4.52
+   ],
+   [
+    "introduce",
+    4.65
+   ],
+   [
+    "the",
+    5.24
+   ],
+   [
+    "man",
+    5.44
+   ],
+   [
+    "they",
+    5.63
+   ],
+   [
+    "actually",
+    5.89
+   ],
+   [
+    "sent",
+    6.41
+   ]
+  ]
+ },
+ {
+  "s": 7.28,
+  "e": 11.86,
+  "text": "Major Gwynydd Purves Wynne-Aubrey Meredith, of the Royal Australian Artillery.",
+  "words": [
+   [
+    "major",
+    7.28
+   ],
+   [
+    "gwynydd",
+    7.63
+   ],
+   [
+    "purves",
+    8.11
+   ],
+   [
+    "wynneaubrey",
+    8.53
+   ],
+   [
+    "meredith",
+    9.29
+   ],
+   [
+    "of",
+    9.85
+   ],
+   [
+    "the",
+    9.99
+   ],
+   [
+    "royal",
+    10.2
+   ],
+   [
+    "australian",
+    10.54
+   ],
+   [
+    "artillery",
+    11.24
+   ]
+  ]
+ },
+ {
+  "s": 12.37,
+  "e": 14.95,
+  "text": "He'd trained in England. He'd served in France.",
+  "words": [
+   [
+    "hed",
+    12.37
+   ],
+   [
+    "trained",
+    12.58
+   ],
+   [
+    "in",
+    13.08
+   ],
+   [
+    "england",
+    13.23
+   ],
+   [
+    "hed",
+    13.73
+   ],
+   [
+    "served",
+    13.94
+   ],
+   [
+    "in",
+    14.37
+   ],
+   [
+    "france",
+    14.52
+   ]
+  ]
+ },
+ {
+  "s": 15.14,
+  "e": 16.99,
+  "text": "He loved boxing and wrestling,",
+  "words": [
+   [
+    "he",
+    15.14
+   ],
+   [
+    "loved",
+    15.29
+   ],
+   [
+    "boxing",
+    15.66
+   ],
+   [
+    "and",
+    16.11
+   ],
+   [
+    "wrestling",
+    16.33
+   ]
+  ]
+ },
+ {
+  "s": 17.47,
+  "e": 21.93,
+  "text": "and he knew as much about guns and ammunition as almost anyone in the country.",
+  "words": [
+   [
+    "and",
+    17.47
+   ],
+   [
+    "he",
+    17.69
+   ],
+   [
+    "knew",
+    17.83
+   ],
+   [
+    "as",
+    18.11
+   ],
+   [
+    "much",
+    18.25
+   ],
+   [
+    "about",
+    18.54
+   ],
+   [
+    "guns",
+    18.89
+   ],
+   [
+    "and",
+    19.17
+   ],
+   [
+    "ammunition",
+    19.38
+   ],
+   [
+    "as",
+    20.09
+   ],
+   [
+    "almost",
+    20.23
+   ],
+   [
+    "anyone",
+    20.66
+   ],
+   [
+    "in",
+    21.08
+   ],
+   [
+    "the",
+    21.22
+   ],
+   [
+    "country",
+    21.44
+   ]
+  ]
+ },
+ {
+  "s": 22.91,
+  "e": 25.35,
+  "text": "If you had to fight a bird, this was your man.",
+  "words": [
+   [
+    "if",
+    22.91
+   ],
+   [
+    "you",
+    23.05
+   ],
+   [
+    "had",
+    23.27
+   ],
+   [
+    "to",
+    23.48
+   ],
+   [
+    "fight",
+    23.63
+   ],
+   [
+    "a",
+    23.99
+   ],
+   [
+    "bird",
+    24.06
+   ],
+   [
+    "this",
+    24.35
+   ],
+   [
+    "was",
+    24.63
+   ],
+   [
+    "your",
+    24.85
+   ],
+   [
+    "man",
+    25.14
+   ]
+  ]
+ },
+ {
+  "s": 25.77,
+  "e": 29.41,
+  "text": "With him came Sergeant McMurray, and a gunner named O'Halloran.",
+  "words": [
+   [
+    "with",
+    25.77
+   ],
+   [
+    "him",
+    26.06
+   ],
+   [
+    "came",
+    26.27
+   ],
+   [
+    "sergeant",
+    26.56
+   ],
+   [
+    "mcmurray",
+    27.13
+   ],
+   [
+    "and",
+    27.7
+   ],
+   [
+    "a",
+    27.91
+   ],
+   [
+    "gunner",
+    27.98
+   ],
+   [
+    "named",
+    28.41
+   ],
+   [
+    "ohalloran",
+    28.77
+   ]
+  ]
+ },
+ {
+  "s": 29.54,
+  "e": 31.72,
+  "text": "And that was it. That was the whole army.",
+  "words": [
+   [
+    "and",
+    29.54
+   ],
+   [
+    "that",
+    29.75
+   ],
+   [
+    "was",
+    30.03
+   ],
+   [
+    "it",
+    30.25
+   ],
+   [
+    "that",
+    30.39
+   ],
+   [
+    "was",
+    30.67
+   ],
+   [
+    "the",
+    30.88
+   ],
+   [
+    "whole",
+    31.09
+   ],
+   [
+    "army",
+    31.44
+   ]
+  ]
+ },
+ {
+  "s": 32.16,
+  "e": 34.93,
+  "text": "Three men, two guns, and the fellow with the camera.",
+  "words": [
+   [
+    "three",
+    32.16
+   ],
+   [
+    "men",
+    32.5
+   ],
+   [
+    "two",
+    32.71
+   ],
+   [
+    "guns",
+    32.92
+   ],
+   [
+    "and",
+    33.2
+   ],
+   [
+    "the",
+    33.4
+   ],
+   [
+    "fellow",
+    33.61
+   ],
+   [
+    "with",
+    34.03
+   ],
+   [
+    "the",
+    34.31
+   ],
+   [
+    "camera",
+    34.51
+   ]
+  ]
+ },
+ {
+  "s": 35.57,
+  "e": 37.38,
+  "text": "They were meant to start in October.",
+  "words": [
+   [
+    "they",
+    35.57
+   ],
+   [
+    "were",
+    35.82
+   ],
+   [
+    "meant",
+    36.07
+   ],
+   [
+    "to",
+    36.38
+   ],
+   [
+    "start",
+    36.51
+   ],
+   [
+    "in",
+    36.82
+   ],
+   [
+    "october",
+    36.94
+   ]
+  ]
+ },
+ {
+  "s": 38.17,
+  "e": 39.1,
+  "text": "And then it rained.",
+  "words": [
+   [
+    "and",
+    38.17
+   ],
+   [
+    "then",
+    38.35
+   ],
+   [
+    "it",
+    38.6
+   ],
+   [
+    "rained",
+    38.73
+   ]
+  ]
+ },
+ {
+  "s": 39.3,
+  "e": 43.5,
+  "text": "Now there was water everywhere, so the emus wandered off in every direction.",
+  "words": [
+   [
+    "now",
+    39.3
+   ],
+   [
+    "there",
+    39.5
+   ],
+   [
+    "was",
+    39.84
+   ],
+   [
+    "water",
+    40.04
+   ],
+   [
+    "everywhere",
+    40.38
+   ],
+   [
+    "so",
+    41.06
+   ],
+   [
+    "the",
+    41.2
+   ],
+   [
+    "emus",
+    41.4
+   ],
+   [
+    "wandered",
+    41.67
+   ],
+   [
+    "off",
+    42.21
+   ],
+   [
+    "in",
+    42.42
+   ],
+   [
+    "every",
+    42.55
+   ],
+   [
+    "direction",
+    42.89
+   ]
+  ]
+ },
+ {
+  "s": 43.6,
+  "e": 46.24,
+  "text": "The war was postponed. On account of weather.",
+  "words": [
+   [
+    "the",
+    43.6
+   ],
+   [
+    "war",
+    43.82
+   ],
+   [
+    "was",
+    44.04
+   ],
+   [
+    "postponed",
+    44.26
+   ],
+   [
+    "on",
+    44.92
+   ],
+   [
+    "account",
+    45.07
+   ],
+   [
+    "of",
+    45.58
+   ],
+   [
+    "weather",
+    45.73
+   ]
+  ]
+ },
+ {
+  "s": 47.21,
+  "e": 51.06,
+  "text": "Finally, on the second of November, they rolled into the wheat country.",
+  "words": [
+   [
+    "finally",
+    47.21
+   ],
+   [
+    "on",
+    47.68
+   ],
+   [
+    "the",
+    47.82
+   ],
+   [
+    "second",
+    48.02
+   ],
+   [
+    "of",
+    48.43
+   ],
+   [
+    "november",
+    48.56
+   ],
+   [
+    "they",
+    49.1
+   ],
+   [
+    "rolled",
+    49.37
+   ],
+   [
+    "into",
+    49.78
+   ],
+   [
+    "the",
+    50.05
+   ],
+   [
+    "wheat",
+    50.25
+   ],
+   [
+    "country",
+    50.59
+   ]
+  ]
+ },
+ {
+  "s": 51.25,
+  "e": 52.9,
+  "text": "And the welcome was fantastic.",
+  "words": [
+   [
+    "and",
+    51.25
+   ],
+   [
+    "the",
+    51.44
+   ],
+   [
+    "welcome",
+    51.64
+   ],
+   [
+    "was",
+    52.11
+   ],
+   [
+    "fantastic",
+    52.3
+   ]
+  ]
+ },
+ {
+  "s": 53.26,
+  "e": 58.94,
+  "text": "About fifty cars turned up. Farmers, neighbours, half the district, all bouncing across the paddocks,",
+  "words": [
+   [
+    "about",
+    53.26
+   ],
+   [
+    "fifty",
+    53.61
+   ],
+   [
+    "cars",
+    53.96
+   ],
+   [
+    "turned",
+    54.23
+   ],
+   [
+    "up",
+    54.65
+   ],
+   [
+    "farmers",
+    54.79
+   ],
+   [
+    "neighbours",
+    55.27
+   ],
+   [
+    "half",
+    55.96
+   ],
+   [
+    "the",
+    56.24
+   ],
+   [
+    "district",
+    56.45
+   ],
+   [
+    "all",
+    57.0
+   ],
+   [
+    "bouncing",
+    57.21
+   ],
+   [
+    "across",
+    57.77
+   ],
+   [
+    "the",
+    58.18
+   ],
+   [
+    "paddocks",
+    58.39
+   ]
+  ]
+ },
+ {
+  "s": 58.94,
+  "e": 60.26,
+  "text": "because they had a plan.",
+  "words": [
+   [
+    "because",
+    58.94
+   ],
+   [
+    "they",
+    59.43
+   ],
+   [
+    "had",
+    59.7
+   ],
+   [
+    "a",
+    59.91
+   ],
+   [
+    "plan",
+    59.98
+   ]
+  ]
+ },
+ {
+  "s": 60.38,
+  "e": 62.93,
+  "text": "The cars would round up the emus, like sheep,",
+  "words": [
+   [
+    "the",
+    60.38
+   ],
+   [
+    "cars",
+    60.6
+   ],
+   [
+    "would",
+    60.89
+   ],
+   [
+    "round",
+    61.25
+   ],
+   [
+    "up",
+    61.62
+   ],
+   [
+    "the",
+    61.76
+   ],
+   [
+    "emus",
+    61.98
+   ],
+   [
+    "like",
+    62.27
+   ],
+   [
+    "sheep",
+    62.56
+   ]
+  ]
+ },
+ {
+  "s": 63.36,
+  "e": 65.85,
+  "text": "and push them in one big bunch toward the guns.",
+  "words": [
+   [
+    "and",
+    63.36
+   ],
+   [
+    "push",
+    63.56
+   ],
+   [
+    "them",
+    63.83
+   ],
+   [
+    "in",
+    64.1
+   ],
+   [
+    "one",
+    64.23
+   ],
+   [
+    "big",
+    64.44
+   ],
+   [
+    "bunch",
+    64.64
+   ],
+   [
+    "toward",
+    64.98
+   ],
+   [
+    "the",
+    65.38
+   ],
+   [
+    "guns",
+    65.58
+   ]
+  ]
+ },
+ {
+  "s": 65.98,
+  "e": 69.28,
+  "text": "And there they were. Around fifty birds, right out in the open.",
+  "words": [
+   [
+    "and",
+    65.98
+   ],
+   [
+    "there",
+    66.18
+   ],
+   [
+    "they",
+    66.52
+   ],
+   [
+    "were",
+    66.79
+   ],
+   [
+    "around",
+    67.06
+   ],
+   [
+    "fifty",
+    67.46
+   ],
+   [
+    "birds",
+    67.8
+   ],
+   [
+    "right",
+    68.13
+   ],
+   [
+    "out",
+    68.47
+   ],
+   [
+    "in",
+    68.67
+   ],
+   [
+    "the",
+    68.81
+   ],
+   [
+    "open",
+    69.01
+   ]
+  ]
+ },
+ {
+  "s": 69.71,
+  "e": 71.19,
+  "text": "McMurray lined them up.",
+  "words": [
+   [
+    "mcmurray",
+    69.71
+   ],
+   [
+    "lined",
+    70.33
+   ],
+   [
+    "them",
+    70.72
+   ],
+   [
+    "up",
+    71.03
+   ]
+  ]
+ },
+ {
+  "s": 72.01,
+  "e": 73.12,
+  "text": "He opened fire.",
+  "words": [
+   [
+    "he",
+    72.01
+   ],
+   [
+    "opened",
+    72.2
+   ],
+   [
+    "fire",
+    72.75
+   ]
+  ]
+ },
+ {
+  "s": 73.28,
+  "e": 75.26,
+  "text": "And the bullets landed nowhere near them.",
+  "words": [
+   [
+    "and",
+    73.28
+   ],
+   [
+    "the",
+    73.45
+   ],
+   [
+    "bullets",
+    73.62
+   ],
+   [
+    "landed",
+    74.03
+   ],
+   [
+    "nowhere",
+    74.38
+   ],
+   [
+    "near",
+    74.79
+   ],
+   [
+    "them",
+    75.02
+   ]
+  ]
+ },
+ {
+  "s": 75.59,
+  "e": 77.05,
+  "text": "Too far. Way too far.",
+  "words": [
+   [
+    "too",
+    75.59
+   ],
+   [
+    "far",
+    75.88
+   ],
+   [
+    "way",
+    76.17
+   ],
+   [
+    "too",
+    76.47
+   ],
+   [
+    "far",
+    76.76
+   ]
+  ]
+ },
+ {
+  "s": 77.23,
+  "e": 79.56,
+  "text": "And then the emus did something sheep never do.",
+  "words": [
+   [
+    "and",
+    77.23
+   ],
+   [
+    "then",
+    77.41
+   ],
+   [
+    "the",
+    77.66
+   ],
+   [
+    "emus",
+    77.84
+   ],
+   [
+    "did",
+    78.09
+   ],
+   [
+    "something",
+    78.27
+   ],
+   [
+    "sheep",
+    78.82
+   ],
+   [
+    "never",
+    79.13
+   ],
+   [
+    "do",
+    79.44
+   ]
+  ]
+ },
+ {
+  "s": 79.82,
+  "e": 82.02,
+  "text": "They didn't run away. They ran everywhere.",
+  "words": [
+   [
+    "they",
+    79.82
+   ],
+   [
+    "didnt",
+    80.09
+   ],
+   [
+    "run",
+    80.42
+   ],
+   [
+    "away",
+    80.62
+   ],
+   [
+    "they",
+    80.89
+   ],
+   [
+    "ran",
+    81.15
+   ],
+   [
+    "everywhere",
+    81.35
+   ]
+  ]
+ },
+ {
+  "s": 82.57,
+  "e": 85.75,
+  "text": "In twos, in threes, left, right, straight past the cars.",
+  "words": [
+   [
+    "in",
+    82.57
+   ],
+   [
+    "twos",
+    82.72
+   ],
+   [
+    "in",
+    83.03
+   ],
+   [
+    "threes",
+    83.18
+   ],
+   [
+    "left",
+    83.63
+   ],
+   [
+    "right",
+    83.94
+   ],
+   [
+    "straight",
+    84.31
+   ],
+   [
+    "past",
+    84.92
+   ],
+   [
+    "the",
+    85.22
+   ],
+   [
+    "cars",
+    85.45
+   ]
+  ]
+ },
+ {
+  "s": 85.93,
+  "e": 90.73,
+  "text": "One second there was a target. The next second there was just a field, and some dust.",
+  "words": [
+   [
+    "one",
+    85.93
+   ],
+   [
+    "second",
+    86.14
+   ],
+   [
+    "there",
+    86.58
+   ],
+   [
+    "was",
+    86.94
+   ],
+   [
+    "a",
+    87.16
+   ],
+   [
+    "target",
+    87.24
+   ],
+   [
+    "the",
+    87.67
+   ],
+   [
+    "next",
+    87.89
+   ],
+   [
+    "second",
+    88.18
+   ],
+   [
+    "there",
+    88.62
+   ],
+   [
+    "was",
+    88.98
+   ],
+   [
+    "just",
+    89.2
+   ],
+   [
+    "a",
+    89.49
+   ],
+   [
+    "field",
+    89.56
+   ],
+   [
+    "and",
+    89.93
+   ],
+   [
+    "some",
+    90.15
+   ],
+   [
+    "dust",
+    90.44
+   ]
+  ]
+ },
+ {
+  "s": 90.97,
+  "e": 94.65,
+  "text": "They tried again that day, and got a handful at very long range.",
+  "words": [
+   [
+    "they",
+    90.97
+   ],
+   [
+    "tried",
+    91.26
+   ],
+   [
+    "again",
+    91.63
+   ],
+   [
+    "that",
+    92.0
+   ],
+   [
+    "day",
+    92.29
+   ],
+   [
+    "and",
+    92.51
+   ],
+   [
+    "got",
+    92.73
+   ],
+   [
+    "a",
+    92.95
+   ],
+   [
+    "handful",
+    93.03
+   ],
+   [
+    "at",
+    93.54
+   ],
+   [
+    "very",
+    93.69
+   ],
+   [
+    "long",
+    93.98
+   ],
+   [
+    "range",
+    94.28
+   ]
+  ]
+ },
+ {
+  "s": 95.19,
+  "e": 99.25,
+  "text": "The newspapers were thrilled. First shot fired in the war on emus!",
+  "words": [
+   [
+    "the",
+    95.19
+   ],
+   [
+    "newspapers",
+    95.42
+   ],
+   [
+    "were",
+    96.18
+   ],
+   [
+    "thrilled",
+    96.49
+   ],
+   [
+    "first",
+    97.1
+   ],
+   [
+    "shot",
+    97.49
+   ],
+   [
+    "fired",
+    97.8
+   ],
+   [
+    "in",
+    98.18
+   ],
+   [
+    "the",
+    98.33
+   ],
+   [
+    "war",
+    98.56
+   ],
+   [
+    "on",
+    98.79
+   ],
+   [
+    "emus",
+    98.95
+   ]
+  ]
+ },
+ {
+  "s": 99.49,
+  "e": 100.85,
+  "text": "The next day they got nine.",
+  "words": [
+   [
+    "the",
+    99.49
+   ],
+   [
+    "next",
+    99.68
+   ],
+   [
+    "day",
+    99.94
+   ],
+   [
+    "they",
+    100.14
+   ],
+   [
+    "got",
+    100.4
+   ],
+   [
+    "nine",
+    100.59
+   ]
+  ]
+ },
+ {
+  "s": 101.75,
+  "e": 102.37,
+  "text": "Nine.",
+  "words": [
+   [
+    "nine",
+    101.75
+   ]
+  ]
+ },
+ {
+  "s": 102.59,
+  "e": 106.71,
+  "text": "That evening, you can imagine the farmers doing the sums at the kitchen table.",
+  "words": [
+   [
+    "that",
+    102.59
+   ],
+   [
+    "evening",
+    102.85
+   ],
+   [
+    "you",
+    103.31
+   ],
+   [
+    "can",
+    103.5
+   ],
+   [
+    "imagine",
+    103.7
+   ],
+   [
+    "the",
+    104.16
+   ],
+   [
+    "farmers",
+    104.35
+   ],
+   [
+    "doing",
+    104.81
+   ],
+   [
+    "the",
+    105.14
+   ],
+   [
+    "sums",
+    105.33
+   ],
+   [
+    "at",
+    105.6
+   ],
+   [
+    "the",
+    105.73
+   ],
+   [
+    "kitchen",
+    105.92
+   ],
+   [
+    "table",
+    106.38
+   ]
+  ]
+ },
+ {
+  "s": 107.12,
+  "e": 110.6,
+  "text": "Nine birds. And out there in the dark, thousands more, eating.",
+  "words": [
+   [
+    "nine",
+    107.12
+   ],
+   [
+    "birds",
+    107.41
+   ],
+   [
+    "and",
+    107.77
+   ],
+   [
+    "out",
+    107.99
+   ],
+   [
+    "there",
+    108.21
+   ],
+   [
+    "in",
+    108.57
+   ],
+   [
+    "the",
+    108.71
+   ],
+   [
+    "dark",
+    108.93
+   ],
+   [
+    "thousands",
+    109.22
+   ],
+   [
+    "more",
+    109.87
+   ],
+   [
+    "eating",
+    110.16
+   ]
+  ]
+ },
+ {
+  "s": 110.75,
+  "e": 112.73,
+  "text": "But Meredith wasn't a man who panicked.",
+  "words": [
+   [
+    "but",
+    110.75
+   ],
+   [
+    "meredith",
+    110.94
+   ],
+   [
+    "wasnt",
+    111.45
+   ],
+   [
+    "a",
+    111.77
+   ],
+   [
+    "man",
+    111.84
+   ],
+   [
+    "who",
+    112.03
+   ],
+   [
+    "panicked",
+    112.22
+   ]
+  ]
+ },
+ {
+  "s": 113.03,
+  "e": 114.43,
+  "text": "He'd worked out what was wrong.",
+  "words": [
+   [
+    "hed",
+    113.03
+   ],
+   [
+    "worked",
+    113.2
+   ],
+   [
+    "out",
+    113.55
+   ],
+   [
+    "what",
+    113.73
+   ],
+   [
+    "was",
+    113.96
+   ],
+   [
+    "wrong",
+    114.14
+   ]
+  ]
+ },
+ {
+  "s": 114.94,
+  "e": 118.52,
+  "text": "Every time they chased the emus, the emus had room to scatter.",
+  "words": [
+   [
+    "every",
+    114.94
+   ],
+   [
+    "time",
+    115.3
+   ],
+   [
+    "they",
+    115.59
+   ],
+   [
+    "chased",
+    115.89
+   ],
+   [
+    "the",
+    116.33
+   ],
+   [
+    "emus",
+    116.54
+   ],
+   [
+    "the",
+    116.84
+   ],
+   [
+    "emus",
+    117.06
+   ],
+   [
+    "had",
+    117.35
+   ],
+   [
+    "room",
+    117.57
+   ],
+   [
+    "to",
+    117.86
+   ],
+   [
+    "scatter",
+    118.0
+   ]
+  ]
+ },
+ {
+  "s": 118.63,
+  "e": 119.88,
+  "text": "So stop chasing.",
+  "words": [
+   [
+    "so",
+    118.63
+   ],
+   [
+    "stop",
+    118.82
+   ],
+   [
+    "chasing",
+    119.21
+   ]
+  ]
+ },
+ {
+  "s": 120.2,
+  "e": 124.6,
+  "text": "Go and wait in the one place where every emu has to come, sooner or later.",
+  "words": [
+   [
+    "go",
+    120.2
+   ],
+   [
+    "and",
+    120.35
+   ],
+   [
+    "wait",
+    120.58
+   ],
+   [
+    "in",
+    120.89
+   ],
+   [
+    "the",
+    121.05
+   ],
+   [
+    "one",
+    121.28
+   ],
+   [
+    "place",
+    121.51
+   ],
+   [
+    "where",
+    121.9
+   ],
+   [
+    "every",
+    122.28
+   ],
+   [
+    "emu",
+    122.67
+   ],
+   [
+    "has",
+    122.9
+   ],
+   [
+    "to",
+    123.13
+   ],
+   [
+    "come",
+    123.29
+   ],
+   [
+    "sooner",
+    123.59
+   ],
+   [
+    "or",
+    124.06
+   ],
+   [
+    "later",
+    124.21
+   ]
+  ]
+ },
+ {
+  "s": 125.04,
+  "e": 125.96,
+  "text": "The water.",
+  "words": [
+   [
+    "the",
+    125.04
+   ],
+   [
+    "water",
+    125.39
+   ]
+  ]
+ },
+ {
+  "s": 126.22,
+  "e": 129.79,
+  "text": "There was a dam nearby, one that the settlers had dug themselves.",
+  "words": [
+   [
+    "there",
+    126.22
+   ],
+   [
+    "was",
+    126.57
+   ],
+   [
+    "a",
+    126.77
+   ],
+   [
+    "dam",
+    126.84
+   ],
+   [
+    "nearby",
+    127.05
+   ],
+   [
+    "one",
+    127.46
+   ],
+   [
+    "that",
+    127.66
+   ],
+   [
+    "the",
+    127.94
+   ],
+   [
+    "settlers",
+    128.14
+   ],
+   [
+    "had",
+    128.69
+   ],
+   [
+    "dug",
+    128.9
+   ],
+   [
+    "themselves",
+    129.1
+   ]
+  ]
+ },
+ {
+  "s": 129.88,
+  "e": 133.22,
+  "text": "So on the fourth of November, the gunners crept into position,",
+  "words": [
+   [
+    "so",
+    129.88
+   ],
+   [
+    "on",
+    130.01
+   ],
+   [
+    "the",
+    130.14
+   ],
+   [
+    "fourth",
+    130.34
+   ],
+   [
+    "of",
+    130.74
+   ],
+   [
+    "november",
+    130.88
+   ],
+   [
+    "the",
+    131.41
+   ],
+   [
+    "gunners",
+    131.61
+   ],
+   [
+    "crept",
+    132.08
+   ],
+   [
+    "into",
+    132.41
+   ],
+   [
+    "position",
+    132.68
+   ]
+  ]
+ },
+ {
+  "s": 133.49,
+  "e": 134.8,
+  "text": "and lay down in the scrub,",
+  "words": [
+   [
+    "and",
+    133.49
+   ],
+   [
+    "lay",
+    133.68
+   ],
+   [
+    "down",
+    133.88
+   ],
+   [
+    "in",
+    134.14
+   ],
+   [
+    "the",
+    134.27
+   ],
+   [
+    "scrub",
+    134.47
+   ]
+  ]
+ },
+ {
+  "s": 134.94,
+  "e": 135.53,
+  "text": "and waited.",
+  "words": [
+   [
+    "and",
+    134.94
+   ],
+   [
+    "waited",
+    135.13
+   ]
+  ]
+ },
+ {
+  "s": 136.05,
+  "e": 138.33,
+  "text": "No engines this time. No crowd.",
+  "words": [
+   [
+    "no",
+    136.05
+   ],
+   [
+    "engines",
+    136.24
+   ],
+   [
+    "this",
+    136.91
+   ],
+   [
+    "time",
+    137.29
+   ],
+   [
+    "no",
+    137.67
+   ],
+   [
+    "crowd",
+    137.86
+   ]
+  ]
+ },
+ {
+  "s": 138.79,
+  "e": 142.46,
+  "text": "Just the early light, and the flies, and a flat brown sheet of water.",
+  "words": [
+   [
+    "just",
+    138.79
+   ],
+   [
+    "the",
+    139.07
+   ],
+   [
+    "early",
+    139.28
+   ],
+   [
+    "light",
+    139.62
+   ],
+   [
+    "and",
+    139.97
+   ],
+   [
+    "the",
+    140.18
+   ],
+   [
+    "flies",
+    140.39
+   ],
+   [
+    "and",
+    140.73
+   ],
+   [
+    "a",
+    140.94
+   ],
+   [
+    "flat",
+    141.01
+   ],
+   [
+    "brown",
+    141.29
+   ],
+   [
+    "sheet",
+    141.63
+   ],
+   [
+    "of",
+    141.98
+   ],
+   [
+    "water",
+    142.12
+   ]
+  ]
+ },
+ {
+  "s": 143.43,
+  "e": 145.47,
+  "text": "And then, very faintly, footsteps.",
+  "words": [
+   [
+    "and",
+    143.43
+   ],
+   [
+    "then",
+    143.66
+   ],
+   [
+    "very",
+    143.96
+   ],
+   [
+    "faintly",
+    144.26
+   ],
+   [
+    "footsteps",
+    144.79
+   ]
+  ]
+ },
+ {
+  "s": 145.69,
+  "e": 147.16,
+  "text": "A head came over the rise.",
+  "words": [
+   [
+    "a",
+    145.69
+   ],
+   [
+    "head",
+    145.76
+   ],
+   [
+    "came",
+    146.05
+   ],
+   [
+    "over",
+    146.35
+   ],
+   [
+    "the",
+    146.64
+   ],
+   [
+    "rise",
+    146.86
+   ]
+  ]
+ },
+ {
+  "s": 147.24,
+  "e": 149.03,
+  "text": "Then ten heads. Then a hundred.",
+  "words": [
+   [
+    "then",
+    147.24
+   ],
+   [
+    "ten",
+    147.54
+   ],
+   [
+    "heads",
+    147.77
+   ],
+   [
+    "then",
+    148.14
+   ],
+   [
+    "a",
+    148.44
+   ],
+   [
+    "hundred",
+    148.51
+   ]
+  ]
+ },
+ {
+  "s": 149.21,
+  "e": 151.87,
+  "text": "By most accounts there were more than a thousand emus,",
+  "words": [
+   [
+    "by",
+    149.21
+   ],
+   [
+    "most",
+    149.33
+   ],
+   [
+    "accounts",
+    149.57
+   ],
+   [
+    "there",
+    150.06
+   ],
+   [
+    "were",
+    150.36
+   ],
+   [
+    "more",
+    150.6
+   ],
+   [
+    "than",
+    150.84
+   ],
+   [
+    "a",
+    151.09
+   ],
+   [
+    "thousand",
+    151.15
+   ],
+   [
+    "emus",
+    151.63
+   ]
+  ]
+ },
+ {
+  "s": 152.28,
+  "e": 153.6,
+  "text": "walking straight toward them,",
+  "words": [
+   [
+    "walking",
+    152.28
+   ],
+   [
+    "straight",
+    152.65
+   ],
+   [
+    "toward",
+    153.07
+   ],
+   [
+    "them",
+    153.39
+   ]
+  ]
+ },
+ {
+  "s": 153.9,
+  "e": 155.02,
+  "text": "shoulder to shoulder.",
+  "words": [
+   [
+    "shoulder",
+    153.9
+   ],
+   [
+    "to",
+    154.4
+   ],
+   [
+    "shoulder",
+    154.53
+   ]
+  ]
+ },
+ {
+  "s": 155.6,
+  "e": 157.3,
+  "text": "Meredith let them come closer.",
+  "words": [
+   [
+    "meredith",
+    155.6
+   ],
+   [
+    "let",
+    156.15
+   ],
+   [
+    "them",
+    156.35
+   ],
+   [
+    "come",
+    156.62
+   ],
+   [
+    "closer",
+    156.89
+   ]
+  ]
+ },
+ {
+  "s": 157.43,
+  "e": 158.49,
+  "text": "And closer.",
+  "words": [
+   [
+    "and",
+    157.43
+   ],
+   [
+    "closer",
+    157.78
+   ]
+  ]
+ },
+ {
+  "s": 158.77,
+  "e": 160.97,
+  "text": "Nobody fired. Nobody breathed.",
+  "words": [
+   [
+    "nobody",
+    158.77
+   ],
+   [
+    "fired",
+    159.3
+   ],
+   [
+    "nobody",
+    159.74
+   ],
+   [
+    "breathed",
+    160.26
+   ]
+  ]
+ },
+ {
+  "s": 161.19,
+  "e": 165.57,
+  "text": "Now there was no way to miss. It was the best chance anybody would ever get.",
+  "words": [
+   [
+    "now",
+    161.19
+   ],
+   [
+    "there",
+    161.42
+   ],
+   [
+    "was",
+    161.79
+   ],
+   [
+    "no",
+    162.01
+   ],
+   [
+    "way",
+    162.16
+   ],
+   [
+    "to",
+    162.38
+   ],
+   [
+    "miss",
+    162.53
+   ],
+   [
+    "it",
+    162.82
+   ],
+   [
+    "was",
+    162.97
+   ],
+   [
+    "the",
+    163.19
+   ],
+   [
+    "best",
+    163.42
+   ],
+   [
+    "chance",
+    163.71
+   ],
+   [
+    "anybody",
+    164.16
+   ],
+   [
+    "would",
+    164.68
+   ],
+   [
+    "ever",
+    165.05
+   ],
+   [
+    "get",
+    165.34
+   ]
+  ]
+ },
+ {
+  "s": 166.41,
+  "e": 167.62,
+  "text": "And he gave the order.",
+  "words": [
+   [
+    "and",
+    166.41
+   ],
+   [
+    "he",
+    166.62
+   ],
+   [
+    "gave",
+    166.76
+   ],
+   [
+    "the",
+    167.05
+   ],
+   [
+    "order",
+    167.26
+   ]
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+# Brief: write chapter films for a 22-minute Zorbly AI stickman documentary on Australia's Emu War (Canvas 2D, 1920x1080, pure function of t)
+Workdir W=/home/claude/xwork/20261221-emu-war. 7 chapters share ONE kit (W/kit.js = kit_a + geo + kit_b + kit_c + kit_d; read those .js parts, NOT kit.js). Chapter 1 is written by the lead: W/ch1/story.js is the worked example and THE QUALITY BAR (84 scenes in 168 s). Look at W/ch1/t/sheet.jpg and W/ch0/t/sheet.jpg (gallery of cast, props, sets) with the Read tool.
+**Read first:** W/LOOK.md, W/emotion.md (picture follows your chapter's curve), your script W/chN/script.txt and W/chN/phrases.json, W/facts.md (names/dates/numbers on screen must match), W/kit_b.js (cap/tag/chip/counter, stick + CAST/man, ARM presets, prone, emuHead, emu, flock, dust, feathers), W/kit_c.js (sky, outback, paddock, wheat, fence, gum, house, shop, windmill, tank, dam, sign, lewis, tracer, truck, car, bike, train, rails, sack, coin, news, paper, telegram, table, chair, lamp2, candle, room, chamber (parliament; senate:true = red), crest, rabbit, movieCam, bulletP, plough, stump, axe, calendar, ballot, graph, people, dominoes, mapAus/pin/mapRoute/CAM/PLC/camMix, worldMap, rain, heat, flies), W/kit_a.js (P, S, L, curve, box, ell, flat, g, txt, stamp, bubble, arrow, cross, tick, burst, star, pop/ghost/win/eio/eout/ein/eback, hsh, num), W/kit_d.js (sc, fx, chapterOpen, quietCard, kitExport).
+**You write** W/chN/story.js only. Never edit kit files, build scripts or other chapters. New props: define them in your story.js with a prefix (c4_hill...). You may copy a helper from ch1/story.js under your own prefix. Never redeclare a kit global (const names inside { } blocks are fine).
+
+## File shape
+PH = __PH__; DURATION = PH[PH.length - 1].e + 1.3;
+chapterOpen(N, 'Title line 1|line 2', 'years', { art: (ctx, t, lt) => {...optional props at x 100..380 and 1540..1820, ground y 960} });   // chapter card at t=0; the voice starts at 2.4 s
+sc('<line prefix>', (ctx, t, lt, s) => {...}, { trans: 'wipe'|'iris'|'up', punch: <lt of a zoom beat>, quiet: true });   // lt = seconds since the scene start, s.d its length
+kitExport({ timeOffset: <given> });
+- `sc` when = exact line prefix in W/chN/phrases.json, or [prefix, word, n] (n-th occurrence, 0-based) to cut in the middle of a line. at(prefix, word, n) = time of that word. Words are lowercase with punctuation/apostrophes/hyphens removed (see "words" in phrases.json: "they'd" = theyd). A wrong prefix/word throws at load (pageerror, 0 scenes). Two scenes on the same time: the later one wins.
+- People: man(ctx, 'farmer', x, feetY, s, o, t) or stick(ctx, x, feetY, s, o, t). 478 units tall at s 1 (+45 for a hat): hero s 1.7-1.9 with feet y 1050-1080; keep the hat inside the frame (feetY - 525*s > 20). o: dir 1|-1 (facing), armR (front arm) / armL (back arm) = preset name or [dx, dy] hand position from the shoulder, facing right; held / heldL = prop fn drawn at that hand; walk, run (speed), sit (true or seat height), kneel, lean (rad), tilt (head), hop, stance, swing, sweat, quest, excl, puff, belt, vest, tie, braces, dress, hat, hatCol, beard, specs. Text on props is un-mirrored automatically. prone(ctx, x, y, s, {up, kick}) = soldier lying; put lewis() so its stock meets his hands: prone x, lewis x+290*s, same y.
+- Emus: emu(ctx, x, feetY, s, { gait: 'stand'|'walk'|'run'|'eat'|'dash', dir, v, lid 0..1, look -1..1, open, chick, alert, wide, angry, neck, headRot, stamp, held (prop in the beak), hat: (c)=>{}, seed, blink: false }) about 540*s tall. emuHead(ctx, x, y, s, o) for macros (s 4-6). flock(ctx, x0, x1, y, { n, rows, s, gait, dir, v, mix }) for masses (cheap).
+- cap(ctx, 'white *amber*', x, y, px, p) = the caption/number style; counter(ctx, x, y, v, 'label', px).
+
+## Rules (retention is everything)
+1. A NEW PICTURE every 1.5-3.5 s; no scene over 4.5 s: split long lines with [prefix, word]. About 75-90 scenes per chapter.
+2. EVERY SPOKEN DETAIL gets its own visual ON ITS WORD: three things named = three items; a number = cap()/counter(); a place = map; a quote = the speaker plus the key words. Show the ACTION (someone doing it), with a sight gag wherever the tone allows. Unimpressed emus are always welcome.
+3. Nothing pops out of an empty screen: at the cut the main subject is already there. Fill the frame: the subject covers 60%+, or the frame is a full scene (outback, paddock, room, chamber). No bare flat backgrounds.
+4. Everything moves: walk, dig, wave, talk arms, wheels, windmills, dust, emus. The camera drift is automatic. A person must never just stand there: give him an action.
+5. Vary: mood (time of day; follow the emotion map), shot size (macro of an object or emu eye / hero / wide / map / document), location, transitions (about 1 in 8 cuts uses trans). Never the same layout twice in a row. Do not copy ch1 compositions.
+6. Text: 2-5 big words, never the full sentence; keep inside x 90..1830, y 80..1000 (the camera zooms ~5%). A cap() of px N needs y >= N*0.6 + 70. Captions, labels and bubbles must not cover heads, hats or each other. Most scenes need no text at all.
+7. Facts only from the narration and facts.md. Quotes on screen exactly as spoken.
+8. Tone: humour is about people, plans and dignity. Never show a bird being hit, falling or dead, no blood, no gun pointed at a person; kills = a counter, drifting feathers() or an empty field. Ruined farmers, telegram, wounded birds, bounty: {quiet: true}, no gags.
+9. No faces on people. Never draw a person or prop with globalAlpha < 1 (x-ray look) unless something is meant to vanish.
+10. Cheap drawing only: no shadowBlur, filter, getImageData. Use flock()/people() for crowds; at most ~10 stick() and ~6 emu() per scene (chamber() already has 18).
+11. The peak in the emotion map gets the biggest picture, a slower push, and often { punch }.
+12. fx('<sound>', time, { gain }) only for small UI accents (pop, tick, ding, stamp, whoosh, paper, type, coin, click): at most ~12 per chapter, gain 0.2-0.35. Real sounds (gunfire, trucks, hooves, birds, crowds) are added later from your drawn props, so don't fake them.
+
+## Test loop
+bash W/build.sh chN ; bash W/cuts.sh chN > W/chN/cuts.txt (lists scenes + CUTS / MIDS / ENDS time lists; shows pageerror). Do NOT run rekit.sh.
+bash W/test.sh chN <comma times> 6  -> W/chN/t/sheet.jpg, LOOK at it with the Read tool. Do MIDS (in two halves of ~42), then CUTS at 6 columns; re-test fixed scenes at 3 columns for detail. Fix cropped heads/hats/labels, overlaps, floating people, weak or empty frames, anything that does not read in one second.
+Finish with: node /home/claude/shorts-autopilot/explainer/scripts/preflight.js W/chN/out.render.html  (must PASS).
+Do NOT run a full render. Run one test process at a time (the machine has 2 CPUs and others are working). Report in under 100 words per chapter: scene count, preflight line, anything you are unsure of.
