@@ -1,0 +1,738 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.5,
+  "text": "Why would you use your baby sister as a glue gun?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "would",
+    0.43
+   ],
+   [
+    "you",
+    0.72
+   ],
+   [
+    "use",
+    0.9
+   ],
+   [
+    "your",
+    1.08
+   ],
+   [
+    "baby",
+    1.31
+   ],
+   [
+    "sister",
+    1.55
+   ],
+   [
+    "as",
+    1.9
+   ],
+   [
+    "a",
+    2.02
+   ],
+   [
+    "glue",
+    2.08
+   ],
+   [
+    "gun",
+    2.32
+   ]
+  ]
+ },
+ {
+  "s": 2.97,
+  "e": 4.27,
+  "text": "Easy. You're a weaver ant.",
+  "words": [
+   [
+    "easy",
+    2.97
+   ],
+   [
+    "youre",
+    3.24
+   ],
+   [
+    "a",
+    3.59
+   ],
+   [
+    "weaver",
+    3.65
+   ],
+   [
+    "ant",
+    4.07
+   ]
+  ]
+ },
+ {
+  "s": 4.39,
+  "e": 6.6,
+  "text": "Your house is made of leaves, still on the tree.",
+  "words": [
+   [
+    "your",
+    4.39
+   ],
+   [
+    "house",
+    4.63
+   ],
+   [
+    "is",
+    4.93
+   ],
+   [
+    "made",
+    5.05
+   ],
+   [
+    "of",
+    5.29
+   ],
+   [
+    "leaves",
+    5.41
+   ],
+   [
+    "still",
+    5.76
+   ],
+   [
+    "on",
+    6.06
+   ],
+   [
+    "the",
+    6.18
+   ],
+   [
+    "tree",
+    6.36
+   ]
+  ]
+ },
+ {
+  "s": 6.74,
+  "e": 8.33,
+  "text": "But leaves don't want to fold.",
+  "words": [
+   [
+    "but",
+    6.74
+   ],
+   [
+    "leaves",
+    6.95
+   ],
+   [
+    "dont",
+    7.36
+   ],
+   [
+    "want",
+    7.64
+   ],
+   [
+    "to",
+    7.91
+   ],
+   [
+    "fold",
+    8.05
+   ]
+  ]
+ },
+ {
+  "s": 8.47,
+  "e": 10.81,
+  "text": "So you all grab each other by the waist,",
+  "words": [
+   [
+    "so",
+    8.47
+   ],
+   [
+    "you",
+    8.62
+   ],
+   [
+    "all",
+    8.85
+   ],
+   [
+    "grab",
+    9.07
+   ],
+   [
+    "each",
+    9.37
+   ],
+   [
+    "other",
+    9.68
+   ],
+   [
+    "by",
+    10.05
+   ],
+   [
+    "the",
+    10.2
+   ],
+   [
+    "waist",
+    10.43
+   ]
+  ]
+ },
+ {
+  "s": 10.87,
+  "e": 12.23,
+  "text": "and pull like one long rope.",
+  "words": [
+   [
+    "and",
+    10.87
+   ],
+   [
+    "pull",
+    11.05
+   ],
+   [
+    "like",
+    11.3
+   ],
+   [
+    "one",
+    11.55
+   ],
+   [
+    "long",
+    11.74
+   ],
+   [
+    "rope",
+    11.98
+   ]
+  ]
+ },
+ {
+  "s": 12.75,
+  "e": 16.46,
+  "text": "In a team, each ant pulls about a hundred times her own weight.",
+  "words": [
+   [
+    "in",
+    12.75
+   ],
+   [
+    "a",
+    12.91
+   ],
+   [
+    "team",
+    12.98
+   ],
+   [
+    "each",
+    13.28
+   ],
+   [
+    "ant",
+    13.59
+   ],
+   [
+    "pulls",
+    13.81
+   ],
+   [
+    "about",
+    14.19
+   ],
+   [
+    "a",
+    14.57
+   ],
+   [
+    "hundred",
+    14.65
+   ],
+   [
+    "times",
+    15.18
+   ],
+   [
+    "her",
+    15.55
+   ],
+   [
+    "own",
+    15.78
+   ],
+   [
+    "weight",
+    16.01
+   ]
+  ]
+ },
+ {
+  "s": 17.27,
+  "e": 19.37,
+  "text": "The edges touch! So who's got the glue?",
+  "words": [
+   [
+    "the",
+    17.27
+   ],
+   [
+    "edges",
+    17.49
+   ],
+   [
+    "touch",
+    17.85
+   ],
+   [
+    "so",
+    18.21
+   ],
+   [
+    "whos",
+    18.36
+   ],
+   [
+    "got",
+    18.65
+   ],
+   [
+    "the",
+    18.86
+   ],
+   [
+    "glue",
+    19.08
+   ]
+  ]
+ },
+ {
+  "s": 19.93,
+  "e": 21.12,
+  "text": "Grown-ups can't make any.",
+  "words": [
+   [
+    "grownups",
+    19.93
+   ],
+   [
+    "cant",
+    20.43
+   ],
+   [
+    "make",
+    20.68
+   ],
+   [
+    "any",
+    20.93
+   ]
+  ]
+ },
+ {
+  "s": 21.94,
+  "e": 22.99,
+  "text": "But the baby can.",
+  "words": [
+   [
+    "but",
+    21.94
+   ],
+   [
+    "the",
+    22.18
+   ],
+   [
+    "baby",
+    22.43
+   ],
+   [
+    "can",
+    22.75
+   ]
+  ]
+ },
+ {
+  "s": 23.18,
+  "e": 24.74,
+  "text": "Pick her up. Tap her on the head.",
+  "words": [
+   [
+    "pick",
+    23.18
+   ],
+   [
+    "her",
+    23.44
+   ],
+   [
+    "up",
+    23.64
+   ],
+   [
+    "tap",
+    23.77
+   ],
+   [
+    "her",
+    23.96
+   ],
+   [
+    "on",
+    24.15
+   ],
+   [
+    "the",
+    24.28
+   ],
+   [
+    "head",
+    24.48
+   ]
+  ]
+ },
+ {
+  "s": 24.83,
+  "e": 25.83,
+  "text": "And out comes silk.",
+  "words": [
+   [
+    "and",
+    24.83
+   ],
+   [
+    "out",
+    25.03
+   ],
+   [
+    "comes",
+    25.23
+   ],
+   [
+    "silk",
+    25.56
+   ]
+  ]
+ },
+ {
+  "s": 26.13,
+  "e": 28.33,
+  "text": "Left leaf, right leaf, left leaf, right leaf.",
+  "words": [
+   [
+    "left",
+    26.13
+   ],
+   [
+    "leaf",
+    26.39
+   ],
+   [
+    "right",
+    26.65
+   ],
+   [
+    "leaf",
+    26.97
+   ],
+   [
+    "left",
+    27.23
+   ],
+   [
+    "leaf",
+    27.49
+   ],
+   [
+    "right",
+    27.75
+   ],
+   [
+    "leaf",
+    28.07
+   ]
+  ]
+ },
+ {
+  "s": 28.49,
+  "e": 31.85,
+  "text": "Other kinds of baby ants save their silk for a cocoon.",
+  "words": [
+   [
+    "other",
+    28.49
+   ],
+   [
+    "kinds",
+    28.88
+   ],
+   [
+    "of",
+    29.27
+   ],
+   [
+    "baby",
+    29.43
+   ],
+   [
+    "ants",
+    29.74
+   ],
+   [
+    "save",
+    30.06
+   ],
+   [
+    "their",
+    30.37
+   ],
+   [
+    "silk",
+    30.76
+   ],
+   [
+    "for",
+    31.07
+   ],
+   [
+    "a",
+    31.31
+   ],
+   [
+    "cocoon",
+    31.38
+   ]
+  ]
+ },
+ {
+  "s": 32.67,
+  "e": 33.75,
+  "text": "She never gets one.",
+  "words": [
+   [
+    "she",
+    32.67
+   ],
+   [
+    "never",
+    32.89
+   ],
+   [
+    "gets",
+    33.25
+   ],
+   [
+    "one",
+    33.54
+   ]
+  ]
+ },
+ {
+  "s": 33.97,
+  "e": 35.49,
+  "text": "Hers all goes into the walls.",
+  "words": [
+   [
+    "hers",
+    33.97
+   ],
+   [
+    "all",
+    34.23
+   ],
+   [
+    "goes",
+    34.43
+   ],
+   [
+    "into",
+    34.69
+   ],
+   [
+    "the",
+    34.96
+   ],
+   [
+    "walls",
+    35.16
+   ]
+  ]
+ },
+ {
+  "s": 35.68,
+  "e": 37.73,
+  "text": "One colony can fill a hundred nests.",
+  "words": [
+   [
+    "one",
+    35.68
+   ],
+   [
+    "colony",
+    35.89
+   ],
+   [
+    "can",
+    36.32
+   ],
+   [
+    "fill",
+    36.53
+   ],
+   [
+    "a",
+    36.81
+   ],
+   [
+    "hundred",
+    36.88
+   ],
+   [
+    "nests",
+    37.38
+   ]
+  ]
+ },
+ {
+  "s": 38.2,
+  "e": 42.87,
+  "text": "Seventeen hundred years ago, Chinese farmers put these nests in their orange trees.",
+  "words": [
+   [
+    "seventeen",
+    38.2
+   ],
+   [
+    "hundred",
+    38.81
+   ],
+   [
+    "years",
+    39.28
+   ],
+   [
+    "ago",
+    39.62
+   ],
+   [
+    "chinese",
+    39.82
+   ],
+   [
+    "farmers",
+    40.3
+   ],
+   [
+    "put",
+    40.77
+   ],
+   [
+    "these",
+    40.98
+   ],
+   [
+    "nests",
+    41.31
+   ],
+   [
+    "in",
+    41.65
+   ],
+   [
+    "their",
+    41.79
+   ],
+   [
+    "orange",
+    42.13
+   ],
+   [
+    "trees",
+    42.53
+   ]
+  ]
+ },
+ {
+  "s": 43.1,
+  "e": 44.27,
+  "text": "As tiny bodyguards.",
+  "words": [
+   [
+    "as",
+    43.1
+   ],
+   [
+    "tiny",
+    43.25
+   ],
+   [
+    "bodyguards",
+    43.54
+   ]
+  ]
+ },
+ {
+  "s": 44.38,
+  "e": 46.64,
+  "text": "So, what tool would your brother or sister be?",
+  "words": [
+   [
+    "so",
+    44.38
+   ],
+   [
+    "what",
+    44.5
+   ],
+   [
+    "tool",
+    44.75
+   ],
+   [
+    "would",
+    45.01
+   ],
+   [
+    "your",
+    45.32
+   ],
+   [
+    "brother",
+    45.57
+   ],
+   [
+    "or",
+    46.01
+   ],
+   [
+    "sister",
+    46.14
+   ],
+   [
+    "be",
+    46.52
+   ]
+  ]
+ }
+]

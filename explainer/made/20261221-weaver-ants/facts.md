@@ -1,0 +1,7 @@
+- Workers carry near-mature larvae to the seam as living shuttles; tap/vibrate antennae on larva's head -> silk (antwiki The Ants ch.19; NatGeo; Wikipedia)
+- Larvae never make own cocoons, silk all communal (Gadagkar 2021; The Ants ch.19); other ant species' larvae spin cocoons (NatGeo)
+- Living chains, grab petiole (waist) (all). Groups of 15: ~103x body weight per ant; single 59x (Scientific American, 2025 study)
+- >500,000 workers, >100 nests per colony (NatGeo, Wikipedia)
+- China: nests gathered, sold and placed in citrus trees, literature from AD 304; ~1,700 yrs ago; oldest known biological pest control (NatGeo, The Ants)
+- Workers (sisters) are daughters of the queen, as are the larvae used (mostly female larvae donate: Gadagkar)
+- Adult weaver ants cannot make silk: only larvae have functional silk glands for nest building (The Ants ch.19; Gadagkar 2021)

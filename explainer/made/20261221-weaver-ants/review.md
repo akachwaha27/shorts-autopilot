@@ -1,0 +1,4 @@
+pass 1 (picture, 4 test rounds): vertical larva's body drew sideways, hook text lost over the dark abdomen (body removed, two big lines), glue-gun nozzle and hero ant cropped, brows read as angry, gold bells on gold, larva standing on its head on the podium. Fixed.
+pass 2 (sound, measured): boing 15-20 dB over other foley; each recording now levelled by its 0.25 s RMS. -16.0 LUFS, -3.7 dBTP, 10 s windows within 0.7 dB; nearly all of 86 events within 12 dB of the loudest.
+pass 3 (story, separate agent): "lots of baby ants save that silk" sounded like weaver ants (false): now "Other kinds of baby ants" + label; nest counter disagreed with nests on screen; wall looked like a spring (now a stitched leaf seam); chains tangled (2 rows, heads over abdomens); longest line shortened; vacuum -> flashlight. Re-voiced and re-rendered.
+round 2 (final.mp4): QC PASS, sheets every 1 s and 0.18 s after every cut clean.
