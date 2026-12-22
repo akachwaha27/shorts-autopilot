@@ -1,0 +1,735 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.41,
+  "text": "Never let a tarantula turn its back on you.",
+  "words": [
+   [
+    "never",
+    0.25
+   ],
+   [
+    "let",
+    0.57
+   ],
+   [
+    "a",
+    0.76
+   ],
+   [
+    "tarantula",
+    0.82
+   ],
+   [
+    "turn",
+    1.4
+   ],
+   [
+    "its",
+    1.65
+   ],
+   [
+    "back",
+    1.84
+   ],
+   [
+    "on",
+    2.09
+   ],
+   [
+    "you",
+    2.22
+   ]
+  ]
+ },
+ {
+  "s": 2.93,
+  "e": 4.25,
+  "text": "Its butt hair is a weapon.",
+  "words": [
+   [
+    "its",
+    2.93
+   ],
+   [
+    "butt",
+    3.13
+   ],
+   [
+    "hair",
+    3.4
+   ],
+   [
+    "is",
+    3.66
+   ],
+   [
+    "a",
+    3.79
+   ],
+   [
+    "weapon",
+    3.86
+   ]
+  ]
+ },
+ {
+  "s": 4.82,
+  "e": 6.57,
+  "text": "It rubs its back legs over its butt,",
+  "words": [
+   [
+    "it",
+    4.82
+   ],
+   [
+    "rubs",
+    4.95
+   ],
+   [
+    "its",
+    5.2
+   ],
+   [
+    "back",
+    5.38
+   ],
+   [
+    "legs",
+    5.63
+   ],
+   [
+    "over",
+    5.88
+   ],
+   [
+    "its",
+    6.13
+   ],
+   [
+    "butt",
+    6.32
+   ]
+  ]
+ },
+ {
+  "s": 6.97,
+  "e": 8.95,
+  "text": "and a cloud of tiny hairs flies off.",
+  "words": [
+   [
+    "and",
+    6.97
+   ],
+   [
+    "a",
+    7.18
+   ],
+   [
+    "cloud",
+    7.26
+   ],
+   [
+    "of",
+    7.61
+   ],
+   [
+    "tiny",
+    7.75
+   ],
+   [
+    "hairs",
+    8.03
+   ],
+   [
+    "flies",
+    8.39
+   ],
+   [
+    "off",
+    8.74
+   ]
+  ]
+ },
+ {
+  "s": 9.32,
+  "e": 10.96,
+  "text": "Each one is a little harpoon.",
+  "words": [
+   [
+    "each",
+    9.32
+   ],
+   [
+    "one",
+    9.6
+   ],
+   [
+    "is",
+    9.82
+   ],
+   [
+    "a",
+    9.96
+   ],
+   [
+    "little",
+    10.03
+   ],
+   [
+    "harpoon",
+    10.46
+   ]
+  ]
+ },
+ {
+  "s": 11.17,
+  "e": 13.12,
+  "text": "A sharp tip, and rows of barbs.",
+  "words": [
+   [
+    "a",
+    11.17
+   ],
+   [
+    "sharp",
+    11.26
+   ],
+   [
+    "tip",
+    11.68
+   ],
+   [
+    "and",
+    11.94
+   ],
+   [
+    "rows",
+    12.19
+   ],
+   [
+    "of",
+    12.53
+   ],
+   [
+    "barbs",
+    12.7
+   ]
+  ]
+ },
+ {
+  "s": 13.61,
+  "e": 16.08,
+  "text": "Up your nose. Into your skin. Itch, itch, itch.",
+  "words": [
+   [
+    "up",
+    13.61
+   ],
+   [
+    "your",
+    13.76
+   ],
+   [
+    "nose",
+    14.05
+   ],
+   [
+    "into",
+    14.34
+   ],
+   [
+    "your",
+    14.63
+   ],
+   [
+    "skin",
+    14.92
+   ],
+   [
+    "itch",
+    15.21
+   ],
+   [
+    "itch",
+    15.5
+   ],
+   [
+    "itch",
+    15.79
+   ]
+  ]
+ },
+ {
+  "s": 17.03,
+  "e": 18.22,
+  "text": "Or right into your eye.",
+  "words": [
+   [
+    "or",
+    17.03
+   ],
+   [
+    "right",
+    17.16
+   ],
+   [
+    "into",
+    17.49
+   ],
+   [
+    "your",
+    17.75
+   ],
+   [
+    "eye",
+    18.02
+   ]
+  ]
+ },
+ {
+  "s": 18.82,
+  "e": 22.84,
+  "text": "In 2009, a man in England cleaned his tarantula's tank.",
+  "words": [
+   [
+    "in",
+    18.82
+   ],
+   [
+    "2009",
+    19.01
+   ],
+   [
+    "a",
+    19.38
+   ],
+   [
+    "man",
+    19.48
+   ],
+   [
+    "in",
+    19.76
+   ],
+   [
+    "england",
+    19.94
+   ],
+   [
+    "cleaned",
+    20.6
+   ],
+   [
+    "his",
+    21.25
+   ],
+   [
+    "tarantulas",
+    21.53
+   ],
+   [
+    "tank",
+    22.46
+   ]
+  ]
+ },
+ {
+  "s": 23.5,
+  "e": 25.37,
+  "text": "His eye stayed red for three weeks.",
+  "words": [
+   [
+    "his",
+    23.5
+   ],
+   [
+    "eye",
+    23.7
+   ],
+   [
+    "stayed",
+    23.9
+   ],
+   [
+    "red",
+    24.3
+   ],
+   [
+    "for",
+    24.5
+   ],
+   [
+    "three",
+    24.7
+   ],
+   [
+    "weeks",
+    25.04
+   ]
+  ]
+ },
+ {
+  "s": 26.03,
+  "e": 28.76,
+  "text": "Doctors found about a dozen hairs stuck in his cornea.",
+  "words": [
+   [
+    "doctors",
+    26.03
+   ],
+   [
+    "found",
+    26.46
+   ],
+   [
+    "about",
+    26.77
+   ],
+   [
+    "a",
+    27.08
+   ],
+   [
+    "dozen",
+    27.14
+   ],
+   [
+    "hairs",
+    27.45
+   ],
+   [
+    "stuck",
+    27.76
+   ],
+   [
+    "in",
+    28.07
+   ],
+   [
+    "his",
+    28.2
+   ],
+   [
+    "cornea",
+    28.38
+   ]
+  ]
+ },
+ {
+  "s": 29.02,
+  "e": 30.31,
+  "text": "Too tiny to pull out.",
+  "words": [
+   [
+    "too",
+    29.02
+   ],
+   [
+    "tiny",
+    29.26
+   ],
+   [
+    "to",
+    29.59
+   ],
+   [
+    "pull",
+    29.75
+   ],
+   [
+    "out",
+    30.07
+   ]
+  ]
+ },
+ {
+  "s": 31.12,
+  "e": 33.33,
+  "text": "The weird part? The spider goes bald.",
+  "words": [
+   [
+    "the",
+    31.12
+   ],
+   [
+    "weird",
+    31.35
+   ],
+   [
+    "part",
+    31.73
+   ],
+   [
+    "the",
+    32.04
+   ],
+   [
+    "spider",
+    32.26
+   ],
+   [
+    "goes",
+    32.72
+   ],
+   [
+    "bald",
+    33.03
+   ]
+  ]
+ },
+ {
+  "s": 33.63,
+  "e": 36.04,
+  "text": "That bare patch on its backside is spent ammo.",
+  "words": [
+   [
+    "that",
+    33.63
+   ],
+   [
+    "bare",
+    33.89
+   ],
+   [
+    "patch",
+    34.15
+   ],
+   [
+    "on",
+    34.48
+   ],
+   [
+    "its",
+    34.61
+   ],
+   [
+    "backside",
+    34.8
+   ],
+   [
+    "is",
+    35.33
+   ],
+   [
+    "spent",
+    35.46
+   ],
+   [
+    "ammo",
+    35.78
+   ]
+  ]
+ },
+ {
+  "s": 36.44,
+  "e": 39.14,
+  "text": "It only grows back when the spider sheds its skin.",
+  "words": [
+   [
+    "it",
+    36.44
+   ],
+   [
+    "only",
+    36.58
+   ],
+   [
+    "grows",
+    36.85
+   ],
+   [
+    "back",
+    37.19
+   ],
+   [
+    "when",
+    37.46
+   ],
+   [
+    "the",
+    37.73
+   ],
+   [
+    "spider",
+    37.93
+   ],
+   [
+    "sheds",
+    38.33
+   ],
+   [
+    "its",
+    38.67
+   ],
+   [
+    "skin",
+    38.87
+   ]
+  ]
+ },
+ {
+  "s": 39.63,
+  "e": 41.24,
+  "text": "Some weave them into their egg sacs.",
+  "words": [
+   [
+    "some",
+    39.63
+   ],
+   [
+    "weave",
+    39.85
+   ],
+   [
+    "them",
+    40.13
+   ],
+   [
+    "into",
+    40.35
+   ],
+   [
+    "their",
+    40.58
+   ],
+   [
+    "egg",
+    40.85
+   ],
+   [
+    "sacs",
+    41.02
+   ]
+  ]
+ },
+ {
+  "s": 41.37,
+  "e": 42.78,
+  "text": "Most ants won't cross them.",
+  "words": [
+   [
+    "most",
+    41.37
+   ],
+   [
+    "ants",
+    41.64
+   ],
+   [
+    "wont",
+    41.91
+   ],
+   [
+    "cross",
+    42.18
+   ],
+   [
+    "them",
+    42.51
+   ]
+  ]
+ },
+ {
+  "s": 43.33,
+  "e": 46.55,
+  "text": "Nine in ten tarantulas from the Americas do this.",
+  "words": [
+   [
+    "nine",
+    43.33
+   ],
+   [
+    "in",
+    43.65
+   ],
+   [
+    "ten",
+    43.81
+   ],
+   [
+    "tarantulas",
+    44.05
+   ],
+   [
+    "from",
+    44.86
+   ],
+   [
+    "the",
+    45.18
+   ],
+   [
+    "americas",
+    45.42
+   ],
+   [
+    "do",
+    46.06
+   ],
+   [
+    "this",
+    46.23
+   ]
+  ]
+ },
+ {
+  "s": 46.68,
+  "e": 49.36,
+  "text": "So if one turns its back on you, do you stay, or run?",
+  "words": [
+   [
+    "so",
+    46.68
+   ],
+   [
+    "if",
+    46.82
+   ],
+   [
+    "one",
+    46.96
+   ],
+   [
+    "turns",
+    47.17
+   ],
+   [
+    "its",
+    47.52
+   ],
+   [
+    "back",
+    47.73
+   ],
+   [
+    "on",
+    48.02
+   ],
+   [
+    "you",
+    48.16
+   ],
+   [
+    "do",
+    48.37
+   ],
+   [
+    "you",
+    48.51
+   ],
+   [
+    "stay",
+    48.72
+   ],
+   [
+    "or",
+    49.0
+   ],
+   [
+    "run",
+    49.14
+   ]
+  ]
+ }
+]

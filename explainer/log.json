@@ -4416,5 +4416,29 @@
   "credits_used": 0,
   "qc": "QC PASS (short, 44.4s) -15.8 LUFS, -2.4 dBTP, frozen 0.0%",
   "drop": "drop/20261221-stickman-last-cookie"
+ },
+ {
+  "date": "2026-12-21",
+  "id": "20261221-tarantula-hair",
+  "kind": "short",
+  "style": "Flat-Vector Science (Chilean scrub palette: dusty rose, adobe sand, sage, slate blue, mustard, plum ink; top-down cartoon tarantula with a hair patch, a hand that keeps reaching in; no neon)",
+  "style_sample": null,
+  "topic": "Why do tarantulas throw hair at you? (urticating setae: New World tarantulas scratch leg IV against the abdominal patch to throw barbed setae, types up to ~1.8 mm long, in ~90% of New World species, also put into egg sacs and moulting webs (Bertani & Guadanucci 2013, Zoologia); bald patch shows where hairs were flicked, replaced at the moult (River Legacy); 2009 Leeds case: man cleaning a Chilean rose tarantula's tank, red watery eye for 3 weeks, about a dozen hairs in the cornea, too small to remove (The Lancet via Live Science))",
+  "title": "Why Do Tarantulas Throw Hair at You? 🕷️",
+  "seconds": 50.4,
+  "words": 150,
+  "voice": "af_heart (speed 1.0)",
+  "proven_by": "Zack D. Films: How Tarantula Hairs Can Blind You (ZjOqDgnsyI4, 3,157,486 views, published 2026-12-19), content/reference_signals.json Dec 21 2026. Script, visuals and title are Zorbly's own.",
+  "recipe": "Subject breaking out now (Zack D. Films, 3.2M in 2 days) in Zorbly's animal lane; title shape 'Why Do X ... at You?' (Why + you, 39 chars, one emoji, title.py 94); a hook that warns the viewer ('Never let a tarantula turn its back on you') and a last line that repeats it as a stay-or-run question, so the loop closes on the hook",
+  "retention_plan": "open loop at 0 s (why not let it turn its back?) closed at 48 s (stay or run?); 19 scenes + in-shot cuts, new picture every ~1.5-2.5 s; mid-point rewards at 17 s (into the eye, impact + punch) and 32.5 s (65%: BALD! punch-in + hit); reward for finishing: the spider turns its back on the hand again and the last 0.55 s is the opening shot",
+  "first_frame": "Top-down terrarium: a big cartoon tarantula (finished, centred, ~60% of the frame) faces a hand reaching up from the bottom; DON'T PET ME pill in mustard at full size; legs, hair patch and hand already moving",
+  "hook": "Never let a tarantula turn its back on you.",
+  "hook_score": 40,
+  "title_score": 94,
+  "qc": "QC PASS (short, 50.4s) -16.0 LUFS, -3.5 dBTP, frozen 0.0%, pauses 0.13-0.95 s stdev 0.22",
+  "loudness": "-16.0 LUFS integrated, -3.5 dBTP (measured, not heard)",
+  "review": "pass 1 (picture, 3 test rounds + frames every 1.5 s and after every phrase start from final.mp4): harpoon hair read as a toothpick (now 3.2x thicker, barbs shown on 'harpoon'), calendar over the face and an empty top half in the 3-weeks shot (head raised, calendar beside the chin, surprised mouth), cornea hairs invisible (thicker ink hairs), a '0' counter before the count (now '?'), ant cropped at the frame edge. Fixed.\npass 2 (sound, measured): qc.py -16.0 LUFS, -3.5 dBTP, frozen 0.0%, pauses 0.13-0.95 s on the first mix; re-measured on the final mix below.\npass 3 (story, separate agent): 'like a burglar alarm' misdescribed the egg-sac hairs (they are a barrier) -> re-voiced as 'Most ants won't cross them.' with an ant turning back; 'Most tarantulas... can do this' sounded like a textbook -> 'Nine in ten tarantulas from the Americas do this.'; caption split 'IT RUBS ITS BACK' -> 'IT RUBS ITS BACK LEGS'; SCRATCH label moved off the face; hairs now drift into the nose. Not changed: some labels repeat the caption words (kept as the key word), BALD! over the zoomed head (it is the punch-in).\nround 2 (final.mp4): QC PASS, decode OK, A/V 50.37/50.43 s, frames at 0/0.3/1 s and across the film clean.",
+  "drop": "drop/20261221-tarantula-hair",
+  "note": "no storyboard step (unattended run); 19:37 slot -> animal lane; sheet row S001 (train tracks) not used (not animal/body); sound effects synthesized from the kit; voice rotated from am_fenrir (last explainer Short) to af_heart"
  }
 ]
