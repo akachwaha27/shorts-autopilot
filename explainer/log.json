@@ -4552,5 +4552,26 @@
   "storyboard": "none (unattended run)",
   "engine": "canvas harness + kit.js from made/20261216-dmz-jeep",
   "drop": "drop/20261222-mona-lisa-thief"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "20261222-stickman-shower",
+  "kind": "short",
+  "style": "Stickman Wordless Comedy",
+  "engine": "zorbly-stickman",
+  "topic": "me vs the shower temperature: 1mm on the knob = ice or lava (wordless physical comedy)",
+  "title": "the shower knob has 2 settings 🥶",
+  "seconds": 44.4,
+  "words": 0,
+  "proven_by": "PlonkCat 'POV: You Turn The Shower Knob 1mm' 16.8M views, 148x its channel, 5 days old, 46K views/hour (https://www.youtube.com/shorts/RFUQ_GmaWTo); Codename Jesse 'Using Someone's Shower Be Like' 1M (https://www.youtube.com/shorts/kXwtP8u6ayk) (vidIQ outliers, Dec 22 2026). Our gags, characters, title and shots are original.",
+  "recipe": "'me vs <everyday annoyance>' riding a premise trending this week; frame 0 = him at the knob, water falling, squint + badge; 6 escalating gags, each a new tool (1mm nudge -> ice block -> lava leap to the rail -> goggles+screwdriver+magnifier -> rubber-duck tester that freezes, boils, whistles like a kettle and splats on the lens -> villain shower head that swivels after him); mid-point 26.7 s (60%) a feather finds PERFECT (gold, choir, shampoo concert); flipped 30.75 s (69%) by an off-screen flush, pipe bulge, silent inhale, lava blast, face on the lens; payoff: revenge with the cold kitchen tap, the keyhole whistles like the duck; loops into frame 0",
+  "retention_plan": "0 s water already falling + knob in hand + badge (open loop: which way will 1mm go?); first gag at 2.55 s (ice); 33 shots, cut every 0.8-1.8 s, new gag or prop every 3-6 s; mid-point reward 26.7 s gold (60%); twist 30.75 s flush (69%); 0.8 s silent inhale before the biggest hit (33.8 s blast + 35.1 s face on the lens); revenge payoff 39.3-41.2 s with a callback (kettle whistle); last shot = frame 0 (seamless loop)",
+  "camera_setups": "wide, macro knob, Dutch wide, macro eyes inside ice, low-angle hero, high Dutch hanging, medium, macro through a magnifier, CU duck, object at the lens (duck), low-angle villain shower head, two-shot swivel, wide chase, golden wide, CU concert, other-room toilet, tracking pipe, macro inhale, wide blast, face at the lens, hallway wide, CU smirk, low-angle kitchen tap, CU sip",
+  "sound": "library foley for every action (Kenney/rubberduck/bart/Aeva/EZduzziteh/artisticdude/OwlishMedia CC0, Joe DeShon slide whistle CC BY 3.0) + synth knob tik, ice crackle, sizzle, teeth chatter, kettle whistle, servo, villain sting, choir, shower song, flush, pipe suck, feather flutter, shampoo squelch, door rattle; running-shower bed muffled behind the door; music Fluffing a Duck (CC BY) out on every punchline and from the flush to the sister; all key events within 10 dB of the loudest (boost.json, 3 measured passes)",
+  "learned_from": "Earlier Stickman Shorts (pickle jar 16 s, vending machine 17.5 s, duvet cover 40.4 s, last cookie 44.4 s) are all still private with 0 public views/likes/comments in archive/videos.json (checked Dec 22) and no retention CSVs, so no audience data yet. From their structure and Ashu's Dec 19 note: the 16-17 s ones were too short; the 40-44 s ones work because every gag brings a NEW tool, a false victory sits right before the payoff, the mid-point lands at 55-60%, a silence beat precedes the twist, a prop is a character with a face (the dog), and the last shot loops to frame 0. Applied all of these (44.4 s, 6 gags, false victory = golden water, silent inhale before the blast, villain shower head with eyes, loop) and added two new things: a premise trending this week, and a sound callback (the duck's kettle whistle returns from the keyhole).",
+  "title_score": 100,
+  "credits_used": 5,
+  "qc": "QC PASS (short, 44.4s) -16.4 LUFS, -2.5 dBTP, frozen 0.0%",
+  "drop": "drop/20261222-stickman-shower"
  }
 ]
