@@ -4499,5 +4499,31 @@
   "review": "3 passes (review.md): picture - armies walking off screen (absolute-time offset), domino labels \"[object Object]\", hidden FOR SALE sign, covered OWNS ROME (fixed before render); after render the officer that read as a woman at the loot, Attila aiming a bow at Pope Leo, chicken visible before its reveal (patched frames). Sound - measured voice 9-11 dB over bed, 24 planned music drops present, 0.4 dB per-minute spread, chapter TP fixed by a final limiter. Story agent (story_review.md, 15 items) - ending did not pay off \"the last domino is the strangest\" + 410/476 mix-up, a minute of caveats after the climax, 8 vs 9 emperors, two chickens, flippant dog line in the replay: ch7 re-voiced and re-rendered with a named last domino (empire posted back in a parcel), caveats cut, counts reconciled. Not fixed: slow ch3 opening, a few small labels, count-ups finishing after the spoken number",
   "drop": "drop/20261222-fall-of-rome",
   "note": "Not a Stickman day (Tuesday, America/New_York). Evidence wall not used (not a crime/escape story). Sound: CC0 only."
+ },
+ {
+  "date": "2026-12-22",
+  "id": "20261222-swordfish-sub",
+  "kind": "short",
+  "style": "Mid-century Cartoon (deep-sea print palette: sea teal, abyss navy, mustard lamp light, coral sail, cream hull, dusty-navy swordfish; off-register print; no neon)",
+  "topic": "Why did a swordfish stab a submarine? (DSV Alvin, Dive 202, 6 July 1967, ~2,000 ft on the Blake Plateau off Florida's east coast: the crew were photographing deep-sea coral, the 16,000-lb sub kicked up sediment, an ~8 ft, ~200 lb swordfish rammed it and its sword wedged in a crevice between hull sections; 'We have been hit by a fish!'; they surfaced, the fish broke off its sword at the surface and the sword remnant is kept at the WHOI Data Library and Archives (WHOI Oceanus); the crew ate it as steaks the next day (Military Times, Smithsonian); WHOI's Camrin Braun: it likely saw the sub as a perceived threat; swordfish heat their eyes and brain up to 15 C above the water with a heater organ near the eyes, seeing fast prey far better than cold-blooded prey (Fritsches et al., Current Biology 2005, via University of Queensland))",
+  "title": "Why Did A Swordfish Stab A Submarine In 1967? 🗡️",
+  "seconds": 53.7,
+  "words": 145,
+  "voice": "am_michael (speed 1.06)",
+  "proven_by": "Zack D. Films: The Swordfish That Attacked A Submarine (2,859,262 views), content/reference_signals.json Dec 22 2026. Script, visuals and title are Zorbly's own.",
+  "recipe": "Proven animal subject (Zack D. Films 2.9M) in Zorbly's animal lane; 'Why Did A X ... ?' question title with a year (title.py 98, 48 chars, one emoji); hook names the strange fact plus the question ('A fish stabbed a submarine 2,000 feet down. Why?'); mid-point reward at 55% (heater behind the eyes); last line a two-sided debate question over the hook's own picture, so the replay loops",
+  "first_frame": "Underwater sunburst: the cream research sub Alvin (finished, large, upper half) with a dusty-navy swordfish wedged by its sword into the hull seam, body diagonally across the lower frame; 'FISH vs SUB' coral card at full size; tail, bubbles, propeller and camera already moving",
+  "hook": "A fish stabbed a submarine 2,000 feet down. Why?",
+  "hook_score": 44,
+  "title_score": 98,
+  "qc": "QC PASS (short, 53.7s): -16.2 LUFS, true peak -3.4 dBTP, frozen 0.0%, sentence pauses 0.10-0.96 s stdev 0.27",
+  "loudness": "-16.2 LUFS / -3.4 dBTP (measured, not heard)",
+  "review": "4 passes (picture, sound by numbers, story agent, delivered-file frames); see made/20261222-swordfish-sub/review.md",
+  "retention_plan": "open loop 'Why?' at 3.4 s closed by the heater/threat answer; new picture every ~1-1.5 s; mid-point reward 28.9 s (55%: heater x-ray + impact + punch-in); reward for finishing: the sword in an archive + the crew ate it; last frame = first frame for the loop",
+  "sound": "synth kit + music_bed curious; library recordings skipped (install blocked by auto mode)",
+  "sheet_id": "S165",
+  "style_sample": null,
+  "drop": "drop/20261222-swordfish-sub",
+  "storyboard": "skipped (unattended run)"
  }
 ]

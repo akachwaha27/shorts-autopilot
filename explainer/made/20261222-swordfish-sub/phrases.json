@@ -1,0 +1,708 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.71,
+  "text": "A fish stabbed a submarine 2,000 feet down. Why?",
+  "words": [
+   [
+    "a",
+    0.25
+   ],
+   [
+    "fish",
+    0.34
+   ],
+   [
+    "stabbed",
+    0.72
+   ],
+   [
+    "a",
+    1.37
+   ],
+   [
+    "submarine",
+    1.47
+   ],
+   [
+    "2000",
+    2.31
+   ],
+   [
+    "feet",
+    2.68
+   ],
+   [
+    "down",
+    3.06
+   ],
+   [
+    "why",
+    3.43
+   ]
+  ]
+ },
+ {
+  "s": 4.38,
+  "e": 7.38,
+  "text": "It was 1967, off Florida.",
+  "words": [
+   [
+    "it",
+    4.38
+   ],
+   [
+    "was",
+    4.69
+   ],
+   [
+    "1967",
+    5.17
+   ],
+   [
+    "off",
+    5.8
+   ],
+   [
+    "florida",
+    6.27
+   ]
+  ]
+ },
+ {
+  "s": 8.03,
+  "e": 11.5,
+  "text": "The sub was Alvin. Its crew was photographing coral.",
+  "words": [
+   [
+    "the",
+    8.03
+   ],
+   [
+    "sub",
+    8.28
+   ],
+   [
+    "was",
+    8.52
+   ],
+   [
+    "alvin",
+    8.77
+   ],
+   [
+    "its",
+    9.19
+   ],
+   [
+    "crew",
+    9.43
+   ],
+   [
+    "was",
+    9.76
+   ],
+   [
+    "photographing",
+    10.01
+   ],
+   [
+    "coral",
+    11.09
+   ]
+  ]
+ },
+ {
+  "s": 11.63,
+  "e": 13.06,
+  "text": "Then came a scraping sound.",
+  "words": [
+   [
+    "then",
+    11.63
+   ],
+   [
+    "came",
+    11.89
+   ],
+   [
+    "a",
+    12.15
+   ],
+   [
+    "scraping",
+    12.21
+   ],
+   [
+    "sound",
+    12.74
+   ]
+  ]
+ },
+ {
+  "s": 13.37,
+  "e": 14.74,
+  "text": "We have been hit by a fish!",
+  "words": [
+   [
+    "we",
+    13.37
+   ],
+   [
+    "have",
+    13.5
+   ],
+   [
+    "been",
+    13.78
+   ],
+   [
+    "hit",
+    14.05
+   ],
+   [
+    "by",
+    14.26
+   ],
+   [
+    "a",
+    14.4
+   ],
+   [
+    "fish",
+    14.47
+   ]
+  ]
+ },
+ {
+  "s": 15.57,
+  "e": 17.68,
+  "text": "An eight-foot swordfish had rammed the hull,",
+  "words": [
+   [
+    "an",
+    15.57
+   ],
+   [
+    "eightfoot",
+    15.69
+   ],
+   [
+    "swordfish",
+    16.21
+   ],
+   [
+    "had",
+    16.74
+   ],
+   [
+    "rammed",
+    16.92
+   ],
+   [
+    "the",
+    17.27
+   ],
+   [
+    "hull",
+    17.44
+   ]
+  ]
+ },
+ {
+  "s": 18.09,
+  "e": 19.96,
+  "text": "and its sword got wedged in a seam.",
+  "words": [
+   [
+    "and",
+    18.09
+   ],
+   [
+    "its",
+    18.3
+   ],
+   [
+    "sword",
+    18.5
+   ],
+   [
+    "got",
+    18.85
+   ],
+   [
+    "wedged",
+    19.06
+   ],
+   [
+    "in",
+    19.47
+   ],
+   [
+    "a",
+    19.61
+   ],
+   [
+    "seam",
+    19.68
+   ]
+  ]
+ },
+ {
+  "s": 20.15,
+  "e": 22.19,
+  "text": "So why charge an eight-ton machine?",
+  "words": [
+   [
+    "so",
+    20.15
+   ],
+   [
+    "why",
+    20.3
+   ],
+   [
+    "charge",
+    20.51
+   ],
+   [
+    "an",
+    20.95
+   ],
+   [
+    "eightton",
+    21.1
+   ],
+   [
+    "machine",
+    21.68
+   ]
+  ]
+ },
+ {
+  "s": 22.73,
+  "e": 24.33,
+  "text": "Scientists think it saw a threat.",
+  "words": [
+   [
+    "scientists",
+    22.73
+   ],
+   [
+    "think",
+    23.32
+   ],
+   [
+    "it",
+    23.62
+   ],
+   [
+    "saw",
+    23.74
+   ],
+   [
+    "a",
+    23.92
+   ],
+   [
+    "threat",
+    23.98
+   ]
+  ]
+ },
+ {
+  "s": 24.99,
+  "e": 28.33,
+  "text": "Alvin had kicked up a cloud of mud. Swordfish notice that.",
+  "words": [
+   [
+    "alvin",
+    24.99
+   ],
+   [
+    "had",
+    25.35
+   ],
+   [
+    "kicked",
+    25.57
+   ],
+   [
+    "up",
+    26.01
+   ],
+   [
+    "a",
+    26.15
+   ],
+   [
+    "cloud",
+    26.23
+   ],
+   [
+    "of",
+    26.59
+   ],
+   [
+    "mud",
+    26.73
+   ],
+   [
+    "swordfish",
+    26.95
+   ],
+   [
+    "notice",
+    27.61
+   ],
+   [
+    "that",
+    28.04
+   ]
+  ]
+ },
+ {
+  "s": 28.73,
+  "e": 31.31,
+  "text": "They have a heater right behind their eyes.",
+  "words": [
+   [
+    "they",
+    28.73
+   ],
+   [
+    "have",
+    29.03
+   ],
+   [
+    "a",
+    29.32
+   ],
+   [
+    "heater",
+    29.4
+   ],
+   [
+    "right",
+    29.84
+   ],
+   [
+    "behind",
+    30.2
+   ],
+   [
+    "their",
+    30.64
+   ],
+   [
+    "eyes",
+    31.01
+   ]
+  ]
+ },
+ {
+  "s": 31.57,
+  "e": 35.83,
+  "text": "It warms their eyes and brain up to fifteen degrees above the icy water,",
+  "words": [
+   [
+    "it",
+    31.57
+   ],
+   [
+    "warms",
+    31.72
+   ],
+   [
+    "their",
+    32.09
+   ],
+   [
+    "eyes",
+    32.46
+   ],
+   [
+    "and",
+    32.75
+   ],
+   [
+    "brain",
+    32.97
+   ],
+   [
+    "up",
+    33.34
+   ],
+   [
+    "to",
+    33.48
+   ],
+   [
+    "fifteen",
+    33.63
+   ],
+   [
+    "degrees",
+    34.15
+   ],
+   [
+    "above",
+    34.66
+   ],
+   [
+    "the",
+    35.03
+   ],
+   [
+    "icy",
+    35.25
+   ],
+   [
+    "water",
+    35.47
+   ]
+  ]
+ },
+ {
+  "s": 36.31,
+  "e": 38.83,
+  "text": "so they track fast movement better than their prey.",
+  "words": [
+   [
+    "so",
+    36.31
+   ],
+   [
+    "they",
+    36.43
+   ],
+   [
+    "track",
+    36.67
+   ],
+   [
+    "fast",
+    36.97
+   ],
+   [
+    "movement",
+    37.21
+   ],
+   [
+    "better",
+    37.69
+   ],
+   [
+    "than",
+    38.05
+   ],
+   [
+    "their",
+    38.29
+   ],
+   [
+    "prey",
+    38.59
+   ]
+  ]
+ },
+ {
+  "s": 39.22,
+  "e": 41.31,
+  "text": "Big shape moving in the dark? Charge.",
+  "words": [
+   [
+    "big",
+    39.22
+   ],
+   [
+    "shape",
+    39.44
+   ],
+   [
+    "moving",
+    39.8
+   ],
+   [
+    "in",
+    40.23
+   ],
+   [
+    "the",
+    40.37
+   ],
+   [
+    "dark",
+    40.59
+   ],
+   [
+    "charge",
+    40.88
+   ]
+  ]
+ },
+ {
+  "s": 41.47,
+  "e": 43.48,
+  "text": "Alvin surfaced, fish still attached.",
+  "words": [
+   [
+    "alvin",
+    41.47
+   ],
+   [
+    "surfaced",
+    41.8
+   ],
+   [
+    "fish",
+    42.34
+   ],
+   [
+    "still",
+    42.61
+   ],
+   [
+    "attached",
+    42.94
+   ]
+  ]
+ },
+ {
+  "s": 44.44,
+  "e": 47.38,
+  "text": "The sword snapped off. It's still kept in an archive.",
+  "words": [
+   [
+    "the",
+    44.44
+   ],
+   [
+    "sword",
+    44.65
+   ],
+   [
+    "snapped",
+    45.01
+   ],
+   [
+    "off",
+    45.51
+   ],
+   [
+    "its",
+    45.73
+   ],
+   [
+    "still",
+    45.95
+   ],
+   [
+    "kept",
+    46.31
+   ],
+   [
+    "in",
+    46.59
+   ],
+   [
+    "an",
+    46.74
+   ],
+   [
+    "archive",
+    46.88
+   ]
+  ]
+ },
+ {
+  "s": 47.52,
+  "e": 49.88,
+  "text": "And the fish? The crew ate it the next day.",
+  "words": [
+   [
+    "and",
+    47.52
+   ],
+   [
+    "the",
+    47.75
+   ],
+   [
+    "fish",
+    47.97
+   ],
+   [
+    "the",
+    48.26
+   ],
+   [
+    "crew",
+    48.48
+   ],
+   [
+    "ate",
+    48.78
+   ],
+   [
+    "it",
+    49.0
+   ],
+   [
+    "the",
+    49.15
+   ],
+   [
+    "next",
+    49.37
+   ],
+   [
+    "day",
+    49.66
+   ]
+  ]
+ },
+ {
+  "s": 49.98,
+  "e": 52.57,
+  "text": "So who started it: the sub, or the swordfish?",
+  "words": [
+   [
+    "so",
+    49.98
+   ],
+   [
+    "who",
+    50.14
+   ],
+   [
+    "started",
+    50.36
+   ],
+   [
+    "it",
+    50.9
+   ],
+   [
+    "the",
+    51.05
+   ],
+   [
+    "sub",
+    51.28
+   ],
+   [
+    "or",
+    51.51
+   ],
+   [
+    "the",
+    51.66
+   ],
+   [
+    "swordfish",
+    51.89
+   ]
+  ]
+ }
+]
