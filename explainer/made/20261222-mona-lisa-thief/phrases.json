@@ -1,0 +1,715 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.76,
+  "text": "You've seen the Mona Lisa. Thank a thief.",
+  "words": [
+   [
+    "youve",
+    0.25
+   ],
+   [
+    "seen",
+    0.66
+   ],
+   [
+    "the",
+    0.98
+   ],
+   [
+    "mona",
+    1.22
+   ],
+   [
+    "lisa",
+    1.55
+   ],
+   [
+    "thank",
+    1.87
+   ],
+   [
+    "a",
+    2.28
+   ],
+   [
+    "thief",
+    2.36
+   ]
+  ]
+ },
+ {
+  "s": 2.92,
+  "e": 6.37,
+  "text": "Paris, 1911. A Monday. The Louvre is closed.",
+  "words": [
+   [
+    "paris",
+    2.92
+   ],
+   [
+    "1911",
+    3.44
+   ],
+   [
+    "a",
+    3.86
+   ],
+   [
+    "monday",
+    3.96
+   ],
+   [
+    "the",
+    4.59
+   ],
+   [
+    "louvre",
+    4.91
+   ],
+   [
+    "is",
+    5.53
+   ],
+   [
+    "closed",
+    5.74
+   ]
+  ]
+ },
+ {
+  "s": 6.58,
+  "e": 8.88,
+  "text": "A handyman in a white work smock walks in,",
+  "words": [
+   [
+    "a",
+    6.58
+   ],
+   [
+    "handyman",
+    6.65
+   ],
+   [
+    "in",
+    7.21
+   ],
+   [
+    "a",
+    7.35
+   ],
+   [
+    "white",
+    7.42
+   ],
+   [
+    "work",
+    7.77
+   ],
+   [
+    "smock",
+    8.04
+   ],
+   [
+    "walks",
+    8.39
+   ],
+   [
+    "in",
+    8.74
+   ]
+  ]
+ },
+ {
+  "s": 9.23,
+  "e": 10.13,
+  "text": "lifts her off four iron pegs,",
+  "words": [
+   [
+    "lifts",
+    9.23
+   ],
+   [
+    "her",
+    9.43
+   ],
+   [
+    "off",
+    9.54
+   ],
+   [
+    "four",
+    9.66
+   ],
+   [
+    "iron",
+    9.82
+   ],
+   [
+    "pegs",
+    9.97
+   ]
+  ]
+ },
+ {
+  "s": 10.2,
+  "e": 13.51,
+  "text": "and pulls her out of the frame in a back stairwell.",
+  "words": [
+   [
+    "and",
+    10.2
+   ],
+   [
+    "pulls",
+    10.45
+   ],
+   [
+    "her",
+    10.86
+   ],
+   [
+    "out",
+    11.11
+   ],
+   [
+    "of",
+    11.36
+   ],
+   [
+    "the",
+    11.52
+   ],
+   [
+    "frame",
+    11.77
+   ],
+   [
+    "in",
+    12.19
+   ],
+   [
+    "a",
+    12.35
+   ],
+   [
+    "back",
+    12.43
+   ],
+   [
+    "stairwell",
+    12.76
+   ]
+  ]
+ },
+ {
+  "s": 14.16,
+  "e": 16.68,
+  "text": "The door is locked. A plumber opens it for him.",
+  "words": [
+   [
+    "the",
+    14.16
+   ],
+   [
+    "door",
+    14.37
+   ],
+   [
+    "is",
+    14.65
+   ],
+   [
+    "locked",
+    14.79
+   ],
+   [
+    "a",
+    15.21
+   ],
+   [
+    "plumber",
+    15.28
+   ],
+   [
+    "opens",
+    15.77
+   ],
+   [
+    "it",
+    16.12
+   ],
+   [
+    "for",
+    16.26
+   ],
+   [
+    "him",
+    16.47
+   ]
+  ]
+ },
+ {
+  "s": 17.63,
+  "e": 20.12,
+  "text": "Nobody notices for more than a day.",
+  "words": [
+   [
+    "nobody",
+    17.63
+   ],
+   [
+    "notices",
+    18.17
+   ],
+   [
+    "for",
+    18.79
+   ],
+   [
+    "more",
+    19.05
+   ],
+   [
+    "than",
+    19.41
+   ],
+   [
+    "a",
+    19.76
+   ],
+   [
+    "day",
+    19.85
+   ]
+  ]
+ },
+ {
+  "s": 20.22,
+  "e": 23.2,
+  "text": "Then her face is on front pages everywhere.",
+  "words": [
+   [
+    "then",
+    20.22
+   ],
+   [
+    "her",
+    20.56
+   ],
+   [
+    "face",
+    20.82
+   ],
+   [
+    "is",
+    21.16
+   ],
+   [
+    "on",
+    21.33
+   ],
+   [
+    "front",
+    21.5
+   ],
+   [
+    "pages",
+    21.92
+   ],
+   [
+    "everywhere",
+    22.35
+   ]
+  ]
+ },
+ {
+  "s": 23.58,
+  "e": 26.36,
+  "text": "Police even question Pablo Picasso.",
+  "words": [
+   [
+    "police",
+    23.58
+   ],
+   [
+    "even",
+    24.14
+   ],
+   [
+    "question",
+    24.51
+   ],
+   [
+    "pablo",
+    25.25
+   ],
+   [
+    "picasso",
+    25.71
+   ]
+  ]
+ },
+ {
+  "s": 26.53,
+  "e": 29.72,
+  "text": "And crowds line up to stare at an empty wall.",
+  "words": [
+   [
+    "and",
+    26.53
+   ],
+   [
+    "crowds",
+    26.81
+   ],
+   [
+    "line",
+    27.35
+   ],
+   [
+    "up",
+    27.72
+   ],
+   [
+    "to",
+    27.9
+   ],
+   [
+    "stare",
+    28.08
+   ],
+   [
+    "at",
+    28.53
+   ],
+   [
+    "an",
+    28.72
+   ],
+   [
+    "empty",
+    28.9
+   ],
+   [
+    "wall",
+    29.35
+   ]
+  ]
+ },
+ {
+  "s": 30.52,
+  "e": 31.74,
+  "text": "The crazy part?",
+  "words": [
+   [
+    "the",
+    30.52
+   ],
+   [
+    "crazy",
+    30.83
+   ],
+   [
+    "part",
+    31.33
+   ]
+  ]
+ },
+ {
+  "s": 32.35,
+  "e": 34.51,
+  "text": "He left a thumbprint on the glass.",
+  "words": [
+   [
+    "he",
+    32.35
+   ],
+   [
+    "left",
+    32.51
+   ],
+   [
+    "a",
+    32.83
+   ],
+   [
+    "thumbprint",
+    32.91
+   ],
+   [
+    "on",
+    33.71
+   ],
+   [
+    "the",
+    33.87
+   ],
+   [
+    "glass",
+    34.11
+   ]
+  ]
+ },
+ {
+  "s": 34.79,
+  "e": 37.41,
+  "text": "His prints were already in police files.",
+  "words": [
+   [
+    "his",
+    34.79
+   ],
+   [
+    "prints",
+    35.03
+   ],
+   [
+    "were",
+    35.5
+   ],
+   [
+    "already",
+    35.82
+   ],
+   [
+    "in",
+    36.38
+   ],
+   [
+    "police",
+    36.54
+   ],
+   [
+    "files",
+    37.02
+   ]
+  ]
+ },
+ {
+  "s": 38.04,
+  "e": 39.44,
+  "text": "Nobody matched them.",
+  "words": [
+   [
+    "nobody",
+    38.04
+   ],
+   [
+    "matched",
+    38.54
+   ],
+   [
+    "them",
+    39.11
+   ]
+  ]
+ },
+ {
+  "s": 39.64,
+  "e": 41.78,
+  "text": "For two years she hid in a trunk in his room,",
+  "words": [
+   [
+    "for",
+    39.64
+   ],
+   [
+    "two",
+    39.83
+   ],
+   [
+    "years",
+    40.02
+   ],
+   [
+    "she",
+    40.34
+   ],
+   [
+    "hid",
+    40.53
+   ],
+   [
+    "in",
+    40.71
+   ],
+   [
+    "a",
+    40.84
+   ],
+   [
+    "trunk",
+    40.9
+   ],
+   [
+    "in",
+    41.22
+   ],
+   [
+    "his",
+    41.34
+   ],
+   [
+    "room",
+    41.53
+   ]
+  ]
+ },
+ {
+  "s": 42.09,
+  "e": 44.92,
+  "text": "until he tried to sell her in Florence and got arrested.",
+  "words": [
+   [
+    "until",
+    42.09
+   ],
+   [
+    "he",
+    42.41
+   ],
+   [
+    "tried",
+    42.53
+   ],
+   [
+    "to",
+    42.85
+   ],
+   [
+    "sell",
+    42.97
+   ],
+   [
+    "her",
+    43.23
+   ],
+   [
+    "in",
+    43.42
+   ],
+   [
+    "florence",
+    43.54
+   ],
+   [
+    "and",
+    44.04
+   ],
+   [
+    "got",
+    44.23
+   ],
+   [
+    "arrested",
+    44.42
+   ]
+  ]
+ },
+ {
+  "s": 45.07,
+  "e": 47.72,
+  "text": "Before the theft, most people barely knew her.",
+  "words": [
+   [
+    "before",
+    45.07
+   ],
+   [
+    "the",
+    45.5
+   ],
+   [
+    "theft",
+    45.72
+   ],
+   [
+    "most",
+    46.07
+   ],
+   [
+    "people",
+    46.36
+   ],
+   [
+    "barely",
+    46.79
+   ],
+   [
+    "knew",
+    47.22
+   ],
+   [
+    "her",
+    47.5
+   ]
+  ]
+ },
+ {
+  "s": 48.56,
+  "e": 50.81,
+  "text": "Now millions line up every year.",
+  "words": [
+   [
+    "now",
+    48.56
+   ],
+   [
+    "millions",
+    48.82
+   ],
+   [
+    "line",
+    49.51
+   ],
+   [
+    "up",
+    49.86
+   ],
+   [
+    "every",
+    50.03
+   ],
+   [
+    "year",
+    50.46
+   ]
+  ]
+ },
+ {
+  "s": 50.92,
+  "e": 52.54,
+  "text": "So, would you have turned him in?",
+  "words": [
+   [
+    "so",
+    50.92
+   ],
+   [
+    "would",
+    51.05
+   ],
+   [
+    "you",
+    51.38
+   ],
+   [
+    "have",
+    51.57
+   ],
+   [
+    "turned",
+    51.83
+   ],
+   [
+    "him",
+    52.22
+   ],
+   [
+    "in",
+    52.41
+   ]
+  ]
+ }
+]

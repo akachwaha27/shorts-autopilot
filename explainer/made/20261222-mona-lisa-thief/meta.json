@@ -1,0 +1,57 @@
+{
+ "kind": "short",
+ "title": "How Did 1 Thief Make the Mona Lisa Famous? 🖼️",
+ "description": "Why is the Mona Lisa so famous? In 1911 a Louvre handyman walked out with it under his smock, it vanished for two years, and the theft put her face on front pages worldwide.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #monalisa #history #truecrime",
+ "hashtags": [
+  "#shorts",
+  "#monalisa",
+  "#history",
+  "#truecrime"
+ ],
+ "tags": [
+  "mona lisa",
+  "mona lisa stolen",
+  "why is the mona lisa famous",
+  "mona lisa theft 1911",
+  "vincenzo peruggia",
+  "louvre heist",
+  "art heist",
+  "picasso mona lisa",
+  "stolen painting",
+  "history facts",
+  "true crime history",
+  "weird history",
+  "zorbly"
+ ],
+ "pinned_comment": "Honest answer: would you have turned him in, or kept quiet? 🖼️👇",
+ "thumbnail_text": "STOLEN IN 1911",
+ "style": "Copperplate Engraving (Belle-Epoque museum print palette: sage-green gallery, honey parquet, Paris slate, umber varnish, cream smock, police navy, silk red; hand-coloured hatching; no neon)",
+ "topic": "How the 1911 theft made the Mona Lisa famous (Monday 21 Aug 1911, Louvre closed; Vincenzo Peruggia, former Louvre handyman, in a white worker's smock, lifted it off four iron pegs in the Salon Carre, removed case and frame in a service stairway, a plumber opened a locked door for him; theft unnoticed for more than a day, reported Tuesday after a painter asked about it; Louvre closed about a week, crowds came to see the empty wall; Apollinaire arrested Sept 1911, Picasso questioned, both cleared; Peruggia left a thumbprint on the glass, his prints and 1909 Bertillon photo were in police files but never matched; kept the painting about two years in a trunk in his Paris room; Dec 1913 offered it to Florence dealer Alfredo Geri, Uffizi director Giovanni Poggi authenticated it, arrested 11/12 Dec 1913; sentenced 1 year 15 days, served 7 months; returned to the Louvre Jan 1914 (History.com, Wikipedia, Smithsonian))",
+ "script": "You've seen the Mona Lisa. Thank a thief. Paris, 1911. A Monday. The Louvre is closed. A handyman in a white work smock walks in, lifts her off four iron pegs, and pulls her out of the frame in a back stairwell. The door is locked. A plumber opens it for him. Nobody notices for more than a day. Then her face is on front pages everywhere. Police even question Pablo Picasso. And crowds line up to stare at an empty wall. The crazy part? He left a thumbprint on the glass. His prints were already in police files. Nobody matched them. For two years she hid in a trunk in his room, until he tried to sell her in Florence and got arrested. Before the theft, most people barely knew her. Now millions line up every year. So, would you have turned him in?",
+ "key_facts": [
+  "The Mona Lisa was stolen from the Louvre on Monday 21 August 1911, the museum's closing day (Wikipedia, History.com)",
+  "The thief, former Louvre handyman Vincenzo Peruggia, wore a white worker's smock, lifted it off four iron pegs and removed the frame and glass case in a service stairway (Wikipedia, History.com)",
+  "A plumber opened a locked door for him, thinking he was a co-worker (History.com)",
+  "The theft went unnoticed for more than a day (History.com)",
+  "Police questioned Pablo Picasso; he and Apollinaire were cleared (History.com)",
+  "Crowds came to the Louvre to see the empty wall (History.com, Smithsonian)",
+  "Peruggia left a thumbprint on the glass; his prints were already in police files but never matched (Wikipedia)",
+  "He hid the painting about two years in a trunk in his room, and was arrested in Florence in December 1913 after offering it to dealer Alfredo Geri (History.com)"
+ ],
+ "sources": [
+  "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous",
+  "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+  "https://www.smithsonianmag.com/history/the-theft-that-made-the-mona-lisa-a-masterpiece-16406234/"
+ ],
+ "category": "27",
+ "proven_by": "Zack D. Films: Why Is The Mona Lisa So Famous? (EXPLAINED) (29,391,108 views, youtube.com/shorts/rpO652J2VnM) on the theft story; also Jamy - Epicurieux 'Le jour ou la JOCONDE a disparu' 9.7M and Primal Space 'The Greatest Art Heist In History' 4.9M (vidIQ search, Dec 22 2026). Script, visuals and title are Zorbly's own.",
+ "voice": "bm_george (speed 1.1)",
+ "recipe": "Proven crime-history story (Zack D. Films 29M) as a one-liner story Short; 'How Did 1 X ...?' question title with a number (title.py 98, 45 chars, one emoji) that matches the search 'why is the mona lisa famous'; hook 'You've seen the Mona Lisa. Thank a thief.' opens the loop; mid-point reward at 62% (the thumbprint nobody matched) with a punch-in and hit; last line a yes/no debate question over the same painting, last 0.5 s returns to the hook frame for the loop",
+ "first_frame": "Sage-green Louvre gallery wall: the finished framed Mona Lisa (our own engraved rendering) large and centred, two white-smocked arms already gripping the frame from below, 'STOLEN IN 1911' gold hook text at full size; frame starts lifting off the pegs at once",
+ "hook": "You've seen the Mona Lisa. Thank a thief.",
+ "hook_score": 40,
+ "title_score": 98,
+ "style_sample": null,
+ "source": "lemo",
+ "lemo_slug": "engraving"
+}
