@@ -32644,12 +32644,12 @@
   "pinned_comment": "Cheeks or paws? Pick one 🐶👇",
   "platforms": {
    "Facebook": {
-    "link": null,
-    "status": "waits until public on YouTube"
+    "link": "https://www.facebook.com/reel/2372920563560990",
+    "status": "published"
    },
    "Instagram": {
-    "link": null,
-    "status": "waits until public on YouTube"
+    "link": "https://www.instagram.com/reel/DhRCrLlBVZN/",
+    "status": "published"
    },
    "TikTok": {
     "link": null,
@@ -32689,7 +32689,7 @@
   "thumbnail_text": "MUST. SQUEEZE.",
   "title": "Why Does 1 Cute Puppy Make You Growl? 🐶",
   "trend_source": "",
-  "updated": "2026-12-16T03:36:01.046219+00:00",
+  "updated": "2026-12-22T21:41:41.152939+00:00",
   "uploaded_at": "2026-12-16T03:36:01.046235+00:00",
   "virality_score": null,
   "voice": "am_michael (speed 1.08)",
@@ -35736,5 +35736,69 @@
   "uploaded_at": "",
   "virality_score": null,
   "voice": "bm_george (speed 1.1)"
+ },
+ "2026-12-22-105": {
+  "angle": "Stickman Wordless Comedy",
+  "approved_by": "",
+  "category": "23",
+  "credits": [
+   "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
+  ],
+  "date": "2026-12-22",
+  "description": "When you turn the shower knob 1mm and it goes from ice to lava: goggles, a screwdriver, a rubber duck tester, a feather... finally perfect. Then someone flushes.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Slide whistle down - Joe DeShon (joedeshon), CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ (trimmed, pitch-shifted). Sound effects: Aeva, EZduzziteh, Kenney, OwlishMedia, artisticdude, bart, rubberduck (CC0).\n\n#shorts #stickman #relatable #funny\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #stickman #relatable #funny\n\n— Credits & disclosure —\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+  "file": {
+   "name": "2026-12-22-105.mp4",
+   "tag": "videos-2026-12-22",
+   "type": "release"
+  },
+  "format": "animated",
+  "hashtags": [
+   "#shorts",
+   "#stickman",
+   "#relatable",
+   "#funny"
+  ],
+  "hook_text": "",
+  "id": "2026-12-22-105",
+  "idea_title": "me vs the shower temperature: 1mm on the knob = ice or lava (wordless physical comedy)",
+  "key_facts": [
+   "Original wordless stickman comedy; no narration, no captions."
+  ],
+  "pinned_comment": "Be honest: who in YOUR house flushes while you're in the shower? 🚽🥶🔥👇",
+  "platforms": {},
+  "primary_keyword": "",
+  "redos": 0,
+  "scheduled_for": "",
+  "script": "(wordless) badge: me vs the shower temperature",
+  "status": "awaiting_approval",
+  "subtitles_srt": null,
+  "tags": [
+   "shower temperature",
+   "shower knob 1mm",
+   "too hot too cold",
+   "cold shower",
+   "hot shower",
+   "someone flushed the toilet",
+   "rubber duck",
+   "stickman animation",
+   "stickman comedy",
+   "funny animation",
+   "relatable animation",
+   "me vs",
+   "wordless animation",
+   "zorbly"
+  ],
+  "thumb": {
+   "name": "2026-12-22-105-thumb.jpg",
+   "tag": "videos-2026-12-22",
+   "type": "release"
+  },
+  "thumbnail_text": "ICE OR LAVA",
+  "title": "the shower knob has 2 settings 🥶",
+  "trend_source": "",
+  "updated": "2026-12-22T21:38:07.642596+00:00",
+  "uploaded_at": "",
+  "virality_score": null,
+  "voice": "Kokoro"
  }
 }
