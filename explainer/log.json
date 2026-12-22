@@ -4440,5 +4440,64 @@
   "review": "pass 1 (picture, 3 test rounds + frames every 1.5 s and after every phrase start from final.mp4): harpoon hair read as a toothpick (now 3.2x thicker, barbs shown on 'harpoon'), calendar over the face and an empty top half in the 3-weeks shot (head raised, calendar beside the chin, surprised mouth), cornea hairs invisible (thicker ink hairs), a '0' counter before the count (now '?'), ant cropped at the frame edge. Fixed.\npass 2 (sound, measured): qc.py -16.0 LUFS, -3.5 dBTP, frozen 0.0%, pauses 0.13-0.95 s on the first mix; re-measured on the final mix below.\npass 3 (story, separate agent): 'like a burglar alarm' misdescribed the egg-sac hairs (they are a barrier) -> re-voiced as 'Most ants won't cross them.' with an ant turning back; 'Most tarantulas... can do this' sounded like a textbook -> 'Nine in ten tarantulas from the Americas do this.'; caption split 'IT RUBS ITS BACK' -> 'IT RUBS ITS BACK LEGS'; SCRATCH label moved off the face; hairs now drift into the nose. Not changed: some labels repeat the caption words (kept as the key word), BALD! over the zoomed head (it is the punch-in).\nround 2 (final.mp4): QC PASS, decode OK, A/V 50.37/50.43 s, frames at 0/0.3/1 s and across the film clean.",
   "drop": "drop/20261221-tarantula-hair",
   "note": "no storyboard step (unattended run); 19:37 slot -> animal lane; sheet row S001 (train tracks) not used (not animal/body); sound effects synthesized from the kit; voice rotated from am_fenrir (last explainer Short) to af_heart"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "20261222-fall-of-rome",
+  "kind": "long",
+  "style": "Historical Cartoon (A5-inspired, our own code: flat colour + bold ink outline, Pompeian red / imperial purple / gold, Cinzel headlines)",
+  "topic": "The fall of the Western Roman Empire 193-476 (and the East to 1453), framed by Procopius's story of Honorius and his chicken Roma (410) and a 7-domino chain: the 193 auction (Pertinax, Sulpicianus 20,000 vs Didius Julianus 25,000 sesterces, 66 days), Severus's advice, debasement (95% to 5% silver), the Crisis of the Third Century, Valerian captured 260, Gallic Empire and Palmyra, Aurelian's walls,",
+  "title": "Why the Roman Empire Fell in 476",
+  "seconds": 1331.3,
+  "words": 3757,
+  "proven_by": "Historically: The ENTIRE History of ROME [No AI] (11,780,029 views, vidIQ Dec 22 2026) https://www.youtube.com/watch?v=EHLI2WZUtXs ; also Odyssey: The Complete History Of The Roman Empire In 4 Hours (14,240,132 views) https://www.youtube.com/watch?v=P3IIRiSTc3g -- NOTE: these are full-Rome histories that cover the fall (chapters 'It's dead guys' / 'what caused it to fall apart'); no fall-only video at 10M+ was found, and the Dec 20 run had skipped this story for that reason",
+  "recipe": "Proven-story documentary with our own frame: the strangest true(ish, hedged) detail at t=0 (an emperor who thought 'Rome has perished' meant his chicken), a question opened in the first minute and answered at the end, a 7-domino causal chain as the spine with a fast replay in the finale, 7 chapters each ending on a named domino and a cliffhanger; title shape 'Why X in <year>' (title.py 100)",
+  "chapters": [
+   [
+    0,
+    "Rome has perished (the emperor's chicken)"
+   ],
+   [
+    64.0,
+    "Chapter 1: The Empire for Sale"
+   ],
+   [
+    196.83,
+    "Chapter 2: Fifty Years of Chaos"
+   ],
+   [
+    375.83,
+    "Chapter 3: Four Emperors and a Cabbage"
+   ],
+   [
+    545.77,
+    "Chapter 4: The Dogs at the River"
+   ],
+   [
+    740.17,
+    "Chapter 5: The Boy Emperor and the Ransom"
+   ],
+   [
+    937.47,
+    "Chapter 6: The Scourge and the Right Hand"
+   ],
+   [
+    1128.33,
+    "Chapter 7: The Little Emperor"
+   ]
+  ],
+  "qc": "QC PASS (long, 1331.3s): -16.4 LUFS, true peak -1.6 dBTP, frozen 0.6% (7.9 s, 14 stretches >= 0.5 s)",
+  "validate": "VALIDATE PASS (long, 1331.3s)",
+  "loudness": "-16.4 LUFS / -1.6 dBTP (measured, not heard)",
+  "engine": "canvas harness, 7 chapter films on one kit (american-revolution kit_a-f + new kit_r.js: outlined Historical Cartoon S(), rom() Roman rig with ~70 cast entries, rChicken, dominoes, Roman props, map override with shapely-built Roman region polygons from world-atlas land-50m, Cinzel headlines); ch2-7 written by 3 subagents from BRIEF.md",
+  "voice": "Kokoro bf_isabella (speed 1.0), coin flip = female; last doc was af_heart",
+  "music": "emotion-following music_bed.py sections per chapter (curious/tense/serious/playful), 1.5 s crossfades, ~1 s drops before reveals (29-36 dB), +2.5 dB peak swells; CC0 library foley beds and hits",
+  "title_score": "100 (title.py)",
+  "thumbnail_text": "MY CHICKEN?!",
+  "retention_plan": "open loop at 0 s (an emperor told 'Rome has perished' thinks they mean his chicken; hedged as Procopius's later story) closed at the end (the last domino: the empire posted back in a parcel; the chicken button); one named domino + cliffhanger per chapter; peaks: Sold (ch1), the walls (ch2), Constantinople (ch3), Adrianople (ch4), the Salarian Gate (ch5), Valentinian's sword (ch6), the domino replay (ch7)",
+  "fact_check": "separate agent checked all 7 scripts vs facts.md + sources before voicing (factcheck.md, 118 items: 20 wrong, 17 unsupported, 21 missing hedges, 14 style): fixed e.g. Palmyra 3 years not 14, Aurelian east-then-west and walls before reunification, Marcianople dinner caused the revolt, Sulpicianus already inside, Honorius ruled only the West, a cock not a hen, Romulus named/titled, dogs for slaves not children, Honorius 23 in 408, eight not nine emperors after 455, Attila death and Valerian trap hedged",
+  "review": "3 passes (review.md): picture - armies walking off screen (absolute-time offset), domino labels \"[object Object]\", hidden FOR SALE sign, covered OWNS ROME (fixed before render); after render the officer that read as a woman at the loot, Attila aiming a bow at Pope Leo, chicken visible before its reveal (patched frames). Sound - measured voice 9-11 dB over bed, 24 planned music drops present, 0.4 dB per-minute spread, chapter TP fixed by a final limiter. Story agent (story_review.md, 15 items) - ending did not pay off \"the last domino is the strangest\" + 410/476 mix-up, a minute of caveats after the climax, 8 vs 9 emperors, two chickens, flippant dog line in the replay: ch7 re-voiced and re-rendered with a named last domino (empire posted back in a parcel), caveats cut, counts reconciled. Not fixed: slow ch3 opening, a few small labels, count-ups finishing after the spoken number",
+  "drop": "drop/20261222-fall-of-rome",
+  "note": "Not a Stickman day (Tuesday, America/New_York). Evidence wall not used (not a crime/escape story). Sound: CC0 only."
  }
 ]

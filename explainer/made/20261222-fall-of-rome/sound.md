@@ -1,0 +1,5 @@
+# Sound spot list (fall of Rome)
+Beds from scene props (spot.js -> chN/spot.json, foley.py): march = rArmy marching (Kenney footstep_grass, CC0), trot = horsemen (EZduzziteh Trot.ogg, CC0), fire/smoke = antum fire-1 (CC0), water = river/ships (rubberduck loop_water_01, CC0), crowd = big crowds (StarNinjas crowd_shouting_0, CC0, low).
+Hand-spotted hits (foley.py MAN): ch1 bell on "auction", metal hit on "Sold", coins on 25,000; ch2 stones as the walls go up; ch3 bell on "Constantinople"; ch4 splash at the crossing, thunder under the cavalry charge; ch5 creak + door on the Salarian Gate, coins on the ransom; ch6 door crash on "break down the door", metal on Valentinian's sword; ch7 door when the regalia is packed.
+Kit UI accents (scoreSound): pop/stamp/thud/riser on words. Music: music_bed.py sections per emotion.md with 1.5 s crossfades, ~1 s music drops before reveals (measured 29-36 dB down), +2.5 dB swells at each chapter peak.
+Measured (soundcheck.log): voice 9-11 dB over the bed in gaps, per-minute RMS spread 0.4 dB, final -16.4 LUFS / -1.6 dBTP. Not heard: balance and feel unverified by ear.

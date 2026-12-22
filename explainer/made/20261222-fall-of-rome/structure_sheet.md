@@ -1,0 +1,9 @@
+# Structure sheet (learned, never copied)
+Reference: Historically, "The ENTIRE History of ROME [No AI]" (11,780,029 views, vidIQ Dec 22 2026) https://www.youtube.com/watch?v=EHLI2WZUtXs, 38:30, chapters 0:00 Hello / Alba Longa / Rome / Kingdom / Republic / Empire 16:08 / The Roman Split 32:17 / "It's dead guys" 37:20.
+Also proven: Odyssey, "The Complete History Of The Roman Empire In 4 Hours" (14,240,132 views); Overly Sarcastic Productions, "The Complete History of Rome, Summarized" (11,230,662 views, ch "The Fall of Rome" 1:46:58).
+- Cold open: Historically starts mid-story with a flat statement and runs on a single narrator with jokes every ~15 s; ours opens on the strangest true anecdote (Honorius's chicken, hedged) and a question answered at the end.
+- Pacing: one idea per 10-20 s, a new picture every 2-4 s, frequent direct-address asides ("Yes. An actual auction."). Reference treats the fall in ~5 min (Crisis -> Tetrarchy -> Constantinople -> Huns/Goths -> Adrianople -> 410 -> Vandals/Africa taxes chain -> 476 "no epic final battle"). We give it 22 min and 7 chapters, each a link in a domino chain.
+- Turns: each era ends on "and then..." hand-offs. We end every chapter on a named domino + a cliffhanger.
+- Humour: reference uses modern-politics jokes; we avoid politics entirely and get humour only from true details (auction bids shouted over a wall, pepper in a ransom, cabbages, the chicken), never from deaths.
+- Visuals in reference: flat doodle characters on maps, counters, zoom-ins. Ours: our own Historical Cartoon look (A5-inspired, flat bold-outline figures on maps), our own characters, maps from world-atlas with our own Roman region polygons, domino visual that grows chapter by chapter.
+- Our wording, structure and frame (dominoes + chicken) are new; no line of the reference is reused.
