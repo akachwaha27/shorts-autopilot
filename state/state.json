@@ -4799,12 +4799,12 @@
         "format": "animated",
         "style": "Flat-Vector Science (Chilean scrub palette: dusty rose, adobe sand, sage, slate blue, mustard, plum ink; top-down cartoon tarantula with a hair patch, a hand that keeps reaching in; no neon)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261221-tarantula-hair",
       "redos": 0,
-      "updated": "2026-12-22T01:51:32.782691+00:00",
+      "updated": "2026-12-22T08:31:06.986969+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Flat-Vector Science (Chilean scrub palette: dusty rose, adobe sand, sage, slate blue, mustard, plum ink; top-down cartoon tarantula with a hair patch, a hand that keeps reaching in; no neon) style). Voice: Kokoro text-to-speech."
       ],
@@ -4819,7 +4819,29 @@
         "name": "2026-12-22-101-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:02,410\nNever let a tarantula turn its back on you.\n\n2\n00:00:02,930 --> 00:00:04,250\nIts butt hair is a weapon.\n\n3\n00:00:04,820 --> 00:00:06,570\nIt rubs its back legs over its butt,\n\n4\n00:00:06,970 --> 00:00:08,950\nand a cloud of tiny hairs flies off.\n\n5\n00:00:09,320 --> 00:00:10,960\nEach one is a little harpoon.\n\n6\n00:00:11,170 --> 00:00:13,120\nA sharp tip, and rows of barbs.\n\n7\n00:00:13,610 --> 00:00:16,080\nUp your nose. Into your skin. Itch, itch, itch.\n\n8\n00:00:17,030 --> 00:00:18,220\nOr right into your eye.\n\n9\n00:00:18,820 --> 00:00:22,840\nIn 2009, a man in England cleaned his tarantula's tank.\n\n10\n00:00:23,500 --> 00:00:25,370\nHis eye stayed red for three weeks.\n\n11\n00:00:26,030 --> 00:00:28,760\nDoctors found about a dozen hairs stuck in his cornea.\n\n12\n00:00:29,020 --> 00:00:30,310\nToo tiny to pull out.\n\n13\n00:00:31,120 --> 00:00:33,330\nThe weird part? The spider goes bald.\n\n14\n00:00:33,630 --> 00:00:36,040\nThat bare patch on its backside is spent ammo.\n\n15\n00:00:36,440 --> 00:00:39,140\nIt only grows back when the spider sheds its skin.\n\n16\n00:00:39,630 --> 00:00:41,240\nSome weave them into their egg sacs.\n\n17\n00:00:41,370 --> 00:00:42,780\nMost ants won't cross them.\n\n18\n00:00:43,330 --> 00:00:46,550\nNine in ten tarantulas from the Americas do this.\n\n19\n00:00:46,680 --> 00:00:49,360\nSo if one turns its back on you, do you stay, or run?\n\n",
-      "tg_msg": 1604
+      "tg_msg": 1604,
+      "approved_by": "auto",
+      "description_full": "Why do tarantulas throw hair at you? They rub barbed, harpoon-shaped hairs off their butt into a cloud that itches your skin, nose and even eyes, and then the spider goes bald.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #tarantula #spiders #animalfacts\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #tarantula #spiders #animalfacts\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Flat-Vector Science (Chilean scrub palette: dusty rose, adobe sand, sage, slate blue, mustard, plum ink; top-down cartoon tarantula with a hair patch, a hand that keeps reaching in; no neon) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/axfj0HJ5958",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-22T08:31:06.986989+00:00",
+      "slot": "2026-12-24T02:15:00+00:00"
     }
   },
   "history": [
@@ -5208,7 +5230,12 @@
     "2026-11-07-101": {},
     "2026-11-06-104": {},
     "2026-11-01-102": {},
-    "2026-10-26-108": {}
+    "2026-10-26-108": {},
+    "2026-10-12-2-1": {},
+    "2026-11-13-102": {
+      "Instagram": 1,
+      "Facebook": 1
+    }
   },
   "xpost_archive": {
     "2026-11-18-101": "2026-12-08T03:38:47.815858+00:00",
@@ -5289,7 +5316,8 @@
     "2026-11-26-102": "2026-12-20T16:19:34.191718+00:00",
     "2026-11-25-103": "2026-12-20T23:42:01.786560+00:00",
     "2026-12-14-101": "2026-12-21T19:34:50.021306+00:00",
-    "2026-11-13-101": "2026-12-22T01:54:44.404354+00:00"
+    "2026-11-13-101": "2026-12-22T01:54:44.404354+00:00",
+    "2026-10-12-2-1": "file missing: Command '['gh', 'release', 'download', 'videos-2026-10-12', '-p', '2026-10-12-2-"
   },
   "xpost_slots": {
     "2026-12-19": [
@@ -5302,8 +5330,9 @@
       "17:00"
     ],
     "2026-12-22": [
-      "00:00"
+      "00:00",
+      "06:30"
     ]
   },
-  "xpost_backlog_last": "2026-12-22T01:54:44.452097+00:00"
+  "xpost_backlog_last": "2026-12-22T08:31:03.529491+00:00"
 }
