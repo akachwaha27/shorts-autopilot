@@ -1,0 +1,1 @@
+cd $(dirname $0); { echo -n "const PEN = "; cat /home/claude/stickman-video-director/skills/directing-stickman-videos/assets/b9/pen-alphabet.json; echo ";"; echo -n "const MAPS = "; cat maps.json; echo ";"; cat kit_b9.js; } > kit.js; node --check kit.js && echo kit ok

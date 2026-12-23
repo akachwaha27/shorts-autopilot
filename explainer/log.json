@@ -4599,5 +4599,41 @@
   "retention_plan": "open loop at 0 s (why sew a raincoat from guts?) closed by the 85 g / six-month payoff; mid-point reward 22.5-27 s (sinew swells, holes seal, 'sealed'); reward for finishing = trade question over the hook's own frame; seamless loop (last frame = first frame)",
   "drop": "drop/20261222-seal-gut-parka",
   "notes": "unattended run, no storyboard step; pick.py offered S001 (train tracks, not proven, not animal/body lane), so a proven animal/body topic from reference_signals was appended as S166; CC0 library recordings for rain, sea, splashes, knife, wood"
+ },
+ {
+  "date": "2026-12-23",
+  "id": "20261223-alexander",
+  "kind": "long",
+  "style": "Stickman B9 Whiteboard",
+  "engine": "stickman-video-director (B9 grammar: one global pen, rounded pen alphabet, editor drags, grey handwritten captions) drawn by our own canvas kit made/20261223-alexander/kit_b9.js; 7 chapter films; ch2-7 written by 3 subagents from BRIEF.md",
+  "topic": "Alexander the Great 356-323 BC, framed by the undecayed body in Babylon and the 2018/19 Guillain-Barre pseudo-death hypothesis; 7 dominoes: Bucephalus + 'Macedonia is too small', Philip's murder at Aegae 336, Issus 333, Siwa 'son of Zeus' 331, Gaugamela 331, the Hyphasis mutiny 326, no heir + 'to the strongest' 323",
+  "title": "How Alexander the Great Built an Empire in 11 Years",
+  "seconds": 1405.3,
+  "words": 3536,
+  "voice": "Kokoro bm_fable (speed 1.0); coin flip = male; last doc was bf_isabella",
+  "proven_by": "Epic History: The Greatest General in History? Alexander the Great (All Parts) (29,827,023 views, vidIQ Dec 23 2026) https://www.youtube.com/watch?v=K7lb6KWBanI ; also Zack D. Films: Was Alexander the Great Actually Dead? (21,922,256 views) https://www.youtube.com/watch?v=K4uCtT71Rck",
+  "stickman_day": true,
+  "credits_used": 0,
+  "favourite_styles_skipped": "A5/A7/A8 need a paid video model for ~23 min: vidIQ had 55 credits (one clip costs more than that for a 23-min film); the higgsfield credit check was blocked by auto mode; no paid generation used",
+  "fact_check": "separate agent (factcheck.md): fixed Darius found dead not alive, the offer letter moved to 'months later', theory year mismatch, Plutarch called Greek, Attalus' killer disputed, Gordium spring 333, Hydaspes numbers dropped, 'no grown son', unattributed Alexander quote, 12 missing hedges, domino 1 = the horse and domino 7 line added, mixed units -> miles/feet",
+  "review": "pass 0 qc: chapters 6-8% frozen -> kit fixes (pen keeps drawing through cue waits, camera float, caption on the board, pen weight x1.3) -> 0.3-1.5%; pass 1 picture (676 frames: 6-s sheets + both sides of every cut): label overlaps, lollipop trees, unreadable Tyre before/after; sound (measured): ch7 voice only 5.2 dB over the bed, weak foley spots, true peak +1.2 dBTP; story agent: Diogenes answer without a question, 'Six Days' card vs 10-day fever, future domino labels spoiled the ending, SRT phonetics, Arrian overstated -> all fixed (2 lines re-voiced, 6 chapters re-rendered, ch7 bed -3.4 dB, foley +4.3 dB, final loudnorm+limiter); pass 2 (fixed spots + chapter joins + measured sound): clean",
+  "qc": "QC PASS (long, 1405.3s) -16.7 LUFS, -1.5 dBTP, frozen 0.9%",
+  "validate": "VALIDATE PASS (long, 1405.3s)",
+  "loudness": "-16.7 LUFS integrated, -1.5 dBTP, per-minute spread 0.6 dB",
+  "b9_checks": "b9_check_stroke_schedule.py PASS on all 7 chapters (peak_simultaneous_writing 1); 67 editor drags; Tiptoes not used (no authorised source, non-commercial terms) -> code music + CC0/CC-BY foley, notice in made/<id>/music-credits.md",
+  "chapters": [
+   "The body that did not rot (Babylon, 323 BC)",
+   "Chapter 1: The Horse Afraid of Its Shadow",
+   "Chapter 2: King at Twenty",
+   "Chapter 3: The Knot and the King Who Ran",
+   "Chapter 4: The City Made of Barley",
+   "Chapter 5: The Battle He Overslept",
+   "Chapter 6: The River He Never Crossed",
+   "Chapter 7: The Last Days in Babylon"
+  ],
+  "recipe": "Proven-story documentary with our own frame: the strangest true(ish, hedged) detail at t=0 (a body that did not rot), a 'not dead yet?' question opened in the first minute and answered at the end, a 7-domino causal spine with a fast replay in the finale, chapter cliffhangers; title shape 'How X Built Y in 11 Years' (title.py 98 with thumb)",
+  "retention_plan": "t=0 finished hook drawing NO DECAY? + bed; open loop \"not dead yet?\" at 0:40 closed in ch7 (that room); a domino tipped at each chapter end; cliffhanger every chapter; peak per chapter with a drag/tip; finale domino replay; end: Cleopatra twist + Fall of Rome pointer",
+  "drop": "drop/20261223-alexander",
+  "storyboard": "none (unattended run)"
  }
 ]

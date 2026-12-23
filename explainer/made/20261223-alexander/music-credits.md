@@ -1,0 +1,3 @@
+# Music notice
+B9's default track (Tiptoes by Myuu) was NOT used: it could not be obtained from an authorised source in this sandbox, and its artist FAQ permits credited non-commercial use only, while this channel is working toward monetisation. The background music is generated in code (explainer/scripts/music_bed.py), so no third-party music rights apply.
+Sound effects: CC0 recordings (Kenney, rubberduck, antum, Isaiah658, StarNinjas, EZduzziteh, Antoine, expl0it3r via OpenGameArt) and "ground" horse gallop by congusbongus (adaptation of D4XX), CC BY 4.0 (credit in the description). Exported with the stickman-video-director audio library (lib/CREDITS.md).
