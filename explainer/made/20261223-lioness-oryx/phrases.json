@@ -1,0 +1,718 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.49,
+  "text": "Why would a lioness adopt the baby she should eat?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "would",
+    0.42
+   ],
+   [
+    "a",
+    0.7
+   ],
+   [
+    "lioness",
+    0.75
+   ],
+   [
+    "adopt",
+    1.15
+   ],
+   [
+    "the",
+    1.43
+   ],
+   [
+    "baby",
+    1.6
+   ],
+   [
+    "she",
+    1.82
+   ],
+   [
+    "should",
+    1.99
+   ],
+   [
+    "eat",
+    2.32
+   ]
+  ]
+ },
+ {
+  "s": 3.08,
+  "e": 8.02,
+  "text": "Northern Kenya, late 2001. A lioness found a baby oryx, all alone.",
+  "words": [
+   [
+    "northern",
+    3.08
+   ],
+   [
+    "kenya",
+    3.85
+   ],
+   [
+    "late",
+    4.34
+   ],
+   [
+    "2001",
+    4.73
+   ],
+   [
+    "a",
+    5.11
+   ],
+   [
+    "lioness",
+    5.21
+   ],
+   [
+    "found",
+    5.89
+   ],
+   [
+    "a",
+    6.37
+   ],
+   [
+    "baby",
+    6.47
+   ],
+   [
+    "oryx",
+    6.85
+   ],
+   [
+    "all",
+    7.24
+   ],
+   [
+    "alone",
+    7.53
+   ]
+  ]
+ },
+ {
+  "s": 8.61,
+  "e": 10.21,
+  "text": "Lions eat oryx. That's the deal.",
+  "words": [
+   [
+    "lions",
+    8.61
+   ],
+   [
+    "eat",
+    8.94
+   ],
+   [
+    "oryx",
+    9.14
+   ],
+   [
+    "thats",
+    9.41
+   ],
+   [
+    "the",
+    9.74
+   ],
+   [
+    "deal",
+    9.94
+   ]
+  ]
+ },
+ {
+  "s": 10.97,
+  "e": 11.71,
+  "text": "She didn't.",
+  "words": [
+   [
+    "she",
+    10.97
+   ],
+   [
+    "didnt",
+    11.25
+   ]
+  ]
+ },
+ {
+  "s": 11.96,
+  "e": 13.78,
+  "text": "She walked beside it. Slept next to it.",
+  "words": [
+   [
+    "she",
+    11.96
+   ],
+   [
+    "walked",
+    12.14
+   ],
+   [
+    "beside",
+    12.5
+   ],
+   [
+    "it",
+    12.87
+   ],
+   [
+    "slept",
+    12.99
+   ],
+   [
+    "next",
+    13.29
+   ],
+   [
+    "to",
+    13.53
+   ],
+   [
+    "it",
+    13.66
+   ]
+  ]
+ },
+ {
+  "s": 14.18,
+  "e": 15.41,
+  "text": "Chased other lions away.",
+  "words": [
+   [
+    "chased",
+    14.18
+   ],
+   [
+    "other",
+    14.55
+   ],
+   [
+    "lions",
+    14.86
+   ],
+   [
+    "away",
+    15.16
+   ]
+  ]
+ },
+ {
+  "s": 15.69,
+  "e": 17.18,
+  "text": "Her photo made the front page.",
+  "words": [
+   [
+    "her",
+    15.69
+   ],
+   [
+    "photo",
+    15.88
+   ],
+   [
+    "made",
+    16.19
+   ],
+   [
+    "the",
+    16.44
+   ],
+   [
+    "front",
+    16.62
+   ],
+   [
+    "page",
+    16.93
+   ]
+  ]
+ },
+ {
+  "s": 17.4,
+  "e": 18.86,
+  "text": "Locals named her Kamunyak.",
+  "words": [
+   [
+    "locals",
+    17.4
+   ],
+   [
+    "named",
+    17.8
+   ],
+   [
+    "her",
+    18.13
+   ],
+   [
+    "kamunyak",
+    18.33
+   ]
+  ]
+ },
+ {
+  "s": 19.14,
+  "e": 20.02,
+  "text": "The blessed one.",
+  "words": [
+   [
+    "the",
+    19.14
+   ],
+   [
+    "blessed",
+    19.34
+   ],
+   [
+    "one",
+    19.82
+   ]
+  ]
+ },
+ {
+  "s": 20.16,
+  "e": 23.0,
+  "text": "But the calf's real mom was too scared to come and feed it.",
+  "words": [
+   [
+    "but",
+    20.16
+   ],
+   [
+    "the",
+    20.35
+   ],
+   [
+    "calfs",
+    20.54
+   ],
+   [
+    "real",
+    20.85
+   ],
+   [
+    "mom",
+    21.1
+   ],
+   [
+    "was",
+    21.29
+   ],
+   [
+    "too",
+    21.48
+   ],
+   [
+    "scared",
+    21.67
+   ],
+   [
+    "to",
+    22.05
+   ],
+   [
+    "come",
+    22.18
+   ],
+   [
+    "and",
+    22.43
+   ],
+   [
+    "feed",
+    22.62
+   ],
+   [
+    "it",
+    22.87
+   ]
+  ]
+ },
+ {
+  "s": 23.14,
+  "e": 25.6,
+  "text": "And the lioness barely hunted, just to guard it.",
+  "words": [
+   [
+    "and",
+    23.14
+   ],
+   [
+    "the",
+    23.34
+   ],
+   [
+    "lioness",
+    23.53
+   ],
+   [
+    "barely",
+    23.98
+   ],
+   [
+    "hunted",
+    24.37
+   ],
+   [
+    "just",
+    24.76
+   ],
+   [
+    "to",
+    25.02
+   ],
+   [
+    "guard",
+    25.15
+   ],
+   [
+    "it",
+    25.47
+   ]
+  ]
+ },
+ {
+  "s": 25.78,
+  "e": 27.19,
+  "text": "So both of them went hungry.",
+  "words": [
+   [
+    "so",
+    25.78
+   ],
+   [
+    "both",
+    25.91
+   ],
+   [
+    "of",
+    26.17
+   ],
+   [
+    "them",
+    26.29
+   ],
+   [
+    "went",
+    26.55
+   ],
+   [
+    "hungry",
+    26.81
+   ]
+  ]
+ },
+ {
+  "s": 27.38,
+  "e": 30.24,
+  "text": "One night, while she slept, a male lion took that calf.",
+  "words": [
+   [
+    "one",
+    27.38
+   ],
+   [
+    "night",
+    27.59
+   ],
+   [
+    "while",
+    27.93
+   ],
+   [
+    "she",
+    28.27
+   ],
+   [
+    "slept",
+    28.47
+   ],
+   [
+    "a",
+    28.81
+   ],
+   [
+    "male",
+    28.88
+   ],
+   [
+    "lion",
+    29.15
+   ],
+   [
+    "took",
+    29.42
+   ],
+   [
+    "that",
+    29.69
+   ],
+   [
+    "calf",
+    29.97
+   ]
+  ]
+ },
+ {
+  "s": 31.18,
+  "e": 32.41,
+  "text": "Then she adopted another.",
+  "words": [
+   [
+    "then",
+    31.18
+   ],
+   [
+    "she",
+    31.41
+   ],
+   [
+    "adopted",
+    31.59
+   ],
+   [
+    "another",
+    32.0
+   ]
+  ]
+ },
+ {
+  "s": 32.61,
+  "e": 35.76,
+  "text": "When it got too weak, rangers moved it to a sanctuary.",
+  "words": [
+   [
+    "when",
+    32.61
+   ],
+   [
+    "it",
+    32.91
+   ],
+   [
+    "got",
+    33.06
+   ],
+   [
+    "too",
+    33.28
+   ],
+   [
+    "weak",
+    33.51
+   ],
+   [
+    "rangers",
+    33.81
+   ],
+   [
+    "moved",
+    34.34
+   ],
+   [
+    "it",
+    34.71
+   ],
+   [
+    "to",
+    34.86
+   ],
+   [
+    "a",
+    35.01
+   ],
+   [
+    "sanctuary",
+    35.09
+   ]
+  ]
+ },
+ {
+  "s": 35.88,
+  "e": 36.89,
+  "text": "And another. And another.",
+  "words": [
+   [
+    "and",
+    35.88
+   ],
+   [
+    "another",
+    36.03
+   ],
+   [
+    "and",
+    36.38
+   ],
+   [
+    "another",
+    36.54
+   ]
+  ]
+ },
+ {
+  "s": 37.08,
+  "e": 38.77,
+  "text": "Six baby oryx in about a year.",
+  "words": [
+   [
+    "six",
+    37.08
+   ],
+   [
+    "baby",
+    37.3
+   ],
+   [
+    "oryx",
+    37.6
+   ],
+   [
+    "in",
+    37.89
+   ],
+   [
+    "about",
+    38.04
+   ],
+   [
+    "a",
+    38.4
+   ],
+   [
+    "year",
+    38.48
+   ]
+  ]
+ },
+ {
+  "s": 39.15,
+  "e": 40.22,
+  "text": "Nobody knows why.",
+  "words": [
+   [
+    "nobody",
+    39.15
+   ],
+   [
+    "knows",
+    39.61
+   ],
+   [
+    "why",
+    39.99
+   ]
+  ]
+ },
+ {
+  "s": 40.42,
+  "e": 42.09,
+  "text": "Maybe she couldn't have cubs of her own.",
+  "words": [
+   [
+    "maybe",
+    40.42
+   ],
+   [
+    "she",
+    40.69
+   ],
+   [
+    "couldnt",
+    40.85
+   ],
+   [
+    "have",
+    41.23
+   ],
+   [
+    "cubs",
+    41.45
+   ],
+   [
+    "of",
+    41.66
+   ],
+   [
+    "her",
+    41.77
+   ],
+   [
+    "own",
+    41.93
+   ]
+  ]
+ },
+ {
+  "s": 42.28,
+  "e": 44.86,
+  "text": "So was she lonely, or did she just want to be a mom?",
+  "words": [
+   [
+    "so",
+    42.28
+   ],
+   [
+    "was",
+    42.42
+   ],
+   [
+    "she",
+    42.62
+   ],
+   [
+    "lonely",
+    42.83
+   ],
+   [
+    "or",
+    43.23
+   ],
+   [
+    "did",
+    43.37
+   ],
+   [
+    "she",
+    43.57
+   ],
+   [
+    "just",
+    43.78
+   ],
+   [
+    "want",
+    44.05
+   ],
+   [
+    "to",
+    44.32
+   ],
+   [
+    "be",
+    44.46
+   ],
+   [
+    "a",
+    44.59
+   ],
+   [
+    "mom",
+    44.66
+   ]
+  ]
+ }
+]
