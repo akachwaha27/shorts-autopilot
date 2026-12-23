@@ -4686,5 +4686,28 @@
   "story_bank": "bank used up; fresh proven story (noon one-liner story slot)",
   "drop": "drop/20261223-wojtek-bear",
   "storyboard": "skipped (unattended run)"
+ },
+ {
+  "date": "2026-12-23",
+  "id": "20261223-stickman-short-charger",
+  "kind": "short",
+  "style": "Stickman Wordless Comedy",
+  "engine": "zorbly-stickman",
+  "topic": "me vs my short charger: phone at 1%, the cord won't reach the bed (wordless physical comedy)",
+  "title": "the charger is 2 feet too short 🔌",
+  "seconds": 44.5,
+  "words": 0,
+  "proven_by": "Same relatable premise (the phone charger cable that is always too short): Semigenius 'Why are phone chargers so short?' 2.6M views (https://www.youtube.com/shorts/J_AAg1bRfcw); Catherine 'The longest charging cable my brother owns' 2.4M (https://www.youtube.com/shorts/5YpHTZhDLOg); animated: AnimatingLucas 'Bro, why is the charger always too short?' 666K in 3 days, 12x its channel (https://www.youtube.com/shorts/PgD4xlXBzLs) (vidIQ outliers, Dec 23 2026). Our gags, characters, title and shots are original.",
+  "recipe": "'me vs <everyday annoyance>' with the object's villain as a character (a wall socket with a face); frame 0 = him in bed, phone buzzing at 1% (red), the cord dangling by the socket across the room + badge; 4 escalating gags each a new method (rubber-arm stretch -> face-plant; taped cable extension -> spark -> ZAP; push the whole bed to the socket -> the socket SPITS the plug at the lens; rip the socket out of the wall -> wire unspools forever); false victory (socket in his lap, charging, hearts); twist 32.1 s (72%) the wall reels the wire back like a tape measure, dragging the bed into the corner, frame bonks him, socket winks; payoff: 100% DING, he moves the bed back, battery instantly drops to red; deadpan; loops into frame 0",
+  "retention_plan": "0 s phone already buzzing at 1% + motion lines + the cord dangling far away + badge (open loop: will he ever charge it?); first gag at 5.1 s (arm stretch), face-plant 7.4 s; 35 shots, a hard cut every 0.6-1.8 s, a new gag/prop every 3-6 s; mid-point reward 25.3 s POP, the socket ripped out of the wall (57%), false victory 27.8 s; twist 32.1 s (72%) after a 1.6 s music-free silence (wire twitch, wide eyes): the wall reels everything back; reward for finishing: 100% ding -> instantly back to red + deadpan + off-screen socket giggle; last 1.8 s = frame 0 (seamless loop, the beep repeats)",
+  "camera_setups": "wide (frame 0), macro phone from below, macro eyes, low-angle villain socket, wide stretch, macro fingertip vs plug, wide fall, high-angle POV on the floor, medium box, macro hands taping, wide taped cable, tracking macro riding the spark, CU ZAP + flash, low-angle laughing socket, wide bed push, low-angle slam, medium bliss, macro socket spit, plug at the lens, low-angle crouch, wide POP, tracking backward walk, wide false victory, macro kiss, macro hole in the wall, macro eyes, wide zip with speed lines, low-angle slam + frame fall, CU framed head + wink, wide doze, macro 100%, wide bed pull following, macro drain, CU deadpan, wide loop",
+  "sound": "library foley for every action (Kenney/OwlishMedia/rubberduck/bart/Aeva/EZduzziteh/artisticdude/Venn Stone CC0, Joe DeShon slide whistle CC BY 3.0) + synth phone chirp + vibration, rubber stretch, tape rips, arc crackle + ZAP, cough, bed-leg scrape, spit, wall rumble, wire ratchet (out and reeling back), sigh, kiss, snore; music Scheming Weasel faster (CC BY), louder under the hook, OUT on every hit and for the whole twist (30.5-36.0) and the drain; all 59 spotted events within 10 dB of the loudest (3 automatic boost passes)",
+  "learned_from": "The 5 earlier Stickman Shorts (pickle jar 16 s, vending machine 17.5 s, duvet 40.4 s, last cookie 44.4 s, shower 44.4 s) are still private or scheduled with 0 public views/likes/comments in archive/videos.json (checked Dec 23) and no retention CSVs, so no audience numbers yet. From their logs and Ashu's notes: the 16-17 s ones were too short; the 40-44 s ones share a 'me vs <everyday thing>' premise, a NEW method per gag, a prop with a face as the villain (dog, shower head), a false victory right before the twist, a silence beat before the biggest hit, a sound callback, and a frame-0 loop. Applied all (44.5 s, 4 methods + twist, villain socket with eyes, false victory, 5.5 s music-free twist, beep callback loop) and added: premise from vidIQ outliers published this month (charger too short: 2.6M/2.4M, animated version 666K in 3 days), the villain fights back physically (spits, reels him in, winks), and a fresh-eyes story agent before the drop (it caught the plug looking plugged into the phone, a 1 s socket teleport and cropped heads; fixed).",
+  "review": "pass 1 picture: contact sheets of both sides of all 34 cuts; fixed frame-0 framing, macro camera, finger gap, crouch pose, bed-pull framing. pass 2 sound: 59 events measured, 3 boost passes, 0 under -10 dB; opening lifted. pass 3 story agent: fixed plug/phone overlap at 8.4-9.3, added a socket snap-back flight 33.6-33.75, wire-sliding motion in the hole shot, soot+frizz carried into the bed push, pulled the camera back on the frame-on-head shots",
+  "title_score": 100,
+  "credits_used": 0,
+  "vidiq_credits_used": 10,
+  "qc": "QC PASS (short, 44.5s) -17.1 LUFS, -2.8 dBTP, frozen 0.0%",
+  "drop": "drop/20261223-stickman-short-charger"
  }
 ]
