@@ -1,0 +1,742 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.26,
+  "text": "Why would you sew a raincoat out of seal guts?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "would",
+    0.42
+   ],
+   [
+    "you",
+    0.7
+   ],
+   [
+    "sew",
+    0.86
+   ],
+   [
+    "a",
+    1.03
+   ],
+   [
+    "raincoat",
+    1.09
+   ],
+   [
+    "out",
+    1.53
+   ],
+   [
+    "of",
+    1.7
+   ],
+   [
+    "seal",
+    1.81
+   ],
+   [
+    "guts",
+    2.04
+   ]
+  ]
+ },
+ {
+  "s": 2.73,
+  "e": 5.81,
+  "text": "Because it kept hunters dry centuries before Gore-Tex.",
+  "words": [
+   [
+    "because",
+    2.73
+   ],
+   [
+    "it",
+    3.21
+   ],
+   [
+    "kept",
+    3.34
+   ],
+   [
+    "hunters",
+    3.62
+   ],
+   [
+    "dry",
+    4.1
+   ],
+   [
+    "centuries",
+    4.3
+   ],
+   [
+    "before",
+    4.92
+   ],
+   [
+    "goretex",
+    5.33
+   ]
+  ]
+ },
+ {
+  "s": 6.15,
+  "e": 9.09,
+  "text": "In Alaska, they paddled kayaks through freezing spray.",
+  "words": [
+   [
+    "in",
+    6.15
+   ],
+   [
+    "alaska",
+    6.28
+   ],
+   [
+    "they",
+    6.67
+   ],
+   [
+    "paddled",
+    6.93
+   ],
+   [
+    "kayaks",
+    7.39
+   ],
+   [
+    "through",
+    7.78
+   ],
+   [
+    "freezing",
+    8.24
+   ],
+   [
+    "spray",
+    8.76
+   ]
+  ]
+ },
+ {
+  "s": 9.24,
+  "e": 11.13,
+  "text": "So women made coats from intestines.",
+  "words": [
+   [
+    "so",
+    9.24
+   ],
+   [
+    "women",
+    9.37
+   ],
+   [
+    "made",
+    9.68
+   ],
+   [
+    "coats",
+    9.93
+   ],
+   [
+    "from",
+    10.25
+   ],
+   [
+    "intestines",
+    10.5
+   ]
+  ]
+ },
+ {
+  "s": 11.48,
+  "e": 13.72,
+  "text": "Seal, sea lion, walrus, even bear.",
+  "words": [
+   [
+    "seal",
+    11.48
+   ],
+   [
+    "sea",
+    11.84
+   ],
+   [
+    "lion",
+    12.11
+   ],
+   [
+    "walrus",
+    12.47
+   ],
+   [
+    "even",
+    13.0
+   ],
+   [
+    "bear",
+    13.36
+   ]
+  ]
+ },
+ {
+  "s": 13.87,
+  "e": 15.24,
+  "text": "They scraped the guts clean,",
+  "words": [
+   [
+    "they",
+    13.87
+   ],
+   [
+    "scraped",
+    14.11
+   ],
+   [
+    "the",
+    14.52
+   ],
+   [
+    "guts",
+    14.7
+   ],
+   [
+    "clean",
+    14.94
+   ]
+  ]
+ },
+ {
+  "s": 15.63,
+  "e": 18.44,
+  "text": "then blew them up like long balloons and hung them to dry.",
+  "words": [
+   [
+    "then",
+    15.63
+   ],
+   [
+    "blew",
+    15.87
+   ],
+   [
+    "them",
+    16.12
+   ],
+   [
+    "up",
+    16.36
+   ],
+   [
+    "like",
+    16.48
+   ],
+   [
+    "long",
+    16.73
+   ],
+   [
+    "balloons",
+    16.97
+   ],
+   [
+    "and",
+    17.46
+   ],
+   [
+    "hung",
+    17.65
+   ],
+   [
+    "them",
+    17.89
+   ],
+   [
+    "to",
+    18.14
+   ],
+   [
+    "dry",
+    18.26
+   ]
+  ]
+ },
+ {
+  "s": 18.53,
+  "e": 20.6,
+  "text": "Then each tube was sliced into a flat strip.",
+  "words": [
+   [
+    "then",
+    18.53
+   ],
+   [
+    "each",
+    18.76
+   ],
+   [
+    "tube",
+    19.0
+   ],
+   [
+    "was",
+    19.24
+   ],
+   [
+    "sliced",
+    19.42
+   ],
+   [
+    "into",
+    19.77
+   ],
+   [
+    "a",
+    20.01
+   ],
+   [
+    "flat",
+    20.07
+   ],
+   [
+    "strip",
+    20.31
+   ]
+  ]
+ },
+ {
+  "s": 20.76,
+  "e": 22.29,
+  "text": "They sewed the strips with sinew.",
+  "words": [
+   [
+    "they",
+    20.76
+   ],
+   [
+    "sewed",
+    20.99
+   ],
+   [
+    "the",
+    21.27
+   ],
+   [
+    "strips",
+    21.44
+   ],
+   [
+    "with",
+    21.78
+   ],
+   [
+    "sinew",
+    22.0
+   ]
+  ]
+ },
+ {
+  "s": 22.48,
+  "e": 24.32,
+  "text": "And sinew swells when it gets wet,",
+  "words": [
+   [
+    "and",
+    22.48
+   ],
+   [
+    "sinew",
+    22.68
+   ],
+   [
+    "swells",
+    23.02
+   ],
+   [
+    "when",
+    23.43
+   ],
+   [
+    "it",
+    23.71
+   ],
+   [
+    "gets",
+    23.84
+   ],
+   [
+    "wet",
+    24.12
+   ]
+  ]
+ },
+ {
+  "s": 24.75,
+  "e": 27.08,
+  "text": "so every needle hole seals itself shut.",
+  "words": [
+   [
+    "so",
+    24.75
+   ],
+   [
+    "every",
+    24.9
+   ],
+   [
+    "needle",
+    25.26
+   ],
+   [
+    "hole",
+    25.7
+   ],
+   [
+    "seals",
+    25.99
+   ],
+   [
+    "itself",
+    26.35
+   ],
+   [
+    "shut",
+    26.79
+   ]
+  ]
+ },
+ {
+  "s": 27.98,
+  "e": 29.78,
+  "text": "Rain stays out. But your sweat?",
+  "words": [
+   [
+    "rain",
+    27.98
+   ],
+   [
+    "stays",
+    28.28
+   ],
+   [
+    "out",
+    28.65
+   ],
+   [
+    "but",
+    28.88
+   ],
+   [
+    "your",
+    29.1
+   ],
+   [
+    "sweat",
+    29.4
+   ]
+  ]
+ },
+ {
+  "s": 30.41,
+  "e": 32.7,
+  "text": "It escapes as vapor, right through the gut.",
+  "words": [
+   [
+    "it",
+    30.41
+   ],
+   [
+    "escapes",
+    30.55
+   ],
+   [
+    "as",
+    31.02
+   ],
+   [
+    "vapor",
+    31.15
+   ],
+   [
+    "right",
+    31.49
+   ],
+   [
+    "through",
+    31.82
+   ],
+   [
+    "the",
+    32.29
+   ],
+   [
+    "gut",
+    32.49
+   ]
+  ]
+ },
+ {
+  "s": 32.9,
+  "e": 35.03,
+  "text": "Just like a modern breathable jacket.",
+  "words": [
+   [
+    "just",
+    32.9
+   ],
+   [
+    "like",
+    33.18
+   ],
+   [
+    "a",
+    33.45
+   ],
+   [
+    "modern",
+    33.52
+   ],
+   [
+    "breathable",
+    33.93
+   ],
+   [
+    "jacket",
+    34.62
+   ]
+  ]
+ },
+ {
+  "s": 35.2,
+  "e": 37.51,
+  "text": "Hunters even tied the coat to the kayak's opening,",
+  "words": [
+   [
+    "hunters",
+    35.2
+   ],
+   [
+    "even",
+    35.61
+   ],
+   [
+    "tied",
+    35.84
+   ],
+   [
+    "the",
+    36.07
+   ],
+   [
+    "coat",
+    36.24
+   ],
+   [
+    "to",
+    36.47
+   ],
+   [
+    "the",
+    36.59
+   ],
+   [
+    "kayaks",
+    36.76
+   ],
+   [
+    "opening",
+    37.11
+   ]
+  ]
+ },
+ {
+  "s": 37.84,
+  "e": 40.11,
+  "text": "so hunter and boat became one sealed unit.",
+  "words": [
+   [
+    "so",
+    37.84
+   ],
+   [
+    "hunter",
+    37.98
+   ],
+   [
+    "and",
+    38.37
+   ],
+   [
+    "boat",
+    38.57
+   ],
+   [
+    "became",
+    38.84
+   ],
+   [
+    "one",
+    39.24
+   ],
+   [
+    "sealed",
+    39.44
+   ],
+   [
+    "unit",
+    39.84
+   ]
+  ]
+ },
+ {
+  "s": 40.88,
+  "e": 43.31,
+  "text": "The lightest coats weighed about 85 grams.",
+  "words": [
+   [
+    "the",
+    40.88
+   ],
+   [
+    "lightest",
+    41.09
+   ],
+   [
+    "coats",
+    41.64
+   ],
+   [
+    "weighed",
+    41.99
+   ],
+   [
+    "about",
+    42.47
+   ],
+   [
+    "85",
+    42.82
+   ],
+   [
+    "grams",
+    42.96
+   ]
+  ]
+ },
+ {
+  "s": 43.64,
+  "e": 45.14,
+  "text": "Lighter than a deck of cards.",
+  "words": [
+   [
+    "lighter",
+    43.64
+   ],
+   [
+    "than",
+    44.1
+   ],
+   [
+    "a",
+    44.36
+   ],
+   [
+    "deck",
+    44.42
+   ],
+   [
+    "of",
+    44.68
+   ],
+   [
+    "cards",
+    44.81
+   ]
+  ]
+ },
+ {
+  "s": 45.31,
+  "e": 47.06,
+  "text": "But one could take six months to sew.",
+  "words": [
+   [
+    "but",
+    45.31
+   ],
+   [
+    "one",
+    45.49
+   ],
+   [
+    "could",
+    45.67
+   ],
+   [
+    "take",
+    45.97
+   ],
+   [
+    "six",
+    46.22
+   ],
+   [
+    "months",
+    46.4
+   ],
+   [
+    "to",
+    46.76
+   ],
+   [
+    "sew",
+    46.88
+   ]
+  ]
+ },
+ {
+  "s": 47.22,
+  "e": 49.17,
+  "text": "Would you trade your rain jacket for one?",
+  "words": [
+   [
+    "would",
+    47.22
+   ],
+   [
+    "you",
+    47.52
+   ],
+   [
+    "trade",
+    47.7
+   ],
+   [
+    "your",
+    47.99
+   ],
+   [
+    "rain",
+    48.23
+   ],
+   [
+    "jacket",
+    48.46
+   ],
+   [
+    "for",
+    48.82
+   ],
+   [
+    "one",
+    48.99
+   ]
+  ]
+ }
+]

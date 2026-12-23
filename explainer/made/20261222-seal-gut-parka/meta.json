@@ -1,0 +1,58 @@
+{
+ "kind": "short",
+ "title": "How Did Seal Guts Keep Hunters Dry? 🦭",
+ "description": "How did a raincoat made of seal guts keep Arctic kayak hunters dry? Cleaned, inflated and dried intestines were cut into strips and sewn with sinew that swells shut when wet, so rain stayed out while sweat escaped as vapor.\n\nFollow Zorbly for a new mystery every day.\n\nSources:\nhttps://www.musee-mccord-stewart.ca/en/blog/before-gore-tex/\nhttps://www.naaer.hoodmuseum.dartmouth.edu/arctic-subarctic/clothing/work-3\nhttps://www.alaska.org/detail/native-gore-tex\n\nAnimated in the Isometric Picture Book style.\n\n#shorts #sealgutparka #arctic #history",
+ "hashtags": [
+  "#shorts",
+  "#sealgutparka",
+  "#arctic",
+  "#history"
+ ],
+ "tags": [
+  "seal gut parka",
+  "gut parka",
+  "seal intestine raincoat",
+  "gutskin parka",
+  "kamleika",
+  "waterproof parka",
+  "alaska native clothing",
+  "yupik",
+  "unangax",
+  "kayak hunting",
+  "sinew",
+  "before gore-tex",
+  "arctic history",
+  "how it works",
+  "zorbly"
+ ],
+ "pinned_comment": "Would you wear an 85 g raincoat made of seal guts, or keep your rain jacket? 🦭👇",
+ "thumbnail_text": "100% INTESTINE",
+ "style": "Isometric Picture Book (Alaskan shore-camp palette: pebble paper, slate sea, driftwood, gut amber, ochre jacket, persimmon accent only for the drawstring and cut line; no neon)",
+ "topic": "How did seal-gut parkas keep hunters dry? (intestines of seals, sea lions, walrus, whales and bears; washed/scraped, inflated like a long balloon and hung to dry, cut lengthwise into strips, sewn in horizontal bands with an interlaced waterproof stitch; membrane impermeable to water but vapour passes through; lightest ~85 g; worn over fur parkas for kayak hunting (McCord Stewart Museum 'Before Gore-Tex'); sinew swells when wet and seals the stitch holes; drawstring hood (Hood Museum, Dartmouth); scraped, inflated, sinew, bone needles, kayak spray (Yale Alumni Magazine / Smithsonian's Aron Crowell); gut kayak jackets seal at face, wrists and cockpit coaming with drawstrings (Wikipedia: Tuilik); a skilled Unangax seamstress needed six months or more for one cape (alaska.org 'Native Gore-Tex'))",
+ "script": "Why would you sew a raincoat out of seal guts? Because it kept hunters dry centuries before Gore-Tex. In Alaska, they paddled kayaks through freezing spray. So women made coats from intestines. Seal, sea lion, walrus, even bear. They scraped the guts clean, then blew them up like long balloons and hung them to dry. Then each tube was sliced into a flat strip. They sewed the strips with sinew. And sinew swells when it gets wet, so every needle hole seals itself shut. Rain stays out. But your sweat? It escapes as vapor, right through the gut. Just like a modern breathable jacket. Hunters even tied the coat to the kayak's opening, so hunter and boat became one sealed unit. The lightest coats weighed about 85 grams. Lighter than a deck of cards. But one could take six months to sew. Would you trade your rain jacket for one?",
+ "key_facts": [
+  "Gut parkas were made from intestines of seals, sea lions, walrus, whales and bears (McCord Stewart Museum; Hood Museum)",
+  "Intestines were cleaned, inflated like long balloons, dried and cut lengthwise into strips (McCord Stewart; Yale / Smithsonian)",
+  "Strips were sewn with sinew, which swells when wet and seals the stitch holes (Hood Museum; Yale Alumni Magazine)",
+  "The membrane keeps water out while vapour escapes through it; the lightest parkas weighed about 85 g (McCord Stewart Museum)",
+  "Gut kayak jackets were sealed to the cockpit coaming with drawstrings (Wikipedia: Tuilik)",
+  "A skilled Unangax seamstress needed six months or more to make one (alaska.org)"
+ ],
+ "sources": [
+  "https://www.musee-mccord-stewart.ca/en/blog/before-gore-tex/",
+  "https://www.naaer.hoodmuseum.dartmouth.edu/arctic-subarctic/clothing/work-3",
+  "https://www.alaska.org/detail/native-gore-tex",
+  "https://www.yalealumnimagazine.com/articles/3490-staying-dry-in-the-arctic",
+  "https://en.wikipedia.org/wiki/Tuilik"
+ ],
+ "category": "27",
+ "proven_by": "Zack D. Films: How Seal Guts Became Waterproof Parkas (8,633,114 views in 5 days, 2.4x channel median) https://www.youtube.com/watch?v=4TXBRQ-3oZw, content/reference_signals.json Dec 22 2026. Script, visuals and title are Zorbly's own.",
+ "voice": "af_bella (speed 1.04)",
+ "recipe": "Proven going-viral subject (Zack D. Films 8.6M in 5 days) in Zorbly's animal/body lane; 'How Did X Keep Y Z?' question title (title.py 94, 37 chars, one emoji); hook asks the question ('Why would you sew a raincoat out of seal guts?'); mid-point reward at ~50% (sinew swells and every needle hole seals shut, 'sealed' stamp); end on a trade question over the hook's own stand frame so the replay loops",
+ "first_frame": "A finished translucent banded gut parka hung with its sleeves spread on a driftwood stand, large and centred, rain falling and the coat swaying; '100% intestine' painted on the beach in persimmon and ink at full size",
+ "hook": "Why would you sew a raincoat out of seal guts?",
+ "hook_score": 44,
+ "title_score": 94,
+ "engine": "Lemo-Opuscar isometric-picture-book kit.js + engine.js (MIT), bundled; our own scenes",
+ "credits_used": 0
+}

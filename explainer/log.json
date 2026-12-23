@@ -4573,5 +4573,31 @@
   "credits_used": 5,
   "qc": "QC PASS (short, 44.4s) -16.4 LUFS, -2.5 dBTP, frozen 0.0%",
   "drop": "drop/20261222-stickman-shower"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "20261222-seal-gut-parka",
+  "kind": "short",
+  "style": "Isometric Picture Book (Alaskan shore-camp palette: pebble paper, slate sea, driftwood, gut amber, ochre jacket, persimmon accent only for the drawstring and cut line; no neon)",
+  "topic": "How did seal-gut parkas keep hunters dry? (intestines of seals, sea lions, walrus, whales and bears; washed/scraped, inflated like a long balloon and hung to dry, cut lengthwise into strips, sewn in horizontal bands with an interlaced waterproof stitch; membrane impermeable to water but vapour passes through; lightest ~85 g; worn over fur parkas for kayak hunting (McCord Stewart Museum 'Before Gore-Tex'); sinew swells when wet and seals the stitch holes; drawstring hood (Hood Museum, Dartmouth); scraped, inflated, sinew, bone needles, kayak spray (Yale Alumni Magazine / Smithsonian's Aron Crowell); gut kayak jackets seal at face, wrists and cockpit coaming with drawstrings (Wikipedia: Tuilik); a skilled Unangax seamstress needed six months or more for one cape (alaska.org 'Native Gore-Tex'))",
+  "title": "How Did Seal Guts Keep Hunters Dry? 🦭",
+  "seconds": 50.2,
+  "words": 150,
+  "voice": "af_bella (speed 1.04)",
+  "proven_by": "Zack D. Films: How Seal Guts Became Waterproof Parkas (8,633,114 views in 5 days, 2.4x channel median) https://www.youtube.com/watch?v=4TXBRQ-3oZw, content/reference_signals.json Dec 22 2026. Script, visuals and title are Zorbly's own.",
+  "recipe": "Proven going-viral subject (Zack D. Films 8.6M in 5 days) in Zorbly's animal/body lane; 'How Did X Keep Y Z?' question title (title.py 94, 37 chars, one emoji); hook asks the question ('Why would you sew a raincoat out of seal guts?'); mid-point reward at ~50% (sinew swells and every needle hole seals shut, 'sealed' stamp); end on a trade question over the hook's own stand frame so the replay loops",
+  "first_frame": "A finished translucent banded gut parka hung with its sleeves spread on a driftwood stand, large and centred, rain falling and the coat swaying; '100% intestine' painted on the beach in persimmon and ink at full size",
+  "hook": "Why would you sew a raincoat out of seal guts?",
+  "hook_score": 44,
+  "title_score": 94,
+  "sheet_id": "S166",
+  "style_sample": null,
+  "engine": "Lemo-Opuscar isometric-picture-book kit.js + engine.js (MIT), bundled; our own scenes",
+  "loudness": "-16.1 LUFS, -3.8 dBTP",
+  "qc": "QC PASS (short, 50.2s) |  - loudness -16.1 LUFS |  - true peak -3.8 dBTP |  - frozen 0.0s of 50s (0.0%), 0 stretches >= 0.5 s |  - sentence pauses 0.09-0.90s, stdev 0.24",
+  "review": "4 passes (picture, sound measured not heard, story agent, delivered frames); see made/20261222-seal-gut-parka/review.md",
+  "retention_plan": "open loop at 0 s (why sew a raincoat from guts?) closed by the 85 g / six-month payoff; mid-point reward 22.5-27 s (sinew swells, holes seal, 'sealed'); reward for finishing = trade question over the hook's own frame; seamless loop (last frame = first frame)",
+  "drop": "drop/20261222-seal-gut-parka",
+  "notes": "unattended run, no storyboard step; pick.py offered S001 (train tracks, not proven, not animal/body lane), so a proven animal/body topic from reference_signals was appended as S166; CC0 library recordings for rain, sea, splashes, knife, wood"
  }
 ]
