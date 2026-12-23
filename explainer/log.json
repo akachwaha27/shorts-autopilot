@@ -4660,5 +4660,31 @@
   "storyboard": "none (unattended run)",
   "sheet_id": "S167",
   "drop": "drop/20261223-lioness-oryx"
+ },
+ {
+  "date": "2026-12-23",
+  "id": "20261223-wojtek-bear",
+  "kind": "short",
+  "style": "Mid-century Cartoon (wartime field-print palette: desert khaki, olive drab, dusk grey-blue, umber bear, brick accent; off-register print; no neon)",
+  "topic": "Wojtek the soldier bear (April 1942 near Hamadan, Iran: Polish soldiers of Anders' army, released from Soviet camps, met a boy with an orphaned brown bear cub and bought him (British Library: for a few tins of corned beef); fed condensed milk from a vodka bottle; loved beer, ate cigarettes, wrestled the men; British transport rules banned mascots and pets, so he was enlisted as a private in the 22nd Artillery Supply Company of the Polish II Corps with his own service number; Monte Cassino, May 1944: he is said to have carried ~100 lb (45 kg) crates of 25-pounder shells (accuracy debated; Wikipedia); the company badge became a bear carrying a shell; promoted to corporal; 1947 to Edinburgh Zoo, where he reacted to visitors speaking Polish; died 1963 (Wikipedia, British Library))",
+  "title": "Why Did a Bear Join the Army in WW2? 🐻",
+  "seconds": "59.9",
+  "words": "146",
+  "voice": "bm_george (speed 1.12)",
+  "proven_by": "Hoodie Guy: The Bear That Fought in WW2... (Pj2QkKppmQ4, 25,070,146 views); also DataEspresso Short 9.0M and More Parz 18.8M (vidIQ search, Dec 23 2026). Script, visuals and title are Zorbly's own.",
+  "recipe": "Proven animal+war story (25M Short) in Zorbly's best title shape (Why + WW2 + one emoji, 38 chars, title.py 100); hook names the strange fact and asks Why in 3 s; mid-point reward at 50% (the ENLISTED stamp + ID card); hedged legend on screen; last line a two-sided debate question over the hook frame so the replay loops",
+  "first_frame": "Wojtek, a big umber brown bear in an olive field cap, fully drawn and centred, saluting in a desert camp (tent, shell crates, sunburst sky); 'RANK: PRIVATE' brick card at full size at the top; rays turning, bear breathing and blinking from frame 0",
+  "hook": "This World War Two soldier was a bear. Why?",
+  "hook_score": "40",
+  "title_score": "100",
+  "qc": "QC PASS (short, 59.9s): -16.1 LUFS, true peak -3.9 dBTP, frozen 0.0%, sentence pauses 0.09-0.99 s stdev 0.26",
+  "loudness": "-16.1 LUFS / -3.9 dBTP (measured, not heard)",
+  "review": "3 passes (picture, sound by numbers, story agent) + delivered-file frames; see made/20261223-wojtek-bear/review.md",
+  "retention_plan": "open loop 'Why?' at 3 s closed by the no-pets rule at 28-30 s; new picture every ~1-1.5 s (21 shots + in-shot pops); mid-point reward 30.9 s (52%: music drops out, ENLISTED stamp + impact + punch-in, then the ID card); reward for finishing: Polish greeting at the zoo + mascot-or-soldier debate over the hook frame for the loop",
+  "sound": "synth kit + 3-segment music_bed (curious/tense/serious) with a silence before the stamp",
+  "style_sample": "None",
+  "story_bank": "bank used up; fresh proven story (noon one-liner story slot)",
+  "drop": "drop/20261223-wojtek-bear",
+  "storyboard": "skipped (unattended run)"
  }
 ]
