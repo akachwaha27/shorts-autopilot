@@ -33164,12 +33164,12 @@
   "pinned_comment": "He says he'd have pulled the trigger too. Could you forgive the men who shot you? 👇",
   "platforms": {
    "Facebook": {
-    "link": null,
-    "status": "waits until public on YouTube"
+    "link": "https://www.facebook.com/reel/1854564222253717",
+    "status": "published"
    },
    "Instagram": {
-    "link": null,
-    "status": "waits until public on YouTube"
+    "link": "https://www.instagram.com/reel/DhTi2V3RtUN/",
+    "status": "published"
    },
    "TikTok": {
     "link": null,
@@ -33209,7 +33209,7 @@
   "thumbnail_text": "ONE BAD DITCH",
   "title": "How Did a Soldier Flee North Korea in 4 Minutes? 🚙",
   "trend_source": "",
-  "updated": "2026-12-17T02:48:36.466688+00:00",
+  "updated": "2026-12-23T21:02:00.243768+00:00",
   "uploaded_at": "2026-12-17T02:48:36.466709+00:00",
   "virality_score": null,
   "voice": "bm_george (speed 1.14)",
@@ -36258,5 +36258,68 @@
   "uploaded_at": "",
   "virality_score": null,
   "voice": "bm_george (speed 1.12)"
+ },
+ "2026-12-23-105": {
+  "angle": "Stickman Wordless Comedy",
+  "approved_by": "",
+  "category": "23",
+  "credits": [
+   "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
+  ],
+  "date": "2026-12-23",
+  "description": "When your phone is at 1% and the charger is across the room: a rubber arm, taped cables, moving the whole bed, ripping the socket out of the wall... the socket fights back.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Slide whistle down - Joe DeShon (joedeshon), CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ (trimmed, pitch-shifted). Sound effects: Kenney, OwlishMedia, rubberduck, bart, Aeva, EZduzziteh, artisticdude, Venn Stone (CC0).\n\n#shorts #stickman #relatable #funny\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #stickman #relatable #funny\n\n— Credits & disclosure —\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+  "file": {
+   "name": "2026-12-23-105.mp4",
+   "tag": "videos-2026-12-23",
+   "type": "release"
+  },
+  "format": "animated",
+  "hashtags": [
+   "#shorts",
+   "#stickman",
+   "#relatable",
+   "#funny"
+  ],
+  "hook_text": "",
+  "id": "2026-12-23-105",
+  "idea_title": "me vs my short charger: phone at 1%, the cord won't reach the bed (wordless physical comedy)",
+  "key_facts": [
+   "Original wordless stickman comedy; no narration, no captions."
+  ],
+  "pinned_comment": "Be honest: where's the only outlet that reaches YOUR bed? 🔌😩👇",
+  "platforms": {},
+  "primary_keyword": "",
+  "redos": 0,
+  "scheduled_for": "",
+  "script": "(wordless) badge: me vs my short charger",
+  "status": "awaiting_approval",
+  "subtitles_srt": null,
+  "tags": [
+   "charger too short",
+   "short charger cable",
+   "phone at 1%",
+   "low battery",
+   "charging cable",
+   "phone charger",
+   "stickman animation",
+   "stickman comedy",
+   "funny animation",
+   "relatable animation",
+   "me vs",
+   "wordless animation",
+   "zorbly"
+  ],
+  "thumb": {
+   "name": "2026-12-23-105-thumb.jpg",
+   "tag": "videos-2026-12-23",
+   "type": "release"
+  },
+  "thumbnail_text": "1% AGAIN",
+  "title": "the charger is 2 feet too short 🔌",
+  "trend_source": "",
+  "updated": "2026-12-23T20:53:22.006812+00:00",
+  "uploaded_at": "",
+  "virality_score": null,
+  "voice": "Kokoro"
  }
 }
