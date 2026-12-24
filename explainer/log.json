@@ -4812,5 +4812,29 @@
   "drop": "drop/20261224-sky-fall",
   "engine": "canvas harness (lib/harness.js + lib/sound.js)",
   "fact_check": "key facts checked against Wikipedia, HowStuffWorks, Amusing Planet; story agent cross-checked script vs key_facts"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "20261224-stickman-christmas-lights",
+  "kind": "short",
+  "style": "Stickman Wordless Comedy",
+  "engine": "zorbly-stickman",
+  "topic": "me vs the christmas lights: a tangled ball of lights that fights back (wordless physical comedy)",
+  "title": "untangling christmas lights: 0 wins 🎄",
+  "seconds": 45.0,
+  "words": 0,
+  "recipe": "'me vs <everyday annoyance>' with the object as the villain (a tangled ball of lights with a face); frame 0 = him holding the tangle at chest height, both smug, bare tree + open LIGHTS box + badge; gags each a new method: pull the end -> it zips back; tug of war (it hooks the tree) -> slingshot SMACK at the lens; kick it to unroll -> it bonks the wall and rolls back over him, flat as paper; spin it off -> the wire winds onto HIM (burrito); MID-POINT 26.9 s (60%): he plugs himself in and becomes the Christmas tree; one bulb dies -> the whole string goes dark (eyes in the dark, giggle); fix + fling onto the tree -> false victory (tree lit, tears of joy); twist 39.9 s (89%) the star winks and the string slithers back into the box; sad trombone, deadpan; loop: he lifts the tangle out again = frame 0",
+  "proven_by": "Same relatable premise (fighting a tangled ball of Christmas lights): Tenderwick 'Dad was fighting a tangled ball of Christmas lights...' 2.1M views in 1 week (https://www.youtube.com/shorts/NI0rr8vojI4); seasonal lane: Sierra & Rhia FAM 'Rhia learns to not play with Christmas tree lights' 16.5M (https://www.youtube.com/shorts/jyCmCOTLnjk) (vidIQ outliers, Dec 24 2026). Our gags, characters, title and shots are original.",
+  "learned_from": "The 6 earlier Stickman Shorts (pickle jar 16 s, vending machine 17.5 s, duvet 40.4 s, last cookie 44.4 s, shower 44.4 s, short charger 44.5 s) are all still private with 0 public views/likes/comments in archive/videos.json (youtube_stats checked Dec 24) and there are no retention CSVs, so still no audience numbers. From their logs and Ashu's notes: the 16-17 s ones were too short; the 40-45 s ones share a 'me vs <everyday thing>' premise, a first gag inside ~4 s, a NEW method per gag, a villain prop with a face that fights back, a false victory right before the twist, music-free silence before the biggest hits, a sound callback and a frame-0 loop. Applied all (45.0 s, 6 methods, the tangle fights back each round, false victory = lit tree, silence beats, loop) and added: a SEASONAL premise on its day (Christmas Eve; vidIQ outliers this month), the mid-point as a REVERSAL of roles (he becomes the Christmas tree at 60%), and the oldest truth of the premise as the second punchline (one dead bulb kills the whole string).",
+  "retention_plan": "0 s smug face-off: him and the tangle (which already has a face) + badge (open loop: will he ever untangle it?); first gag 3.9-5.3 s (wire zips back in); 34 shots, a hard cut every 1.0-1.9 s, a new gag/method every 4-7 s; mid-point reward 26.9 s (60%) he plugs himself in and lights up as the tree, music up; second reversal 30.5-31.1 one bulb kills the whole string; false victory 37.5 s; twist 39.9 s the star winks and the string slithers back into the box; sad trombone; last frame = frame 0 (lifts the tangle out again)",
+  "camera_setups": "wide (frame 0), macro on the tangle's eyes, macro his eyes (neck crack), medium pull, CU zip-back, low-angle hero, wide tug of war, macro fist, object at the lens (SMACK), wide on his butt, medium kick, low floor tracking, CU wall bonk, wide low-angle roll-over, CU flat as paper / pop-up, medium spin, wide spin with speed rings, CU burrito, macro eyes, tracking hops, macro plug, wide lit-up reveal, low-angle hero lit, macro dying bulb, wide blackout (eyes only), CU giggle in the dark, medium unspin, chest-height bulb screw, wide fling onto the tree, wide false victory, macro winking star, wide reel-in to the box, CU deadpan, wide loop",
+  "sound": "library foley for every action (Kenney/rubberduck/bart/Aeva/EZduzziteh/artisticdude/Venn Stone CC0, BounceYoFrankie Blender Foundation CC BY 3.0) + synth bulb clacks, rolling tangle, sleigh bells, power hum up/down, neck crack, wire stretch + ratchets, grunt, needle rustle, flicker crackle, tiks, sad trombone; 70 events measured, all within 10 dB of the big hits (boost.json, percentile soft-clip); music Jaunty Gumption (CC BY) up while he is the tree, OUT on every punchline, silence beat before the reveal and from the wink to the loop",
+  "review": "pass 1 picture: contact sheets of both sides of all 33 cuts; fixed tug-of-war and floor-tracking framing (heads cut), the flattened man off-frame left, plug macro, spin squash. pass 2 sound: 70 events, the sad trombone was measured on its soft attack and over-boosted (re-measured mid-note) and a synth bug left its first 3 notes silent (fixed); peak-normalise let boosted transients pull the mix down (switched to a 99.7-percentile soft clip). pass 3 story agent: fixed a blank frame 0 face (now both smug, tangle at chest height), the LIGHTS box vanishing from the wides (now in every shot), an unreadable bulb-screw macro (now chest height with his face), X eyes on the unspin, a wreath only in late shots (removed), a near-empty lens-shot start, the wall bonk reading as the tree pot.",
+  "title_score": 100,
+  "credits_used": 0,
+  "vidiq_credits_used": 5,
+  "qc": "QC PASS (short, 45.0s) -15.6 LUFS, -3.9 dBTP, frozen 0.0%",
+  "loudness": "-15.6 LUFS, -3.9 dBTP (measured, not heard)",
+  "drop": "drop/20261224-stickman-christmas-lights"
  }
 ]
