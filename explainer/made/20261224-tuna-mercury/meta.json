@@ -1,0 +1,45 @@
+{
+ "kind": "short",
+ "title": "How Does Mercury Get Into Your Tuna? 🐟",
+ "description": "How does mercury get into your tuna, and why can a big tuna hold a million times more methylmercury than seawater?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #tuna #mercury #science\n\nSources: https://www.usgs.gov/water-science-school/science/mercury-contamination-aquatic-environments | https://www.fda.gov/food/metals/mercury-levels-commercial-fish-and-shellfish-1990-2012 | https://phys.org/news/2024-02-mercury-tuna-unchanged.html\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: Kenney, Rubberduck, artisticdude, Antum (CC0).\nAnimated in the Data Storytelling style.",
+ "hashtags": [
+  "#shorts",
+  "#tuna",
+  "#mercury",
+  "#science"
+ ],
+ "tags": [
+  "mercury in tuna",
+  "tuna mercury",
+  "how does mercury get into fish",
+  "methylmercury",
+  "biomagnification",
+  "food chain",
+  "bigeye tuna",
+  "canned tuna",
+  "ocean science",
+  "fish facts",
+  "science shorts",
+  "why is tuna high in mercury",
+  "zorbly"
+ ],
+ "pinned_comment": "Canned light or bigeye steak: which one do you actually eat? 🐟👇",
+ "thumbnail_text": "1 : 1,000,000",
+ "style": "Data Storytelling (Pacific survey-logbook palette: sea-foam bone paper, navy ink, coral-red and slate-blue pencil leads, steel tuna, yellowfin gold, kelp green, mercury silver; no neon)",
+ "engine": "canvas harness + Lemo-Opuscar dataviz engine (MIT)",
+ "topic": "Mercury in tuna: methylmercury in predatory fish is typically over a million times higher than in the water (USGS); sources coal combustion and volcanoes, deposited from the air; microbes methylate it; it concentrates up the food chain; FDA means: canned light 0.126 ppm, canned albacore 0.350, bigeye 0.689 (5.5x); cooking and trimming fat do not reduce it, it sits in the muscle (Texas DSHS); ~3,000 tuna samples 1971-2022 show stable mercury despite lower airborne mercury, likely legacy mercury mixing up from deep water (ACS ES&T Letters 2024).",
+ "script": "Why can your tuna hold a million times more mercury than seawater? It starts in the sky. And cleaner air hasn't fixed it. Coal smoke. Volcanoes. Mercury rains into the sea. Tiny bacteria turn it into methylmercury, the kind bodies keep. Plankton soak it up. Small fish eat the plankton. Bigger fish eat the small fish. And it barely leaves their bodies, so every meal stacks on the last. The tuna eats at the top of that ladder. A bigeye tuna steak averages over five times more than canned light tuna. Can you cook it out? Nope. It's locked in the meat, not the fat. Now the weird part: the air got cleaner, but tuna mercury has stayed flat since nineteen seventy-one. Almost three thousand samples. Fifty years. Scientists think the deep ocean keeps mixing up mercury from decades ago. Your tuna sandwich: still eating it? Yes or no, below.",
+ "key_facts": [
+  "Methylmercury in predatory fish is \"typically more than one million times higher than methylmercury levels in water\" (USGS Water Science School: https://www.usgs.gov/water-science-school/science/mercury-contamination-aquatic-environments)",
+  "Mercury sources: natural (volcanic activity, rock weathering) and human (coal-combustion power generation, industrial waste); main route into most waters is atmospheric deposition (rain, snow, dry particles) (USGS, same page)",
+  "Microorganisms in soil and water convert mercury to methylmercury (\"methylation\"); it becomes increasingly concentrated up the food chain: tiny organisms absorb it, small fish eat them, larger fish eat smaller fish (USGS, same page)",
+  "Methylmercury is absorbed ~95% from the gut and leaves the human body slowly (half-life ~50 days) (CDC biomonitoring: https://www.cdc.gov/biomonitoring/Mercury_BiomonitoringSummary.html) -- used only as \"barely leaves their bodies\" for fish (bioaccumulation: intake faster than elimination; USGS 'increasingly concentrated')",
+  "FDA mean mercury (ppm, 1990-2012): canned light tuna 0.126; canned albacore 0.350; fresh/frozen bigeye 0.689 (=5.5x canned light); yellowfin 0.354; skipjack 0.144 (https://www.fda.gov/food/metals/mercury-levels-commercial-fish-and-shellfish-1990-2012)",
+  "Mercury accumulates primarily in the muscle (fillet); \"Trimming skin and fat and cooking method do not reduce mercury exposure\" (Texas DSHS: https://www.dshs.texas.gov/sites/default/files/seafood/PDF2/CleanandCookFishProperlytoReduceExposure.pdf)",
+  "Tuna mercury nearly unchanged since 1971: nearly 3,000 tuna muscle samples, 1971-2022, Pacific/Atlantic/Indian, skipjack/bigeye/yellowfin; airborne mercury decreased globally over the period; team theorizes upward mixing of \"legacy\" mercury from deeper water emitted years or decades earlier (ACS Environmental Science & Technology Letters 2024; https://phys.org/news/2024-02-mercury-tuna-unchanged.html, https://www.acs.org/pressroom/presspacs/2024/february/mercury-levels-in-tuna-remain-nearly-unchanged-since-1971.html)"
+ ],
+ "category": "27",
+ "proven_by": "Zack D. Films: What Too Much Tuna Does To Your Body 😱 (4,943,852 views in 6 days, 798K/day) https://www.youtube.com/watch?v=Qjiq7Uv15Qk",
+ "recipe": "Zorbly's 'Why/How + your' question title (lesson 2026-11-23) on a subject trending now (Zack D. Films 4.9M in 6 days); hook = strangest number on frame 0 (1 : 1,000,000), mid-point 5.5x bars + NOPE stamp, twist (flat since 1971) teased at 5 s and paid at 38 s, comment question loops to the hook frame.",
+ "voice": "am_michael (speed 1.06)"
+}

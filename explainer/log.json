@@ -4758,5 +4758,32 @@
   "stickman_day": false,
   "storyboard": "none (unattended run)",
   "retention_plan": "t=0 the teenager taking notes with the erupting mountain in the window + 'HE TOOK NOTES'; four promises at 0:28-0:45 answered by name (got away ch4, two thousand ch4, not lava ch5, 670,000 ch7); one peak per chapter in its last 30-45 s (wall graffiti, the 62 quake, 'Fortune favours the brave', the column sags at midnight, the boat sheds, the closed-room darkness, 'Plinian eruption'); midpoint subscribe ask after the ch3 cliffhanger; finale domino replay; last line points to the Fall of Rome film"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "20261224-tuna-mercury",
+  "kind": "short",
+  "style": "Data Storytelling (Pacific survey-logbook palette: sea-foam bone paper, navy ink, coral-red and slate-blue pencil leads, steel tuna, yellowfin gold, kelp green, mercury silver; no neon)",
+  "style_sample": null,
+  "topic": "Mercury in tuna: methylmercury in predatory fish is typically over a million times higher than in the water (USGS); sources coal combustion and volcanoes, deposited from the air; microbes methylate it; it concentrates up the food chain; FDA means: canned light 0.126 ppm, canned albacore 0.350, bigeye 0.689 (5.5x); cooking and trimming fat do not reduce it, it sits in the muscle (Texas DSHS); ~3,000 tuna samples 1971-2022 show stable mercury despite lower airborne mercury, likely legacy mercury mixing up from deep water (ACS ES&T Letters 2024).",
+  "title": "How Does Mercury Get Into Your Tuna? 🐟",
+  "seconds": 56.8,
+  "words": 150,
+  "voice": "am_michael (speed 1.06); last rows were af_bella (doc) and af_heart (short)",
+  "proven_by": "Zack D. Films: What Too Much Tuna Does To Your Body 😱 (4,943,852 views in 6 days, 798K/day) https://www.youtube.com/watch?v=Qjiq7Uv15Qk. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's 'Why/How + your' question title (lesson 2026-11-23) on a subject trending now (Zack D. Films 4.9M in 6 days); hook = strangest number on frame 0 (1 : 1,000,000), mid-point 5.5x bars + NOPE stamp, twist (flat since 1971) teased at 5 s and paid at 38 s, comment question loops to the hook frame.",
+  "retention_plan": "open loop at 0 s (why a million times?) answered by the ladder at 26-28 s; second loop teased at 5 s ('cleaner air hasn't fixed it') and closed at 38-52 s (flat since 1971, deep-ocean legacy mercury); 15 scenes + in-shot changes, a new picture every ~1.2 s; mid-point reward 26-36 s (TOP OF THE LADDER hit, 5.5x bars, NOPE stamp with music cut); reward for finishing: comment question over the same tuna as frame 0 (seamless loop)",
+  "first_frame": "Big steel-blue tuna diagonal across the frame, packed with red mercury dots, tail over a seawater beaker holding one dot; '1 : 1,000,000' (SEA : TUNA) at full size with a USGS hedge line; tail and dots already moving",
+  "hook": "Why can your tuna hold a million times more mercury than seawater?",
+  "hook_score": 44,
+  "title_score": 94,
+  "qc": "QC PASS (short, 56.8s) -16.0 LUFS, -3.3 dBTP, frozen 0.0%",
+  "loudness": "-16.0 LUFS integrated, -3.3 dBTP; 10 s windows within 1 dB (measured, not heard)",
+  "review": "3 passes: picture (4 fixes), sound (boost.json +3..9 dB on quiet beds), story agent (8 fixes incl. twist teased at 5 s, oblong steak, counters on their words, hook hedge); pass 2 clean",
+  "sound": "library foley (Rubberduck water, Kenney, Antum fire, CC0) + 'Investigations' Kevin MacLeod CC BY 4.0; see made/20261224-tuna-mercury/sound.md",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20261224-tuna-mercury",
+  "sheet_id": "S168",
+  "engine": "canvas harness + Lemo-Opuscar dataviz engine (MIT)"
  }
 ]
