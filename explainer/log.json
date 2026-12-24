@@ -4734,5 +4734,29 @@
   "sound": "lib/sound.js kit only (synth crackle, snips, screech, stamps, paper wipes) + music_bed.py curious; spot list in made/20261223-eagle-imping/sound.md",
   "drop": "drop/20261223-eagle-imping",
   "note": "unattended run, no storyboard step; 19:37 animal/body lane (queue row S001 train tracks skipped: off-lane for this run)"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "20261224-pompeii",
+  "kind": "long",
+  "style": "Rubber Hose (1930s cartoon, warm sepia film: thick boiling ink line, pie eyes, white gloves; our own code, Ashu favourite look)",
+  "topic": "The eruption of Vesuvius and the end of Pompeii and Herculaneum (AD 79), framed by Pliny the Younger (17) reading Livy while his uncle Pliny the Elder sailed to the rescue and died at Stabiae; domino chain: a mountain nobody recognised -> warnings that felt normal (62/63 quake, 600 sheep, tremors) -> a wind that chose Pompeii -> a column that fell (surges, Herculaneum boat sheds, Pompeii ~7:30) -> a town buried -> forgotten (La Civita) -> found (Fontana canal, 1748, 1763, Fiorelli 1863 casts, 2024 DNA, 1944 eruption, scrolls 'purple') -> 670,000 in the red zone; the letters that named the Plinian eruption",
+  "title": "How Pompeii Really Died in 19 Hours",
+  "seconds": 1354.7,
+  "words": 3677,
+  "voice": "Kokoro af_bella (speed 1.0); coin flip = female; last doc was bm_fable",
+  "proven_by": "ZERO ONE: A Day in Pompeii - Full-length animation (33,458,115 views, vidIQ Dec 24 2026) https://www.youtube.com/watch?v=dY_3ggKg0Bc ; also Astraway: The Destruction of Pompeii (Documentary) (11,352,224 views) https://www.youtube.com/watch?v=f2n9Nbt_jMk",
+  "recipe": "Proven-story documentary with our own frame: the strangest true detail at t=0 (a teenager taking notes while a volcano buries two cities), four promises in the first minute each answered by name later, a 6-domino causal chain plus a 7th that never fell (the letters), finale replay, payoff = 'Plinian eruption' named after the boy; title shape 'How X Really Died in <number> Hours' (title.py 100)",
+  "engine": "canvas harness, kit_p.js (rubber hose) on the fall-of-rome kit stack",
+  "fact_check": "separate agent (factcheck.md): 7 wrong, 9 unsupported, 7 missing hedges, 9 vague, 3 weak promises, 3 tone notes; all fixed before voicing (Pliny 6.20 order of events, pillow walk next morning, 'two letters / only eyewitness account', exact graffiti quote, coin hoard -> 2022 study, AD 64 quake, hedges on bakeries/seats/ban/start time/1763/~300, recap matched to dominoes, subscribe moved after the cliffhanger); then preflight_script SCRIPT PASS",
+  "review": "pass 1 picture (225 frames at 6 s + scene ends): nothing broken; pass 2 sound (measured): voice 9-12 dB over the bed, per-minute spread 1.0 dB, silences 27-40 dB down, true peak +0.3 dBTP -> fixed with a lower final limiter and an audio-only re-limit; pass 3 story agent (5 must / 13 should): re-voiced 3 lines in their own slots ('No airman died' for the 1944 eruption; '21 km' Misenum-Pompeii line -> 'across the bay' twice), still 'ABOUT 650' instead of a rolling counter, chapter-card subtitle hidden by the plaque's mountain (all 7 cards re-rendered); not changed: slow ch2 Titus/date stretch, ch7 excavation-years list, smiling refugees",
+  "qc": "QC PASS (long, 1354.7s) -15.4 LUFS, -1.3 dBTP, frozen 0.3%",
+  "validate": "VALIDATE PASS (long, 1354.7s)",
+  "loudness": "-15.4 LUFS integrated, -1.3 dBTP (measured, not heard)",
+  "chapters": 7,
+  "drop": "drop/20261224-pompeii",
+  "stickman_day": false,
+  "storyboard": "none (unattended run)",
+  "retention_plan": "t=0 the teenager taking notes with the erupting mountain in the window + 'HE TOOK NOTES'; four promises at 0:28-0:45 answered by name (got away ch4, two thousand ch4, not lava ch5, 670,000 ch7); one peak per chapter in its last 30-45 s (wall graffiti, the 62 quake, 'Fortune favours the brave', the column sags at midnight, the boat sheds, the closed-room darkness, 'Plinian eruption'); midpoint subscribe ask after the ch3 cliffhanger; finale domino replay; last line points to the Fall of Rome film"
  }
 ]

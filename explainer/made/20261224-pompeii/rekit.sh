@@ -1,0 +1,1 @@
+cd $(dirname $0); { cat kit_a.js kit_b.js; echo -n "const GEO = "; cat geo.json; echo ";"; echo -n "const BAY = "; cat bay.json; echo ";"; cat kit_c.js kit_e.js; sed 's/^function kitExport(/function kitExport0(/' kit_d.js; cat kit_f.js kit_r.js kit_p_rom.js kit_p.js; } > kit.js; node --check kit.js && echo kit ok
