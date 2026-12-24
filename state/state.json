@@ -4519,6 +4519,71 @@
       },
       "srt": "1\n00:00:00,250 --> 00:00:03,920\nYou fall ten thousand feet with no parachute. How do you survive?\n\n2\n00:00:04,460 --> 00:00:08,990\nOn Christmas Eve, a seventeen-year-old did. And the fall wasn't the hardest part.\n\n3\n00:00:09,160 --> 00:00:13,980\n1971. Juliane Koepcke and her mom fly to her dad, over Peru.\n\n4\n00:00:14,140 --> 00:00:16,550\nThen lightning hits the plane. It breaks apart.\n\n5\n00:00:17,380 --> 00:00:20,370\nSuddenly she's outside. Still buckled into her seat.\n\n6\n00:00:21,000 --> 00:00:24,040\nHer row of seats spins. Experts think that slowed her.\n\n7\n00:00:24,720 --> 00:00:28,630\nShe wakes on the jungle floor. Broken collarbone. One sandal.\n\n8\n00:00:29,290 --> 00:00:31,210\nHer only food? A bag of sweets.\n\n9\n00:00:31,370 --> 00:00:33,060\nBut she grew up in the rainforest.\n\n10\n00:00:33,580 --> 00:00:37,400\nHer father's advice. Find water, and follow it downstream.\n\n11\n00:00:37,890 --> 00:00:39,980\nShe walks, and wades, for nine days.\n\n12\n00:00:40,820 --> 00:00:42,600\nThen she finds a boat, and a hut.\n\n13\n00:00:42,770 --> 00:00:44,690\nNext day, forest workers find her.\n\n14\n00:00:45,390 --> 00:00:49,730\nNinety-two people were aboard, including her mom. She was the only survivor.\n\n15\n00:00:50,230 --> 00:00:54,000\nYears later, she came back, to study bats in Peru's rainforest.\n\n16\n00:00:54,780 --> 00:00:57,570\nSo, lost in the jungle, would you walk, or wait?\n\n",
       "tg_msg": 1679
+    },
+    "2026-12-24-105": {
+      "topic": {
+        "title": "me vs the christmas lights: a tangled ball of lights that fights back (wordless physical comedy)",
+        "format": "animated",
+        "angle": "Stickman Wordless Comedy"
+      },
+      "package": {
+        "title": "untangling christmas lights: 0 wins \ud83c\udf84",
+        "description": "When you try to untangle the christmas lights and they fight back: tug of war, roll it out, spin it off and plug yourself in... then one bulb dies and the whole string goes dark.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Jaunty Gumption\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). BounceYoFrankie (c) Blender Foundation | apricot.blender.org, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ (level-shaped). Sound effects: Kenney, rubberduck, bart, Aeva, EZduzziteh, artisticdude, Venn Stone (CC0).\n\n#shorts #stickman #christmas #relatable\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#stickman",
+          "#christmas",
+          "#relatable"
+        ],
+        "tags": [
+          "christmas lights",
+          "untangling christmas lights",
+          "tangled christmas lights",
+          "christmas lights fail",
+          "christmas tree lights",
+          "one bulb out",
+          "christmas decorating",
+          "stickman animation",
+          "stickman comedy",
+          "funny animation",
+          "relatable animation",
+          "wordless animation",
+          "zorbly"
+        ],
+        "category": "23",
+        "pinned_comment": "Be honest: how long did YOUR christmas lights take to untangle this year? \ud83c\udf84\ud83d\ude29\ud83d\udc47",
+        "thumbnail_text": "0 WINS",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "(wordless) badge: me vs the christmas lights",
+        "key_facts": [
+          "Original wordless stickman comedy; no narration, no captions."
+        ],
+        "voice": "Kokoro",
+        "format": "animated",
+        "style": "Stickman Wordless Comedy"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261224-stickman-christmas-lights",
+      "redos": 0,
+      "updated": "2026-12-24T20:51:26.689248+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-24",
+        "name": "2026-12-24-105.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-24",
+        "name": "2026-12-24-105-thumb.jpg"
+      },
+      "srt": null,
+      "tg_msg": 1682
     }
   },
   "history": [
@@ -4878,7 +4943,8 @@
     "drop/20261223-eagle-imping": "2026-12-24-101",
     "drop/20261224-pompeii": "2026-12-24-102",
     "drop/20261224-tuna-mercury": "2026-12-24-103",
-    "drop/20261224-sky-fall": "2026-12-24-104"
+    "drop/20261224-sky-fall": "2026-12-24-104",
+    "drop/20261224-stickman-christmas-lights": "2026-12-24-105"
   },
   "refs_day": "2026-12-24",
   "carousel_day": "2026-12-22",
