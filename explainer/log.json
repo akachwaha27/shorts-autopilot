@@ -4785,5 +4785,32 @@
   "drop": "drop/20261224-tuna-mercury",
   "sheet_id": "S168",
   "engine": "canvas harness + Lemo-Opuscar dataviz engine (MIT)"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "20261224-sky-fall",
+  "kind": "short",
+  "style": "Flat-Vector Science (storm-and-rainforest palette: slate storm blue, rain grey, deep canopy greens, river teal, mud umber, terracotta dress, muted airline-blue seats, amber accents; serious faces; no neon)",
+  "style_sample": null,
+  "topic": "Juliane Koepcke and LANSA Flight 508 (24 Dec 1971, Lima to Pucallpa, Peru: lightning struck and the plane broke up; Koepcke, 17, graduated the day before, fell about 3,000 m (10,000 ft) still strapped into her window seat in a row of three, which experts think acted like a parachute or helicopter; broken collarbone, deep arm cut, concussion; lost one sandal and her glasses; a bag of sweets was her only food; her parents were biologists and she had lived at the Panguana station; followed water downstream as her father taught her; after 9 days found a lumberjack shelter with a boat; the workers returned the next day and took her out by canoe; rescued after 11 days; 92 aboard, the only survivor (up to 14 others survived the crash but died before rescue); later studied biology and researched bats in Peru, directs Panguana (Wikipedia, HowStuffWorks, Amusing Planet))",
+  "title": "How Did She Survive Falling 10,000 Feet? ✈️",
+  "seconds": 58.6,
+  "words": 150,
+  "voice": "af_heart (Kokoro natural mode); last short was am_michael",
+  "proven_by": "Weird History: How Juliane Koepcke Survived A Plane Crash And 11 Days Alone In The Amazon (eDyTyszVyCM, 2,566,747 views); How to Survive Show: She Fell 10,000 ft And Survived The Jungle (k221Ddnx0Cg, 2,530,155 views, Jun 2026) (vidIQ search, Dec 24 2026). Script, visuals and title are Zorbly's own.",
+  "recipe": "Proven survival story (2.5M x2) posted on its own anniversary (Christmas Eve); 'How Did She...' question title with the number (title.py 98); hook = second-person question naming the strangest fact in 3.9 s with a tease line at 6 s ('the fall wasn't the hardest part'); mid-point reward at ~60% (dad's one rule + stream map); quiet 92-seat plan before the bats payoff; walk-or-wait question loops to the falling frame",
+  "retention_plan": "open loop at 0 s (how do you survive?) closed across the film and in the walk-or-wait question; second loop teased at 6.8 s ('the fall wasn't the hardest part') and paid from 24.7 s (jungle survival); ~30 shots incl. in-shot cuts, a new picture every ~1.5-2 s; mid-point reward 33.6-38 s (father's advice + stream map, then wading with a day counter); quiet 92-seat plan with music silence before 'Ninety-two people'; reward for finishing: she became a bat biologist in Peru's rainforest, then the question over the falling frame (seamless loop)",
+  "first_frame": "Juliane, fully drawn and large, buckled into the window seat of a row of three blue airline seats, falling through a rain-streaked storm sky with clouds rushing up and her hair blown upward; 'SHE SURVIVED THIS' amber pill at full size at the top; camera shake and cloud motion from frame 0",
+  "hook": "You fall ten thousand feet with no parachute. How do you survive?",
+  "hook_score": 47,
+  "title_score": 98,
+  "qc": "QC PASS (short, 58.6s) -16.2 LUFS, -3.2 dBTP, frozen 0.0%",
+  "loudness": "-16.2 LUFS integrated, -3.2 dBTP, LRA 2.1; 10 s windows within 1.2 dB (measured, not heard)",
+  "review": "4 passes: picture test frames (10 fixes), story agent (9 fixes incl. mother's fate stated, overstated 'same jungle'/'one rule' re-voiced, lying figure now sits up, caption groups), sound (4 key actions boosted 8-15 dB, effects-only re-render), final frames clean",
+  "sound": "synthesized lib/sound.js foley + music_bed.py tense/serious/curious segments with a silence beat; see made/20261224-sky-fall/sound.md",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20261224-sky-fall",
+  "engine": "canvas harness (lib/harness.js + lib/sound.js)",
+  "fact_check": "key facts checked against Wikipedia, HowStuffWorks, Amusing Planet; story agent cross-checked script vs key_facts"
  }
 ]

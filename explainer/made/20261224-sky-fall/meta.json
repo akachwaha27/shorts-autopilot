@@ -1,0 +1,57 @@
+{
+ "kind": "short",
+ "title": "How Did She Survive Falling 10,000 Feet? ✈️",
+ "description": "How did 17-year-old Juliane Koepcke survive falling 10,000 feet from LANSA Flight 508 on Christmas Eve 1971, then 11 days in the Amazon rainforest?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #juliane #survival #history",
+ "hashtags": [
+  "#shorts",
+  "#juliane",
+  "#survival",
+  "#history"
+ ],
+ "tags": [
+  "juliane koepcke",
+  "girl who fell from the sky",
+  "lansa flight 508",
+  "survived plane crash",
+  "fell 10000 feet",
+  "plane crash survivor",
+  "amazon jungle survival",
+  "christmas eve 1971",
+  "sole survivor",
+  "survival story",
+  "true story",
+  "history facts",
+  "zorbly"
+ ],
+ "pinned_comment": "Lost in the jungle: would you walk, or wait for rescue? 🌴👇",
+ "thumbnail_text": "NO PARACHUTE",
+ "style": "Flat-Vector Science (storm-and-rainforest palette: slate storm blue, rain grey, deep canopy greens, river teal, mud umber, terracotta dress, muted airline-blue seats, amber accents; serious faces; no neon)",
+ "topic": "Juliane Koepcke and LANSA Flight 508 (24 Dec 1971, Lima to Pucallpa, Peru: lightning struck and the plane broke up; Koepcke, 17, graduated the day before, fell about 3,000 m (10,000 ft) still strapped into her window seat in a row of three, which experts think acted like a parachute or helicopter; broken collarbone, deep arm cut, concussion; lost one sandal and her glasses; a bag of sweets was her only food; her parents were biologists and she had lived at the Panguana station; followed water downstream as her father taught her; after 9 days found a lumberjack shelter with a boat; the workers returned the next day and took her out by canoe; rescued after 11 days; 92 aboard, the only survivor (up to 14 others survived the crash but died before rescue); later studied biology and researched bats in Peru, directs Panguana (Wikipedia, HowStuffWorks, Amusing Planet))",
+ "script": "You fall ten thousand feet with no parachute. How do you survive? On Christmas Eve, a seventeen-year-old did. And the fall wasn't the hardest part. 1971. Juliane Koepcke and her mom fly to her dad, over Peru. Then lightning hits the plane. It breaks apart. Suddenly she's outside. Still buckled into her seat. Her row of seats spins. Experts think that slowed her. She wakes on the jungle floor. Broken collarbone. One sandal. Her only food? A bag of sweets. But she grew up in the rainforest. Her father's advice. Find water, and follow it downstream. She walks, and wades, for nine days. Then she finds a boat, and a hut. Next day, forest workers find her. Ninety-two people were aboard, including her mom. She was the only survivor. Years later, she came back, to study bats in Peru's rainforest. So, lost in the jungle, would you walk, or wait?",
+ "key_facts": [
+  "24 December 1971, LANSA Flight 508, Lima to Pucallpa, Peru; lightning struck and the plane broke apart (Wikipedia; HowStuffWorks)",
+  "She was flying with her mother to join her father; her mother was among those who died (Wikipedia)",
+  "She fell about 3,000 m / 10,000 ft still strapped into her window seat, attached to two seats in a row of three; experts thought it acted like a parachute or helicopter and slowed her fall (Wikipedia)",
+  "Injuries: broken collarbone, deep cut on the arm, eye injury, concussion (Wikipedia; HowStuffWorks)",
+  "She had one sandal and a packet of sweets from the wreckage was her only food (HowStuffWorks; Amusing Planet)",
+  "Her parents were biologists; she had grown up partly at their Panguana research station in the rainforest; her father had told her to follow water downstream to find people: \"Always look for a stream... Follow the stream to a river\" (Amusing Planet)",
+  "After nine days she found a forest workers' shelter with a boat; the workers returned the next day and took her by canoe; 11 days in all (Wikipedia; HowStuffWorks)",
+  "92 people aboard, she was the only survivor (HowStuffWorks)",
+  "She later studied biology, wrote her doctorate on bats in Peru and directed Panguana (Wikipedia)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Juliane_Koepcke",
+  "https://history.howstuffworks.com/historical-figures/juliane-koepcke.htm",
+  "https://www.amusingplanet.com/2022/01/juliane-koepcke-girl-who-fell-from.html"
+ ],
+ "category": "27",
+ "voice": "af_heart (Kokoro, natural mode)",
+ "proven_by": "Weird History: How Juliane Koepcke Survived A Plane Crash And 11 Days Alone In The Amazon (eDyTyszVyCM, 2,566,747 views); How to Survive Show: She Fell 10,000 ft And Survived The Jungle (k221Ddnx0Cg, 2,530,155 views, Jun 2026) (vidIQ search, Dec 24 2026). Script, visuals and title are Zorbly's own.",
+ "recipe": "Proven survival story (2.5M x2) posted on its own anniversary (Christmas Eve); 'How Did She...' question title with the number (title.py 98); hook = second-person question naming the strangest fact in 3.9 s with a tease line at 6 s ('the fall wasn't the hardest part'); mid-point reward at ~60% (dad's one rule + stream map); quiet 92-seat plan before the bats payoff; walk-or-wait question loops to the falling frame",
+ "first_frame": "Juliane, fully drawn and large, buckled into the window seat of a row of three blue airline seats, falling through a rain-streaked storm sky with clouds rushing up and her hair blown upward; 'SHE SURVIVED THIS' amber pill at full size at the top; camera shake and cloud motion from frame 0",
+ "hook": "You fall ten thousand feet with no parachute. How do you survive?",
+ "hook_score": 47,
+ "title_score": 98,
+ "storyboard": "skipped (unattended run)",
+ "engine": "canvas harness (lib/harness.js + lib/sound.js)"
+}
