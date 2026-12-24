@@ -1,0 +1,1 @@
+hook: shock 4 -> curious 3 (why) -> sad 2 (stuck a year, grounded) -> curious 3 (snip, donor) -> rising 4 (the trick) -> quiet 2 (doesn't hurt) -> shock/twist 4 (800 years) -> relief 3 (real one grows) -> playful question 3

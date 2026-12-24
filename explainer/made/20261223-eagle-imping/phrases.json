@@ -1,0 +1,707 @@
+[
+ {
+  "s": 0.25,
+  "e": 1.68,
+  "text": "You can't heal a burned feather.",
+  "words": [
+   [
+    "you",
+    0.25
+   ],
+   [
+    "cant",
+    0.42
+   ],
+   [
+    "heal",
+    0.65
+   ],
+   [
+    "a",
+    0.88
+   ],
+   [
+    "burned",
+    0.94
+   ],
+   [
+    "feather",
+    1.28
+   ]
+  ]
+ },
+ {
+  "s": 1.85,
+  "e": 3.51,
+  "text": "So vets glue on another bird's.",
+  "words": [
+   [
+    "so",
+    1.85
+   ],
+   [
+    "vets",
+    1.99
+   ],
+   [
+    "glue",
+    2.26
+   ],
+   [
+    "on",
+    2.54
+   ],
+   [
+    "another",
+    2.68
+   ],
+   [
+    "birds",
+    3.16
+   ]
+  ]
+ },
+ {
+  "s": 4.09,
+  "e": 6.22,
+  "text": "A feather is already dead, like your hair.",
+  "words": [
+   [
+    "a",
+    4.09
+   ],
+   [
+    "feather",
+    4.15
+   ],
+   [
+    "is",
+    4.6
+   ],
+   [
+    "already",
+    4.73
+   ],
+   [
+    "dead",
+    5.19
+   ],
+   [
+    "like",
+    5.44
+   ],
+   [
+    "your",
+    5.7
+   ],
+   [
+    "hair",
+    5.96
+   ]
+  ]
+ },
+ {
+  "s": 6.47,
+  "e": 9.45,
+  "text": "Once it burns, it just stays broken until the bird molts.",
+  "words": [
+   [
+    "once",
+    6.47
+   ],
+   [
+    "it",
+    6.73
+   ],
+   [
+    "burns",
+    6.86
+   ],
+   [
+    "it",
+    7.19
+   ],
+   [
+    "just",
+    7.33
+   ],
+   [
+    "stays",
+    7.59
+   ],
+   [
+    "broken",
+    7.92
+   ],
+   [
+    "until",
+    8.32
+   ],
+   [
+    "the",
+    8.65
+   ],
+   [
+    "bird",
+    8.85
+   ],
+   [
+    "molts",
+    9.12
+   ]
+  ]
+ },
+ {
+  "s": 9.54,
+  "e": 11.11,
+  "text": "And that can take a whole year.",
+  "words": [
+   [
+    "and",
+    9.54
+   ],
+   [
+    "that",
+    9.74
+   ],
+   [
+    "can",
+    10.0
+   ],
+   [
+    "take",
+    10.19
+   ],
+   [
+    "a",
+    10.46
+   ],
+   [
+    "whole",
+    10.52
+   ],
+   [
+    "year",
+    10.85
+   ]
+  ]
+ },
+ {
+  "s": 11.61,
+  "e": 13.35,
+  "text": "Grounded. Unable to hunt.",
+  "words": [
+   [
+    "grounded",
+    11.61
+   ],
+   [
+    "unable",
+    12.31
+   ],
+   [
+    "to",
+    12.83
+   ],
+   [
+    "hunt",
+    13.0
+   ]
+  ]
+ },
+ {
+  "s": 13.44,
+  "e": 15.45,
+  "text": "So vets snip the burned feather near the base,",
+  "words": [
+   [
+    "so",
+    13.44
+   ],
+   [
+    "vets",
+    13.54
+   ],
+   [
+    "snip",
+    13.76
+   ],
+   [
+    "the",
+    13.98
+   ],
+   [
+    "burned",
+    14.14
+   ],
+   [
+    "feather",
+    14.47
+   ],
+   [
+    "near",
+    14.85
+   ],
+   [
+    "the",
+    15.07
+   ],
+   [
+    "base",
+    15.23
+   ]
+  ]
+ },
+ {
+  "s": 15.73,
+  "e": 17.59,
+  "text": "keep the stump, and pick a donor feather.",
+  "words": [
+   [
+    "keep",
+    15.73
+   ],
+   [
+    "the",
+    15.96
+   ],
+   [
+    "stump",
+    16.13
+   ],
+   [
+    "and",
+    16.43
+   ],
+   [
+    "pick",
+    16.6
+   ],
+   [
+    "a",
+    16.83
+   ],
+   [
+    "donor",
+    16.89
+   ],
+   [
+    "feather",
+    17.19
+   ]
+  ]
+ },
+ {
+  "s": 17.78,
+  "e": 20.9,
+  "text": "Same length, same curve, often from a bird that died.",
+  "words": [
+   [
+    "same",
+    17.78
+   ],
+   [
+    "length",
+    18.08
+   ],
+   [
+    "same",
+    18.54
+   ],
+   [
+    "curve",
+    18.84
+   ],
+   [
+    "often",
+    19.22
+   ],
+   [
+    "from",
+    19.6
+   ],
+   [
+    "a",
+    19.91
+   ],
+   [
+    "bird",
+    19.98
+   ],
+   [
+    "that",
+    20.29
+   ],
+   [
+    "died",
+    20.59
+   ]
+  ]
+ },
+ {
+  "s": 21.82,
+  "e": 23.01,
+  "text": "Then the clever part.",
+  "words": [
+   [
+    "then",
+    21.82
+   ],
+   [
+    "the",
+    22.1
+   ],
+   [
+    "clever",
+    22.31
+   ],
+   [
+    "part",
+    22.73
+   ]
+  ]
+ },
+ {
+  "s": 23.21,
+  "e": 25.0,
+  "text": "They whittle a tiny bamboo stick,",
+  "words": [
+   [
+    "they",
+    23.21
+   ],
+   [
+    "whittle",
+    23.47
+   ],
+   [
+    "a",
+    23.93
+   ],
+   [
+    "tiny",
+    24.0
+   ],
+   [
+    "bamboo",
+    24.27
+   ],
+   [
+    "stick",
+    24.66
+   ]
+  ]
+ },
+ {
+  "s": 25.26,
+  "e": 27.9,
+  "text": "slide half into the stump, half into the new feather,",
+  "words": [
+   [
+    "slide",
+    25.26
+   ],
+   [
+    "half",
+    25.57
+   ],
+   [
+    "into",
+    25.82
+   ],
+   [
+    "the",
+    26.07
+   ],
+   [
+    "stump",
+    26.26
+   ],
+   [
+    "half",
+    26.58
+   ],
+   [
+    "into",
+    26.83
+   ],
+   [
+    "the",
+    27.08
+   ],
+   [
+    "new",
+    27.27
+   ],
+   [
+    "feather",
+    27.46
+   ]
+  ]
+ },
+ {
+  "s": 28.0,
+  "e": 29.34,
+  "text": "and lock it with epoxy.",
+  "words": [
+   [
+    "and",
+    28.0
+   ],
+   [
+    "lock",
+    28.22
+   ],
+   [
+    "it",
+    28.52
+   ],
+   [
+    "with",
+    28.67
+   ],
+   [
+    "epoxy",
+    28.97
+   ]
+  ]
+ },
+ {
+  "s": 29.77,
+  "e": 31.73,
+  "text": "It doesn't hurt. Dead feather, remember?",
+  "words": [
+   [
+    "it",
+    29.77
+   ],
+   [
+    "doesnt",
+    29.89
+   ],
+   [
+    "hurt",
+    30.27
+   ],
+   [
+    "dead",
+    30.53
+   ],
+   [
+    "feather",
+    30.78
+   ],
+   [
+    "remember",
+    31.22
+   ]
+  ]
+ },
+ {
+  "s": 32.71,
+  "e": 33.47,
+  "text": "The twist?",
+  "words": [
+   [
+    "the",
+    32.71
+   ],
+   [
+    "twist",
+    33.0
+   ]
+  ]
+ },
+ {
+  "s": 33.94,
+  "e": 36.61,
+  "text": "Falconers have done this for almost eight hundred years.",
+  "words": [
+   [
+    "falconers",
+    33.94
+   ],
+   [
+    "have",
+    34.45
+   ],
+   [
+    "done",
+    34.68
+   ],
+   [
+    "this",
+    34.91
+   ],
+   [
+    "for",
+    35.13
+   ],
+   [
+    "almost",
+    35.3
+   ],
+   [
+    "eight",
+    35.64
+   ],
+   [
+    "hundred",
+    35.93
+   ],
+   [
+    "years",
+    36.32
+   ]
+  ]
+ },
+ {
+  "s": 37.01,
+  "e": 39.09,
+  "text": "A book from the twelve-forties describes it.",
+  "words": [
+   [
+    "a",
+    37.01
+   ],
+   [
+    "book",
+    37.07
+   ],
+   [
+    "from",
+    37.3
+   ],
+   [
+    "the",
+    37.53
+   ],
+   [
+    "twelveforties",
+    37.7
+   ],
+   [
+    "describes",
+    38.45
+   ],
+   [
+    "it",
+    38.97
+   ]
+  ]
+ },
+ {
+  "s": 39.69,
+  "e": 43.69,
+  "text": "At the next molt, the borrowed feather drops out, and a real one grows in.",
+  "words": [
+   [
+    "at",
+    39.69
+   ],
+   [
+    "the",
+    39.83
+   ],
+   [
+    "next",
+    40.04
+   ],
+   [
+    "molt",
+    40.32
+   ],
+   [
+    "the",
+    40.6
+   ],
+   [
+    "borrowed",
+    40.81
+   ],
+   [
+    "feather",
+    41.37
+   ],
+   [
+    "drops",
+    41.87
+   ],
+   [
+    "out",
+    42.22
+   ],
+   [
+    "and",
+    42.43
+   ],
+   [
+    "a",
+    42.64
+   ],
+   [
+    "real",
+    42.71
+   ],
+   [
+    "one",
+    42.99
+   ],
+   [
+    "grows",
+    43.2
+   ],
+   [
+    "in",
+    43.55
+   ]
+  ]
+ },
+ {
+  "s": 43.82,
+  "e": 47.24,
+  "text": "So be honest. Transplant, or the world's best glue job?",
+  "words": [
+   [
+    "so",
+    43.82
+   ],
+   [
+    "be",
+    43.99
+   ],
+   [
+    "honest",
+    44.15
+   ],
+   [
+    "transplant",
+    44.64
+   ],
+   [
+    "or",
+    45.45
+   ],
+   [
+    "the",
+    45.61
+   ],
+   [
+    "worlds",
+    45.86
+   ],
+   [
+    "best",
+    46.35
+   ],
+   [
+    "glue",
+    46.67
+   ],
+   [
+    "job",
+    47.0
+   ]
+  ]
+ }
+]

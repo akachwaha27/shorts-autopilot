@@ -1,0 +1,14 @@
+# Sound spot list: 20261223-eagle-imping (kit sounds from lib/sound.js; no library recordings this run)
+- 0.0-3.8 hook: ember crackle (white-noise ticks, highpass 2.5 kHz) under the smoking feathers; eagle screech (sawtooth sweep 2.4-3.1 kHz, bandpassed) at 0.15; riser + pop at frame 0.
+- 1.65 whoosh on the camera push to the stumps; stamp on 'dead' (DONOR seal).
+- 4.0 paper wipe (kasumi). 'hair': scissor snip (bandpassed 4.2 kHz click + tock).
+- 6.4 cut: impact + crackle 3 s; stamp NO HEAL on 'broken'.
+- 9.5 wipe; month counter ticks x12, ding on 'year'.
+- 11.5 cut: low thud; impact on GROUNDED; water splash (pink noise) + slap as the salmon leaps.
+- 13.8 wipe; snip on 'snip' + swish of the falling piece; paper rustle on the donor tray.
+- 18.0 cut: swish, ruler ticks, pop on 'curve', paper tag on 'died'.
+- 21.9 wipe; impact on THE TRICK; knife shaves (pink-noise strokes every 0.62 s).
+- 25.5 cut: tock as the splint seats in the stump, tock as the donor seats; press + stamp on 'epoxy'.
+- 30.0 wipe; soft bell on 'hurt'. 32.8 wipe; impact on THE TWIST, falcon screech, counter ticks, ding at ~800.
+- 37.2 cut: page turn (paper), stamp 1240s. 39.9 wipe; swish + soft thud as the borrowed feathers fall, riser + ding as the new ones grow.
+- 44.1 wipe; wing-beat whooshes, pops on TRANSPLANT?/GLUE JOB?, stamp '?', closing screech that loops to frame 0.

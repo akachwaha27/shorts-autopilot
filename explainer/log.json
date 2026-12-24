@@ -4709,5 +4709,30 @@
   "vidiq_credits_used": 10,
   "qc": "QC PASS (short, 44.5s) -17.1 LUFS, -2.8 dBTP, frozen 0.0%",
   "drop": "drop/20261223-stickman-short-charger"
+ },
+ {
+  "date": "2026-12-23",
+  "id": "20261223-eagle-imping",
+  "kind": "short",
+  "style": "Ukiyo-e Woodblock (Hiroshige snow-print palette: indigo bokashi sky, snow white, sumi key line, umber bald eagle, gold kasumi, vermilion seals, rehab room with a round snow window; no neon)",
+  "style_sample": null,
+  "topic": "How do vets fix an eagle's burned feathers? Imping: feathers are dead keratin and can't heal; a damaged one stays until the next molt (care 'could take up to a year', Illinois Wildlife Medical Clinic; Cooper's hawk 'nearly a year', Carolina Raptor Center); vets clip near the base, keep the shaft stump, match a donor feather (old molt or a deceased bird), whittle a bamboo splint into both hollow shafts and fix it with quick-drying epoxy; painless; Frederick II's falconry book of the 1240s (Audubon, Wikipedia); the donor feather molts out and a new one grows.",
+  "title": "Why Do Vets Glue Feathers on Eagles? 🦅",
+  "seconds": 48.3,
+  "words": 143,
+  "voice": "af_heart (speed 1.0)",
+  "proven_by": "Zack D. Films: Vets Repaired An Eagle's Burned Feathers (1,692,319 views in 10 days, 165K/day) https://www.youtube.com/watch?v=eNvwXCSCi3k. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly winners + Zack D. Films animal-rescue mechanism Shorts: 'Why Do X?' question, 5-7 words, one emoji; frame 0 = the finished hurt animal + 2-word hook card; turn at the midpoint (bamboo splint) and an 800-year twist late",
+  "retention_plan": "open loop at 0 s (how do you fix a feather that can't heal?) closed at 39.7-44 s (the borrowed feather molts out, a real one grows); 14 scenes + in-shot changes, a new picture every ~1.5 s; mid-point reward at 25-29 s (55-60%: bamboo splint slides into both hollow shafts, epoxy drop, GLUE seal); twist at 33 s (falconers, ~800 years, the 1240s book); reward for finishing: TRANSPLANT? / GLUE JOB? vote over the healed eagle in the same set as frame 0",
+  "first_frame": "Bald eagle with wings spread on a perch in a rehab room, round snow-window behind (Hiroshige-style indigo sky); charred, smoking primaries on the left wing; a vet's hand holding forceps with a donor feather at the stumps; FEATHER TRANSPLANT card at full size; embers flicker, smoke curls, wings breathe from frame 0",
+  "hook": "You can't heal a burned feather. So vets glue on another bird's.",
+  "hook_score": 40,
+  "title_score": 94,
+  "qc": "QC PASS (short, 48.3s) -16.0 LUFS, -3.4 dBTP, frozen 0.0%",
+  "loudness": "-16.0 LUFS integrated, -3.4 dBTP; 10 s windows -15.7..-16.4 LUFS (measured, not heard)",
+  "review": "pass 1 (picture, 52 frames: every 2 s plus both sides of each cut): found the burnt feathers hidden under their neighbours at t=0, forceps tip offset off the wing, a hooded-looking hair figure, sparse match/clever/splice frames; fixed (burnt feathers drawn last and charred, forceps on the stumps, bun + ponytail person, zoomed cutaway, wing feathers behind the stump).\npass 2 (sound, measured not heard): qc PASS -16.0 LUFS, -3.4 dBTP; 10 s windows -15.7..-16.4 LUFS (within 1 LU); decode clean; A/V 48.27/48.33 s.\npass 3 (story agent): found 'glue on a dead bird's' overstated (sources: old molt OR dead bird) and 'A year grounded' dropped the hedge; full-frame wipe at 4 s; nothing visibly drops at the molt; GROUNDED cropped; captions on gold clouds; 'ONE GROWS IN' group. Fixed: re-voiced lines 2 and 6 ('another bird's', 'Grounded. Unable to hunt.'), wipe 0.5->0.38 s, lighter borrowed feathers that fall, smaller GROUNDED, clouds moved below captions, caption groups reset. Kept: question ending (playful vote).",
+  "sound": "lib/sound.js kit only (synth crackle, snips, screech, stamps, paper wipes) + music_bed.py curious; spot list in made/20261223-eagle-imping/sound.md",
+  "drop": "drop/20261223-eagle-imping",
+  "note": "unattended run, no storyboard step; 19:37 animal/body lane (queue row S001 train tracks skipped: off-lane for this run)"
  }
 ]
