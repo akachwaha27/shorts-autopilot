@@ -4836,5 +4836,32 @@
   "qc": "QC PASS (short, 45.0s) -15.6 LUFS, -3.9 dBTP, frozen 0.0%",
   "loudness": "-15.6 LUFS, -3.9 dBTP (measured, not heard)",
   "drop": "drop/20261224-stickman-christmas-lights"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "20261224-tortoise-shell",
+  "kind": "short",
+  "style": "Mid-century Cartoon (cerrado field-guide palette: sage, terracotta, mustard, deep teal, powder blue, oatmeal paper, bone-grey burnt shell; off-register print; no neon)",
+  "topic": "Freddy the tortoise's 3D-printed shell (Brazil: a 2015 forest fire burned her legs and ~85% of her shell; named after Freddy Krueger for the burns; two bouts of pneumonia, 45 days without eating; vet Rodrigo Rabello considered euthanasia; the Sao Paulo volunteer group Animal Avengers (Cicero Moraes, Paulo Miamoto, Yuri Caldera, Rabello) photographed her and a healthy tortoise, designed a shell on a computer, 3D-printed it in four interlocking pieces of corn-based plastic, hand-painted with non-toxic paint; Guinness: first 3D-printed tortoise shell; a tortoise shell is part of its skeleton, ribs and spine fused with 50+ bony plates (IFLScience, Guinness, My Modern Met, 3D Printing Industry, ScienceABC))",
+  "title": "How Did a Tortoise Get a 3D-Printed Shell? 🐢",
+  "seconds": "52.4",
+  "words": "150",
+  "voice": "am_fenrir (Kokoro natural mode); last explainer short was af_heart",
+  "proven_by": "Zack D. Films: Tortoise Gets A 3D-Printed Shell (5,825,773 views, 1.6x, published 2026-12-18) https://www.youtube.com/watch?v=uhOaZTcSbmc (content/reference_signals.json, Dec 24 2026). Script, visuals and title are Zorbly's own.",
+  "recipe": "Proven animal-rescue subject (5.8M Zack D. Films Short) in Zorbly's best title shape (How Did + concrete '3D' + one emoji, 44 chars, title.py 98); frame 0 = the finished printed shell, which lifts on 'lost' to reveal the burnt remains (show the damage, then the fix); turn at 15 s (YOU CAN'T: the shell is her skeleton); quiet low at 27 s; mid-point reward at 55% (Animal Avengers); second reveal (corn) after a music silence; loop question over the hook frame",
+  "first_frame": "Freddy the tortoise fully drawn, large and centred, side view on a sage sunburst, wearing her painted amber-and-olive printed shell with the four piece seams visible; 'NOT HER SHELL' teal card at full size at the top; rays turning, neck bobbing, blinking from frame 0 (on 'lost' the printed shell lifts to show the small broken remains)",
+  "hook": "This tortoise lost 85% of her shell.",
+  "hook_score": "42 (full first sentence pair 42)",
+  "title_score": "98",
+  "qc": "QC PASS (short, 52.4s): -16.0 LUFS, true peak -3.1 dBTP, frozen 0.0%, sentence pauses 0.08-0.81 s stdev 0.23",
+  "loudness": "-16.0 LUFS / -3.1 dBTP (measured, not heard)",
+  "review": "3 passes (picture, sound by numbers, story agent x2) + delivered-file frames; see made/20261224-tortoise-shell/review.md",
+  "retention_plan": "open loop at 0 s (printed shell, 'NOT HER SHELL'; lifts to show the damage at 1.5 s); turn at 15 s (YOU CAN'T: shell = skeleton); quiet low 22-29 s; mid-point reward 29.5 s (56%: Animal Avengers burst + impact); second reveal CORN at 42.5 s after a music silence; reward for finishing: PRINTED? YES/NO over the hook frame so the replay loops",
+  "sound": "synth kit with a per-kind gain table (effects re-rendered alone) + 3-segment music_bed (curious/serious/playful), dip before CORN",
+  "style_sample": "None",
+  "sheet_id": "S169",
+  "drop": "drop/20261224-tortoise-shell",
+  "storyboard": "skipped (unattended run)",
+  "fact_check": "story agent checked script vs sources twice ('fused into 50 bones' -> 'fused with more than fifty bony plates')"
  }
 ]
