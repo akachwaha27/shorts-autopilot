@@ -1,4 +1,5 @@
 # Lessons (read before every run; add one after every run)
+
 Goal: viral videos that grow followers/subscribers, likes and comments on YouTube and Instagram.
 Keep each lesson to one line: date, video id, what to do. Merge repeats; delete what is no longer true.
 
