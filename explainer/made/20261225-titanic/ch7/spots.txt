@@ -1,0 +1,37 @@
+engine-room / radio dynamo hum (modelled): 
+radio cabin hum: 5.0-15.8, 17.2-22.0, 50.6-54.4, 56.4-58.4, 79.0-81.0, 85.6-87.0, 87.8-90.2, 95.0-97.4, 115.6-118.6, 153.2-156.6
+ship engines + bow wash (modelled): 0.0-2.6, 27.0-29.2, 70.8-72.6, 74.0-78.0, 82.0-84.2, 93.4-95.0, 102.8-106.0, 114.4-115.6, 121.0-123.8, 165.4-167.0
+waves by day: loop water: 0.0-4.8, 40.0-42.2, 49.6-50.6, 65.0-68.0, 74.0-78.0, 100.6-106.0, 114.4-115.6, 118.6-121.0, 125.4-127.0, 128.0-132.2, 165.4-167.0
+calm night sea: loop water, very low: 42.2-47.8, 58.4-63.0, 70.8-74.0, 81.0-85.6, 93.4-95.0, 97.4-98.6, 121.0-125.4
+water coming in: loop water: 36.2-40.0, 42.2-44.0, 155.4-156.6
+boilers roaring (modelled): 
+saloon murmur (crowd, muffled): 
+open deck air: 42.2-44.0, 120.2-121.0
+morse: 560 Hz spark note (modelled): 13.4-14.2, 15.8-19.2, 50.6-53.0, 85.6-87.0, 117.4-118.6, 155.4-156.6
+step: footsteps on wood: 4.8-5.6, 49.6-50.6, 120.2-121.0
+steprun: footsteps on wood: 10.6-11.8
+big clock ticking: 
+gram: bookFlip1.ogg: 
+news: bookFlip2.ogg: 21.6-27.0
+calendar: bookFlip1.ogg: 29.2-31.2, 75.6-78.0
+rubber stamp: wood + thump: 22.8-24.0, 92.6-93.4, 109.2-110.6, 146.6-147.8
+dominoes: wood on each fall: 
+chief officer wakes him: door: 2.6
+headphones on: click: 14.8
+replay: A cruiser dents: 74.0
+replay: A wire burns out: 78.0
+replay: Nobody slows down: 81.0
+replay: A warning comes in: 84.2
+replay: So a tired man takes: 87.6
+replay: An old rule: 91.0
+replay: And eight rockets: 93.5
+gavel: 105.7
+ship bell: 114.5
+red rocket: 121.0
+plane: propellers: 125.3
+wreath on the water: 132.1
+bubbles / deep: 135.1
+gavel: 143.1
+SHUT UP echo: key: 154.4
+subscribe click: 165.4
+volcano rumble: 169.1

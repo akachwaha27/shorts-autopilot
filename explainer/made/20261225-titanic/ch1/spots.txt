@@ -1,0 +1,38 @@
+engine-room / radio dynamo hum (modelled): 
+radio cabin hum: 0.0-1.4, 2.8-6.2, 12.0-20.4, 32.0-36.8, 38.4-40.4, 58.2-65.6, 69.8-75.2, 77.6-78.8, 82.0-83.6, 88.0-94.0, 201.8-204.0, 206.6-207.8
+ship engines + bow wash (modelled): 1.4-2.8, 20.4-22.4, 23.4-26.0, 36.8-38.8, 55.6-58.2, 65.6-69.8, 75.2-77.6, 80.0-82.0, 83.2-85.4, 100.2-103.4, 105.6-108.2, 118.0-123.2, 124.6-129.8, 149.0-152.4, 175.2-182.4, 184.8-189.6, 193.0-194.6, 197.0-201.8
+waves by day: loop water: 40.4-44.2, 100.2-103.4, 105.6-108.2, 113.8-116.6, 118.0-123.2, 124.6-132.4, 134.0-139.4, 149.0-153.8, 160.8-168.6, 175.2-182.4, 184.8-194.6, 197.0-201.8
+calm night sea: loop water, very low: 1.4-2.8, 6.2-12.0, 16.0-16.4, 20.4-28.4, 30.0-32.0, 36.8-38.8, 46.4-51.2, 55.6-58.2, 65.6-69.8, 75.2-77.6, 80.0-82.0, 83.2-85.4, 94.0-96.6, 153.8-155.2, 172.8-175.2, 204.0-206.6
+water coming in: loop water: 38.4-40.4, 108.2-109.0
+boilers roaring (modelled): 
+saloon murmur (crowd, muffled): 44.2-46.4, 96.6-100.2, 103.4-105.6
+open deck air: 
+morse: 560 Hz spark note (modelled): 0.0-1.4, 12.0-16.4, 23.4-26.0, 32.0-34.2, 38.4-40.4, 71.4-73.0, 89.6-91.2, 206.6-207.8
+step: footsteps on wood: 91.2-94.0, 143.6-144.8
+steprun: footsteps on wood: 
+big clock ticking: 34.2-36.8
+gram: bookFlip1.ogg: 100.2-103.4
+news: bookFlip2.ogg: 
+calendar: bookFlip1.ogg: 118.0-120.6, 149.0-153.8
+rubber stamp: wood + thump: 90.4-91.2, 117.2-118.0
+dominoes: wood on each fall: 172.8-175.2
+SHUT UP: key slammed: 5.2
++ desk: 5.2
+headphones off: switch: 17.4
+hull hits ice: 22.4
+ice grinding: 22.4
+ice lumps: 22.4
+seven dominoes: 46.5
+splash: 108.2
+Hawke rams Olympic: 126.4
++ thud: 126.4
+propeller blade breaks: 144.9
+crane chain: 139.4
+rope snaps: 187.5
+second rope: 189.0
+ropes whip: air: 189.7
+crowd shouts: 189.7
+set burns out: zap: 206.6
++ pop: 206.6
+water in the cabin: 38.5
+applause on the quay: 176.9

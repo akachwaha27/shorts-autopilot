@@ -4863,5 +4863,67 @@
   "drop": "drop/20261224-tortoise-shell",
   "storyboard": "skipped (unattended run)",
   "fact_check": "story agent checked script vs sources twice ('fused into 50 bones' -> 'fused with more than fifty bony plates')"
+ },
+ {
+  "date": "2026-12-25",
+  "id": "20261225-titanic",
+  "kind": "long",
+  "style": "Stickman B10 Slice of Life",
+  "topic": "The Titanic, 10-15 April 1912, framed by the last ice warning being told to 'shut up' and four radio operators aged 20-25 (Phillips, Bride, Evans, Cottam); 7 dominoes: the Olympic/Hawke dent and three-week delay, the burnt-out radio wire and telegram backlog, full speed, 'shut up', the Californian's operator going to bed, the 1894 lifeboat rules, eight rockets and nobody waking the radio man; Groves and the dead headphones; Cottam's coat; Rostron's dash; Phillips staying at the key; round-the-clock radio watch",
+  "title": "How 2 Words Helped Sink the Titanic",
+  "seconds": 1314.7,
+  "words": 3726,
+  "proven_by": "Titanic: Honor & Glory: Titanic Sinks REAL TIME (97,631,741 views, vidIQ Dec 25 2026) https://www.youtube.com/watch?v=rs9w5bgtJC8 ; also Dhruv Rathee: Mystery of Titanic (36,904,945 views) https://www.youtube.com/watch?v=id00R-3OmJ0",
+  "recipe": "Proven-story documentary with our own frame: the strangest true line at t=0 ('Shut up'), one human spine (four radio operators) instead of a ship tour, a repair that both hurt and saved, mirrored bedtimes (headphones off / coat off), a 7-domino causal chain with a fast replay, a midpoint of near-silence (dead headphones), last line answers the first ('now, somebody always is'); title shape 'How <number> X Helped Y' (title.py 100 with thumb SHUT UP!)",
+  "chapters": [
+   [
+    0,
+    "The last warning: Shut up"
+   ],
+   [
+    55.6,
+    "Chapter 1: The Boys With the Headphones"
+   ],
+   [
+    210.23,
+    "Chapter 2: The Night the Radio Died"
+   ],
+   [
+    392.23,
+    "Chapter 3: Keep Out"
+   ],
+   [
+    581.47,
+    "Chapter 4: Twelve Square Feet"
+   ],
+   [
+    755.73,
+    "Chapter 5: The Coat"
+   ],
+   [
+    944.6,
+    "Chapter 6: Eight White Rockets"
+   ],
+   [
+    1138.2,
+    "Chapter 7: Never Stop Listening"
+   ]
+  ],
+  "qc": "QC PASS (long, 1314.7s): -15.9 LUFS, true peak -2.2 dBTP, frozen 0.7%",
+  "validate": "VALIDATE PASS (long, 1314.7s)",
+  "loudness": "-15.9 LUFS / -2.2 dBTP, per-minute spread under 1 dB (measured, not heard)",
+  "engine": "stickman-video-director (B10 dark/cool branch: faceless cool-white stick people, night-navy layered sets, Poppins captions) drawn by our own canvas kit (made/20261225-titanic/kit_t.js on the emu-war kit); 7 chapter films; ch2-7 written by 3 subagents from BRIEF.md",
+  "stickman_day": true,
+  "credits_used": 0,
+  "paid_quote": "favourite A styles skipped: Higgsfield quote 70 credits per 10 s, i.e. ~9,200 credits for 22 min (balance not readable from here); vidIQ had 45 credits; no Fal connection",
+  "voice": "Kokoro bf_isabella (speed 0.97), coin flip = female; last doc was af_bella; 18 short real quotes in bm_lewis",
+  "music": "Kevin MacLeod library tracks (CC BY 4.0, credited) per emotion section, 1.2 s crossfades, 49 planned silences, +2.5 dB swells; foley spotted from the drawn props plus a hand list of key actions (bell x3, rope snaps, rockets near and far, hull scrape, dead headphones); 560 Hz spark-note morse modelled",
+  "title_score": "100 (title.py)",
+  "thumbnail_text": "SHUT UP!",
+  "retention_plan": "t=0 the man at the key + THE LAST WARNING, 'Shut up' at 5 s; open loops: the sleeping radio man, 'only half of this story', seven dominoes (first = a dent in another ship); peaks: iceberg 37 s countdown, Groves and the dead headphones (midpoint, near-silence), Rostron's orders, Phillips sits back down, lights out; domino replay at 20:15; last line answers the first ('now, somebody is always listening')",
+  "fact_check": "separate agent (factcheck.md, ~40 web calls): 10 must, 16 should, ~235 words cut; all applied before voicing (Andrews' estimate, order of Carpathia's arrival, first CQD vs the SOS joke, repair vs breakdown, Franklin quote exact, hedges); preflight_script PASS",
+  "review": "review.md: story agent on every scene's frame BEFORE the full render (20 notes, 17 applied, whole film re-voiced); picture pass on final.mp4 (219 frames at 6 s + last frame of all 619 scenes): clean after pre-render fixes (iceberg side, lifeboat slabs, cropped SHUT UP); sound pass measured: 12 key effects 8-15 dB too quiet -> raised, a knock sound removed; story pass 2 on the delivered film: nothing that matters (one description sentence reworded)",
+  "drop": "drop/20261225-titanic",
+  "storyboard": "none (unattended run)"
  }
 ]
