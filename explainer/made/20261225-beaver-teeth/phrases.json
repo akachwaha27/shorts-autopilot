@@ -1,0 +1,719 @@
+[
+ {
+  "s": 0.25,
+  "e": 1.6,
+  "text": "Why are beaver teeth orange?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "are",
+    0.43
+   ],
+   [
+    "beaver",
+    0.6
+   ],
+   [
+    "teeth",
+    0.95
+   ],
+   [
+    "orange",
+    1.25
+   ]
+  ]
+ },
+ {
+  "s": 2.2,
+  "e": 3.01,
+  "text": "You'd never guess.",
+  "words": [
+   [
+    "youd",
+    2.2
+   ],
+   [
+    "never",
+    2.43
+   ],
+   [
+    "guess",
+    2.72
+   ]
+  ]
+ },
+ {
+  "s": 3.98,
+  "e": 4.49,
+  "text": "Iron.",
+  "words": [
+   [
+    "iron",
+    3.98
+   ]
+  ]
+ },
+ {
+  "s": 4.65,
+  "e": 6.71,
+  "text": "And their lips pull an even stranger trick.",
+  "words": [
+   [
+    "and",
+    4.65
+   ],
+   [
+    "their",
+    4.82
+   ],
+   [
+    "lips",
+    5.12
+   ],
+   [
+    "pull",
+    5.35
+   ],
+   [
+    "an",
+    5.59
+   ],
+   [
+    "even",
+    5.71
+   ],
+   [
+    "stranger",
+    5.94
+   ],
+   [
+    "trick",
+    6.41
+   ]
+  ]
+ },
+ {
+  "s": 7.01,
+  "e": 10.81,
+  "text": "Each front tooth wears a thin orange coat of iron-rich enamel.",
+  "words": [
+   [
+    "each",
+    7.01
+   ],
+   [
+    "front",
+    7.31
+   ],
+   [
+    "tooth",
+    7.69
+   ],
+   [
+    "wears",
+    8.07
+   ],
+   [
+    "a",
+    8.45
+   ],
+   [
+    "thin",
+    8.53
+   ],
+   [
+    "orange",
+    8.83
+   ],
+   [
+    "coat",
+    9.29
+   ],
+   [
+    "of",
+    9.59
+   ],
+   [
+    "ironrich",
+    9.75
+   ],
+   [
+    "enamel",
+    10.36
+   ]
+  ]
+ },
+ {
+  "s": 11.2,
+  "e": 12.31,
+  "text": "Thinner than a human hair.",
+  "words": [
+   [
+    "thinner",
+    11.2
+   ],
+   [
+    "than",
+    11.57
+   ],
+   [
+    "a",
+    11.78
+   ],
+   [
+    "human",
+    11.84
+   ],
+   [
+    "hair",
+    12.1
+   ]
+  ]
+ },
+ {
+  "s": 12.43,
+  "e": 15.8,
+  "text": "In lab tests, that iron made it harder than normal enamel.",
+  "words": [
+   [
+    "in",
+    12.43
+   ],
+   [
+    "lab",
+    12.57
+   ],
+   [
+    "tests",
+    12.79
+   ],
+   [
+    "that",
+    13.16
+   ],
+   [
+    "iron",
+    13.45
+   ],
+   [
+    "made",
+    13.75
+   ],
+   [
+    "it",
+    14.04
+   ],
+   [
+    "harder",
+    14.19
+   ],
+   [
+    "than",
+    14.63
+   ],
+   [
+    "normal",
+    14.92
+   ],
+   [
+    "enamel",
+    15.36
+   ]
+  ]
+ },
+ {
+  "s": 16.76,
+  "e": 21.82,
+  "text": "And it fought off acid better than fluoride-treated enamel. Yep, the toothpaste stuff.",
+  "words": [
+   [
+    "and",
+    16.76
+   ],
+   [
+    "it",
+    16.98
+   ],
+   [
+    "fought",
+    17.12
+   ],
+   [
+    "off",
+    17.56
+   ],
+   [
+    "acid",
+    17.77
+   ],
+   [
+    "better",
+    18.06
+   ],
+   [
+    "than",
+    18.5
+   ],
+   [
+    "fluoridetreated",
+    18.78
+   ],
+   [
+    "enamel",
+    19.87
+   ],
+   [
+    "yep",
+    20.3
+   ],
+   [
+    "the",
+    20.52
+   ],
+   [
+    "toothpaste",
+    20.73
+   ],
+   [
+    "stuff",
+    21.45
+   ]
+  ]
+ },
+ {
+  "s": 21.93,
+  "e": 23.65,
+  "text": "But only the front gets that hard coat.",
+  "words": [
+   [
+    "but",
+    21.93
+   ],
+   [
+    "only",
+    22.1
+   ],
+   [
+    "the",
+    22.32
+   ],
+   [
+    "front",
+    22.48
+   ],
+   [
+    "gets",
+    22.76
+   ],
+   [
+    "that",
+    22.98
+   ],
+   [
+    "hard",
+    23.2
+   ],
+   [
+    "coat",
+    23.43
+   ]
+  ]
+ },
+ {
+  "s": 23.76,
+  "e": 26.83,
+  "text": "The back is softer, so it wears away faster than the front.",
+  "words": [
+   [
+    "the",
+    23.76
+   ],
+   [
+    "back",
+    23.96
+   ],
+   [
+    "is",
+    24.22
+   ],
+   [
+    "softer",
+    24.36
+   ],
+   [
+    "so",
+    24.76
+   ],
+   [
+    "it",
+    24.89
+   ],
+   [
+    "wears",
+    25.03
+   ],
+   [
+    "away",
+    25.36
+   ],
+   [
+    "faster",
+    25.63
+   ],
+   [
+    "than",
+    26.03
+   ],
+   [
+    "the",
+    26.29
+   ],
+   [
+    "front",
+    26.49
+   ]
+  ]
+ },
+ {
+  "s": 27.62,
+  "e": 31.32,
+  "text": "So chewing keeps the edge sharp. A chisel that sharpens itself.",
+  "words": [
+   [
+    "so",
+    27.62
+   ],
+   [
+    "chewing",
+    27.76
+   ],
+   [
+    "keeps",
+    28.27
+   ],
+   [
+    "the",
+    28.63
+   ],
+   [
+    "edge",
+    28.85
+   ],
+   [
+    "sharp",
+    29.14
+   ],
+   [
+    "a",
+    29.5
+   ],
+   [
+    "chisel",
+    29.57
+   ],
+   [
+    "that",
+    30.01
+   ],
+   [
+    "sharpens",
+    30.3
+   ],
+   [
+    "itself",
+    30.88
+   ]
+  ]
+ },
+ {
+  "s": 31.48,
+  "e": 34.22,
+  "text": "And the teeth never stop growing, so they never run out.",
+  "words": [
+   [
+    "and",
+    31.48
+   ],
+   [
+    "the",
+    31.67
+   ],
+   [
+    "teeth",
+    31.85
+   ],
+   [
+    "never",
+    32.16
+   ],
+   [
+    "stop",
+    32.48
+   ],
+   [
+    "growing",
+    32.72
+   ],
+   [
+    "so",
+    33.16
+   ],
+   [
+    "they",
+    33.28
+   ],
+   [
+    "never",
+    33.53
+   ],
+   [
+    "run",
+    33.85
+   ],
+   [
+    "out",
+    34.03
+   ]
+  ]
+ },
+ {
+  "s": 34.37,
+  "e": 35.21,
+  "text": "Now, the lips.",
+  "words": [
+   [
+    "now",
+    34.37
+   ],
+   [
+    "the",
+    34.62
+   ],
+   [
+    "lips",
+    34.87
+   ]
+  ]
+ },
+ {
+  "s": 35.5,
+  "e": 37.39,
+  "text": "Beavers cut branches underwater.",
+  "words": [
+   [
+    "beavers",
+    35.5
+   ],
+   [
+    "cut",
+    35.98
+   ],
+   [
+    "branches",
+    36.18
+   ],
+   [
+    "underwater",
+    36.72
+   ]
+  ]
+ },
+ {
+  "s": 37.58,
+  "e": 39.69,
+  "text": "So their lips close behind those front teeth.",
+  "words": [
+   [
+    "so",
+    37.58
+   ],
+   [
+    "their",
+    37.69
+   ],
+   [
+    "lips",
+    37.97
+   ],
+   [
+    "close",
+    38.2
+   ],
+   [
+    "behind",
+    38.49
+   ],
+   [
+    "those",
+    38.83
+   ],
+   [
+    "front",
+    39.12
+   ],
+   [
+    "teeth",
+    39.4
+   ]
+  ]
+ },
+ {
+  "s": 39.85,
+  "e": 41.85,
+  "text": "Teeth stay out. Water stays out.",
+  "words": [
+   [
+    "teeth",
+    39.85
+   ],
+   [
+    "stay",
+    40.25
+   ],
+   [
+    "out",
+    40.57
+   ],
+   [
+    "water",
+    40.81
+   ],
+   [
+    "stays",
+    41.21
+   ],
+   [
+    "out",
+    41.61
+   ]
+  ]
+ },
+ {
+  "s": 42.72,
+  "e": 45.0,
+  "text": "They gnaw underwater with their mouths sealed shut.",
+  "words": [
+   [
+    "they",
+    42.72
+   ],
+   [
+    "gnaw",
+    42.94
+   ],
+   [
+    "underwater",
+    43.15
+   ],
+   [
+    "with",
+    43.68
+   ],
+   [
+    "their",
+    43.89
+   ],
+   [
+    "mouths",
+    44.15
+   ],
+   [
+    "sealed",
+    44.47
+   ],
+   [
+    "shut",
+    44.79
+   ]
+  ]
+ },
+ {
+  "s": 45.16,
+  "e": 47.38,
+  "text": "And hold their breath for fifteen minutes or more.",
+  "words": [
+   [
+    "and",
+    45.16
+   ],
+   [
+    "hold",
+    45.32
+   ],
+   [
+    "their",
+    45.53
+   ],
+   [
+    "breath",
+    45.81
+   ],
+   [
+    "for",
+    46.13
+   ],
+   [
+    "fifteen",
+    46.29
+   ],
+   [
+    "minutes",
+    46.67
+   ],
+   [
+    "or",
+    47.05
+   ],
+   [
+    "more",
+    47.16
+   ]
+  ]
+ },
+ {
+  "s": 48.07,
+  "e": 50.17,
+  "text": "Would you trade your white teeth for orange ones?",
+  "words": [
+   [
+    "would",
+    48.07
+   ],
+   [
+    "you",
+    48.33
+   ],
+   [
+    "trade",
+    48.49
+   ],
+   [
+    "your",
+    48.75
+   ],
+   [
+    "white",
+    48.96
+   ],
+   [
+    "teeth",
+    49.22
+   ],
+   [
+    "for",
+    49.49
+   ],
+   [
+    "orange",
+    49.64
+   ],
+   [
+    "ones",
+    49.96
+   ]
+  ]
+ }
+]

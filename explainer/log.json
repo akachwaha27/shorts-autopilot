@@ -4925,5 +4925,30 @@
   "review": "review.md: story agent on every scene's frame BEFORE the full render (20 notes, 17 applied, whole film re-voiced); picture pass on final.mp4 (219 frames at 6 s + last frame of all 619 scenes): clean after pre-render fixes (iceberg side, lifeboat slabs, cropped SHUT UP); sound pass measured: 12 key effects 8-15 dB too quiet -> raised, a knock sound removed; story pass 2 on the delivered film: nothing that matters (one description sentence reworded)",
   "drop": "drop/20261225-titanic",
   "storyboard": "none (unattended run)"
+ },
+ {
+  "date": "2026-12-25",
+  "id": "20261225-beaver-teeth",
+  "kind": "short",
+  "style": "Napkin Sketch (river napkins: pale river blue, rust, birch, moss, bark kraft, dusk blue, on a dark river-stone cafe table; brown beaver, iron-orange teeth; no neon)",
+  "topic": "Why are beaver teeth orange? (iron-rich pigmented enamel, a 10-20 micrometre layer with ferrihydrite and amorphous iron-calcium phosphate, harder and more acid resistant than regular and fluoride-treated enamel: Gordon, Joester et al., Science 2015, Northwestern; hard orange enamel only on the front, softer dentine behind wears faster so the edge stays chisel-sharp, open-rooted incisors grow all life: UCL Grant Museum; lips close behind the incisors so beavers gnaw underwater and carry sticks without swallowing water: NPS Gates of the Arctic, Beaver Trust; dives of 15-20 minutes: NPS)",
+  "title": "Why Are Beaver Teeth Orange? 🦫",
+  "seconds": "51.2",
+  "words": "146",
+  "voice": "af_bella (speed 1.04, Kokoro natural mode); last explainer short was am_fenrir",
+  "proven_by": "Odd Animal Specimens: Why do beaver skulls have that gap? (84QbJJxWAeI, 3,898,256 views, vidIQ search Dec 25 2026) - same subject (beaver incisors and the lips that close behind them). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's own top lane (animal 'Why' question) + yt-viral Short shape: plain 'Why are X Y?' 5-word question that matches the search query, one-word reveal at 4 s ('Iron.'), a second loop planted in line 4 ('their lips pull an even stranger trick') and paid off at 34 s, mid-point reward (self-sharpening chisel, punch-in + ding) at 55-60%, ends on a yes/no question that loops to the hook shot",
+  "first_frame": "A big finished brown beaver face fills the frame on a pale river-blue napkin with sun rays, its huge orange incisors glinting and chattering on a gnawed trunk, wood chips flying; 'METAL TEETH?' at full size on top",
+  "hook": "Why are beaver teeth orange? You'd never guess. Iron.",
+  "hook_score": "54 (hookscore, full first three lines)",
+  "title_score": "94 (title.py, thumb 'NOT DIRT')",
+  "qc": "QC PASS (short, 51.2s): -16.1 LUFS, true peak -2.8 dBTP, frozen 0.0%, sentence pauses 0.11-0.97 s stdev 0.31",
+  "loudness": "-16.1 LUFS / -2.8 dBTP (measured, not heard)",
+  "review": "pass 1 picture: 2 test rounds (seal-lobe bug, cropped labels, thin tooth, drop X marks); pass 2 story agent on test frames before the final render: 10 notes, fixed acid label, toothbrush, labels/arrows, mini beaver beside diagrams, re-voiced 5 lines; pass 3: 16 frames pulled from final.mp4 + qc/decode/A-V length check, nothing left. story pass (fresh agent) on test frames before the final render: fixed acid jar label (FLUORIDE), toothbrush/tube misread, YOUR HAIR label + IRON COAT arrow, LIPS arrow/crop, LIPS SEAL HERE arrow, mini beaver beside tooth diagrams; re-voiced 5 lines ('fluoride-treated', 'wears away faster than the front', 'Teeth stay out. Water stays out.', 'gnaw underwater', 'fifteen minutes or more')",
+  "retention_plan": "open loop 0 s (why orange) closed at 4 s with a second loop planted at 4.6 s (lips) paid off at 34 s; mid-point reward 28-31 s (self-sharpening chisel, punch-in + ding); new picture every ~1.6 s with in-shot pops; last 2 s cut back to the hook shot for a seamless loop",
+  "engine": "canvas harness (napkin engine from made/20261217-cat-face)",
+  "sheet_id": "S170",
+  "drop": "drop/20261225-beaver-teeth",
+  "note": "no storyboard step (unattended run); 5:37 slot -> animals; sheet row S001 (train tracks) skipped: not animal/body, not proven"
  }
 ]

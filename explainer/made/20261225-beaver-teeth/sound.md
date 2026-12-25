@@ -1,0 +1,22 @@
+# Sound spot list: 20261225-beaver-teeth (all synthesized/kit sounds; no library files)
+- 0.0-1.15 beaver gnawing trunk: dry wood scrape = fast bandpass noise bursts (1.8-2.6 kHz, every 70 ms)
+- 1.19 close-up teeth glint: sparkle
+- 2.1 / 2.4 guess cards pop on: pop x2; 2.6-2.9 marker X strokes: sharpie stroke x2
+- 3.86 slap transition to Fe tile; 3.98 'Iron': impact + C6 ding
+- 4.55 water tease: bubble blips x5; 'lips' pop + sharpie arrow
+- 6.91 slap to tooth cut-away; marker stroke; 'orange' pop; 'iron-rich' 9 ticks + sparkle (Fe dots)
+- 11.1 magnifier swish; 'hair' pop
+- 12.35 lab click; 14.29 needle hits: impact + high tick (hard ping) + low thud
+- 16.66 slap to acid; fizz = highpass noise bed + bubble blips; 'fluoride' chip melts: error buzz
+- 19.86 toothpaste squeeze: tape (squelch) + ding
+- 21.5 'hard' sparkle; 24.0 'softer' pop; 24.5-26.7 wood rubbing tooth: gnaw bursts
+- 27.48 slap (mid-point); 29.12 'sharp': A6 ding + impact; 29.5 chisel stamp; 30.3 sparkle
+- 31.4 growth ticks; 33.1-34.1 gnaw on trunk; tree thud
+- 34.25 slap to lips; flap pops
+- 35.4-37.5 underwater: brown lowpass noise bed + bubble blips
+- 38.2 lips close: press; arrow marker
+- 39.8 'teeth'/'water' pops; error buzz on 'out'
+- 41.9 slap to gnaw underwater: water bed + gnaw bursts; 44.3 breath bubbles
+- 45.7 stopwatch 16 ticks; 46.5 G5 ding
+- 48.7 'orange' sparkle; 49.6 loop gnaw back into hook
+Music: music_bed.py playful bed (ducked under voice by mix.sh).
