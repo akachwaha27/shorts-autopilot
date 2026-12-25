@@ -1,0 +1,745 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.12,
+  "text": "You've never seen a balloon like this.",
+  "words": [
+   [
+    "youve",
+    0.25
+   ],
+   [
+    "never",
+    0.56
+   ],
+   [
+    "seen",
+    0.87
+   ],
+   [
+    "a",
+    1.12
+   ],
+   [
+    "balloon",
+    1.19
+   ],
+   [
+    "like",
+    1.62
+   ],
+   [
+    "this",
+    1.87
+   ]
+  ]
+ },
+ {
+  "s": 2.73,
+  "e": 5.96,
+  "text": "Two dads sewed it at home, to escape a whole country.",
+  "words": [
+   [
+    "two",
+    2.73
+   ],
+   [
+    "dads",
+    2.96
+   ],
+   [
+    "sewed",
+    3.28
+   ],
+   [
+    "it",
+    3.67
+   ],
+   [
+    "at",
+    3.83
+   ],
+   [
+    "home",
+    3.99
+   ],
+   [
+    "to",
+    4.3
+   ],
+   [
+    "escape",
+    4.46
+   ],
+   [
+    "a",
+    4.93
+   ],
+   [
+    "whole",
+    5.01
+   ],
+   [
+    "country",
+    5.41
+   ]
+  ]
+ },
+ {
+  "s": 6.14,
+  "e": 10.9,
+  "text": "East Germany, 1979. Mines, guards, no way out.",
+  "words": [
+   [
+    "east",
+    6.14
+   ],
+   [
+    "germany",
+    6.7
+   ],
+   [
+    "1979",
+    7.68
+   ],
+   [
+    "mines",
+    8.24
+   ],
+   [
+    "guards",
+    8.94
+   ],
+   [
+    "no",
+    9.78
+   ],
+   [
+    "way",
+    10.06
+   ],
+   [
+    "out",
+    10.48
+   ]
+  ]
+ },
+ {
+  "s": 11.04,
+  "e": 12.83,
+  "text": "So two workmates made a plan.",
+  "words": [
+   [
+    "so",
+    11.04
+   ],
+   [
+    "two",
+    11.2
+   ],
+   [
+    "workmates",
+    11.43
+   ],
+   [
+    "made",
+    12.13
+   ],
+   [
+    "a",
+    12.44
+   ],
+   [
+    "plan",
+    12.52
+   ]
+  ]
+ },
+ {
+  "s": 13.06,
+  "e": 14.85,
+  "text": "They bought cloth for a \"camping club\".",
+  "words": [
+   [
+    "they",
+    13.06
+   ],
+   [
+    "bought",
+    13.3
+   ],
+   [
+    "cloth",
+    13.66
+   ],
+   [
+    "for",
+    13.96
+   ],
+   [
+    "a",
+    14.14
+   ],
+   [
+    "camping",
+    14.2
+   ],
+   [
+    "club",
+    14.62
+   ]
+  ]
+ },
+ {
+  "s": 15.04,
+  "e": 16.21,
+  "text": "Then a \"sailing club\".",
+  "words": [
+   [
+    "then",
+    15.04
+   ],
+   [
+    "a",
+    15.33
+   ],
+   [
+    "sailing",
+    15.4
+   ],
+   [
+    "club",
+    15.92
+   ]
+  ]
+ },
+ {
+  "s": 16.39,
+  "e": 17.61,
+  "text": "Balloon one leaked.",
+  "words": [
+   [
+    "balloon",
+    16.39
+   ],
+   [
+    "one",
+    16.92
+   ],
+   [
+    "leaked",
+    17.15
+   ]
+  ]
+ },
+ {
+  "s": 17.85,
+  "e": 19.04,
+  "text": "Balloon two flew!",
+  "words": [
+   [
+    "balloon",
+    17.85
+   ],
+   [
+    "two",
+    18.44
+   ],
+   [
+    "flew",
+    18.7
+   ]
+  ]
+ },
+ {
+  "s": 19.98,
+  "e": 21.23,
+  "text": "Then a cloud soaked it.",
+  "words": [
+   [
+    "then",
+    19.98
+   ],
+   [
+    "a",
+    20.26
+   ],
+   [
+    "cloud",
+    20.32
+   ],
+   [
+    "soaked",
+    20.67
+   ],
+   [
+    "it",
+    21.09
+   ]
+  ]
+ },
+ {
+  "s": 21.92,
+  "e": 25.06,
+  "text": "It came down in the minefield, just short of the border.",
+  "words": [
+   [
+    "it",
+    21.92
+   ],
+   [
+    "came",
+    22.06
+   ],
+   [
+    "down",
+    22.35
+   ],
+   [
+    "in",
+    22.63
+   ],
+   [
+    "the",
+    22.77
+   ],
+   [
+    "minefield",
+    22.99
+   ],
+   [
+    "just",
+    23.63
+   ],
+   [
+    "short",
+    23.92
+   ],
+   [
+    "of",
+    24.27
+   ],
+   [
+    "the",
+    24.42
+   ],
+   [
+    "border",
+    24.63
+   ]
+  ]
+ },
+ {
+  "s": 25.88,
+  "e": 27.76,
+  "text": "The secret police found the balloon,",
+  "words": [
+   [
+    "the",
+    25.88
+   ],
+   [
+    "secret",
+    26.07
+   ],
+   [
+    "police",
+    26.44
+   ],
+   [
+    "found",
+    26.82
+   ],
+   [
+    "the",
+    27.13
+   ],
+   [
+    "balloon",
+    27.32
+   ]
+  ]
+ },
+ {
+  "s": 28.27,
+  "e": 31.78,
+  "text": "and checked eight hundred thousand prescriptions for one medicine.",
+  "words": [
+   [
+    "and",
+    28.27
+   ],
+   [
+    "checked",
+    28.45
+   ],
+   [
+    "eight",
+    28.88
+   ],
+   [
+    "hundred",
+    29.19
+   ],
+   [
+    "thousand",
+    29.62
+   ],
+   [
+    "prescriptions",
+    30.12
+   ],
+   [
+    "for",
+    30.92
+   ],
+   [
+    "one",
+    31.1
+   ],
+   [
+    "medicine",
+    31.29
+   ]
+  ]
+ },
+ {
+  "s": 31.96,
+  "e": 33.76,
+  "text": "So they sewed one twice as big.",
+  "words": [
+   [
+    "so",
+    31.96
+   ],
+   [
+    "they",
+    32.11
+   ],
+   [
+    "sewed",
+    32.41
+   ],
+   [
+    "one",
+    32.79
+   ],
+   [
+    "twice",
+    33.01
+   ],
+   [
+    "as",
+    33.39
+   ],
+   [
+    "big",
+    33.54
+   ]
+  ]
+ },
+ {
+  "s": 34.2,
+  "e": 37.26,
+  "text": "Two in the morning. Eight people, four of them kids.",
+  "words": [
+   [
+    "two",
+    34.2
+   ],
+   [
+    "in",
+    34.43
+   ],
+   [
+    "the",
+    34.58
+   ],
+   [
+    "morning",
+    34.81
+   ],
+   [
+    "eight",
+    35.35
+   ],
+   [
+    "people",
+    35.73
+   ],
+   [
+    "four",
+    36.19
+   ],
+   [
+    "of",
+    36.5
+   ],
+   [
+    "them",
+    36.65
+   ],
+   [
+    "kids",
+    36.96
+   ]
+  ]
+ },
+ {
+  "s": 37.61,
+  "e": 41.62,
+  "text": "The fabric caught fire. The burner went out. They relit it with a match.",
+  "words": [
+   [
+    "the",
+    37.61
+   ],
+   [
+    "fabric",
+    37.83
+   ],
+   [
+    "caught",
+    38.26
+   ],
+   [
+    "fire",
+    38.69
+   ],
+   [
+    "the",
+    38.97
+   ],
+   [
+    "burner",
+    39.19
+   ],
+   [
+    "went",
+    39.62
+   ],
+   [
+    "out",
+    39.9
+   ],
+   [
+    "they",
+    40.12
+   ],
+   [
+    "relit",
+    40.4
+   ],
+   [
+    "it",
+    40.76
+   ],
+   [
+    "with",
+    40.9
+   ],
+   [
+    "a",
+    41.19
+   ],
+   [
+    "match",
+    41.26
+   ]
+  ]
+ },
+ {
+  "s": 41.81,
+  "e": 44.48,
+  "text": "Twenty-eight minutes later, the gas ran out.",
+  "words": [
+   [
+    "twentyeight",
+    41.81
+   ],
+   [
+    "minutes",
+    42.65
+   ],
+   [
+    "later",
+    43.18
+   ],
+   [
+    "the",
+    43.57
+   ],
+   [
+    "gas",
+    43.79
+   ],
+   [
+    "ran",
+    44.02
+   ],
+   [
+    "out",
+    44.25
+   ]
+  ]
+ },
+ {
+  "s": 44.74,
+  "e": 47.6,
+  "text": "They landed in the dark. Which side were they on?",
+  "words": [
+   [
+    "they",
+    44.74
+   ],
+   [
+    "landed",
+    45.04
+   ],
+   [
+    "in",
+    45.49
+   ],
+   [
+    "the",
+    45.64
+   ],
+   [
+    "dark",
+    45.87
+   ],
+   [
+    "which",
+    46.17
+   ],
+   [
+    "side",
+    46.54
+   ],
+   [
+    "were",
+    46.85
+   ],
+   [
+    "they",
+    47.15
+   ],
+   [
+    "on",
+    47.45
+   ]
+  ]
+ },
+ {
+  "s": 48.5,
+  "e": 50.1,
+  "text": "Then a police car rolled up.",
+  "words": [
+   [
+    "then",
+    48.5
+   ],
+   [
+    "a",
+    48.79
+   ],
+   [
+    "police",
+    48.86
+   ],
+   [
+    "car",
+    49.3
+   ],
+   [
+    "rolled",
+    49.52
+   ],
+   [
+    "up",
+    49.95
+   ]
+  ]
+ },
+ {
+  "s": 50.6,
+  "e": 51.89,
+  "text": "A West German Audi.",
+  "words": [
+   [
+    "a",
+    50.6
+   ],
+   [
+    "west",
+    50.68
+   ],
+   [
+    "german",
+    51.03
+   ],
+   [
+    "audi",
+    51.55
+   ]
+  ]
+ },
+ {
+  "s": 52.12,
+  "e": 53.01,
+  "text": "They'd made it.",
+  "words": [
+   [
+    "theyd",
+    52.12
+   ],
+   [
+    "made",
+    52.53
+   ],
+   [
+    "it",
+    52.85
+   ]
+  ]
+ },
+ {
+  "s": 53.3,
+  "e": 55.33,
+  "text": "Would you trust a balloon sewn at home?",
+  "words": [
+   [
+    "would",
+    53.3
+   ],
+   [
+    "you",
+    53.62
+   ],
+   [
+    "trust",
+    53.82
+   ],
+   [
+    "a",
+    54.15
+   ],
+   [
+    "balloon",
+    54.21
+   ],
+   [
+    "sewn",
+    54.67
+   ],
+   [
+    "at",
+    54.94
+   ],
+   [
+    "home",
+    55.07
+   ]
+  ]
+ }
+]
