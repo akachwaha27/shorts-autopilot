@@ -4999,5 +4999,30 @@
   "qc": "QC PASS (short, 45.5s) -16.2 LUFS, -3.2 dBTP, frozen 0.0%",
   "loudness": "-16.2 LUFS, -3.2 dBTP (measured, not heard)",
   "drop": "drop/20261225-stickman-ketchup-bottle"
+ },
+ {
+  "date": "2026-12-25",
+  "id": "20261225-tardigrade-space",
+  "kind": "short",
+  "style": "Flat-Vector Science (orbit-and-moss palette: ink-navy space, slate-blue and sage Earth, oat-and-umber water bear, moss greens, lab bone-white, ochre and brick accents; flat shapes with one hard shade crescent; no neon)",
+  "topic": "How do tardigrades survive space? (FOTON-M3 / TARDIS, Sept 2007: dried tardigrades exposed outside the capsule ~270 km up for 10 days; most survived vacuum + cosmic rays, most of those also hit by unfiltered solar UV died (Jonsson et al. 2008 via National Geographic, ESA); tun: legs retracted, body dries, sugars such as trehalose and proteins vitrify; Antarctic moss collected Nov 1983, stored at -20°C, thawed May 2014: two adults + one egg revived (Tsujimoto et al. 2016, ScienceDaily); active R. varieornatus: 1 h at 37.1°C killed 50% (Neves et al. 2020, Sci. Rep., via Eos), sample from a roof gutter in Denmark)",
+  "title": "How Did Tardigrades Survive 10 Days in Space? 🚀",
+  "seconds": "55.8",
+  "words": "148",
+  "voice": "af_heart (Kokoro natural mode); last explainer short was am_michael",
+  "proven_by": "Facts' Mine: What Creature Can Survive In Space (5EVnH90cWxg, 16,107,115 views) and Cleo Abram: How Tardigrades Landed on the Moon (QuizGyXECts, 10,360,527 views), vidIQ search Dec 25 2026 - same subject (tardigrades surviving space). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's top lane (animal 'How/Why' question + number + emoji) + yt-shorts two-loop hook: line 1 the strangest fact (10 days in space), line 2 plants the late twist ('a warm bath can kill it') paid off at 42-51 s; mid-point reward (the tun reveal + sugar-glass cut-away + 30-years-frozen wake-up) at 43-67%; ends on a yes/no question with a 2026->2056 counter that loops to the hook shot",
+  "first_frame": "A big finished oat-coloured water bear floats over a slowly turning Earth beside the FOTON-style capsule with its tray of dried tuns, legs paddling, on ink-navy space; 'NO SPACESUIT' at full size on top",
+  "hook": "In open space, you'd black out in seconds. This tiny animal lasted ten days. But a warm bath can kill it.",
+  "hook_score": "43 (hookscore, first two lines)",
+  "title_score": "98 (title.py, thumb 'NO SPACESUIT')",
+  "qc": "QC PASS (short, 55.8s): -16.1 LUFS, true peak -3.4 dBTP, frozen 0.0%, sentence pauses 0.13-0.91 s stdev 0.26",
+  "loudness": "-16.1 LUFS / -3.4 dBTP (measured, not heard)",
+  "review": "3 test rounds; story agent x2 on the finished file (14 notes: overstated claims hedged or cut, Dsup line dropped, moss redrawn, sun icon meaning, stamps, caption groups); qc caught a NaN camera from a removed scene; quiet foley boosted to within -9 dB",
+  "retention_plan": "open loop 0-6.5 s ('a warm bath can kill it') closed at 47.7-50.7 s; new picture every ~1.2 s; mid-point reward 24-37 s (tun reveal, sugar-glass, 30-years-frozen wake); music silence + NOPE stamp at 38.9 s; YES/NO question with 2026->2056 counter, last 0.55 s returns to the hook shot",
+  "style_sample": "none (no Flat-Vector sample folder)",
+  "storyboard": "none (unattended run)",
+  "sheet_id": "",
+  "drop": "drop/20261225-tardigrade-space"
  }
 ]
