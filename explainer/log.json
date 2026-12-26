@@ -5086,5 +5086,31 @@
   "skipped_story": "The Black Death: no documentary at 10M+ (best 9.2M, vidIQ Dec 26 2026)",
   "drop": "drop/20261226-chernobyl",
   "storyboard": "none (unattended run)"
+ },
+ {
+  "date": "2026-12-26",
+  "id": "20261226-knuckle-crack",
+  "kind": "short",
+  "style": "Data Storytelling (clinic-chart palette: manila chart paper with a graph grid, graphite ink, oxblood-red and denim-blue pencil leads, warm skin, bone ivory, synovial teal, brass medal; no neon)",
+  "style_sample": null,
+  "title": "Why Do Your Knuckles Crack? A 60-Year Test 🖐️",
+  "seconds": 59.9,
+  "words": 150,
+  "voice": "bm_george (speed 1.08, Kokoro natural mode); last short was af_heart",
+  "proven_by": "Zack D. Films: Why Your Knuckles Crack 😨 (24,933,649 views) https://www.youtube.com/watch?v=Zj9lc7Yz8YU; also FactoHolic 'Why Do Knuckles Crack 😱' (78.7M) and Vox (67.8M). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's 'Why/How + your' question title (lesson 2026-11-23) on a 25-79M-view proven subject; one-person experiment as the spine (open loop at 0 s, verdict at 77%), finished two-hand chart at frame 0, comment question loops to frame 0",
+  "retention_plan": "open loop at 0 s (did 60 years of cracking ruin his left hand? red 'arthritis?' note) closed at 46.6 s (NO ARTHRITIS stamp + 0 vs 0); second question at 19 s (what is the pop?) answered at 28 s (bubble opens, hit + punch-in, music silence before); 18 scenes plus in-shot changes, a new picture every ~1-1.5 s; mid-point reward 28-31 s (bubble opens in < 0.31 s); finish reward: the 20-minute reload + 'ready' crack; last frame = frame 0 layout (two hands, LEFT/RIGHT) for a seamless loop",
+  "first_frame": "Two big hands side by side, backs to camera, labelled LEFT (red tint, knuckles popping with crack bursts) and RIGHT (blue tint, still); 'ONE HAND. 60 YEARS.' at full size above, red handwritten 'arthritis?' note; red-blue pencil hovering; fingers already flexing",
+  "hook": "Crack your knuckles? One doctor bet his left hand on it. For sixty years.",
+  "hook_score": 41,
+  "title_score": 94,
+  "qc": "QC PASS (short, 59.9s) -16.1 LUFS, -3.6 dBTP, frozen 0.0%",
+  "loudness": "-16.1 LUFS integrated, -3.6 dBTP; 10 s windows within 1.2 dB (measured, not heard)",
+  "review": "3 passes: picture (7 fixes incl. crossed bone polygons), sound (boost.json +5..7 dB on paper flips and medal), story agent (9 of 10 notes fixed: 36,500 reworded as his own count, 2018 card timing, 20-min counter on its word, 0.31 s on its word, never-cracked line, numeral captions, frame-0 stakes note, hedge); pass 2 clean",
+  "sound": "library foley (Kenney, Rubberduck, artisticdude, CC0) + synthesized knuckle cracks + 'Jaunty Gumption' Kevin MacLeod CC BY 4.0; see made/20261226-knuckle-crack/sound.md",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20261226-knuckle-crack",
+  "sheet_id": "S171",
+  "engine": "canvas harness + Lemo-Opuscar dataviz engine (MIT)"
  }
 ]

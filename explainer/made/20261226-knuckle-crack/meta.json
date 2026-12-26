@@ -1,0 +1,44 @@
+{
+ "kind": "short",
+ "title": "Why Do Your Knuckles Crack? A 60-Year Test 🖐️",
+ "description": "Why do your knuckles crack, and does cracking your knuckles cause arthritis? One doctor cracked only his left hand for 60 years to find out.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #knuckles #humanbody #science\n\nSources: https://www.scientificamerican.com/article/crack-research/ | https://www.ualberta.ca/en/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html | https://www.discovermagazine.com/why-do-knuckles-crack-engineers-calculate-the-answer-40473\nMusic: \"Jaunty Gumption\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: Kenney, Rubberduck, artisticdude (CC0).\nAnimated in the Data Storytelling style.",
+ "hashtags": [
+  "#shorts",
+  "#knuckles",
+  "#humanbody",
+  "#science"
+ ],
+ "tags": [
+  "knuckle cracking",
+  "why do knuckles crack",
+  "does cracking knuckles cause arthritis",
+  "cracking knuckles",
+  "knuckle pop",
+  "joint cracking",
+  "synovial fluid",
+  "Donald Unger",
+  "Ig Nobel Prize",
+  "human body facts",
+  "science shorts",
+  "body facts",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: left hand, right hand, or both? 🖐️👇",
+ "thumbnail_text": "ONE HAND",
+ "style": "Data Storytelling (clinic-chart palette: manila chart paper with a graph grid, graphite ink, oxblood-red and denim-blue pencil leads, warm skin, bone ivory, synovial teal, brass medal; no neon)",
+ "engine": "canvas harness + Lemo-Opuscar dataviz engine (MIT)",
+ "topic": "Knuckle cracking: Donald Unger cracked his left hand's knuckles at least twice a day for 60+ years, right hand as control (warned by his mother and aunts); at least 36,500 cracks; no arthritis in either hand (Arthritis & Rheumatism 1998); 2009 Ig Nobel Prize in Medicine. Mechanism: pulling joint surfaces apart lowers pressure in synovial fluid and a gas cavity forms in <310 ms (Kawchuk et al., PLOS ONE 2015, MRI); debate since 1947 (forming) vs 1970s (collapse); 2018 model (Chandran Suja & Barakat, Scientific Reports): sound from partial collapse; bubbles persist, ~20 min to reset.",
+ "script": "Crack your knuckles? One doctor bet his left hand on it. For sixty years. His mom swore it would give him arthritis. So Donald Unger tested it on himself. Left hand: cracked at least twice a day. Right hand: never cracked. The control. He counted at least thirty-six thousand five hundred cracks. So what is that pop? Each knuckle sits in a pouch of slippery fluid. Pull the bones apart, and the pressure drops. A gas bubble opens in under a third of a second. Scientists argued about that sound for decades. Opening? Or popping? A 2015 MRI saw it opening. Newer math says the pop is a partial collapse. So after sixty years? No arthritis. In either hand. He won an Ig Nobel Prize for it. Oh, and that bubble lingers. A knuckle needs about twenty minutes before it'll crack again. So be honest. Which hand do you crack?",
+ "key_facts": [
+  "Donald Unger cracked the knuckles of his LEFT hand at least twice a day, leaving the right hand as a control; warned by his mother, several aunts and later his mother-in-law that it causes arthritis; \"at least 36,500 times\" on the left; \"no arthritis in either hand, and no apparent differences between the two hands\" (Arthritis & Rheumatism 1998, quoted by Scientific American: https://www.scientificamerican.com/article/crack-research/)",
+  "2009 Ig Nobel Prize in Medicine: \"for investigating a possible cause of arthritis of the fingers, by diligently cracking the knuckles of his left hand, but never cracking the knuckles of his right hand, every day for more than sixty (60) years\" (Improbable Research: https://improbable.com/2009/11/05/interview-with-dr-knuckle-cracker/; Live Science: https://www.livescience.com/9729-knuckle-cracking-ig-nobel-prize.html)",
+  "Ig Nobel = prizes for research that \"first makes people laugh, and then makes them think\" (Improbable Research motto)",
+  "Joint = synovial fluid in a capsule; pulling the joint surfaces apart lowers pressure; a gas-filled cavity forms rapidly; MRI showed it every time, event under 310 ms (Kawchuk et al., PLOS ONE 2015; U. Alberta release: https://www.ualberta.ca/en/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html)",
+  "Debate since 1947 (bubble forming) vs 1970s (bubble collapsing) (U. Alberta release)",
+  "2018 model: the sound matches a PARTIAL collapse of the bubble (Chandran Suja & Barakat, Scientific Reports 2018; Discover: https://www.discovermagazine.com/why-do-knuckles-crack-engineers-calculate-the-answer-40473); bubbles persist after cracking; \"about 20 minutes to reset\" (same article)"
+ ],
+ "category": "27",
+ "proven_by": "Zack D. Films: Why Your Knuckles Crack 😨 (24,933,649 views) https://www.youtube.com/watch?v=Zj9lc7Yz8YU; also FactoHolic 'Why Do Knuckles Crack 😱' (78.7M) and Vox (67.8M). Script, visuals and title are Zorbly's own.",
+ "recipe": "Zorbly's 'Why/How + your' question title (lesson 2026-11-23) on a 25-79M-view proven subject; one-person experiment as the spine (open loop at 0 s, verdict at 77%), finished two-hand chart at frame 0, comment question loops to frame 0",
+ "voice": "bm_george (speed 1.08)"
+}

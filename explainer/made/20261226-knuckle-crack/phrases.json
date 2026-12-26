@@ -1,0 +1,728 @@
+[
+ {
+  "s": 0.25,
+  "e": 4.75,
+  "text": "Crack your knuckles? One doctor bet his left hand on it. For sixty years.",
+  "words": [
+   [
+    "crack",
+    0.25
+   ],
+   [
+    "your",
+    0.64
+   ],
+   [
+    "knuckles",
+    0.96
+   ],
+   [
+    "one",
+    1.59
+   ],
+   [
+    "doctor",
+    1.83
+   ],
+   [
+    "bet",
+    2.3
+   ],
+   [
+    "his",
+    2.54
+   ],
+   [
+    "left",
+    2.78
+   ],
+   [
+    "hand",
+    3.09
+   ],
+   [
+    "on",
+    3.41
+   ],
+   [
+    "it",
+    3.56
+   ],
+   [
+    "for",
+    3.72
+   ],
+   [
+    "sixty",
+    3.96
+   ],
+   [
+    "years",
+    4.35
+   ]
+  ]
+ },
+ {
+  "s": 5.11,
+  "e": 7.45,
+  "text": "His mom swore it would give him arthritis.",
+  "words": [
+   [
+    "his",
+    5.11
+   ],
+   [
+    "mom",
+    5.32
+   ],
+   [
+    "swore",
+    5.53
+   ],
+   [
+    "it",
+    5.87
+   ],
+   [
+    "would",
+    6.01
+   ],
+   [
+    "give",
+    6.35
+   ],
+   [
+    "him",
+    6.63
+   ],
+   [
+    "arthritis",
+    6.83
+   ]
+  ]
+ },
+ {
+  "s": 7.6,
+  "e": 10.26,
+  "text": "So Donald Unger tested it on himself.",
+  "words": [
+   [
+    "so",
+    7.6
+   ],
+   [
+    "donald",
+    7.78
+   ],
+   [
+    "unger",
+    8.31
+   ],
+   [
+    "tested",
+    8.75
+   ],
+   [
+    "it",
+    9.28
+   ],
+   [
+    "on",
+    9.46
+   ],
+   [
+    "himself",
+    9.64
+   ]
+  ]
+ },
+ {
+  "s": 10.56,
+  "e": 12.93,
+  "text": "Left hand: cracked at least twice a day.",
+  "words": [
+   [
+    "left",
+    10.56
+   ],
+   [
+    "hand",
+    10.86
+   ],
+   [
+    "cracked",
+    11.17
+   ],
+   [
+    "at",
+    11.71
+   ],
+   [
+    "least",
+    11.86
+   ],
+   [
+    "twice",
+    12.24
+   ],
+   [
+    "a",
+    12.63
+   ],
+   [
+    "day",
+    12.7
+   ]
+  ]
+ },
+ {
+  "s": 13.18,
+  "e": 15.39,
+  "text": "Right hand: never cracked. The control.",
+  "words": [
+   [
+    "right",
+    13.18
+   ],
+   [
+    "hand",
+    13.54
+   ],
+   [
+    "never",
+    13.82
+   ],
+   [
+    "cracked",
+    14.18
+   ],
+   [
+    "the",
+    14.68
+   ],
+   [
+    "control",
+    14.89
+   ]
+  ]
+ },
+ {
+  "s": 15.52,
+  "e": 18.94,
+  "text": "He counted at least thirty-six thousand five hundred cracks.",
+  "words": [
+   [
+    "he",
+    15.52
+   ],
+   [
+    "counted",
+    15.66
+   ],
+   [
+    "at",
+    16.14
+   ],
+   [
+    "least",
+    16.28
+   ],
+   [
+    "thirtysix",
+    16.62
+   ],
+   [
+    "thousand",
+    17.23
+   ],
+   [
+    "five",
+    17.78
+   ],
+   [
+    "hundred",
+    18.05
+   ],
+   [
+    "cracks",
+    18.53
+   ]
+  ]
+ },
+ {
+  "s": 19.08,
+  "e": 20.6,
+  "text": "So what is that pop?",
+  "words": [
+   [
+    "so",
+    19.08
+   ],
+   [
+    "what",
+    19.28
+   ],
+   [
+    "is",
+    19.68
+   ],
+   [
+    "that",
+    19.89
+   ],
+   [
+    "pop",
+    20.29
+   ]
+  ]
+ },
+ {
+  "s": 21.14,
+  "e": 24.21,
+  "text": "Each knuckle sits in a pouch of slippery fluid.",
+  "words": [
+   [
+    "each",
+    21.14
+   ],
+   [
+    "knuckle",
+    21.46
+   ],
+   [
+    "sits",
+    22.03
+   ],
+   [
+    "in",
+    22.35
+   ],
+   [
+    "a",
+    22.51
+   ],
+   [
+    "pouch",
+    22.59
+   ],
+   [
+    "of",
+    23.0
+   ],
+   [
+    "slippery",
+    23.16
+   ],
+   [
+    "fluid",
+    23.81
+   ]
+  ]
+ },
+ {
+  "s": 24.42,
+  "e": 27.29,
+  "text": "Pull the bones apart, and the pressure drops.",
+  "words": [
+   [
+    "pull",
+    24.42
+   ],
+   [
+    "the",
+    24.74
+   ],
+   [
+    "bones",
+    24.98
+   ],
+   [
+    "apart",
+    25.38
+   ],
+   [
+    "and",
+    25.78
+   ],
+   [
+    "the",
+    26.02
+   ],
+   [
+    "pressure",
+    26.26
+   ],
+   [
+    "drops",
+    26.9
+   ]
+  ]
+ },
+ {
+  "s": 28.23,
+  "e": 31.69,
+  "text": "A gas bubble opens in under a third of a second.",
+  "words": [
+   [
+    "a",
+    28.23
+   ],
+   [
+    "gas",
+    28.33
+   ],
+   [
+    "bubble",
+    28.61
+   ],
+   [
+    "opens",
+    29.17
+   ],
+   [
+    "in",
+    29.63
+   ],
+   [
+    "under",
+    29.82
+   ],
+   [
+    "a",
+    30.29
+   ],
+   [
+    "third",
+    30.38
+   ],
+   [
+    "of",
+    30.85
+   ],
+   [
+    "a",
+    31.04
+   ],
+   [
+    "second",
+    31.13
+   ]
+  ]
+ },
+ {
+  "s": 32.0,
+  "e": 35.21,
+  "text": "Scientists argued about that sound for decades.",
+  "words": [
+   [
+    "scientists",
+    32.0
+   ],
+   [
+    "argued",
+    32.8
+   ],
+   [
+    "about",
+    33.28
+   ],
+   [
+    "that",
+    33.68
+   ],
+   [
+    "sound",
+    34.01
+   ],
+   [
+    "for",
+    34.41
+   ],
+   [
+    "decades",
+    34.65
+   ]
+  ]
+ },
+ {
+  "s": 35.55,
+  "e": 36.9,
+  "text": "Opening? Or popping?",
+  "words": [
+   [
+    "opening",
+    35.55
+   ],
+   [
+    "or",
+    36.14
+   ],
+   [
+    "popping",
+    36.31
+   ]
+  ]
+ },
+ {
+  "s": 37.43,
+  "e": 43.61,
+  "text": "A 2015 MRI saw it opening. Newer math says the pop is a partial collapse.",
+  "words": [
+   [
+    "a",
+    37.43
+   ],
+   [
+    "2015",
+    37.54
+   ],
+   [
+    "mri",
+    37.97
+   ],
+   [
+    "saw",
+    38.29
+   ],
+   [
+    "it",
+    38.62
+   ],
+   [
+    "opening",
+    38.84
+   ],
+   [
+    "newer",
+    39.6
+   ],
+   [
+    "math",
+    40.14
+   ],
+   [
+    "says",
+    40.57
+   ],
+   [
+    "the",
+    41.0
+   ],
+   [
+    "pop",
+    41.33
+   ],
+   [
+    "is",
+    41.65
+   ],
+   [
+    "a",
+    41.87
+   ],
+   [
+    "partial",
+    41.98
+   ],
+   [
+    "collapse",
+    42.74
+   ]
+  ]
+ },
+ {
+  "s": 43.79,
+  "e": 45.68,
+  "text": "So after sixty years?",
+  "words": [
+   [
+    "so",
+    43.79
+   ],
+   [
+    "after",
+    44.01
+   ],
+   [
+    "sixty",
+    44.57
+   ],
+   [
+    "years",
+    45.12
+   ]
+  ]
+ },
+ {
+  "s": 46.61,
+  "e": 48.96,
+  "text": "No arthritis. In either hand.",
+  "words": [
+   [
+    "no",
+    46.61
+   ],
+   [
+    "arthritis",
+    46.81
+   ],
+   [
+    "in",
+    47.73
+   ],
+   [
+    "either",
+    47.94
+   ],
+   [
+    "hand",
+    48.55
+   ]
+  ]
+ },
+ {
+  "s": 49.4,
+  "e": 51.73,
+  "text": "He won an Ig Nobel Prize for it.",
+  "words": [
+   [
+    "he",
+    49.4
+   ],
+   [
+    "won",
+    49.6
+   ],
+   [
+    "an",
+    49.89
+   ],
+   [
+    "ig",
+    50.08
+   ],
+   [
+    "nobel",
+    50.27
+   ],
+   [
+    "prize",
+    50.76
+   ],
+   [
+    "for",
+    51.24
+   ],
+   [
+    "it",
+    51.53
+   ]
+  ]
+ },
+ {
+  "s": 51.88,
+  "e": 56.95,
+  "text": "Oh, and that bubble lingers. A knuckle needs about twenty minutes before it'll crack again.",
+  "words": [
+   [
+    "oh",
+    51.88
+   ],
+   [
+    "and",
+    52.02
+   ],
+   [
+    "that",
+    52.23
+   ],
+   [
+    "bubble",
+    52.51
+   ],
+   [
+    "lingers",
+    52.92
+   ],
+   [
+    "a",
+    53.41
+   ],
+   [
+    "knuckle",
+    53.48
+   ],
+   [
+    "needs",
+    53.96
+   ],
+   [
+    "about",
+    54.31
+   ],
+   [
+    "twenty",
+    54.66
+   ],
+   [
+    "minutes",
+    55.07
+   ],
+   [
+    "before",
+    55.56
+   ],
+   [
+    "itll",
+    55.98
+   ],
+   [
+    "crack",
+    56.26
+   ],
+   [
+    "again",
+    56.6
+   ]
+  ]
+ },
+ {
+  "s": 57.14,
+  "e": 59.53,
+  "text": "So be honest. Which hand do you crack?",
+  "words": [
+   [
+    "so",
+    57.14
+   ],
+   [
+    "be",
+    57.3
+   ],
+   [
+    "honest",
+    57.47
+   ],
+   [
+    "which",
+    57.96
+   ],
+   [
+    "hand",
+    58.37
+   ],
+   [
+    "do",
+    58.7
+   ],
+   [
+    "you",
+    58.87
+   ],
+   [
+    "crack",
+    59.11
+   ]
+  ]
+ }
+]
