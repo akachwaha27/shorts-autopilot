@@ -4429,12 +4429,12 @@
         "format": "animated",
         "style": "Stickman Wordless Comedy"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261225-stickman-ketchup-bottle",
       "redos": 0,
-      "updated": "2026-12-26T00:33:34.048704+00:00",
+      "updated": "2026-12-26T06:38:55.419183+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
       ],
@@ -4449,7 +4449,99 @@
         "name": "2026-12-26-101-thumb.jpg"
       },
       "srt": null,
-      "tg_msg": 1703
+      "tg_msg": 1703,
+      "approved_by": "auto",
+      "description_full": "When the ketchup won't come out: shake it, slap it, poke it with a fork, spin it, hug it... one perfect drop, then the whole bottle at once.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Meatball Parade\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). BounceYoFrankie (c) Blender Foundation | apricot.blender.org, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ (level-shaped). Sound effects: Kenney, OwlishMedia, rubberduck, bart, Aeva, EZduzziteh, artisticdude, Venn Stone (CC0).\n\n#shorts #stickman #ketchup #relatable\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #stickman #ketchup #relatable\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/AgPfzCG6pK0",
+          "private"
+        ],
+        "Instagram": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "Facebook": [
+          null,
+          "waits until public on YouTube"
+        ],
+        "TikTok": [
+          null,
+          "skipped (not configured)"
+        ]
+      },
+      "uploaded_at": "2026-12-26T06:38:55.419194+00:00",
+      "slot": "2026-12-29T00:15:00+00:00"
+    },
+    "2026-12-26-102": {
+      "topic": {
+        "title": "How do tardigrades survive space? (FOTON-M3 / TARDIS, Sept 2007: dried tardigrades exposed outside the capsule ~270 km up for 10 days; most survived vacuum + cosmic rays, most of those also hit by unfiltered solar UV died (Jonsson et al. 2008 via National Geographic, ESA); tun: legs retracted, body dries, sugars such as trehalose and proteins vitrify; Antarctic moss collected Nov 1983, stored at -20\u00b0C, thawed May 2014: two adults + one egg revived (Tsujimoto et al. 2016, ScienceDaily); active R. varieornatus: 1 h at 37.1\u00b0C killed 50% (Neves et al. 2020, Sci. Rep., via Eos), sample from a roof gutter in Denmark)",
+        "format": "animated",
+        "angle": "Flat-Vector Science (orbit-and-moss palette: ink-navy space, slate-blue and sage Earth, oat-and-umber water bear, moss greens, lab bone-white, ochre and brick accents; flat shapes with one hard shade crescent; no neon)"
+      },
+      "package": {
+        "title": "How Did Tardigrades Survive 10 Days in Space? \ud83d\ude80",
+        "description": "How do tardigrades (water bears) survive space? In 2007 dried tardigrades rode outside a spacecraft for 10 days, yet one hour at 37\u00b0C killed half of awake ones in a lab.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #tardigrade #animals #science\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#tardigrade",
+          "#animals",
+          "#science"
+        ],
+        "tags": [
+          "tardigrade",
+          "water bear",
+          "tardigrades in space",
+          "toughest animal",
+          "tun state",
+          "cryptobiosis",
+          "foton m3",
+          "dsup protein",
+          "animal facts",
+          "science facts",
+          "weird animals",
+          "space survival",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Would you dry up like a water bear to wake up 30 years from now? Yes or no? \ud83d\udc3b\ud83d\udc47",
+        "thumbnail_text": "NO SPACESUIT",
+        "hook_text": "In open space, you'd black out in seconds. This tiny animal lasted ten days. But a warm bath can kill it.",
+        "primary_keyword": "",
+        "script": "In open space, you'd black out in seconds. This tiny animal lasted ten days. But a warm bath can kill it. It's a tardigrade. About half a millimetre long. It lives in moss, maybe on your roof. In 2007, dried water bears rode into orbit, outside a spacecraft. Freezing vacuum. Cosmic rays. Most of the ones shaded from sunlight woke up fine. How? They pull in their legs and curl into a dry little barrel, called a tun. They lose almost all their water. Sugars and proteins set inside, like glass. Two that sat frozen in Antarctic moss for thirty years woke up too. So, unkillable? Nope. But awake, one kind can't handle heat. One hour at thirty-seven degrees, your body temperature, killed half of them. Space vacuum? Fine. A warm bath? Half dead in an hour. Would you dry up like that, to wake up in 2056?",
+        "key_facts": [
+          "FOTON-M3 TARDIS experiment 2007: dried tardigrades spent 10 days in low Earth orbit ~270 km up, outside the capsule (National Geographic; ESA)",
+          "Most survived vacuum and cosmic radiation and laid viable eggs; most of those also exposed to unshielded solar UV died (National Geographic)",
+          "Tun state: they dry out, retract legs and replace most body water with sugar (trehalose) (National Geographic)",
+          "Tardigrades in Antarctic moss collected Nov 1983, frozen at -20\u00b0C, thawed 2014: two individuals and an egg revived (ScienceDaily 2016)",
+          "Active R. varieornatus: 1-hour exposure at 37.1\u00b0C killed 50% (Neves et al. 2020, via Eos); sample from a roof gutter in Denmark",
+          "Typical tardigrades are ~0.3-0.5 mm long"
+        ],
+        "voice": "af_heart",
+        "format": "animated",
+        "style": "Flat-Vector Science (orbit-and-moss palette: ink-navy space, slate-blue and sage Earth, oat-and-umber water bear, moss greens, lab bone-white, ochre and brick accents; flat shapes with one hard shade crescent; no neon)"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261225-tardigrade-space",
+      "redos": 0,
+      "updated": "2026-12-26T06:37:16.954579+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Flat-Vector Science (orbit-and-moss palette: ink-navy space, slate-blue and sage Earth, oat-and-umber water bear, moss greens, lab bone-white, ochre and brick accents; flat shapes with one hard shade crescent; no neon) style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-26",
+        "name": "2026-12-26-102.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-26",
+        "name": "2026-12-26-102-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:04,860\nIn open space, you'd black out in seconds. This tiny animal lasted ten days.\n\n2\n00:00:05,040 --> 00:00:06,450\nBut a warm bath can kill it.\n\n3\n00:00:06,660 --> 00:00:09,270\nIt's a tardigrade. About half a millimetre long.\n\n4\n00:00:09,500 --> 00:00:11,470\nIt lives in moss, maybe on your roof.\n\n5\n00:00:11,610 --> 00:00:16,590\nIn 2007, dried water bears rode into orbit, outside a spacecraft.\n\n6\n00:00:16,970 --> 00:00:19,290\nFreezing vacuum. Cosmic rays.\n\n7\n00:00:20,100 --> 00:00:23,510\nMost of the ones shaded from sunlight woke up fine. How?\n\n8\n00:00:24,120 --> 00:00:27,940\nThey pull in their legs and curl into a dry little barrel, called a tun.\n\n9\n00:00:28,440 --> 00:00:32,890\nThey lose almost all their water. Sugars and proteins set inside, like glass.\n\n10\n00:00:33,070 --> 00:00:37,340\nTwo that sat frozen in Antarctic moss for thirty years woke up too.\n\n11\n00:00:37,470 --> 00:00:39,380\nSo, unkillable? Nope.\n\n12\n00:00:39,550 --> 00:00:41,750\nBut awake, one kind can't handle heat.\n\n13\n00:00:42,440 --> 00:00:46,780\nOne hour at thirty-seven degrees, your body temperature, killed half of them.\n\n14\n00:00:47,690 --> 00:00:51,060\nSpace vacuum? Fine. A warm bath? Half dead in an hour.\n\n15\n00:00:51,310 --> 00:00:54,780\nWould you dry up like that, to wake up in 2056?\n\n",
+      "tg_msg": 1709
     }
   },
   "history": [
@@ -4815,7 +4907,8 @@
     "drop/20261225-beaver-teeth": "2026-12-25-102",
     "drop/20261225-titanic": "2026-12-25-103",
     "drop/20261225-balloon-escape": "2026-12-25-104",
-    "drop/20261225-stickman-ketchup-bottle": "2026-12-26-101"
+    "drop/20261225-stickman-ketchup-bottle": "2026-12-26-101",
+    "drop/20261225-tardigrade-space": "2026-12-26-102"
   },
   "refs_day": "2026-12-26",
   "carousel_day": "2026-12-25",
@@ -4860,7 +4953,11 @@
     "2026-10-26-108": {},
     "2026-10-12-2-1": {},
     "2026-10-26-104": {},
-    "2026-10-28-101": {}
+    "2026-10-28-101": {},
+    "2026-11-24-101": {
+      "Instagram": 1,
+      "Facebook": 1
+    }
   },
   "xpost_archive": {
     "2026-11-18-101": "2026-12-08T03:38:47.815858+00:00",
@@ -4966,8 +5063,9 @@
       "14:30"
     ],
     "2026-12-26": [
-      "00:00"
+      "00:00",
+      "06:30"
     ]
   },
-  "xpost_backlog_last": "2026-12-26T00:38:10.838752+00:00"
+  "xpost_backlog_last": "2026-12-26T06:38:51.050004+00:00"
 }
