@@ -5112,5 +5112,31 @@
   "drop": "drop/20261226-knuckle-crack",
   "sheet_id": "S171",
   "engine": "canvas harness + Lemo-Opuscar dataviz engine (MIT)"
+ },
+ {
+  "date": "2026-12-26",
+  "id": "20261226-eiffel-sold",
+  "kind": "short",
+  "style": "Claymation Set (Paris 1925 dusk palette: slate blue-grey sky, rose-grey stone, umber, ochre, muted brick, deep hotel green; serious-ish clay faces; no neon)",
+  "style_sample": null,
+  "title": "How Did 1 Man Sell the Eiffel Tower? 🗼",
+  "topic": "Victor Lustig sells the Eiffel Tower for scrap (1925), the bribe that convinced Andre Poisson, second try reported, US, Alcatraz for counterfeiting",
+  "seconds": 52.2,
+  "words": 150,
+  "voice": "am_fenrir (Kokoro natural mode); last short was bm_george",
+  "proven_by": "MagnatesMedia: The Scammer Who Sold The Eiffel Tower (Twice) (1,371,530 views) https://www.youtube.com/watch?v=Fe2iQ1f-IYE. Script, visuals and title are Zorbly's own.",
+  "recipe": "'How Did 1 ...?' question title (title.py 100) on a 1.37M-view proven story; impossible-claim hook + the buyer's silence as a second loop; story bank used up, so a fresh proven crime story",
+  "retention_plan": "open loop at 0 s (sold a tower that wasn't his; why did the buyer stay silent?) closed at 38-40 s (too embarrassed); mid-point reward 30.2-31.7 s (the bribe convinced him: 1 s music silence, punch-in, check slap, rays); 20 scenes, a new picture every ~1-2.5 s; finish reward: Alcatraz bars then back to the hook staging with the FAKE stamp for the loop",
+  "first_frame": "Clay Eiffel Tower with a hanging SOLD tag, the con man in a top hat holding up a DEED beside it, 'NOT FOR SALE' in pressed clay letters at full size, clouds drifting, tag swinging",
+  "hook": "In 1925, a man sold the Eiffel Tower. It wasn't his.",
+  "hook_score": 41,
+  "title_score": 100,
+  "qc": "QC PASS (short, 52.2s) -15.9 LUFS, -3.3 dBTP, frozen 0.0%",
+  "loudness": "-15.9 LUFS integrated, -3.3 dBTP; 10 s windows within 1.0 dB (measured, not heard)",
+  "review": "3 passes: picture (9 fixes: hook framing, cropped deed, hidden tag, label collisions, ship scale, brows), story agent (12 notes, 10 fixed + script re-voiced: names instead of 'he', Alcatraz for counterfeiting, TRY 2 tag, hedged/plain verbs, captions from 0.25 s, NOT FOR SALE hook text, Lustig behind bars, neutral escape face), final file pass clean (girder slam lifted +7 dB)",
+  "sound": "kit clay foley + Kenney CC0 recordings + 'Investigations' Kevin MacLeod CC BY 4.0; see made/20261226-eiffel-sold/sound.md",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20261226-eiffel-sold",
+  "engine": "canvas harness + clay engine from made/20261213-moldy-bread"
  }
 ]

@@ -1,0 +1,742 @@
+[
+ {
+  "s": 0.25,
+  "e": 4.86,
+  "text": "In 1925, a man sold the Eiffel Tower. It wasn't his.",
+  "words": [
+   [
+    "in",
+    0.25
+   ],
+   [
+    "1925",
+    0.49
+   ],
+   [
+    "a",
+    0.98
+   ],
+   [
+    "man",
+    1.1
+   ],
+   [
+    "sold",
+    1.46
+   ],
+   [
+    "the",
+    1.95
+   ],
+   [
+    "eiffel",
+    2.31
+   ],
+   [
+    "tower",
+    3.04
+   ],
+   [
+    "it",
+    3.65
+   ],
+   [
+    "wasnt",
+    3.89
+   ],
+   [
+    "his",
+    4.5
+   ]
+  ]
+ },
+ {
+  "s": 4.94,
+  "e": 6.57,
+  "text": "And the buyer never told the police.",
+  "words": [
+   [
+    "and",
+    4.94
+   ],
+   [
+    "the",
+    5.11
+   ],
+   [
+    "buyer",
+    5.28
+   ],
+   [
+    "never",
+    5.56
+   ],
+   [
+    "told",
+    5.84
+   ],
+   [
+    "the",
+    6.06
+   ],
+   [
+    "police",
+    6.23
+   ]
+  ]
+ },
+ {
+  "s": 6.76,
+  "e": 11.37,
+  "text": "The con man, Victor Lustig, had read that the tower needed costly repairs.",
+  "words": [
+   [
+    "the",
+    6.76
+   ],
+   [
+    "con",
+    7.0
+   ],
+   [
+    "man",
+    7.23
+   ],
+   [
+    "victor",
+    7.47
+   ],
+   [
+    "lustig",
+    7.93
+   ],
+   [
+    "had",
+    8.4
+   ],
+   [
+    "read",
+    8.64
+   ],
+   [
+    "that",
+    8.95
+   ],
+   [
+    "the",
+    9.26
+   ],
+   [
+    "tower",
+    9.5
+   ],
+   [
+    "needed",
+    9.89
+   ],
+   [
+    "costly",
+    10.36
+   ],
+   [
+    "repairs",
+    10.83
+   ]
+  ]
+ },
+ {
+  "s": 11.49,
+  "e": 13.35,
+  "text": "So he posed as a government official,",
+  "words": [
+   [
+    "so",
+    11.49
+   ],
+   [
+    "he",
+    11.61
+   ],
+   [
+    "posed",
+    11.73
+   ],
+   [
+    "as",
+    12.04
+   ],
+   [
+    "a",
+    12.17
+   ],
+   [
+    "government",
+    12.23
+   ],
+   [
+    "official",
+    12.85
+   ]
+  ]
+ },
+ {
+  "s": 13.56,
+  "e": 16.23,
+  "text": "and invited scrap dealers to a fancy hotel.",
+  "words": [
+   [
+    "and",
+    13.56
+   ],
+   [
+    "invited",
+    13.79
+   ],
+   [
+    "scrap",
+    14.32
+   ],
+   [
+    "dealers",
+    14.7
+   ],
+   [
+    "to",
+    15.23
+   ],
+   [
+    "a",
+    15.39
+   ],
+   [
+    "fancy",
+    15.46
+   ],
+   [
+    "hotel",
+    15.84
+   ]
+  ]
+ },
+ {
+  "s": 16.44,
+  "e": 19.47,
+  "text": "Quietly, he said Paris was selling the tower for scrap.",
+  "words": [
+   [
+    "quietly",
+    16.44
+   ],
+   [
+    "he",
+    16.92
+   ],
+   [
+    "said",
+    17.06
+   ],
+   [
+    "paris",
+    17.33
+   ],
+   [
+    "was",
+    17.68
+   ],
+   [
+    "selling",
+    17.88
+   ],
+   [
+    "the",
+    18.36
+   ],
+   [
+    "tower",
+    18.57
+   ],
+   [
+    "for",
+    18.92
+   ],
+   [
+    "scrap",
+    19.12
+   ]
+  ]
+ },
+ {
+  "s": 19.83,
+  "e": 21.59,
+  "text": "About seven thousand tons of iron.",
+  "words": [
+   [
+    "about",
+    19.83
+   ],
+   [
+    "seven",
+    20.15
+   ],
+   [
+    "thousand",
+    20.46
+   ],
+   [
+    "tons",
+    20.96
+   ],
+   [
+    "of",
+    21.22
+   ],
+   [
+    "iron",
+    21.34
+   ]
+  ]
+ },
+ {
+  "s": 22.02,
+  "e": 24.14,
+  "text": "One dealer, Andr\u00e9 Poisson, took the bait.",
+  "words": [
+   [
+    "one",
+    22.02
+   ],
+   [
+    "dealer",
+    22.22
+   ],
+   [
+    "andr\u00e9",
+    22.62
+   ],
+   [
+    "poisson",
+    22.95
+   ],
+   [
+    "took",
+    23.41
+   ],
+   [
+    "the",
+    23.67
+   ],
+   [
+    "bait",
+    23.87
+   ]
+  ]
+ },
+ {
+  "s": 24.64,
+  "e": 26.18,
+  "text": "Lustig did something strange.",
+  "words": [
+   [
+    "lustig",
+    24.64
+   ],
+   [
+    "did",
+    25.01
+   ],
+   [
+    "something",
+    25.2
+   ],
+   [
+    "strange",
+    25.75
+   ]
+  ]
+ },
+ {
+  "s": 26.37,
+  "e": 27.44,
+  "text": "He asked for a bribe.",
+  "words": [
+   [
+    "he",
+    26.37
+   ],
+   [
+    "asked",
+    26.5
+   ],
+   [
+    "for",
+    26.84
+   ],
+   [
+    "a",
+    27.04
+   ],
+   [
+    "bribe",
+    27.11
+   ]
+  ]
+ },
+ {
+  "s": 27.77,
+  "e": 29.33,
+  "text": "Officials earn so little, he said.",
+  "words": [
+   [
+    "officials",
+    27.77
+   ],
+   [
+    "earn",
+    28.29
+   ],
+   [
+    "so",
+    28.52
+   ],
+   [
+    "little",
+    28.64
+   ],
+   [
+    "he",
+    28.98
+   ],
+   [
+    "said",
+    29.1
+   ]
+  ]
+ },
+ {
+  "s": 30.2,
+  "e": 31.73,
+  "text": "And that's what convinced Poisson.",
+  "words": [
+   [
+    "and",
+    30.2
+   ],
+   [
+    "thats",
+    30.37
+   ],
+   [
+    "what",
+    30.64
+   ],
+   [
+    "convinced",
+    30.86
+   ],
+   [
+    "poisson",
+    31.35
+   ]
+  ]
+ },
+ {
+  "s": 32.02,
+  "e": 34.11,
+  "text": "A crooked official seemed like a real one.",
+  "words": [
+   [
+    "a",
+    32.02
+   ],
+   [
+    "crooked",
+    32.09
+   ],
+   [
+    "official",
+    32.52
+   ],
+   [
+    "seemed",
+    33.01
+   ],
+   [
+    "like",
+    33.37
+   ],
+   [
+    "a",
+    33.62
+   ],
+   [
+    "real",
+    33.68
+   ],
+   [
+    "one",
+    33.93
+   ]
+  ]
+ },
+ {
+  "s": 34.29,
+  "e": 35.94,
+  "text": "So Poisson paid, bribe and all.",
+  "words": [
+   [
+    "so",
+    34.29
+   ],
+   [
+    "poisson",
+    34.43
+   ],
+   [
+    "paid",
+    34.91
+   ],
+   [
+    "bribe",
+    35.19
+   ],
+   [
+    "and",
+    35.53
+   ],
+   [
+    "all",
+    35.74
+   ]
+  ]
+ },
+ {
+  "s": 36.21,
+  "e": 38.08,
+  "text": "Lustig left for Austria within the hour.",
+  "words": [
+   [
+    "lustig",
+    36.21
+   ],
+   [
+    "left",
+    36.55
+   ],
+   [
+    "for",
+    36.78
+   ],
+   [
+    "austria",
+    36.95
+   ],
+   [
+    "within",
+    37.35
+   ],
+   [
+    "the",
+    37.69
+   ],
+   [
+    "hour",
+    37.86
+   ]
+  ]
+ },
+ {
+  "s": 38.25,
+  "e": 40.16,
+  "text": "And Poisson? Too embarrassed to report it.",
+  "words": [
+   [
+    "and",
+    38.25
+   ],
+   [
+    "poisson",
+    38.41
+   ],
+   [
+    "too",
+    38.81
+   ],
+   [
+    "embarrassed",
+    38.98
+   ],
+   [
+    "to",
+    39.59
+   ],
+   [
+    "report",
+    39.71
+   ],
+   [
+    "it",
+    40.04
+   ]
+  ]
+ },
+ {
+  "s": 40.4,
+  "e": 42.25,
+  "text": "Later, Lustig came back and tried again.",
+  "words": [
+   [
+    "later",
+    40.4
+   ],
+   [
+    "lustig",
+    40.69
+   ],
+   [
+    "came",
+    41.04
+   ],
+   [
+    "back",
+    41.27
+   ],
+   [
+    "and",
+    41.5
+   ],
+   [
+    "tried",
+    41.67
+   ],
+   [
+    "again",
+    41.96
+   ]
+  ]
+ },
+ {
+  "s": 42.42,
+  "e": 44.15,
+  "text": "This time, the police were tipped off.",
+  "words": [
+   [
+    "this",
+    42.42
+   ],
+   [
+    "time",
+    42.65
+   ],
+   [
+    "the",
+    42.88
+   ],
+   [
+    "police",
+    43.05
+   ],
+   [
+    "were",
+    43.4
+   ],
+   [
+    "tipped",
+    43.63
+   ],
+   [
+    "off",
+    43.97
+   ]
+  ]
+ },
+ {
+  "s": 44.82,
+  "e": 48.67,
+  "text": "He fled to America, and was later jailed in Alcatraz, for counterfeiting.",
+  "words": [
+   [
+    "he",
+    44.82
+   ],
+   [
+    "fled",
+    44.95
+   ],
+   [
+    "to",
+    45.21
+   ],
+   [
+    "america",
+    45.34
+   ],
+   [
+    "and",
+    45.8
+   ],
+   [
+    "was",
+    46.0
+   ],
+   [
+    "later",
+    46.19
+   ],
+   [
+    "jailed",
+    46.52
+   ],
+   [
+    "in",
+    46.91
+   ],
+   [
+    "alcatraz",
+    47.04
+   ],
+   [
+    "for",
+    47.56
+   ],
+   [
+    "counterfeiting",
+    47.76
+   ]
+  ]
+ },
+ {
+  "s": 49.59,
+  "e": 51.2,
+  "text": "Would you have bought the Eiffel Tower?",
+  "words": [
+   [
+    "would",
+    49.59
+   ],
+   [
+    "you",
+    49.84
+   ],
+   [
+    "have",
+    49.99
+   ],
+   [
+    "bought",
+    50.2
+   ],
+   [
+    "the",
+    50.5
+   ],
+   [
+    "eiffel",
+    50.65
+   ],
+   [
+    "tower",
+    50.95
+   ]
+  ]
+ }
+]

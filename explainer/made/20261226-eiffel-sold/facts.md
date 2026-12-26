@@ -1,0 +1,12 @@
+# Facts (Victor Lustig sells the Eiffel Tower, 1925)
+- By 1925 Lustig set his sights on the tower after reading a newspaper story about its upkeep/repair costs; it was built in 1889 and was past its projected lifespan. (Smithsonian, "The Smoothest Con Man That Ever Lived" https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/)
+- He posed as Deputy Director (Deputy Director-General) of the Ministere de Postes et Telegraphes, sent letters on fake/forged stationery to Paris scrap dealers. (Smithsonian; Wikipedia https://en.wikipedia.org/wiki/Victor_Lustig)
+- Met the dealers at an expensive hotel (Smithsonian: Hotel de Crillon; Mental Floss: "five most prominent scrap iron dealers", "suite of a fancy hotel"). Number of dealers varies by source (5 or 6) - script says only "scrap dealers".
+- Pitch: the city would sell the tower for scrap, "7,000 tons of metal" (Smithsonian); Eiffel Tower official site says 7,300 tons of iron (https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower). Script: "About seven thousand tons of iron."
+- Asked the dealers for discretion (public outcry). Mark: Andre Poisson.
+- Lustig convinced Poisson he was a corrupt official whose salary couldn't support his lifestyle; Poisson understood he was being asked for a bribe and paid it (Wikipedia, Mental Floss https://www.mentalfloss.com/crime/smooth-operator-how-victor-lustig-sold-eiffel-tower). The bribe request is what convinced him the official was genuine (standard telling).
+- Poisson paid the bribe plus the payment (amounts disputed: ~70,000 francs per Wikipedia; Smithsonian gives dollars). Script gives no amount.
+- Lustig left for Austria "in less than an hour" (Smithsonian). Poisson did not report it, too embarrassed (Smithsonian, toureiffel.paris).
+- He came back and tried the scheme again; this time a dealer/the mark went to the police and Lustig fled to the United States (Mental Floss; Wikipedia; Smithsonian says he suspected a dealer had alerted police).
+- In the US: counterfeiting; arrested 1935; sentenced to 20 years in Alcatraz; died 1947 (Smithsonian; toureiffel.paris).
+- Proven: MagnatesMedia "The Scammer Who Sold The Eiffel Tower (Twice)" 1,371,530 views https://www.youtube.com/watch?v=Fe2iQ1f-IYE
