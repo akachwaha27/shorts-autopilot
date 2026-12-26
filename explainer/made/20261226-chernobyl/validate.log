@@ -1,0 +1,16 @@
+VALIDATE PASS (long, 1361.8s)
+  pass decode
+  pass length 20-25 min  (22.70 min)
+  pass 1920x1080  (1920x1080)
+  pass audio as long as video  (video 1361.83s audio 1361.77s)
+  pass loudness -17..-14 LUFS  (-15.9 LUFS)
+  pass true peak <= -1 dBTP  (-2.2 dBTP)
+  pass qc.py  (QC PASS (long, 1361.8s))
+  pass meta fields
+  pass title <= 60 chars  (30: How 1 Button Blew Up Chernobyl)
+  pass 3-6 source URLs  (6)
+  pass hashtags  (#chernobyl #history #documentary)
+  pass description chapters  (8 chapters, first 0s)
+  pass chapters match meta  (meta 8 / description 8)
+  pass thumbnail >= 1280x720  (1280x720)
+END

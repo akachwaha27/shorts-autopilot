@@ -5024,5 +5024,67 @@
   "storyboard": "none (unattended run)",
   "sheet_id": "",
   "drop": "drop/20261225-tardigrade-space"
+ },
+ {
+  "date": "2026-12-26",
+  "id": "20261226-chernobyl",
+  "kind": "long",
+  "style": "Soviet Screenprint (1980s poster look, our own code: flat matte inks on bone paper, printed-line shade, brick red / petrol / ochre)",
+  "topic": "Chernobyl, 1983-2000, framed by the AZ-5 stop button that helped blow the reactor up and was used again on 15 December 2000; a chain of seven human links: the secret (rod effect seen in Dec 1983), the signature, the phone call, keeping going, the button, the wrong number (3.6), the silence; Toptunov (25, two months in the job), Khodemchuk, Pravyk, Vorobyov, the Pripyat wedding, Cliff Robinson's shoe, Ananenko/Bespalov/Baranov, 3,828 men on the roof, the 1992 report",
+  "title": "How 1 Button Blew Up Chernobyl",
+  "seconds": 1361.8,
+  "words": 3691,
+  "proven_by": "Dhruv Rathee: Chernobyl Nuclear Disaster | Why it happened? (19,414,828 views, vidIQ Dec 26 2026) https://www.youtube.com/watch?v=t_cSk9tQQkk ; also Kyle Hill: The Elephant's Foot - Corpse of Chernobyl (20,015,703 views) https://www.youtube.com/watch?v=hIWu8rbWLGo",
+  "recipe": "Proven-story documentary with our own frame: one object (the stop button) opens the film as a paradox and closes it 23 minutes later when the same command finally works; physics in three home objects (kettle, bicycle wheel, brake pedal); seven human links instead of a lecture; legends corrected as reveals (the 'divers' lived); title shape 'How 1 X Did Y' (title.py 100 with thumb DON'T PRESS)",
+  "chapters": [
+   [
+    0,
+    "The button that blew up a reactor"
+   ],
+   [
+    67.86,
+    "Chapter 1: The Stop Button"
+   ],
+   [
+    194.6,
+    "Chapter 2: The Phone Call"
+   ],
+   [
+    377.53,
+    "Chapter 3: Thirty Megawatts"
+   ],
+   [
+    556.77,
+    "Chapter 4: Three Point Six"
+   ],
+   [
+    760.33,
+    "Chapter 5: A Beautiful Saturday"
+   ],
+   [
+    945.2,
+    "Chapter 6: The People Who Went In"
+   ],
+   [
+    1147.57,
+    "Chapter 7: The Truth About the Button"
+   ]
+  ],
+  "qc": "QC PASS (long, 1361.8s): -15.9 LUFS, true peak -2.2 dBTP; chapters frozen 0.0-1.7%",
+  "validate": "VALIDATE PASS (long, 1361.8s)",
+  "loudness": "-15.9 LUFS / -2.2 dBTP, per-minute spread 0.7 dB (measured, not heard)",
+  "engine": "canvas harness; new kit made/20261226-chernobyl/kit_n.js + kit_p.js (633 scenes); ch2-7 written by 3 subagents from BRIEF.md",
+  "stickman_day": false,
+  "credits_used": 0,
+  "voice": "Kokoro bf_emma (speed 0.92), coin flip = female; last doc was bf_isabella; 11 short quoted lines in bm_lewis",
+  "music": "Kevin MacLeod library tracks (CC BY 4.0, credited) per emotion section, 1.2 s crossfades, planned silences, +2.5 dB swells; foley spotted from the drawn props plus 161 word-timed key actions; Geiger clicks wherever radiation specks are drawn (modelled)",
+  "title_score": "100 (title.py)",
+  "thumbnail_text": "DON'T PRESS",
+  "retention_plan": "t=0 finger on the stop button at 01:23, reactor blows up at 6 s; open loops: who knew?, seven links, the button used again; one link falls per chapter turn; peaks: number four (2:44), the phone rings, AZ-5 press + explosion (ch3), Vorobyov, 'No.', the pipe / forty seconds, the button in 2000 (22:15, last 3%); last-minute answer to the cold open",
+  "fact_check": "separate agent (factcheck.md, 18 web calls): 80 items (21 must, 21 should, 38 cuts), all applied before the final voicing; preflight_script PASS",
+  "review": "review.md: story agent before the full render (25 notes, 24 applied, film re-voiced); picture pass on 1,246 frames of final.mp4; sound pass measured (20 quiet clicks raised, clipping limiter replaced, 3 hits lowered); second story agent on the finished film (1 must + 7 nice, all applied); changed scenes re-checked",
+  "skipped_story": "The Black Death: no documentary at 10M+ (best 9.2M, vidIQ Dec 26 2026)",
+  "drop": "drop/20261226-chernobyl",
+  "storyboard": "none (unattended run)"
  }
 ]
