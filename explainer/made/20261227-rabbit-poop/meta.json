@@ -1,0 +1,53 @@
+{
+ "kind": "short",
+ "title": "Why Does Your Bunny Eat Its Own Poop? 🐰",
+ "description": "Why do rabbits eat their own poop? Your bunny makes two kinds, and the soft night droppings (cecotropes) carry more than twice the protein plus B vitamins, so it eats them to digest dinner a second time.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #rabbit #animals #science",
+ "hashtags": [
+  "#shorts",
+  "#rabbit",
+  "#animals",
+  "#science"
+ ],
+ "tags": [
+  "why do rabbits eat their poop",
+  "rabbit poop",
+  "cecotropes",
+  "cecotrophy",
+  "bunny facts",
+  "rabbit facts",
+  "pet rabbit",
+  "bunny",
+  "animal facts",
+  "weird animal facts",
+  "science facts",
+  "cecum",
+  "zorbly"
+ ],
+ "pinned_comment": "Would you eat dinner twice if it doubled the protein? Yes or no? 🐰👇",
+ "thumbnail_text": "HEALTH FOOD?!",
+ "style": "Flat-Vector Science (clover-and-burrow palette: dawn peach sky, clover and moss greens, warm agouti-brown rabbit with oat belly and pink ears, glossy olive cecotropes, tan hard pellets, straw and terracotta accents, a deep plum night; flat shapes with one hard shade crescent; no neon)",
+ "topic": "Why does your bunny eat its own poop? (cecotrophy: two kinds of droppings; hard pellets = coarse fibre >0.3 mm, left alone; fine particles <0.1 mm pushed back into the caecum and fermented by bacteria; soft mucus-coated cecotropes formed mostly early morning, eaten straight from the anus and swallowed without chewing; soft pellets ~29.5% protein vs ~13% for hard (dry matter), about half bacteria (FAO, The Rabbit: Husbandry, Health and Production, ch. 5); B12 synthesized at an estimated ~100x the daily need, 28-30% crude protein (House Rabbit Society); can become malnourished without them (SciShow; HRS))",
+ "script": "Your bunny eats its own poop. Stop it, and it could get sick. Rabbits make two kinds of poop. Hard, dry balls. Those, it ignores. And soft, shiny clusters, like tiny grapes. Those, it eats. Straight from its bottom. Why? Grass is tough. The coarse bits rush through and become the hard balls. But the fine bits get sorted into a big pouch called the cecum. There, billions of bacteria ferment them, like a tiny brewery. Usually at night or early morning, out come the grapes. Half leftover food, half bacteria. More than twice the protein of the hard ones. Plus vitamins. An estimated hundred times the B twelve it needs. It swallows them whole, no chewing, and digests dinner a second time. Without them, it can end up malnourished. Even with a full bowl. So, honest question. Would you eat dinner twice, if it worked like that?",
+ "key_facts": [
+  "Rabbits produce hard pellets and soft caecotropes; the soft ones are sucked in as they leave the anus and swallowed without chewing (FAO)",
+  "Particles under 0.1 mm and liquid are pushed back into the caecum; particles over 0.3 mm form the hard pellets (FAO)",
+  "Soft pellets average 29.5% protein vs about 13% for hard pellets, dry matter; about half bacteria, half food residue (FAO Table 15)",
+  "Soft pellets form from caecal contents entering the colon early in the morning ('night pellets') (FAO)",
+  "B12 is estimated to be synthesized at ~100 times the daily requirement; cecotropes ~28-30% crude protein (House Rabbit Society)",
+  "Rabbits prevented from eating cecotropes can suffer malnutrition / nutritional deficiency (SciShow 'Why These Animals Eat Sh*t'; House Rabbit Society)"
+ ],
+ "sources": [
+  "https://www.fao.org/3/x5082e/X5082E05.htm",
+  "https://rabbit.org/care/cecotropes/",
+  "https://www.youtube.com/watch?v=Ubt2fl11v5E"
+ ],
+ "proven_by": "MinuteEarth: Why Do Some Animals Eat Poop? (Ubt2fl11v5E, ~3.6M views, covers rabbit cecotropes; view count via rosetta.to, vidIQ out of credits Dec 27 2026) - same subject. Script, visuals and title are Zorbly's own.",
+ "recipe": "Zorbly's top lane (pet/animal 'Why does your X...' question + emoji, title.py 94) + yt-shorts loop: line 1 the gross-strange fact plus stakes ('Stop it, and it could get sick'), two-item reveal (hard vs grapes), mid-point reward = 2X protein stamp at 62%, ends on a yes/no 'would you eat dinner twice?' that loops to the eating hook shot",
+ "voice": "am_michael",
+ "category": "27",
+ "hook": "Your bunny eats its own poop. Stop it, and it could get sick.",
+ "hook_score": "44 (hookscore)",
+ "title_score": "94 (title.py, thumb 'HEALTH FOOD?!')",
+ "first_frame": "A big finished brown rabbit curled round in a dawn clover meadow, head tucked back to its bottom with a glossy olive cecotrope bunch in its mouth, hard pellets beside it; 'HEALTH FOOD?!' at full size on top",
+ "engine": "canvas harness (Flat-Vector Science template)"
+}
