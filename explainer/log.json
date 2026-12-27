@@ -5276,5 +5276,38 @@
   "credits_used": 0,
   "sheet_id": "S172",
   "drop": "drop/20261227-rabbit-poop"
+ },
+ {
+  "date": "2026-12-27",
+  "id": "20261227-ghost-army",
+  "kind": "short",
+  "style": "Watercolor Brush (ink and wash, Normandy 1944 field palette: grey-blue sky, olive drab, wheat, hedgerow green, earth; serious-ish faces; no neon)",
+  "style_sample": "None",
+  "topic": "The WW2 Ghost Army (23rd Headquarters Special Troops): ~1,100 men incl. artists (Bill Blass, Ellsworth Kelly); 93-lb inflatable Sherman decoys; two Frenchmen saw four GIs lift a tank ('Americans are very strong'); sonic deception audible ~15 miles; fake radio; Rhine March 1945 posed as 30,000+ (30th & 79th divisions); est. 15,000-30,000 lives saved; secret for decades, files declassified 1996",
+  "title": "How Did 4 Guys Lift a Tank in WW2? 🪖",
+  "seconds": "58.3",
+  "words": "149",
+  "voice": "am_fenrir (Kokoro natural mode); last explainer short was am_michael",
+  "proven_by": "UNVERIFIED VIEW COUNT: vidIQ was out of credits and YouTube/TubeAlfred were unreachable from the sandbox, so no 1M+ count could be read. Evidence of a proven subject: The Fat Electrician 'How A Chicken Farmer & Inflatable Tanks Won WW2 - Agent Garbo & The Ghost Army' (tR2nBI0Y-XY, Jul 31 2025; channel averages ~1.6M views/video and the video has several reaction videos), plus many dedicated Ghost Army Shorts (DW 'Inflatable Tanks That Tricked Hitler' pxYK1h9wQvE, 'Four Men Lifted a Tank?!' kpqillTz_p8). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's 'How did...' story Shorts with a concrete number (title.py 98) + yt-shorts loop: impossible-looking picture at t=0 with 4 MEN. 1 TANK., reveal (rubber) at 22%, mid-point reward 1,100 -> 30,000 counter at 65%, ends on a yes/no 'would you believe it?' over the opening picture",
+  "retention_plan": "open loop at 0 s (4 MEN. 1 TANK. + 'You can't lift a tank') answered at 12.4 s (rubber) and again by the closing question; ~25 scenes + in-shot pops about every 1-1.5 s; mid-point reward 1,100 -> 30,000 counter + punch at 37.8 s (65%); finish reward WOULD YOU? over the opening picture; last 0.45 s = the hook scene for a seamless loop",
+  "first_frame": "Four olive-drab GIs walking across a Normandy wheat field holding a big finished Sherman tank (white star) over their heads, '4 MEN. 1 TANK.' at full size on top",
+  "hook": "You can't lift a tank. Four soldiers just did.",
+  "hook_score": "40",
+  "title_score": "98",
+  "qc": "QC PASS (short, 58.3s) -16.1 LUFS, -3.5 dBTP, frozen 0.0%",
+  "loudness": "-16.1 LUFS integrated, -3.5 dBTP; 10-s windows -16.0 to -16.6 (measured, not heard)",
+  "review": "3 passes (see made/20261227-ghost-army/review.md): picture pass (9 layout fixes), sound pass (nothing to fix), fresh-eyes story agent (7 of 8 notes fixed)",
+  "storyboard": "none (unattended run)",
+  "engine": "canvas harness; kit = made/20261219-russian-revolution kit_a..g (VW/VH swapped to 1080x1920, helmet hat added) + made/20261227-ghost-army/kit_x.js",
+  "music": "music_bed.py curious",
+  "credits_used": "0",
+  "sources": [
+   "https://www.smithsonianmag.com/history/when-an-army-of-artists-fooled-hitler-71563360/",
+   "https://www.nationalww2museum.org/node/117846",
+   "https://ghostarmy.com/bio/f/Equipment"
+  ],
+  "drop": "drop/20261227-ghost-army",
+  "run_slot": "12:37 one-liner story (story bank used up; new proven story)"
  }
 ]

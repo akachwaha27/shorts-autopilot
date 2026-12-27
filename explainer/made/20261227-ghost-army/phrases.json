@@ -1,0 +1,717 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.77,
+  "text": "You can't lift a tank. Four soldiers just did.",
+  "words": [
+   [
+    "you",
+    0.25
+   ],
+   [
+    "cant",
+    0.47
+   ],
+   [
+    "lift",
+    0.75
+   ],
+   [
+    "a",
+    1.04
+   ],
+   [
+    "tank",
+    1.11
+   ],
+   [
+    "four",
+    1.4
+   ],
+   [
+    "soldiers",
+    1.69
+   ],
+   [
+    "just",
+    2.26
+   ],
+   [
+    "did",
+    2.55
+   ]
+  ]
+ },
+ {
+  "s": 2.94,
+  "e": 7.63,
+  "text": "In 1944, the story goes, two Frenchmen on bikes saw it happen.",
+  "words": [
+   [
+    "in",
+    2.94
+   ],
+   [
+    "1944",
+    3.14
+   ],
+   [
+    "the",
+    3.53
+   ],
+   [
+    "story",
+    3.82
+   ],
+   [
+    "goes",
+    4.31
+   ],
+   [
+    "two",
+    4.7
+   ],
+   [
+    "frenchmen",
+    4.99
+   ],
+   [
+    "on",
+    5.87
+   ],
+   [
+    "bikes",
+    6.07
+   ],
+   [
+    "saw",
+    6.55
+   ],
+   [
+    "it",
+    6.85
+   ],
+   [
+    "happen",
+    7.04
+   ]
+  ]
+ },
+ {
+  "s": 8.6,
+  "e": 11.47,
+  "text": "One soldier shrugged. \"Americans are very strong.\"",
+  "words": [
+   [
+    "one",
+    8.6
+   ],
+   [
+    "soldier",
+    8.81
+   ],
+   [
+    "shrugged",
+    9.32
+   ],
+   [
+    "americans",
+    9.89
+   ],
+   [
+    "are",
+    10.53
+   ],
+   [
+    "very",
+    10.75
+   ],
+   [
+    "strong",
+    11.04
+   ]
+  ]
+ },
+ {
+  "s": 12.35,
+  "e": 13.38,
+  "text": "The tank was rubber.",
+  "words": [
+   [
+    "the",
+    12.35
+   ],
+   [
+    "tank",
+    12.54
+   ],
+   [
+    "was",
+    12.8
+   ],
+   [
+    "rubber",
+    13.0
+   ]
+  ]
+ },
+ {
+  "s": 13.63,
+  "e": 15.24,
+  "text": "Ninety-three pounds, full of air.",
+  "words": [
+   [
+    "ninetythree",
+    13.63
+   ],
+   [
+    "pounds",
+    14.31
+   ],
+   [
+    "full",
+    14.69
+   ],
+   [
+    "of",
+    14.93
+   ],
+   [
+    "air",
+    15.06
+   ]
+  ]
+ },
+ {
+  "s": 15.57,
+  "e": 16.98,
+  "text": "It belonged to the Ghost Army.",
+  "words": [
+   [
+    "it",
+    15.57
+   ],
+   [
+    "belonged",
+    15.69
+   ],
+   [
+    "to",
+    16.16
+   ],
+   [
+    "the",
+    16.28
+   ],
+   [
+    "ghost",
+    16.45
+   ],
+   [
+    "army",
+    16.75
+   ]
+  ]
+ },
+ {
+  "s": 17.46,
+  "e": 20.26,
+  "text": "Eleven hundred Americans, lots of them artists.",
+  "words": [
+   [
+    "eleven",
+    17.46
+   ],
+   [
+    "hundred",
+    17.89
+   ],
+   [
+    "americans",
+    18.39
+   ],
+   [
+    "lots",
+    19.04
+   ],
+   [
+    "of",
+    19.33
+   ],
+   [
+    "them",
+    19.47
+   ],
+   [
+    "artists",
+    19.76
+   ]
+  ]
+ },
+ {
+  "s": 20.53,
+  "e": 23.75,
+  "text": "Painters, designers, even future fashion star Bill Blass.",
+  "words": [
+   [
+    "painters",
+    20.53
+   ],
+   [
+    "designers",
+    21.08
+   ],
+   [
+    "even",
+    21.7
+   ],
+   [
+    "future",
+    21.97
+   ],
+   [
+    "fashion",
+    22.38
+   ],
+   [
+    "star",
+    22.86
+   ],
+   [
+    "bill",
+    23.14
+   ],
+   [
+    "blass",
+    23.41
+   ]
+  ]
+ },
+ {
+  "s": 23.92,
+  "e": 25.87,
+  "text": "Their job? Be an army that wasn't there.",
+  "words": [
+   [
+    "their",
+    23.92
+   ],
+   [
+    "job",
+    24.24
+   ],
+   [
+    "be",
+    24.44
+   ],
+   [
+    "an",
+    24.57
+   ],
+   [
+    "army",
+    24.7
+   ],
+   [
+    "that",
+    24.96
+   ],
+   [
+    "wasnt",
+    25.22
+   ],
+   [
+    "there",
+    25.55
+   ]
+  ]
+ },
+ {
+  "s": 26.11,
+  "e": 27.86,
+  "text": "Rubber tanks. Fake radio chatter.",
+  "words": [
+   [
+    "rubber",
+    26.11
+   ],
+   [
+    "tanks",
+    26.5
+   ],
+   [
+    "fake",
+    26.82
+   ],
+   [
+    "radio",
+    27.08
+   ],
+   [
+    "chatter",
+    27.41
+   ]
+  ]
+ },
+ {
+  "s": 27.95,
+  "e": 32.1,
+  "text": "And at night, speakers played tank engines you could hear fifteen miles away.",
+  "words": [
+   [
+    "and",
+    27.95
+   ],
+   [
+    "at",
+    28.15
+   ],
+   [
+    "night",
+    28.28
+   ],
+   [
+    "speakers",
+    28.61
+   ],
+   [
+    "played",
+    29.14
+   ],
+   [
+    "tank",
+    29.53
+   ],
+   [
+    "engines",
+    29.79
+   ],
+   [
+    "you",
+    30.26
+   ],
+   [
+    "could",
+    30.45
+   ],
+   [
+    "hear",
+    30.78
+   ],
+   [
+    "fifteen",
+    31.05
+   ],
+   [
+    "miles",
+    31.51
+   ],
+   [
+    "away",
+    31.84
+   ]
+  ]
+ },
+ {
+  "s": 32.89,
+  "e": 39.07,
+  "text": "Then, at the Rhine in 1945, eleven hundred of them pretended to be thirty thousand.",
+  "words": [
+   [
+    "then",
+    32.89
+   ],
+   [
+    "at",
+    33.26
+   ],
+   [
+    "the",
+    33.45
+   ],
+   [
+    "rhine",
+    33.73
+   ],
+   [
+    "in",
+    34.2
+   ],
+   [
+    "1945",
+    34.39
+   ],
+   [
+    "eleven",
+    34.76
+   ],
+   [
+    "hundred",
+    35.32
+   ],
+   [
+    "of",
+    35.98
+   ],
+   [
+    "them",
+    36.17
+   ],
+   [
+    "pretended",
+    36.54
+   ],
+   [
+    "to",
+    37.38
+   ],
+   [
+    "be",
+    37.57
+   ],
+   [
+    "thirty",
+    37.76
+   ],
+   [
+    "thousand",
+    38.32
+   ]
+  ]
+ },
+ {
+  "s": 39.45,
+  "e": 43.43,
+  "text": "The Germans watched the fake army, and the real one crossed somewhere else.",
+  "words": [
+   [
+    "the",
+    39.45
+   ],
+   [
+    "germans",
+    39.64
+   ],
+   [
+    "watched",
+    40.1
+   ],
+   [
+    "the",
+    40.56
+   ],
+   [
+    "fake",
+    40.75
+   ],
+   [
+    "army",
+    41.01
+   ],
+   [
+    "and",
+    41.27
+   ],
+   [
+    "the",
+    41.47
+   ],
+   [
+    "real",
+    41.67
+   ],
+   [
+    "one",
+    41.93
+   ],
+   [
+    "crossed",
+    42.12
+   ],
+   [
+    "somewhere",
+    42.58
+   ],
+   [
+    "else",
+    43.17
+   ]
+  ]
+ },
+ {
+  "s": 43.6,
+  "e": 47.14,
+  "text": "Historians think they saved fifteen to thirty thousand lives.",
+  "words": [
+   [
+    "historians",
+    43.6
+   ],
+   [
+    "think",
+    44.28
+   ],
+   [
+    "they",
+    44.62
+   ],
+   [
+    "saved",
+    44.9
+   ],
+   [
+    "fifteen",
+    45.24
+   ],
+   [
+    "to",
+    45.71
+   ],
+   [
+    "thirty",
+    45.85
+   ],
+   [
+    "thousand",
+    46.26
+   ],
+   [
+    "lives",
+    46.8
+   ]
+  ]
+ },
+ {
+  "s": 47.26,
+  "e": 52.79,
+  "text": "And they couldn't tell anyone. The files stayed secret until 1996.",
+  "words": [
+   [
+    "and",
+    47.26
+   ],
+   [
+    "they",
+    47.57
+   ],
+   [
+    "couldnt",
+    47.99
+   ],
+   [
+    "tell",
+    48.72
+   ],
+   [
+    "anyone",
+    49.13
+   ],
+   [
+    "the",
+    49.76
+   ],
+   [
+    "files",
+    50.07
+   ],
+   [
+    "stayed",
+    50.59
+   ],
+   [
+    "secret",
+    51.22
+   ],
+   [
+    "until",
+    51.85
+   ],
+   [
+    "1996",
+    52.37
+   ]
+  ]
+ },
+ {
+  "s": 52.87,
+  "e": 53.71,
+  "text": "So be honest.",
+  "words": [
+   [
+    "so",
+    52.87
+   ],
+   [
+    "be",
+    53.04
+   ],
+   [
+    "honest",
+    53.21
+   ]
+  ]
+ },
+ {
+  "s": 53.98,
+  "e": 57.26,
+  "text": "If four guys lifted a tank in front of you, would you believe it?",
+  "words": [
+   [
+    "if",
+    53.98
+   ],
+   [
+    "four",
+    54.11
+   ],
+   [
+    "guys",
+    54.37
+   ],
+   [
+    "lifted",
+    54.63
+   ],
+   [
+    "a",
+    55.03
+   ],
+   [
+    "tank",
+    55.09
+   ],
+   [
+    "in",
+    55.35
+   ],
+   [
+    "front",
+    55.48
+   ],
+   [
+    "of",
+    55.81
+   ],
+   [
+    "you",
+    55.94
+   ],
+   [
+    "would",
+    56.14
+   ],
+   [
+    "you",
+    56.47
+   ],
+   [
+    "believe",
+    56.67
+   ],
+   [
+    "it",
+    57.13
+   ]
+  ]
+ }
+]
