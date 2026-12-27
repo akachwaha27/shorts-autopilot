@@ -1,0 +1,9 @@
+# LOOK: "Embroidered Mission Patch" (our own code) - Apollo 11, "Why Apollo 11 Almost Didn't Come Home"
+- Everything is satin stitch on twill cloth: S() lays thread lines in each fill and a darker stitched border; bg() is twill. No gradients, no glow, no neon, no blur.
+- Threads (C.*): navy space night/nightD/nightL, patch red red/redD/redL (danger, stamps, wrong), gold ochre/ochreD/ochreL and gold (Eagle, attention, warmth), blues pet/petD/petL/sky (order, Houston), green (daisy stems, OK, home), moon/moonD/moonL greys, cream paper/milk/white, steel greys (machines), graph darks.
+- Type: Inter Tight headlines (big(), label()), Jost labels (txt/tag/chip), DM Mono computer digits (nDigi, dsky), Caveat = Garman's handwriting only. Few words, huge.
+- People: man(ctx, who, x, y, s, o): feet at y, head top y - 440*s. Hero s 1.5-2.0, close-up s 2.4-3.0 (feet y 1300-1480). On the Moon outside: neilm / buzzm (eva suit, gold visor; { face: 1 } = clear visor with face). In the ship: neil / buzz / mike (white suit, comm cap; { bare: 1 } = no cap). At home: neilc / buzzc / mikec. Mission Control: kranz (white vest), bales (glasses, 26), garman (24), koos (bald, glasses), duke, ctl1-4.
+- THE DAISY CHAIN (chain / chainScene) is the spine: seven daisies from Earth to Moon: PROMISE, HATCH, LIST, LEAK, PUFF OF AIR, FUEL, SWITCH. A daisy opens on its number's word. HATCH is the only wilted one (gone: [1]); the chain passes it (always pass { gone: [1] } from ch2 on).
+- The broken knob = knob() (black, jagged end). The pen = pen() and is a SECRET until ch7 "It's a pen": never draw or name a pen before that (a '?' box instead).
+- Chapter card = round mission patch (chapterOpen with o.art). Deaths = hush(): dark, one lit window, a name. Never bodies, fire on people, smoke-filled cabins with people.
+- Never draw: real logos (NASA meatball/worm), real photos, caricatures, neon, pixel art, the pen early.

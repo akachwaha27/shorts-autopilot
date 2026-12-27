@@ -5187,5 +5187,66 @@
   "sound": "CC0 rubberduck water/bubbles, Aeva BOING, eXpl0it3r applause (stickman-video-director library) placed on words by recfx.py + synthesized kit accents; music 'Carefree' Kevin MacLeod CC BY 4.0 (credited in description)",
   "storyboard": "none (unattended run)",
   "engine": "three.js 0.160 + made/20261219-wombat-cubes kit.js"
+ },
+ {
+  "date": "2026-12-27",
+  "id": "20261227-apollo-11",
+  "kind": "long",
+  "style": "Embroidered Mission Patch (our own code: satin-stitch thread and stitched borders on navy twill, patch red / gold / cream)",
+  "topic": "Apollo 11 as Michael Collins's 'long and fragile daisy chain of events': seven links (promise, hatch, list, leak, puff of air, fuel, switch), each held by somebody little known (Koos, Garman, Hamilton, Laning, the pad crew), framed by the broken engine-arm switch found on the cabin floor and the felt-tip pen that pushed it in, sold in July 2026 for $857,600",
+  "title": "Why Apollo 11 Almost Didn't Come Home",
+  "seconds": 1339.5,
+  "words": 3669,
+  "proven_by": "Dhruv Rathee: The Apollo 11 Moon Landing Mystery | Neil Armstrong (38,117,044 views, vidIQ Dec 27 2026) https://www.youtube.com/watch?v=TTGczb8uLA0",
+  "recipe": "Proven-story documentary with our own frame: a broken switch at 0:00 and a withheld fix ('you've probably got one in a drawer at home') paid off 20 minutes later; Collins's daisy chain as seven links; each close call held by one unknown person; the unread disaster speech as a shadow; title shape 'Why X Almost Didn't Y' (title.py 100 with thumb STUCK?)",
+  "chapters": [
+   [
+    0,
+    "The broken switch on the Moon"
+   ],
+   [
+    73.89,
+    "Chapter 1: The Promise"
+   ],
+   [
+    190.97,
+    "Chapter 2: The Hatch"
+   ],
+   [
+    382.07,
+    "Chapter 3: The List"
+   ],
+   [
+    550.6,
+    "Chapter 4: The Leak"
+   ],
+   [
+    728.63,
+    "Chapter 5: The Puff of Air"
+   ],
+   [
+    936.87,
+    "Chapter 6: Two and a Half Hours"
+   ],
+   [
+    1114.07,
+    "Chapter 7: The Switch"
+   ]
+  ],
+  "qc": "QC PASS (long, 1339.5s): -15.9 LUFS, true peak -2.6 dBTP; frozen 0.0%",
+  "validate": "VALIDATE PASS (long, 1339.5s)",
+  "loudness": "-15.9 LUFS / -2.6 dBTP, per-minute spread 0.6 dB (measured, not heard)",
+  "engine": "canvas harness; new kit made/20261227-apollo-11/kit_n.js + kit_x.js (655 scenes); ch2-7 written by 3 subagents from BRIEF.md",
+  "stickman_day": false,
+  "credits_used": 0,
+  "voice": "Kokoro af_heart (speed 0.94), coin flip = female; last doc was bf_emma; 23 short real quotes in am_michael",
+  "music": "Kevin MacLeod library tracks (CC BY 4.0, credited) per emotion section, 1.2 s crossfades, planned silences, +2.5 dB swells; foley from the drawn props plus word-timed key actions",
+  "title_score": "100 (title.py)",
+  "thumbnail_text": "STUCK?",
+  "retention_plan": "t=0 'STUCK?' + the broken switch at 2 s; withheld fix ('in a drawer at home') paid at 20:02; seven links, one per chapter turn; peaks: 15 minutes, EJECT, ABORT, liftoff, 30 seconds + contact light, ENGINE ARM gap, engine lights 20:52 (last 7%); last picture = a pen in a drawer",
+  "fact_check": "separate agent (factcheck.md, 25 web calls): 144 items (16 must, 42 should, 86 cuts), applied before voicing; preflight_script: only the word-budget and repeated-phrase warnings left",
+  "review": "review.md: story agent before the full render (20 notes, 14 applied); new agent on 1,529 frames of final.mp4 (2 must + 11 nice, 10 applied); sound measured (two over-boosted radio beeps capped); changed scenes re-checked",
+  "drop": "drop/20261227-apollo-11",
+  "storyboard": "none (unattended run)"
  }
 ]
