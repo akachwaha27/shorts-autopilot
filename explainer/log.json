@@ -5162,5 +5162,30 @@
   "qc": "QC PASS (short, 46.0s) -16.2 LUFS, -1.1 dBTP, frozen 0.0%",
   "loudness": "-16.2 LUFS, -1.1 dBTP (measured, not heard)",
   "drop": "drop/20261226-stickman-cat-keyboard"
+ },
+ {
+  "date": "2026-12-26",
+  "id": "20261226-turtle-butt",
+  "kind": "short",
+  "style": "Low-Poly Faceted (Fitzroy river palette: jade-teal water, sandstone ochre riverbed, olive-bronze scuted shell, cream plastron, white-ringed eyes; slate-blue frozen pond; warm putty lab; real-3D three.js facets; no neon)",
+  "style_sample": "explainer/style-samples/lowpoly-retro-3d",
+  "topic": "How do turtles breathe through their butts? (Fitzroy River turtle, up to 70% of its oxygen via two cloacal bursae lined with papillae; turtles under winter ice; 2024 Ig Nobel for enteral ventilation in pigs/mice; Oct 2025 Med safety trial: 27 men in Japan held non-oxygenated liquid up to 60 min, safety only)",
+  "title": "How Does a Turtle Get 70% of Air From Its Butt? 🐢",
+  "seconds": 55.5,
+  "words": 150,
+  "voice": "af_bella (Kokoro natural mode; line 17 re-voiced into its own slot); last explainer short was am_fenrir",
+  "proven_by": "Natural Habitat Shorts: 'Species of turtles like the painted turtle can essentially breathe through their butts underwater' (sEKcZthyGWw, 16,579,161 views), vidIQ search Dec 26 2026. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's 'How does X' question title with a number (title.py 98) on a 16.6M-view proven subject; absurd true body fact in the first line; mid-point twist (mammals + Ig Nobel at 60-70%); 'would you?' comment question loops to frame 0",
+  "retention_plan": "open loop at 0 s ('WRONG END?!' arrow at the tail) answered by the mechanism at 18-27 s; 34 cuts (~1.6 s avg) plus in-shot pops; mid-point reward 33-39 s (could mammals? -> Ig Nobel, applause); finish reward 2025 human trial + SAFE stamp; last 2.4 s = the hook scene for a seamless loop",
+  "first_frame": "Finished olive turtle swimming diagonally down-left over a sandy riverbed, face with white-ringed eye lower left, tail upper right; yellow 'WRONG END?!' at full size with an arrow to the tail and bubbles swirling in",
+  "hook": "You breathe through your nose. This turtle breathes through its butt.",
+  "hook_score": 43,
+  "title_score": 98,
+  "qc": "QC PASS (short, 55.5s) -16.0 LUFS, -3.4 dBTP, frozen 0.0%",
+  "loudness": "-16.0 LUFS integrated, -3.4 dBTP (measured, not heard)",
+  "review": "fact-check agent (3 of 5 fixes: 'test if it's safe' re-voice, UP TO 70%, liquid bag not gas tank) + picture pass + sound pass (12 events within 10.4 dB) + story agent (5 of 8 fixes: orange fish and rear shot on 'bum', count lands on 'seventy', men re-modelled with static counters, brighter ice, calendar flip before '2025'); final picture pass clean",
+  "sound": "CC0 rubberduck water/bubbles, Aeva BOING, eXpl0it3r applause (stickman-video-director library) placed on words by recfx.py + synthesized kit accents; music 'Carefree' Kevin MacLeod CC BY 4.0 (credited in description)",
+  "storyboard": "none (unattended run)",
+  "engine": "three.js 0.160 + made/20261219-wombat-cubes kit.js"
  }
 ]
