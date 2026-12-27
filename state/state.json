@@ -4142,7 +4142,7 @@
         "format": "animated",
         "style": "Low-Poly Faceted (Fitzroy river palette: jade-teal water, sandstone ochre riverbed, olive-bronze scuted shell, cream plastron, white-ringed eyes; slate-blue frozen pond; warm putty lab; real-3D three.js facets; no neon)"
       },
-      "status": "awaiting_approval",
+      "status": "approved",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261226-turtle-butt",
@@ -4162,7 +4162,9 @@
         "name": "2026-12-27-101-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:03,580\nYou breathe through your nose. This turtle breathes through its butt.\n\n2\n00:00:03,920 --> 00:00:06,010\nThat's how it stays underwater for hours.\n\n3\n00:00:06,220 --> 00:00:08,750\nThe Fitzroy River turtle, from Australia,\n\n4\n00:00:09,250 --> 00:00:12,500\ngets up to seventy percent of its oxygen through its rear.\n\n5\n00:00:12,970 --> 00:00:15,090\nTurtles have one back door, the cloaca.\n\n6\n00:00:15,250 --> 00:00:17,940\nPee, poop, eggs. One exit for everything.\n\n7\n00:00:18,110 --> 00:00:19,790\nBut inside are two little sacs,\n\n8\n00:00:20,220 --> 00:00:22,860\nlined with tiny fingers full of blood vessels.\n\n9\n00:00:23,020 --> 00:00:24,730\nIt pumps river water in and out,\n\n10\n00:00:25,120 --> 00:00:26,920\nand oxygen slips into its blood.\n\n11\n00:00:27,720 --> 00:00:29,160\nGills. In its bum.\n\n12\n00:00:29,470 --> 00:00:32,530\nTurtles trapped under winter ice do a bit of this too.\n\n13\n00:00:33,360 --> 00:00:35,560\nThen scientists asked: could mammals?\n\n14\n00:00:36,150 --> 00:00:39,310\nIn 2024, a team in Japan won an Ig Nobel Prize,\n\n15\n00:00:39,370 --> 00:00:44,540\nfor getting pigs and mice to take in oxygen through their rears.\n\n16\n00:00:44,630 --> 00:00:46,170\nAnd in 2025?\n\n17\n00:00:46,790 --> 00:00:49,910\nTwenty-seven men held the liquid in for up to an hour.\n\n18\n00:00:50,070 --> 00:00:51,300\nJust to test if it's safe.\n\n19\n00:00:51,490 --> 00:00:52,780\nSo if it saved your life,\n\n20\n00:00:53,150 --> 00:00:54,480\nwould you breathe through your butt?\n\n",
-      "tg_msg": 1727
+      "tg_msg": 1727,
+      "approved_by": "auto",
+      "quota_note": "2026-12-27"
     }
   },
   "history": [
@@ -4581,7 +4583,7 @@
     "2026-10-26-104": {},
     "2026-10-28-101": {},
     "2026-11-16-104": {
-      "Instagram": 1,
+      "Instagram": 2,
       "Facebook": 1
     }
   },
@@ -4691,10 +4693,11 @@
       "17:00"
     ],
     "2026-12-27": [
-      "00:00"
+      "00:00",
+      "06:30"
     ]
   },
-  "xpost_backlog_last": "2026-12-27T01:45:23.553001+00:00",
+  "xpost_backlog_last": "2026-12-27T07:46:17.084196+00:00",
   "drops_failed": {
     "drop/20261226-chernobyl": "6704b4b7af3d1b66d881dc12686d97091eecbd9d"
   }
