@@ -1,0 +1,728 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.5,
+  "text": "You'd never risk your life to poop.",
+  "words": [
+   [
+    "youd",
+    0.25
+   ],
+   [
+    "never",
+    0.58
+   ],
+   [
+    "risk",
+    1.0
+   ],
+   [
+    "your",
+    1.33
+   ],
+   [
+    "life",
+    1.67
+   ],
+   [
+    "to",
+    2.0
+   ],
+   [
+    "poop",
+    2.17
+   ]
+  ]
+ },
+ {
+  "s": 2.64,
+  "e": 5.15,
+  "text": "So why does a sloth do it every week?",
+  "words": [
+   [
+    "so",
+    2.64
+   ],
+   [
+    "why",
+    2.81
+   ],
+   [
+    "does",
+    3.08
+   ],
+   [
+    "a",
+    3.44
+   ],
+   [
+    "sloth",
+    3.53
+   ],
+   [
+    "do",
+    3.98
+   ],
+   [
+    "it",
+    4.16
+   ],
+   [
+    "every",
+    4.34
+   ],
+   [
+    "week",
+    4.79
+   ]
+  ]
+ },
+ {
+  "s": 5.62,
+  "e": 8.63,
+  "text": "It eats, sleeps, even gives birth up in the trees.",
+  "words": [
+   [
+    "it",
+    5.62
+   ],
+   [
+    "eats",
+    5.78
+   ],
+   [
+    "sleeps",
+    6.09
+   ],
+   [
+    "even",
+    6.57
+   ],
+   [
+    "gives",
+    6.89
+   ],
+   [
+    "birth",
+    7.28
+   ],
+   [
+    "up",
+    7.68
+   ],
+   [
+    "in",
+    7.84
+   ],
+   [
+    "the",
+    8.0
+   ],
+   [
+    "trees",
+    8.24
+   ]
+  ]
+ },
+ {
+  "s": 8.8,
+  "e": 12.13,
+  "text": "But about once a week, it climbs all the way down.",
+  "words": [
+   [
+    "but",
+    8.8
+   ],
+   [
+    "about",
+    9.06
+   ],
+   [
+    "once",
+    9.5
+   ],
+   [
+    "a",
+    9.85
+   ],
+   [
+    "week",
+    9.94
+   ],
+   [
+    "it",
+    10.29
+   ],
+   [
+    "climbs",
+    10.46
+   ],
+   [
+    "all",
+    10.99
+   ],
+   [
+    "the",
+    11.26
+   ],
+   [
+    "way",
+    11.52
+   ],
+   [
+    "down",
+    11.78
+   ]
+  ]
+ },
+ {
+  "s": 12.45,
+  "e": 13.96,
+  "text": "It does a little wiggle dance,",
+  "words": [
+   [
+    "it",
+    12.45
+   ],
+   [
+    "does",
+    12.58
+   ],
+   [
+    "a",
+    12.83
+   ],
+   [
+    "little",
+    12.89
+   ],
+   [
+    "wiggle",
+    13.27
+   ],
+   [
+    "dance",
+    13.65
+   ]
+  ]
+ },
+ {
+  "s": 14.34,
+  "e": 15.84,
+  "text": "digs a hole with its tail,",
+  "words": [
+   [
+    "digs",
+    14.34
+   ],
+   [
+    "a",
+    14.64
+   ],
+   [
+    "hole",
+    14.72
+   ],
+   [
+    "with",
+    15.02
+   ],
+   [
+    "its",
+    15.32
+   ],
+   [
+    "tail",
+    15.54
+   ]
+  ]
+ },
+ {
+  "s": 16.18,
+  "e": 18.66,
+  "text": "and drops up to a third of its body weight.",
+  "words": [
+   [
+    "and",
+    16.18
+   ],
+   [
+    "drops",
+    16.41
+   ],
+   [
+    "up",
+    16.78
+   ],
+   [
+    "to",
+    16.93
+   ],
+   [
+    "a",
+    17.08
+   ],
+   [
+    "third",
+    17.16
+   ],
+   [
+    "of",
+    17.54
+   ],
+   [
+    "its",
+    17.69
+   ],
+   [
+    "body",
+    17.91
+   ],
+   [
+    "weight",
+    18.21
+   ]
+  ]
+ },
+ {
+  "s": 19.63,
+  "e": 21.78,
+  "text": "That's when it's easiest to catch.",
+  "words": [
+   [
+    "thats",
+    19.63
+   ],
+   [
+    "when",
+    20.05
+   ],
+   [
+    "its",
+    20.38
+   ],
+   [
+    "easiest",
+    20.63
+   ],
+   [
+    "to",
+    21.2
+   ],
+   [
+    "catch",
+    21.37
+   ]
+  ]
+ },
+ {
+  "s": 22.06,
+  "e": 26.19,
+  "text": "In one study, over half the sloths that died were caught by predators,",
+  "words": [
+   [
+    "in",
+    22.06
+   ],
+   [
+    "one",
+    22.21
+   ],
+   [
+    "study",
+    22.43
+   ],
+   [
+    "over",
+    22.8
+   ],
+   [
+    "half",
+    23.09
+   ],
+   [
+    "the",
+    23.39
+   ],
+   [
+    "sloths",
+    23.61
+   ],
+   [
+    "that",
+    24.05
+   ],
+   [
+    "died",
+    24.35
+   ],
+   [
+    "were",
+    24.64
+   ],
+   [
+    "caught",
+    24.94
+   ],
+   [
+    "by",
+    25.38
+   ],
+   [
+    "predators",
+    25.53
+   ]
+  ]
+ },
+ {
+  "s": 26.55,
+  "e": 27.99,
+  "text": "on or near the ground.",
+  "words": [
+   [
+    "on",
+    26.55
+   ],
+   [
+    "or",
+    26.72
+   ],
+   [
+    "near",
+    26.89
+   ],
+   [
+    "the",
+    27.23
+   ],
+   [
+    "ground",
+    27.48
+   ]
+  ]
+ },
+ {
+  "s": 28.54,
+  "e": 30.44,
+  "text": "Why not just go from the branch?",
+  "words": [
+   [
+    "why",
+    28.54
+   ],
+   [
+    "not",
+    28.76
+   ],
+   [
+    "just",
+    28.99
+   ],
+   [
+    "go",
+    29.3
+   ],
+   [
+    "from",
+    29.45
+   ],
+   [
+    "the",
+    29.75
+   ],
+   [
+    "branch",
+    29.98
+   ]
+  ]
+ },
+ {
+  "s": 31.38,
+  "e": 33.18,
+  "text": "Nobody knows for sure.",
+  "words": [
+   [
+    "nobody",
+    31.38
+   ],
+   [
+    "knows",
+    31.98
+   ],
+   [
+    "for",
+    32.48
+   ],
+   [
+    "sure",
+    32.78
+   ]
+  ]
+ },
+ {
+  "s": 33.47,
+  "e": 36.74,
+  "text": "Idea one: tiny moths in its fur lay eggs in the poop.",
+  "words": [
+   [
+    "idea",
+    33.47
+   ],
+   [
+    "one",
+    33.8
+   ],
+   [
+    "tiny",
+    34.04
+   ],
+   [
+    "moths",
+    34.37
+   ],
+   [
+    "in",
+    34.78
+   ],
+   [
+    "its",
+    34.94
+   ],
+   [
+    "fur",
+    35.19
+   ],
+   [
+    "lay",
+    35.43
+   ],
+   [
+    "eggs",
+    35.68
+   ],
+   [
+    "in",
+    36.0
+   ],
+   [
+    "the",
+    36.17
+   ],
+   [
+    "poop",
+    36.41
+   ]
+  ]
+ },
+ {
+  "s": 36.84,
+  "e": 40.5,
+  "text": "New moths fly back up, and help algae grow in that fur.",
+  "words": [
+   [
+    "new",
+    36.84
+   ],
+   [
+    "moths",
+    37.1
+   ],
+   [
+    "fly",
+    37.54
+   ],
+   [
+    "back",
+    37.8
+   ],
+   [
+    "up",
+    38.15
+   ],
+   [
+    "and",
+    38.32
+   ],
+   [
+    "help",
+    38.58
+   ],
+   [
+    "algae",
+    38.93
+   ],
+   [
+    "grow",
+    39.37
+   ],
+   [
+    "in",
+    39.71
+   ],
+   [
+    "that",
+    39.89
+   ],
+   [
+    "fur",
+    40.23
+   ]
+  ]
+ },
+ {
+  "s": 41.19,
+  "e": 42.5,
+  "text": "Maybe a snack.",
+  "words": [
+   [
+    "maybe",
+    41.19
+   ],
+   [
+    "a",
+    41.79
+   ],
+   [
+    "snack",
+    41.91
+   ]
+  ]
+ },
+ {
+  "s": 43.25,
+  "e": 46.09,
+  "text": "Idea two? The poop is a love letter.",
+  "words": [
+   [
+    "idea",
+    43.25
+   ],
+   [
+    "two",
+    43.67
+   ],
+   [
+    "the",
+    43.99
+   ],
+   [
+    "poop",
+    44.31
+   ],
+   [
+    "is",
+    44.73
+   ],
+   [
+    "a",
+    44.94
+   ],
+   [
+    "love",
+    45.04
+   ],
+   [
+    "letter",
+    45.46
+   ]
+  ]
+ },
+ {
+  "s": 46.61,
+  "e": 50.02,
+  "text": "Its smell may tell other sloths who's ready to mate.",
+  "words": [
+   [
+    "its",
+    46.61
+   ],
+   [
+    "smell",
+    46.86
+   ],
+   [
+    "may",
+    47.27
+   ],
+   [
+    "tell",
+    47.52
+   ],
+   [
+    "other",
+    47.86
+   ],
+   [
+    "sloths",
+    48.27
+   ],
+   [
+    "whos",
+    48.77
+   ],
+   [
+    "ready",
+    49.1
+   ],
+   [
+    "to",
+    49.52
+   ],
+   [
+    "mate",
+    49.68
+   ]
+  ]
+ },
+ {
+  "s": 50.34,
+  "e": 54.21,
+  "text": "So which is it? A moth farm, or a dating profile?",
+  "words": [
+   [
+    "so",
+    50.34
+   ],
+   [
+    "which",
+    50.56
+   ],
+   [
+    "is",
+    51.1
+   ],
+   [
+    "it",
+    51.31
+   ],
+   [
+    "a",
+    51.52
+   ],
+   [
+    "moth",
+    51.63
+   ],
+   [
+    "farm",
+    52.06
+   ],
+   [
+    "or",
+    52.49
+   ],
+   [
+    "a",
+    52.7
+   ],
+   [
+    "dating",
+    52.81
+   ],
+   [
+    "profile",
+    53.46
+   ]
+  ]
+ }
+]

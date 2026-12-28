@@ -5423,5 +5423,32 @@
   "review": "review.md: story agent before the render (35 notes, all 15 must applied); new agent on 1,384 frames + ~150 moments of final.mp4 (2 must + 11 nice, both must and 9 nice applied); sound measured (one car recording over the voice fixed)",
   "drop": "drop/20261228-prohibition",
   "storyboard": "none (unattended run)"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "20261228-sloth-poop",
+  "kind": "short",
+  "style": "Brick Toy (Lemo-Opuscar style guide, our own three.js code: glossy studded bricks on a real oak desk, blurred room, softbox highlights; sloth browns, jungle greens, jaguar ochre, one red heart; 12 fps stepped characters; no neon)",
+  "topic": "Why do sloths climb down to poop once a week? (three-toed sloths descend about once a week, wiggle, dig with the tail, drop up to ~1/3 of body weight; in Pauli's study predators killed over half the sloths that died, on or near the ground; moth-algae mutualism idea (Pauli et al. 2014) vs scent/mating idea (Sloth Conservation Foundation); unresolved)",
+  "title": "Why Do Sloths Risk Death 1x a Week to Poop? 🦥",
+  "seconds": 55.2,
+  "words": 150,
+  "voice": "bm_george (Kokoro natural mode); last explainer short was af_heart",
+  "proven_by": "TED-Ed 'Why are sloths so slow? - Kenny Coogan' (-64U7WoBrqM, 5.9M views per glasp.co; ted.com 6,322,354 plays), covers the weekly trip down to poop; web search Dec 28 2026 (vidIQ out of credits)",
+  "recipe": "'Why do...?' question title with a number (title.py 98) on a proven animal subject; 'You'd never...' hook (hookscore 60); mid-point twist 'Nobody knows for sure' at 57% then two rival theories; two-choice comment question looping to frame 0",
+  "retention_plan": "open loop at 0 s (why risk death to poop?) closed by the two theories at 33-53 s; 30 cuts (~1.8 s avg) plus tag/prop pops every ~1 s; mid-point reward 'Nobody knows' + brick ? mark at 31 s and the jaguar pounce at 26 s; finish reward MOTH FARM? / DATING PROFILE? choice; last 2.5 s = the hook shot for a seamless loop",
+  "first_frame": "Finished brick sloth hugging a brick tree trunk, head turned to camera, filling the middle; a brick jaguar peeking at bottom right, toilet-paper roll and dug hole at the base; yellow/white 'DEADLY POTTY BREAK' at full size",
+  "hook": "You'd never risk your life to poop. So why does a sloth do it every week?",
+  "hook_score": 60,
+  "title_score": 98,
+  "qc": "QC PASS (short, 55.2s) -15.9 LUFS, -3.4 dBTP, frozen 0.0%",
+  "loudness": "-15.9 LUFS integrated, -3.4 dBTP (measured, not heard)",
+  "review": "story agent before full render (hedges on tags, scale readout, species tag, moths, baby) + picture pass (cropped end labels, off-frame props; 2 shots re-rendered and spliced) + sound pass (events within 0-4.8 dB, landing -10.8) + final frame check",
+  "sound": "Kenney impact/interface CC0 (plastic clicks, grass steps, wood taps, soft impacts), Antoine Goumain Nature Sounds Pack CC BY 4.0 (foliage, bird ambience), kit accents; music 'Quirky Dog' + 'Investigations' Kevin MacLeod CC BY 4.0 (credited)",
+  "storyboard": "none (unattended run)",
+  "engine": "three.js 0.160 + made/20261228-sloth-poop/kit.js (brick builder, IK sloth rig, jaguar, moths, tree, desk)",
+  "fps": 60,
+  "sheet_id": "",
+  "drop": "drop/20261228-sloth-poop"
  }
 ]

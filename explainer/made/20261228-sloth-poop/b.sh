@@ -1,0 +1,2 @@
+cd /home/claude/xwork/20261228-sloth-poop && python3 mk.py && cat node_modules/three/build/three.min.js kit.js > pre.js && cd /home/claude/shorts-autopilot/explainer && node scripts/build.js examples/ice-in-the-desert/shell-9x16.html $OLDPWD/story.js $OLDPWD/out.html --pre $OLDPWD/pre.js >/dev/null || exit 1
+[ -n "$1" ] && rm -f $OLDPWD/out/shot_* && node scripts/render.js $OLDPWD/out.render.html $OLDPWD/out --w 1080 --h 1920 --test $1 2>&1 | tail -2 && cd $OLDPWD/out && montage $(ls shot_*.jpg | sort -t_ -k2 -g) -resize 360x -tile ${2:-6}x -geometry +4+4 sheet.jpg
