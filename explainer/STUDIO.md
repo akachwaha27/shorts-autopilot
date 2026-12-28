@@ -269,8 +269,15 @@ the rotating documentary styles).
   Voice: Kokoro via scripts/tts.py (free) unless the chosen style's own reference says no narration (B10 defaults to none: for a
   documentary keep narration).
 - **The daily Stickman Short is a WORDLESS physical-comedy Short (Ashu, Dec 18 2026)**, after the reference
-  @avenuanimations "failed strategies of mosquito!" (youtube.com/shorts/ipxkqTZj6P8): a grey round-head stickman with big
-  white eyes, thick limbs, mitten hands and oval feet in a flat muted room; one relatable everyday conflict with an escalating
+  @avenuanimations "failed strategies of mosquito!" (youtube.com/shorts/ipxkqTZj6P8). **The character is now ZED, the house
+  stickman (Ashu, Dec 27 2026, from his own reference drawing)**: white round head with three hair tufts, dot eyes and
+  expressive brows, a sly half-smile, black T-shirt, cuffed blue denim shorts, thin outlined limbs, white sneakers. Never
+  redraw him by hand: load `explainer/stickman/zorbly_stick.js` with build.js `--pre` and draw him with
+  `ZStick.draw(ctx, x, y, s, ZStick.pose('<pose>', t), t)` (47 poses incl. walk/run/jump/sit/type/fall/push/carry, 33 faces,
+  front/side/back views, IK hand/foot targets, `blend()` between poses). Character sheet:
+  `explainer/stickman/zed_character_sheet.png` (re-render with sheet.html). Add a pose or face to the rig when a story
+  needs one, never a one-off copy. Other people in his world use the same rig with other shirt/shorts colours. The old
+  grey round-head look is retired. Set him in a lit, living place (see "Motion, light, camera, nature, emotion"); one relatable everyday conflict with an escalating
   gag and a payoff that loops; a hard cut every 1-2 s and a new camera setup on almost every shot (wide, Dutch extreme
   close-up, macro on the eyes, overhead POV, low-angle villain/hero, object flying at the lens, wide payoff), continuous camera
   drift and living characters (breathing, blinks, squash and stretch); no narration and no captions, only a small white title
@@ -307,6 +314,38 @@ Keep the viewer rewarded the whole way through. Check these in the script and ag
   leading back into the opening one, so a replay feels continuous (replays count as views).
 - **Measure**: when a Studio retention export exists (content/retention/<youtube_id>.csv), the weekly review names the exact
   second viewers leave and what was on screen there; the next videos fix that pattern, and the finding goes into lessons.md.
+
+## Motion, light, camera, nature, emotion: every video (Ashu, Dec 27 2026)
+Ashu: "the videos are good, but make the animations more smooth, add lighting, add camera direction, add more realistic
+nature, and more realistic voice reactions, put emotion in the talk wherever it's needed." Shared kit:
+`explainer/stickman/film.js` (window.Film); load it with `--pre` (concatenate with zorbly_stick.js when both are used).
+Worked example: Zed motion test, 8 s at 60 fps (golden-hour field, push-in, punch-in + shake on the reaction, wind, leaves).
+- **Smooth**: render Shorts at `--fps 60` (documentaries stay 30 for render time). No linear moves: every position, scale
+  and camera move uses `Film.ease` (inOut for moves, out for arrivals, back/elastic for pop-ins and landings) or
+  `Film.track` keyframes. Things that stop settle with `Film.spring` (overshoot then rest). Secondary motion on hair,
+  tails, cloth, antennas, leaves (`Film.follow` lag or `wind`). Anticipation before big actions (crouch before a jump,
+  wind-up before a throw), squash on landing. Blend poses with `ZStick.blend` instead of cutting between them. A whip or
+  very fast move gets `Film.smear` blur.
+- **Light**: every scene picks a time of day / light (`Film.light(ctx, W, H, 'morning|noon|golden|dusk|night|indoor|lamp|storm|studio', t)`
+  as the last pass, then `Film.grade`). The characters' `light` (-1..1) matches the scene's key-light side, with a `rim`
+  colour for golden hour, night and lamp scenes. Contact shadows under everything that stands (`Film.contactShadow`,
+  shrinking in the air). God rays through windows and trees where they fit; lamps may flicker. Check contrast on the
+  test frames: white stays white on the face, the scene must not look foggy.
+- **Camera direction**: write a shot list with a purpose per beat and drive it with `Film.Camera` keys (focus x/y, zoom,
+  roll), handheld `hand: 1` for life (0 for calm documentary diagrams). Establish wide, push in slowly while tension
+  builds, PUNCH IN (+25-40 % zoom in 0.15 s, ease out) with `shake` on the hit / reveal / mid-point reward, reaction
+  close-ups at zoom 1.6-2.2 on the face, dutch roll for panic, low angle for a villain or a triumph, follow moves for
+  chases. Never hold a static frame longer than 1.5 s in a Short: either the camera or something in frame moves.
+- **Nature and life**: outdoor scenes have depth: sky gradient, sun glow, drifting clouds (two depths), layered hills
+  (far = paler), trees and grass swaying in one shared wind (`Film.wind`), and weather/ambient particles (leaves,
+  petals, rain, snow, dust in sunbeams, fireflies at night, bubbles underwater). Indoors: dust in the light, a curtain
+  that breathes, a ticking clock hand, steam from a mug. Characters breathe, blink and shift weight when idle. Animals
+  move with real gaits (look up reference footage of the real animal for every animal Short).
+- **Emotional voice**: tag the narration lines where the feeling turns with tts.py's emotion tags: `[excited] [happy]
+  [amazed] [shocked] [funny] [sad] [serious] [scared] [nervous] [angry] [whisper] [suspense]` (pitch, pace, loudness, a
+  pause before, and texture). At least 3 tagged lines per Short (the hook, the mid-point reward, the payoff) and the peak
+  of every documentary chapter; leave plain explaining lines untagged so the emotional ones stand out. Write the feeling
+  into words and punctuation too ("Wait... what?!", "No. Way."). Match the faces on screen to the tag on that line.
 
 ## Sound: every action makes the sound it would really make (Ashu, Dec 18 2026)
 Applies to every video (Shorts, Stickman, documentaries). Worked example: `explainer/made/20261218-stickman-alarm-sample/`

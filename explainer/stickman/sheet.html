@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fredoka;src:url(../fonts/fredoka-latin-600-normal.woff2)}
+body{margin:0;background:#fff}</style></head><body><canvas id="c"></canvas>
+<script src="zorbly_stick.js"></script>
+<script>
+const Z=window.ZStick, c=document.getElementById('c'), x=c.getContext('2d');
+const W=2400,H=5250; c.width=W;c.height=H;
+x.fillStyle='#f6f4ef';x.fillRect(0,0,W,H);
+function label(t,X,Y,sz=34,col='#333'){x.font=`600 ${sz}px Fredoka`;x.fillStyle=col;x.textAlign='center';x.fillText(t,X,Y);}
+function ground(X,Y,w=200){x.fillStyle='rgba(0,0,0,.10)';x.beginPath();x.ellipse(X,Y+4,w/2,16,0,0,7);x.fill();}
+document.fonts.load('600 30px Fredoka').then(()=>{
+label('ZED  ·  Zorbly house stickman  ·  character sheet v1',W/2,80,56,'#141418');
+// turnaround
+const T=0.4; const turn=[['FRONT (reference)',{...Z.pose('stand')}],['FRONT (arms free)',{...Z.pose('idle'),face:'smirk'}],['SIDE',{...Z.pose('idle'),view:'side',face:'smirk'}],['SIDE, facing left',{...Z.pose('idle'),view:'side',flip:-1,face:'happy'}],['BACK',{...Z.pose('idle'),view:'back'}]];
+turn.forEach(([n,p],i)=>{const X=240+i*480,Y=820;ground(X,Y);Z.draw(x,X,Y,1.05,p,T);label(n,X,Y+70);});
+// expressions
+label('EXPRESSIONS',W/2,1010,44,'#141418');
+const F=Object.keys(Z.FACES); const cols=8;
+F.forEach((k,i)=>{const X=150+(i%cols)*300,Y=1160+Math.floor(i/cols)*280;Z.head(x,X,Y,1.05,k,0.9);label(k,X,Y+125,28);});
+// poses
+const top=1160+Math.ceil(F.length/cols)*280+20; label('POSES & ACTIONS',W/2,top,44,'#141418');
+const P=[['wave',0.3],['point',0],['pointUp',0],['shrug',0],['armsCrossed',0],['handsOnHips',0],['think',0],['facepalm',0],
+['celebrate',0.15],['scared',0.2],['scream',0],['angry',0],['sad',0],['cry',0.2],['walk',0.1],['run',0.13],
+['sneak',0.2],['tiptoe',0.3],['jump',0.3],['crouch',0],['kneel',0],['sitChair',0],['sitFloor',0],['type',0.1],
+['lie',0],['knockedOut',0.4],['fall',0.1],['slip',0.7],['push',0],['pull',0],['carry',0],['lift',1],
+['throw',0.1],['kick',1],['punch',1],['fightStance',0.1],['dance',0.2],['phone',0],['call',0],['eat',0.3],
+['yawn',0],['sleepStand',0.5],['hide',0],['reach',0],['salute',0],['thumbsUp',0],['bow',0]];
+const pc=8, ph=420;
+P.forEach(([n,tt],i)=>{const X=150+(i%pc)*300,Y=top+380+Math.floor(i/pc)*ph; let p=Z.pose(n,tt);
+ let s=0.48, gy=Y; ground(X,gy,130);
+ if(p.anchor==='hip'){ if(n==='lie'||n==='knockedOut'){gy=Y-38;} else if(n==='sitFloor'){gy=Y-14;} else {gy=Y-62; x.fillStyle='#c9b79a';x.strokeStyle='#141418';x.lineWidth=4;x.beginPath();x.roundRect(X-40,gy,90,16,4);x.fill();x.stroke();x.fillRect(X-34,gy+16,8,Y-gy-16);x.strokeRect(X-34,gy+16,8,Y-gy-16);} }
+ if(n==='type'){x.fillStyle='#8a8f99';x.fillRect(X+38,gy-58,40,6);}
+ const r=Z.draw(x,X,gy,s,p,tt);
+ if(n==='carry'){x.fillStyle='#c99a5b';x.strokeStyle='#141418';x.lineWidth=4;const a=r.hands[0],b=r.hands[1];x.beginPath();x.rect(a.x-4,a.y-46,b.x-a.x+8,56);x.fill();x.stroke();}
+ label(n,X,Y+48,26);});
+window.done=1;});
+</script></body></html>

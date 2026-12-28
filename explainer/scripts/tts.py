@@ -16,6 +16,9 @@ a metronome). Sentence gaps now follow how people talk (linked sentences "And/Bu
 punchlines get room), speed moves per sentence, and script.txt lines may start with direction tags that apply to
 their sentence: [beat] (a dramatic pause before it), [quick] (faster, for lists and asides), [slow] (slower, for a
 reveal), [soft] (quieter aside), [up] (a little faster and louder: excitement). Tags never reach the voice or captions.
+AK_ Dec 27 2026 EMOTION tags (one per sentence, combine with the ones above): [excited] [happy] [amazed] [shocked] [funny]
+[sad] [serious] [scared] [nervous] [angry] [whisper] [suspense]. Each sets pitch, pace, loudness, the pause before the
+line and a texture (see EMOTIONS). Also write the feeling into the words and punctuation: "Wait... what?!", "No. Way."
 --mode phrase: the old behaviour (every line spoken alone, fixed gaps, exact phrase times, int8 model).
 
 Model files download once from the kokoro-onnx GitHub release into ~/.cache/kokoro.
@@ -96,6 +99,49 @@ def pauses(audio):
 
 
 TAGS = {"beat", "quick", "slow", "soft", "up"}
+# AK_ Dec 27 2026 EMOTION pass (Ashu: "more realistic voice reactions, put some emotion in the talk where it's needed").
+# An emotion tag sets pitch (semitones), pace, loudness (dB), the pause before the line, and a texture:
+# tremble (a 6 Hz waver for fear), edge (light saturation for anger), hush (quiet, thinner: a whisper-like aside).
+EMOTIONS = {
+    "excited":   dict(st=1.0,  pace=1.08, db=2.5, gap=None, tex=None),
+    "happy":     dict(st=0.6,  pace=1.03, db=1.0, gap=None, tex=None),
+    "amazed":    dict(st=1.2,  pace=0.94, db=1.5, gap=0.6,  tex=None),
+    "shocked":   dict(st=1.6,  pace=1.04, db=3.0, gap=0.8,  tex=None),
+    "funny":     dict(st=0.8,  pace=1.0,  db=1.0, gap=0.35, tex=None),
+    "sad":       dict(st=-0.9, pace=0.88, db=-3.0, gap=0.7, tex=None),
+    "serious":   dict(st=-0.6, pace=0.92, db=0.0, gap=0.5,  tex=None),
+    "scared":    dict(st=0.8,  pace=1.1,  db=0.0, gap=None, tex="tremble"),
+    "nervous":   dict(st=0.5,  pace=1.06, db=-1.0, gap=None, tex="tremble"),
+    "angry":     dict(st=-0.4, pace=1.06, db=3.0, gap=None, tex="edge"),
+    "whisper":   dict(st=0.0,  pace=0.94, db=-8.0, gap=0.4, tex="hush"),
+    "suspense":  dict(st=-0.4, pace=0.86, db=-2.0, gap=0.6, tex=None),
+}
+TAGS |= set(EMOTIONS)
+
+
+def emote(audio, e):
+    """Apply an emotion's pitch and texture (pace is applied at synthesis so timing stays right)."""
+    r = 2 ** (e["st"] / 12)
+    if abs(r - 1) > 1e-3:                      # pitch up by r = play r x faster; synthesis was slowed by r to compensate
+        n = max(1, int(len(audio) / r))
+        audio = np.interp(np.arange(n) * r, np.arange(len(audio)), audio).astype(np.float32)
+    tx = np.arange(len(audio)) / SR
+    if e["tex"] == "tremble":
+        audio = audio * (1 + 0.07 * np.sin(2 * np.pi * 6.0 * tx)).astype(np.float32)
+    elif e["tex"] == "edge":
+        pk = np.max(np.abs(audio)) or 1.0
+        audio = (np.tanh(audio / pk * 1.8) / np.tanh(1.8) * pk).astype(np.float32)
+    elif e["tex"] == "hush":
+        lo = np.convolve(audio, np.ones(24) / 24, mode="same")
+        audio = (audio - 0.55 * lo).astype(np.float32)   # thinner, breathier
+    return audio * (10 ** (e["db"] / 20))
+
+
+def emotion_of(tags):
+    for t in tags:
+        if t in EMOTIONS:
+            return EMOTIONS[t]
+    return None
 
 
 def split_tags(line):
@@ -136,8 +182,13 @@ def natural(k, lines, voice, speed, rng):
         if "up" in tags: mult *= 1.06
         if si == n - 1: mult *= 0.96
         if words <= 4 and "quick" not in tags: mult *= 0.95  # short punchy lines land, not rush
+        emo = emotion_of(tags)
+        if emo:
+            mult *= emo["pace"] / (2 ** (emo["st"] / 12))       # pre-compensate the pitch resample
         audio, _ = k.create(text, voice=voice, speed=speed * mult, lang="en-us")
         audio = trim(np.asarray(audio, dtype=np.float32))
+        if emo:
+            audio = emote(audio, emo)
         gain = (10 ** (-4 / 20) if "soft" in tags else 1.0) * (10 ** (2 / 20) if "up" in tags else 1.0)
         audio = audio * gain
         dur = len(audio) / SR
@@ -164,8 +215,11 @@ def natural(k, lines, voice, speed, rng):
         if si < n - 1:
             nxt_text = " ".join(sents[si + 1][0])
             nxt_tags = sents[si + 1][1]
+            nxt_emo = emotion_of(nxt_tags)
             if "beat" in nxt_tags:
                 gap = rng.uniform(0.75, 1.0)                      # the pause before a punchline
+            elif nxt_emo and nxt_emo["gap"]:
+                gap = nxt_emo["gap"] * rng.uniform(0.9, 1.1)      # the breath before an emotional turn
             elif text.endswith("?"):
                 gap = rng.uniform(0.45, 0.7)                      # let a question hang
             elif re.match(r"(and|but|so|because|or|then|which)\b", nxt_text, re.I):
