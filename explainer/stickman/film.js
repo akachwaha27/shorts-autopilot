@@ -105,5 +105,25 @@
   // fake motion blur for fast moves: call draw(c, tt) several times back in time at low alpha before the final frame
   function smear(c, draw, t, span = 0.04, n = 4) { for (let i = n; i >= 1; i--) { c.save(); c.globalAlpha = 0.12; draw(c, t - span * i / n); c.restore(); } draw(c, t); }
 
-  window.Film = { ease, track, spring, follow, noise, Camera, LIGHTS, light, vignette, grade, godRays, contactShadow, wind, sky, sun, clouds, hills, grass, tree, particles, smear, version: '1.0' };
+
+  // ---------------- reference-study tools (Dec 28 2026: @avenuanimations, @ricoanimations, 3D creature short) ----------------
+  // depth of field: draw a foreground layer blurred (over-the-shoulder heads, a prop close to the lens)
+  function dof(c, px, draw) { c.save(); c.filter = 'blur(' + px + 'px)'; draw(c); c.restore(); }
+  // a dark, blurred head-and-shoulder silhouette at the frame edge: instant depth for any two-shot (screen px)
+  function fgHead(c, x, y, r, t = 0, o = {}) { dof(c, o.blur ?? 10, (cc) => { cc.fillStyle = o.color || 'rgba(40,40,46,0.92)'; cc.beginPath(); cc.ellipse(x + Math.sin(t * 1.3) * 4, y, r, r * 0.98, 0, 0, TAU); cc.fill(); cc.beginPath(); cc.ellipse(x, y + r * 1.9, r * 1.5, r * 1.1, 0, 0, TAU); cc.fill(); }); }
+  // POV targeting reticle: four corner brackets that lock onto a target (k 0..1: 0 = loose 1.7x, 1 = locked with a snap)
+  function reticle(c, x, y, w, h, k = 1, o = {}) { const s = 1 + 0.7 * (1 - ease.back(clamp(k))), hw = w * s / 2, hh = h * s / 2, L = Math.min(w, h) * 0.22;
+    c.save(); c.strokeStyle = o.color || '#ffffff'; c.lineWidth = o.lw || 7; c.lineCap = 'square'; c.shadowColor = 'rgba(0,0,0,0.35)'; c.shadowBlur = 6;
+    for (const [sx, sy] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) { c.beginPath(); c.moveTo(x + sx * hw, y + sy * (hh - L)); c.lineTo(x + sx * hw, y + sy * hh); c.lineTo(x + sx * (hw - L), y + sy * hh); c.stroke(); }
+    c.restore(); }
+  // whoosh flash: a near-white frame with motion streaks, for the 1-3 frames between two fast shots (k 0..1 over the flash)
+  function flash(c, W, H, k, t = 0, o = {}) { const a = Math.sin(clamp(k) * Math.PI); c.save(); c.globalAlpha = a * (o.alpha ?? 0.92); c.fillStyle = o.color || '#f4f4f2'; c.fillRect(0, 0, W, H);
+    c.globalAlpha = a * 0.5; c.strokeStyle = 'rgba(120,120,130,0.6)'; c.lineWidth = 3; const ang = o.angle ?? -0.9;
+    for (let i = 0; i < 18; i++) { const r1 = Math.abs(Math.sin(i * 91.7) * 43758.5) % 1, x = r1 * W, y = (i / 18) * H + Math.sin(t * 30 + i) * 20, len = 160 + r1 * 260; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(ang) * len, y + Math.sin(ang) * len); c.stroke(); }
+    c.restore(); }
+  // zoom (speed) lines around a point: an object rushing at the lens, a reveal, a shock
+  function zoomLines(c, cx, cy, t, o = {}) { const n = o.n || 24, r0 = o.r0 || 300, span = o.span || 900; c.save(); c.strokeStyle = o.color || 'rgba(255,255,255,0.6)'; c.lineWidth = o.lw || 7; c.lineCap = 'round';
+    for (let k = 0; k < n; k++) { const a = k * TAU / n + 0.13, r = r0 + ((t * (o.speed || 2200) + k * 137) % span); c.beginPath(); c.moveTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); c.lineTo(cx + Math.cos(a) * (r + 150), cy + Math.sin(a) * (r + 150)); c.stroke(); }
+    c.restore(); }
+  window.Film = { ease, track, spring, follow, noise, Camera, LIGHTS, light, vignette, grade, godRays, contactShadow, wind, sky, sun, clouds, hills, grass, tree, particles, smear, dof, fgHead, reticle, flash, zoomLines, version: '1.1' };
 })();

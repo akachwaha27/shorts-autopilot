@@ -293,6 +293,12 @@ the rotating documentary styles).
   and the Studio retention export when content/retention/<youtube_id>.csv exists). Write down what the best ones share (premise
   kind, first gag time, number of gags, payoff, length) and what the weakest share, apply it, and say it in the log row
   (`learned_from`). After the drop add ONE comedy lesson (timing, camera, sound or premise) to lessons.md.
+- **Reference study (Ashu, Dec 28 2026)**: Ashu sent 5 reference Shorts (@avenuanimations mosquito, three @ricoanimations stickman memes, a 3D
+  creature short). Read `explainer/stickman/REFERENCE_STUDY.md` before every Stickman Short and apply it: stretch-scream faces (`headSY` + face
+  `mega`) on the biggest reaction of each act, a blurred foreground layer (`Film.fgHead`/`Film.dof`) in 3+ shots, a muted world with ONE accent
+  colour, villain/object POV shots (`Film.reticle`, `Film.zoomLines`), whoosh frames (`Film.flash`) between fast shots, and ONE sound mode per
+  video: no-music real-sound mode or a meme-drop on the punchline (alternate them and log `sound_mode`). Try the new story formats it lists
+  (failed strategies of <villain>, how to easily..., the build-a-gadget arc). Never their stereotypes or violence.
 - **Frame 0** (Shorts monetization rule A): B9 draws ideas stroke by stroke, so start on a FINISHED first drawing plus the 2-4 word
   hook (draw-on begins from the next idea), and test t = 0, 0.3, 1.0 like every Short.
 - Deliver through the same path: final.mp4 + meta.json (`kind`, `style`, `engine: "stickman-video-director"`, `proven_by`, `recipe`),

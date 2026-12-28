@@ -90,6 +90,7 @@
     suspicious: { eyes: 'squint', look: [10, 0], brows: [-0.3, 0.1, -2, 4], mouth: 'flat' },
     pain: { eyes: 'squint', brows: [-0.5, -0.5, 4, 4], mouth: 'grit', extras: ['sweat'] },
     eating: { eyes: 'happy', brows: [0.15, 0.15, 4, 4], mouth: 'chew' },
+    mega: { eyes: 'wide', brows: [0.35, 0.35, 18, 18], mouth: 'mega', shake: 1 },   // pair with headSY 1.6-2.4: the reference-style stretch scream
     whistle: { eyes: 'look', look: [8, -8], brows: [0.2, 0.2, 8, 8], mouth: 'whistle' },
   };
   function drawMouth(c, m, x, y, t, side) {
@@ -103,6 +104,7 @@
       case 'grin': c.beginPath(); c.moveTo(x - 28 * k, y - 6); c.quadraticCurveTo(x, y + 30, x + 28 * k, y - 6); c.closePath(); fillStroke(c, WHITE, 5); break;
       case 'laugh': c.beginPath(); c.moveTo(x - 28 * k, y - 8); c.quadraticCurveTo(x, y + 40, x + 28 * k, y - 8); c.closePath(); fillStroke(c, '#7a2b35', 5);
         c.save(); c.clip(); ell(c, x, y + 24, 14, 10, '#ef7f8f', 0); c.restore(); break;
+      case 'mega': { c.beginPath(); c.ellipse(x, y + 20, 40 * k, 44, 0, 0, TAU); fillStroke(c, '#5a2430', 5.5); c.save(); c.clip(); ell(c, x, y + 52, 26 * k, 18, '#ef7f8f', 0); c.fillStyle = WHITE; c.fillRect(x - 30 * k, y - 26, 60 * k, 14); c.restore(); break; }
       case 'o': ell(c, x, y + 4, 8, 10, '#5a2430', 5); break;
       case 'O': ell(c, x, y + 8, 16, 22, '#5a2430', 5); break;
       case 'scream': case 'roar': case 'wail': { const h = m === 'wail' ? 20 : 30; c.beginPath(); c.moveTo(x - 22 * k, y - 4); c.quadraticCurveTo(x, y - 10, x + 22 * k, y - 4); c.quadraticCurveTo(x + 18 * k, y + h + 6, x, y + h + 8); c.quadraticCurveTo(x - 18 * k, y + h + 6, x - 22 * k, y - 4); fillStroke(c, '#5a2430', 5);
@@ -137,6 +139,8 @@
     const R = L.head, view = o.view || 'front', d = o.flip || 1, side = view === 'side';
     const shake = f.shake ? Math.sin(t * 70) * 2.5 : 0;
     c.save(); c.translate(hx + shake, hy); c.rotate(o.headTilt || 0);
+    // headSY/headSX (Dec 28 2026, from the reference study): rubber-hose head stretch anchored at the chin; 1.6-2.4 + face 'mega' for a scream
+    if (o.headSY || o.headSX) { c.translate(0, R); c.scale(o.headSX || 1 / Math.sqrt(o.headSY || 1), o.headSY || 1); c.translate(0, -R); }
     const red = clamp(f.red || o.red || 0); const skin = red ? `rgb(255,${(255 - 120 * red) | 0},${(255 - 130 * red) | 0})` : (o.skin || WHITE);
     ell(c, 0, 0, R, R * 0.98, skin, 6.5);
     if (o.light !== undefined && o.light !== null) { const lx = o.light; c.save(); c.beginPath(); c.ellipse(0, 0, R - 3, R * 0.98 - 3, 0, 0, TAU); c.clip();
