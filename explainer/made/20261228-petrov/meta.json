@@ -1,0 +1,51 @@
+{
+ "kind": "short",
+ "title": "How Did Clouds Almost End the World in 1983? ☁️",
+ "description": "How did sunlight on clouds almost start a nuclear war in 1983, and why did Soviet officer Stanislav Petrov call five US missiles a false alarm?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #history #coldwar #stanislavpetrov",
+ "hashtags": [
+  "#shorts",
+  "#history",
+  "#coldwar",
+  "#stanislavpetrov"
+ ],
+ "tags": [
+  "stanislav petrov",
+  "1983 nuclear false alarm",
+  "cold war",
+  "nuclear war",
+  "the man who saved the world",
+  "serpukhov-15",
+  "oko satellite",
+  "false alarm",
+  "soviet union",
+  "history shorts",
+  "cold war history",
+  "korean air 007",
+  "zorbly"
+ ],
+ "pinned_comment": "Five missiles on your screen, no radar, minutes to decide. Do you REPORT it or call it a FALSE ALARM? 👇",
+ "thumbnail_text": "WAR IN MINUTES?",
+ "style": "Flat-Vector Science (Cold War bunker palette: slate night blue, concrete grey, console olive-grey, cream paper, muted brick-red alarm, dull amber lamps, sea-teal polar map screen with sand USA and brick USSR; serious faces; no neon, no glow)",
+ "topic": "The 1983 Soviet nuclear false alarm (26 Sep 1983, shortly after midnight, Serpukhov-15 near Moscow: Oko satellites reported one US ICBM then four more; siren and red LAUNCH; Lt Col Stanislav Petrov, 44, judged it a false alarm because a US first strike would be hundreds of missiles and ground radar showed nothing; cause: sunlight on high-altitude clouds; three weeks after the Soviets shot down KAL 007 (1 Sep 1983); no reward at the time, reprimanded over paperwork; Podvig: he could not launch or stop a launch himself; made public 1998)",
+ "script": "Five American nukes on your screen. You have minutes. Do you sound the alarm? Midnight, September 26th, 1983. A secret bunker near Moscow. Stanislav Petrov is on duty. Weeks earlier, the Soviets shot down a passenger jet. Everyone's on edge. Then the siren. Red letters: LAUNCH. One missile, from America. Then another. And another. Five. Report an attack, and it goes up the chain. But Petrov frowns. Why start a war with only five? A real first strike would be hundreds. And the ground radar? Nothing. So he picks up the phone and says: false alarm. He waits. Minutes pass. No explosions. He was right! Sunlight on high clouds had fooled the satellite. His reward at the time? A telling-off. For messy paperwork. He couldn't fire anything. But his call stopped the alarm. Five missiles. No radar. Do you report it, or call it a false alarm?",
+ "key_facts": [
+  "26 September 1983, shortly after midnight, Serpukhov-15 near Moscow (Wikipedia)",
+  "Oko reported one ICBM from the US, then four more: five in total (Wikipedia)",
+  "Siren, red letters 'LAUNCH' (History.com)",
+  "Petrov born 7 Sep 1939, so 44 (Wikipedia)",
+  "Reasoning: a US first strike would be hundreds of missiles; ground radar showed nothing (Wikipedia, History.com)",
+  "Cause: sunlight on high-altitude clouds read as launches (Wikipedia, Veritasium)",
+  "KAL 007 shot down by the USSR on 1 Sep 1983, less than a month earlier (Wikipedia)",
+  "No reward; he recalled a reprimand for improper paperwork (Wikipedia)",
+  "Podvig: Petrov could not launch or stop a launch himself (History.com)"
+ ],
+ "category": "27",
+ "proven_by": "Veritasium: How Humanity Almost Destroyed Itself (ILgSesWMUEI, 4.6M views, covers Petrov's 1983 false alarm; count via rosetta.to Dec 28 2026, vidIQ out of credits); also ColdFusion: How One Man Stopped World War 3 In 1983 (uAOFH62JQl0, 881K). Script, visuals and title are Zorbly's own.",
+ "recipe": "Zorbly's 'How did...' story Shorts (title.py 98) + yt-shorts loop: finished alarm screen with 5 arcs and the officer at t=0, second-person hook ('on your screen... do you sound the alarm?'), mid-point reward 'false alarm' + punch at 63%, twist (paperwork telling-off) at 82%, ends on a two-choice comment question (REPORT IT? / FALSE ALARM?) over the opening picture",
+ "voice": "af_bella",
+ "sources": [
+  "https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident",
+  "https://www.history.com/articles/nuclear-attack-warning-cold-war-petrov",
+  "https://en.wikipedia.org/wiki/Stanislav_Petrov"
+ ]
+}

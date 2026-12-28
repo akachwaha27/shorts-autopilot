@@ -1,0 +1,744 @@
+[
+ {
+  "s": 0.25,
+  "e": 5.04,
+  "text": "Five American nukes on your screen. You have minutes. Do you sound the alarm?",
+  "words": [
+   [
+    "five",
+    0.25
+   ],
+   [
+    "american",
+    0.56
+   ],
+   [
+    "nukes",
+    1.19
+   ],
+   [
+    "on",
+    1.58
+   ],
+   [
+    "your",
+    1.74
+   ],
+   [
+    "screen",
+    2.05
+   ],
+   [
+    "you",
+    2.53
+   ],
+   [
+    "have",
+    2.76
+   ],
+   [
+    "minutes",
+    3.07
+   ],
+   [
+    "do",
+    3.62
+   ],
+   [
+    "you",
+    3.78
+   ],
+   [
+    "sound",
+    4.02
+   ],
+   [
+    "the",
+    4.41
+   ],
+   [
+    "alarm",
+    4.64
+   ]
+  ]
+ },
+ {
+  "s": 5.5,
+  "e": 8.93,
+  "text": "Midnight, September 26th, 1983.",
+  "words": [
+   [
+    "midnight",
+    5.5
+   ],
+   [
+    "september",
+    6.6
+   ],
+   [
+    "26th",
+    7.83
+   ],
+   [
+    "1983",
+    8.38
+   ]
+  ]
+ },
+ {
+  "s": 9.25,
+  "e": 10.85,
+  "text": "A secret bunker near Moscow.",
+  "words": [
+   [
+    "a",
+    9.25
+   ],
+   [
+    "secret",
+    9.32
+   ],
+   [
+    "bunker",
+    9.73
+   ],
+   [
+    "near",
+    10.15
+   ],
+   [
+    "moscow",
+    10.43
+   ]
+  ]
+ },
+ {
+  "s": 11.44,
+  "e": 13.26,
+  "text": "Stanislav Petrov is on duty.",
+  "words": [
+   [
+    "stanislav",
+    11.44
+   ],
+   [
+    "petrov",
+    12.16
+   ],
+   [
+    "is",
+    12.63
+   ],
+   [
+    "on",
+    12.79
+   ],
+   [
+    "duty",
+    12.95
+   ]
+  ]
+ },
+ {
+  "s": 13.56,
+  "e": 18.11,
+  "text": "Weeks earlier, the Soviets shot down a passenger jet. Everyone's on edge.",
+  "words": [
+   [
+    "weeks",
+    13.56
+   ],
+   [
+    "earlier",
+    13.95
+   ],
+   [
+    "the",
+    14.5
+   ],
+   [
+    "soviets",
+    14.74
+   ],
+   [
+    "shot",
+    15.29
+   ],
+   [
+    "down",
+    15.6
+   ],
+   [
+    "a",
+    15.92
+   ],
+   [
+    "passenger",
+    15.99
+   ],
+   [
+    "jet",
+    16.7
+   ],
+   [
+    "everyones",
+    16.94
+   ],
+   [
+    "on",
+    17.64
+   ],
+   [
+    "edge",
+    17.8
+   ]
+  ]
+ },
+ {
+  "s": 18.27,
+  "e": 20.42,
+  "text": "Then the siren. Red letters: LAUNCH.",
+  "words": [
+   [
+    "then",
+    18.27
+   ],
+   [
+    "the",
+    18.58
+   ],
+   [
+    "siren",
+    18.81
+   ],
+   [
+    "red",
+    19.19
+   ],
+   [
+    "letters",
+    19.42
+   ],
+   [
+    "launch",
+    19.96
+   ]
+  ]
+ },
+ {
+  "s": 20.54,
+  "e": 22.03,
+  "text": "One missile, from America.",
+  "words": [
+   [
+    "one",
+    20.54
+   ],
+   [
+    "missile",
+    20.75
+   ],
+   [
+    "from",
+    21.25
+   ],
+   [
+    "america",
+    21.53
+   ]
+  ]
+ },
+ {
+  "s": 22.21,
+  "e": 23.84,
+  "text": "Then another. And another. Five.",
+  "words": [
+   [
+    "then",
+    22.21
+   ],
+   [
+    "another",
+    22.47
+   ],
+   [
+    "and",
+    22.93
+   ],
+   [
+    "another",
+    23.13
+   ],
+   [
+    "five",
+    23.58
+   ]
+  ]
+ },
+ {
+  "s": 23.96,
+  "e": 26.22,
+  "text": "Report an attack, and it goes up the chain.",
+  "words": [
+   [
+    "report",
+    23.96
+   ],
+   [
+    "an",
+    24.37
+   ],
+   [
+    "attack",
+    24.51
+   ],
+   [
+    "and",
+    24.92
+   ],
+   [
+    "it",
+    25.12
+   ],
+   [
+    "goes",
+    25.26
+   ],
+   [
+    "up",
+    25.53
+   ],
+   [
+    "the",
+    25.67
+   ],
+   [
+    "chain",
+    25.88
+   ]
+  ]
+ },
+ {
+  "s": 27.05,
+  "e": 28.22,
+  "text": "But Petrov frowns.",
+  "words": [
+   [
+    "but",
+    27.05
+   ],
+   [
+    "petrov",
+    27.28
+   ],
+   [
+    "frowns",
+    27.75
+   ]
+  ]
+ },
+ {
+  "s": 28.49,
+  "e": 30.13,
+  "text": "Why start a war with only five?",
+  "words": [
+   [
+    "why",
+    28.49
+   ],
+   [
+    "start",
+    28.7
+   ],
+   [
+    "a",
+    29.04
+   ],
+   [
+    "war",
+    29.1
+   ],
+   [
+    "with",
+    29.31
+   ],
+   [
+    "only",
+    29.58
+   ],
+   [
+    "five",
+    29.85
+   ]
+  ]
+ },
+ {
+  "s": 30.65,
+  "e": 32.5,
+  "text": "A real first strike would be hundreds.",
+  "words": [
+   [
+    "a",
+    30.65
+   ],
+   [
+    "real",
+    30.71
+   ],
+   [
+    "first",
+    30.95
+   ],
+   [
+    "strike",
+    31.25
+   ],
+   [
+    "would",
+    31.61
+   ],
+   [
+    "be",
+    31.9
+   ],
+   [
+    "hundreds",
+    32.02
+   ]
+  ]
+ },
+ {
+  "s": 32.67,
+  "e": 34.43,
+  "text": "And the ground radar? Nothing.",
+  "words": [
+   [
+    "and",
+    32.67
+   ],
+   [
+    "the",
+    32.89
+   ],
+   [
+    "ground",
+    33.11
+   ],
+   [
+    "radar",
+    33.55
+   ],
+   [
+    "nothing",
+    33.92
+   ]
+  ]
+ },
+ {
+  "s": 34.93,
+  "e": 37.83,
+  "text": "So he picks up the phone and says: false alarm.",
+  "words": [
+   [
+    "so",
+    34.93
+   ],
+   [
+    "he",
+    35.09
+   ],
+   [
+    "picks",
+    35.25
+   ],
+   [
+    "up",
+    35.65
+   ],
+   [
+    "the",
+    35.82
+   ],
+   [
+    "phone",
+    36.06
+   ],
+   [
+    "and",
+    36.46
+   ],
+   [
+    "says",
+    36.7
+   ],
+   [
+    "false",
+    37.02
+   ],
+   [
+    "alarm",
+    37.43
+   ]
+  ]
+ },
+ {
+  "s": 38.72,
+  "e": 39.39,
+  "text": "He waits.",
+  "words": [
+   [
+    "he",
+    38.72
+   ],
+   [
+    "waits",
+    38.91
+   ]
+  ]
+ },
+ {
+  "s": 39.61,
+  "e": 41.36,
+  "text": "Minutes pass. No explosions.",
+  "words": [
+   [
+    "minutes",
+    39.61
+   ],
+   [
+    "pass",
+    40.14
+   ],
+   [
+    "no",
+    40.45
+   ],
+   [
+    "explosions",
+    40.6
+   ]
+  ]
+ },
+ {
+  "s": 41.93,
+  "e": 42.74,
+  "text": "He was right!",
+  "words": [
+   [
+    "he",
+    41.93
+   ],
+   [
+    "was",
+    42.09
+   ],
+   [
+    "right",
+    42.33
+   ]
+  ]
+ },
+ {
+  "s": 43.0,
+  "e": 45.63,
+  "text": "Sunlight on high clouds had fooled the satellite.",
+  "words": [
+   [
+    "sunlight",
+    43.0
+   ],
+   [
+    "on",
+    43.51
+   ],
+   [
+    "high",
+    43.64
+   ],
+   [
+    "clouds",
+    43.9
+   ],
+   [
+    "had",
+    44.28
+   ],
+   [
+    "fooled",
+    44.47
+   ],
+   [
+    "the",
+    44.86
+   ],
+   [
+    "satellite",
+    45.05
+   ]
+  ]
+ },
+ {
+  "s": 46.47,
+  "e": 47.59,
+  "text": "His reward at the time?",
+  "words": [
+   [
+    "his",
+    46.47
+   ],
+   [
+    "reward",
+    46.65
+   ],
+   [
+    "at",
+    47.03
+   ],
+   [
+    "the",
+    47.15
+   ],
+   [
+    "time",
+    47.34
+   ]
+  ]
+ },
+ {
+  "s": 47.95,
+  "e": 49.9,
+  "text": "A telling-off. For messy paperwork.",
+  "words": [
+   [
+    "a",
+    47.95
+   ],
+   [
+    "tellingoff",
+    48.02
+   ],
+   [
+    "for",
+    48.72
+   ],
+   [
+    "messy",
+    48.92
+   ],
+   [
+    "paperwork",
+    49.27
+   ]
+  ]
+ },
+ {
+  "s": 50.44,
+  "e": 53.61,
+  "text": "He couldn't fire anything. But his call stopped the alarm.",
+  "words": [
+   [
+    "he",
+    50.44
+   ],
+   [
+    "couldnt",
+    50.58
+   ],
+   [
+    "fire",
+    51.06
+   ],
+   [
+    "anything",
+    51.34
+   ],
+   [
+    "but",
+    51.89
+   ],
+   [
+    "his",
+    52.09
+   ],
+   [
+    "call",
+    52.3
+   ],
+   [
+    "stopped",
+    52.58
+   ],
+   [
+    "the",
+    53.06
+   ],
+   [
+    "alarm",
+    53.26
+   ]
+  ]
+ },
+ {
+  "s": 54.15,
+  "e": 58.68,
+  "text": "Five missiles. No radar. Do you report it, or call it a false alarm?",
+  "words": [
+   [
+    "five",
+    54.15
+   ],
+   [
+    "missiles",
+    54.51
+   ],
+   [
+    "no",
+    55.22
+   ],
+   [
+    "radar",
+    55.4
+   ],
+   [
+    "do",
+    55.84
+   ],
+   [
+    "you",
+    56.02
+   ],
+   [
+    "report",
+    56.28
+   ],
+   [
+    "it",
+    56.82
+   ],
+   [
+    "or",
+    56.99
+   ],
+   [
+    "call",
+    57.17
+   ],
+   [
+    "it",
+    57.53
+   ],
+   [
+    "a",
+    57.7
+   ],
+   [
+    "false",
+    57.79
+   ],
+   [
+    "alarm",
+    58.24
+   ]
+  ]
+ }
+]

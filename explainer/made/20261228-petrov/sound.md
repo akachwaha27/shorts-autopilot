@@ -1,0 +1,19 @@
+# Sound spot list: 20261228-petrov (all synthesized from lib/sound.js; no library files)
+- whole film: bunker hum (brown noise lowpass 220 Hz + 50 Hz mains tone), ambience bus
+- 0-4 s: two-tone siren sweeps (sawtooth 520-820 Hz, lowpassed) + five warning beeps (one per arc); thud on "nukes"; impact on "alarm"
+- clock: tocks every 0.6 s (wall clock); calendar: paper flip; pop on 1983
+- bunker exterior: crickets (4.3 kHz chirps); heavy door thud on "Moscow"
+- Petrov: cup set on the desk (tock)
+- newspaper: paper rustle; tension gauge: riser + ratchet ticks + thud on "edge"
+- siren: siren sweeps 5.4 s; LAUNCH: impact + 110 Hz buzz (alarm klaxon)
+- missiles: square-wave warning beep on each launch (1, another, another, five x2) + low thud on "five"
+- chain of command: three rising tocks + riser
+- frown: low thud; thought bubble: five pops; hundreds: sparkle swarm
+- radar: two sonar pings; NOTHING: stamp
+- phone: receiver click off the hook, tock; FALSE ALARM: impact
+- wait: clock tocks; minutes: fast ticks; calm city: soft wind + crickets
+- he was right: success chime; sunlight: sparkle; "MISSILE!": warning beep
+- reward: box lid tock + small ding; telling-off: four desk thumps, paper flurry, stamp
+- not his: error buzz; alarm stopped: stamp
+- end: softer siren, pops on REPORT IT? / FALSE ALARM?, five beeps into the loop
+- music: music_bed.py segments: tense 0-37.85 (cut to silence after "false alarm"), serious low 38.5-41.7, silence before "He was right", curious 41.9-54.6, serious 53.8-end

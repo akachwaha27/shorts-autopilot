@@ -5450,5 +5450,39 @@
   "fps": 60,
   "sheet_id": "",
   "drop": "drop/20261228-sloth-poop"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "20261228-petrov",
+  "kind": "short",
+  "style": "Flat-Vector Science (Cold War bunker palette: slate night blue, concrete grey, console olive-grey, cream paper, muted brick-red alarm, dull amber lamps, sea-teal polar map screen with sand USA and brick USSR; serious faces; no neon, no glow)",
+  "style_sample": null,
+  "topic": "The 1983 Soviet nuclear false alarm (26 Sep 1983, shortly after midnight, Serpukhov-15 near Moscow: Oko satellites reported one US ICBM then four more; siren and red LAUNCH; Lt Col Stanislav Petrov, 44, judged it a false alarm because a US first strike would be hundreds of missiles and ground radar showed nothing; cause: sunlight on high-altitude clouds; three weeks after the Soviets shot down KAL 007 (1 Sep 1983); no reward at the time, reprimanded over paperwork; Podvig: he could not launch or stop a launch himself; made public 1998)",
+  "title": "How Did Clouds Almost End the World in 1983? ☁️",
+  "seconds": 59.7,
+  "words": 147,
+  "voice": "af_bella (Kokoro natural mode, speed 1.04); last explainer short was bm_george",
+  "proven_by": "Veritasium: How Humanity Almost Destroyed Itself (ILgSesWMUEI, 4.6M views, covers Petrov's 1983 false alarm; count via rosetta.to Dec 28 2026, vidIQ out of credits); also ColdFusion: How One Man Stopped World War 3 In 1983 (uAOFH62JQl0, 881K). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's 'How did...' story Shorts (title.py 98) + yt-shorts loop: finished alarm screen with 5 arcs and the officer at t=0, second-person hook ('on your screen... do you sound the alarm?'), mid-point reward 'false alarm' + punch at 63%, twist (paperwork telling-off) at 82%, ends on a two-choice comment question (REPORT IT? / FALSE ALARM?) over the opening picture",
+  "retention_plan": "open loop at 0 s (5 arcs + WAR IN MINUTES? + 'do you sound the alarm?') answered at 37.4 s (false alarm) and 42 s (he was right); ~27 scenes + in-shot pops every ~1-1.5 s; mid-point reward FALSE ALARM bubble + punch at 37.4 s (63%); twist (telling-off for paperwork) at 48 s; finish: two-choice REPORT IT? / FALSE ALARM? over the opening picture; last 0.55 s = frame-0 set for the loop",
+  "first_frame": "Bunker wall with a big polar map screen showing five red missile arcs from the USA toward the USSR, a LAUNCH light box, Petrov (sweating, wide-eyed) seated at the console with a red phone, 'WAR IN MINUTES?' at full size on top",
+  "hook": "Five American nukes on your screen. You have minutes. Do you sound the alarm?",
+  "hook_score": 47,
+  "title_score": 98,
+  "qc": "QC PASS (short, 59.7s) -16.2 LUFS, -3.6 dBTP, frozen 0.0%",
+  "loudness": "-16.2 LUFS integrated, -3.6 dBTP; 10-s windows -15.8 to -16.6 (measured, not heard)",
+  "review": "3 passes (see made/20261228-petrov/review.md): picture pass (7 layout fixes), sound pass (nothing to fix), fresh-eyes story agent (8 notes, 7 fixed incl. re-voiced script reorder, title and ending question)",
+  "storyboard": "none (unattended run)",
+  "engine": "canvas harness at 60 fps; kit adapted from made/20261220-christmas-truce + world-atlas 110m polar map (mapdata.js via --pre) + two-bone IK arms",
+  "music": "music_bed.py segments tense/serious/curious/serious with planned silences",
+  "credits_used": 0,
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident",
+   "https://www.history.com/articles/nuclear-attack-warning-cold-war-petrov",
+   "https://en.wikipedia.org/wiki/Stanislav_Petrov"
+  ],
+  "drop": "drop/20261228-petrov",
+  "run_slot": "12:37 one-liner story (story bank used up; new proven story)",
+  "fact_check": "facts checked against Wikipedia (incident + Petrov) and History.com; story agent flagged overclaims, fixed"
  }
 ]
