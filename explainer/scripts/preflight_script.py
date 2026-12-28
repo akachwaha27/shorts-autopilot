@@ -11,7 +11,8 @@ Exit code 1 on FAIL.
 import json, os, re, sys
 from collections import Counter
 
-TAGS = ("beat", "quick", "slow", "soft", "up")
+TAGS = ("beat", "quick", "slow", "soft", "up",  # AK_ plus the Dec 27 emotion tags of tts.py
+        "excited", "happy", "amazed", "shocked", "funny", "sad", "serious", "scared", "nervous", "angry", "whisper", "suspense")
 BUDGET = {"long": (2900, 3500), "short": (100, 150)}  # AK_ Shorts 35-60 s (Ashu, Dec 19 2026)
 
 

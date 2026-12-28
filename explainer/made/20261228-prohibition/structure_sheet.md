@@ -1,0 +1,3 @@
+# Structure sheet (reference studied, never copied)
+OverSimplified, Prohibition (AAGIi62-sAU, 59.0M, 33:43). vidIQ had 0 credits left after the proof search, so the transcript could not be read: studied from its public title, description, length and music list only. Chronological comedy: temperance, the law, gangsters, repeal.
+What we do differently: our own spine is a riddle, not gangsters. One boring thing switched Prohibition on and the same thing switched it off; it walks past in chapter 2 and the viewer is dared to spot it. Every chapter adds one line to a BAR TAB. Host Dot (B5 presenter) + Zed as the thirsty everyman. Frame = the grape brick's warning label, whose instructions (seal it, leave it in the dark, wait) become the last line's metaphor.

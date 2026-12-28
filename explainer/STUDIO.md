@@ -276,7 +276,8 @@ the rotating documentary styles).
   `ZStick.draw(ctx, x, y, s, ZStick.pose('<pose>', t), t)` (47 poses incl. walk/run/jump/sit/type/fall/push/carry, 33 faces,
   front/side/back views, IK hand/foot targets, `blend()` between poses). Character sheet:
   `explainer/stickman/zed_character_sheet.png` (re-render with sheet.html). Add a pose or face to the rig when a story
-  needs one, never a one-off copy. Other people in his world use the same rig with other shirt/shorts colours. The old
+  needs one, never a one-off copy. Other people in his world use the same rig in costume (Dec 28 2026: hair, hat, face2, front, long, longSleeve,
+  skirt, wide, shoes; 60 ready costumes in `explainer/made/20261228-prohibition/kit_z.js` WHO). The old
   grey round-head look is retired. Set him in a lit, living place (see "Motion, light, camera, nature, emotion"); one relatable everyday conflict with an escalating
   gag and a payoff that loops; a hard cut every 1-2 s and a new camera setup on almost every shot (wide, Dutch extreme
   close-up, macro on the eyes, overhead POV, low-angle villain/hero, object flying at the lens, wide payoff), continuous camera

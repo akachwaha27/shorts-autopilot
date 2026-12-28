@@ -17,6 +17,10 @@
 // heldL/heldR (fn(ctx, x, y, angle) drawn in the hand), squash (1 = normal; <1 squashes, >1 stretches),
 // shirt / shorts / skin colours, light (-1..1: key light from left..right, adds shading; rim: 'rgba(..)' rim-light colour),
 // wind (0..1, hair sway), speed (lines), extras: ['sweat','blush','tears','zzz','?','!','vein','steam','hearts','stars','sparkle'].
+// Costumes for other people (Dec 28 2026, all optional): shirt, pants (colour), long (long trousers), longSleeve, wide (1 = Zed,
+// 1.4 = stout), skirt (colour: ankle-length skirt instead of trousers), hair(c, R, d, view, t) replaces the tufts (null = bald),
+// face2(c, fx, d, R) drawn on the face (glasses, moustache), hat(c, R, d, view) drawn over the head, front(c, R) drawn on the
+// torso (tie, apron, badge; R(u, v) maps torso coordinates), shoes (colour), talk (0..1 mouth opening for a speaker), smile (1 = talks with a smile).
 (function () {
   const TAU = Math.PI * 2;
   const INK = '#141418', WHITE = '#ffffff', SHIRT = '#1d1d22', SHIRT_HI = '#34343c', DENIM = '#5f8fc4', DENIM_D = '#4a77ab', DENIM_L = '#7aa6d6', SOLE = '#d9dde3', BLUSH = 'rgba(240,120,130,0.55)';
@@ -40,9 +44,9 @@
   function fk(x0, y0, a1, a2, l1, l2) { const x1 = x0 + Math.sin(a1) * l1, y1 = y0 + Math.cos(a1) * l1; return [[x0, y0], [x1, y1], [x1 + Math.sin(a1 + a2) * l2, y1 + Math.cos(a1 + a2) * l2]]; }
 
   // ---------- parts ----------
-  function shoe(c, x, y, dir, rot) { // x,y = ankle; dir 1 toe right, -1 toe left
+  function shoe(c, x, y, dir, rot, col) { // x,y = ankle; dir 1 toe right, -1 toe left
     c.save(); c.translate(x, y); c.rotate(rot); c.scale(dir, 1);
-    path(c, [[-16, 4], [-20, 22], [40, 26], [50, 20], [48, 10], [30, 4], [14, -2], [-6, -6]], true); fillStroke(c, WHITE, 6);
+    path(c, [[-16, 4], [-20, 22], [40, 26], [50, 20], [48, 10], [30, 4], [14, -2], [-6, -6]], true); fillStroke(c, col || WHITE, 6);
     path(c, [[-19, 18], [49, 18]]); stroke(c, 4);                       // sole line
     path(c, [[-18, 22], [-19, 18], [49, 18], [48, 23], [40, 26]]); c.fillStyle = SOLE; c.fill();
     path(c, [[6, 0], [12, 8]]); stroke(c, 3.5); path(c, [[16, 3], [22, 10]]); stroke(c, 3.5); // laces
@@ -141,7 +145,7 @@
     // hair: three tufts, a little to the side the face turns
     const hb = view === 'back' ? 0 : 8 * d;
     const hw = (o.wind || 0) * 14, hsw = (k) => hw * (0.8 + 0.3 * Math.sin(t * 7 + k * 1.3));
-    for (const [dx, h, bend, k] of [[-12, 30, -6, 0], [2, 38, 4, 1], [16, 26, 10, 2]]) { c.beginPath(); c.moveTo(hb + dx, -R + 3); c.quadraticCurveTo(hb + dx + bend * 0.4 + hsw(k) * 0.4, -R - h * 0.6, hb + dx + bend + hsw(k), -R - h + Math.abs(hsw(k)) * 0.3); stroke(c, 5); }
+    if (o.hair !== undefined) { if (o.hair) o.hair(c, R, d, view, t); } else for (const [dx, h, bend, k] of [[-12, 30, -6, 0], [2, 38, 4, 1], [16, 26, 10, 2]]) { c.beginPath(); c.moveTo(hb + dx, -R + 3); c.quadraticCurveTo(hb + dx + bend * 0.4 + hsw(k) * 0.4, -R - h * 0.6, hb + dx + bend + hsw(k), -R - h + Math.abs(hsw(k)) * 0.3); stroke(c, 5); }
     if (view !== 'back') {
       const fx = side ? 36 * d : 10 * d, sp = side ? 13 : 25, [lx, ly] = o.look || f.look || [0, 0];
       const ey = -6;
@@ -154,10 +158,13 @@
           c.beginPath(); c.moveTo(ex - w * u, by + Math.sin(ba) * w * 0.6); c.quadraticCurveTo(ex, by - 3, ex + w * u, by - Math.sin(ba) * w); stroke(c, 5); }
       }
       if (f.extras && f.extras.includes('blush')) for (const u of [-1, 1]) if (!(side && u === -d)) ell(c, fx + u * (sp + 14), 20, 13, 7, BLUSH, 0);
-      drawMouth(c, f.mouth || 'smirk', fx + (side ? 4 * d : 2 * d), 36, t, side);
+      if (o.talk > 0.08 && o.smile) { const q = o.talk, mx = fx + (side ? 4 * d : 2 * d), w = side ? 16 : 25; c.beginPath(); c.moveTo(mx - w, 30); c.quadraticCurveTo(mx, 36, mx + w, 30); c.quadraticCurveTo(mx + w * 0.8, 38 + q * 26, mx, 40 + q * 27); c.quadraticCurveTo(mx - w * 0.8, 38 + q * 26, mx - w, 30); c.closePath(); fillStroke(c, '#7a2b35', 5); if (q > 0.45) ell(c, mx, 36 + q * 18, 11, 5, '#ef7f8f', 0); }
+      else if (o.talk > 0.08) { const q = o.talk; ell(c, fx + (side ? 4 * d : 2 * d), 38, (side ? 11 : 17) - q * 2, 4 + q * 15, '#5a2430', 5); if (q > 0.45) ell(c, fx + (side ? 4 * d : 2 * d), 38 + q * 9, 8, 4, '#ef7f8f', 0); } else drawMouth(c, o.mouth || f.mouth || 'smirk', fx + (side ? 4 * d : 2 * d), 36, t, side);
+      if (o.face2) o.face2(c, fx, d, R, side, sp);
       if (f.extras && f.extras.includes('tears')) for (const u of [-1, 1]) { if (side && u === -d) continue; const q = (t * 1.6 + (u > 0 ? 0.5 : 0)) % 1; ell(c, fx + u * sp + u * 6, 6 + q * 40, 5, 8, '#8fd0f4', 3); }
       if (f.extras && f.extras.includes('vein')) { c.save(); c.translate(fx + 44 * d, -44); for (let k = 0; k < 4; k++) { c.rotate(Math.PI / 2); c.beginPath(); c.moveTo(4, 4); c.quadraticCurveTo(12, 4, 12, 14); stroke(c, 4, '#d8384a'); } c.restore(); }
     }
+    if (o.hat) o.hat(c, R, d, view, t);
     c.restore();
     // floating extras (not rotated with the head)
     const ex = f.extras || [], X = hx + shake, Y = hy;
@@ -175,7 +182,8 @@
     const view = o.view || 'front', d = o.flip || 1, side = view === 'side', back = view === 'back';
     const f = typeof o.face === 'object' ? o.face : (FACES[o.face || 'smirk'] || FACES.smirk);
     const lean = o.lean || 0, breathe = Math.sin(t * 2.3) * 1.6;
-    const hipW = side ? 8 : L.hipW, shW = side ? 32 : L.shW;
+    const wd = o.wide || 1, hipW = (side ? 8 : L.hipW) * (wd > 1 ? 1 + (wd - 1) * 0.8 : wd), shW = (side ? 32 : L.shW) * wd;
+    const PANT = o.pants || DENIM, PANT_D = o.pantsD || (o.pants ? 'rgba(0,0,0,0.28)' : DENIM_D), SH = o.shirt || SHIRT, SHH = o.shirt ? 'rgba(0,0,0,0.22)' : SHIRT_HI;
     // legs (hip-relative), with optional IK
     const legA = (k) => { const tg = o['f' + k]; return tg ? ik(tg[0] - (k === 'L' ? -hipW : hipW), tg[1], L.thigh, L.shin, -1) : (o['leg' + k] || [k === 'L' ? -0.06 : 0.06, 0]).map((a) => a * d); };
     const LL = legA('L'), LR = legA('R');
@@ -202,26 +210,28 @@
     const farK = d > 0 ? 'L' : 'R', nearK = farK === 'L' ? 'R' : 'L';
     const legOrder = side ? [farK, nearK] : ['L', 'R'];
     const drawLegLower = (k) => { const p = legPts[k]; limbLine(c, [p[1], p[2]], 6.5); const sa = Math.atan2(p[2][0] - p[1][0], p[2][1] - p[1][1]);
-      const toe = side ? d : (k === 'L' ? -1 : 1) * (back ? -0.0001 : 1); shoe(c, p[2][0], p[2][1] + 4, Math.sign(toe) || d, -sa * 0.85 * Math.sign(toe || 1)); out.feet.push(toCanvas(p[2][0], p[2][1] + 26)); };
+      const toe = side ? d : (k === 'L' ? -1 : 1) * (back ? -0.0001 : 1); shoe(c, p[2][0], p[2][1] + 4, Math.sign(toe) || d, -sa * 0.85 * Math.sign(toe || 1), o.shoes); out.feet.push(toCanvas(p[2][0], p[2][1] + 26)); };
     const drawShortsLeg = (k) => { const p = legPts[k], a = Math.atan2(p[1][0] - p[0][0], p[1][1] - p[0][1]);
-      const len = L.thigh * 0.78; tube(c, p[0][0], p[0][1] + 6, a, len, 54, 58, DENIM, 6);
-      const [dx, dy] = dirv(a); tube(c, p[0][0] + dx * (len - 14), p[0][1] + 6 + dy * (len - 14), a, 18, 64, 64, DENIM_D, 5);
+      const len = L.thigh * 0.78; if (o.skirt) return; if (o.long) { const b = Math.atan2(p[2][0] - p[1][0], p[2][1] - p[1][1]), w0 = 54 * (wd > 1 ? 1 + (wd - 1) * 0.6 : 1); tube(c, p[1][0], p[1][1] - 8, b, L.shin * 0.92, 46, 44, PANT, 6); tube(c, p[0][0], p[0][1] + 6, a, L.thigh, w0, 48, PANT, 6); ell(c, p[1][0], p[1][1], 20, 20, PANT, 0); return; }
+      tube(c, p[0][0], p[0][1] + 6, a, len, 54, 58, PANT, 6);
+      const [dx, dy] = dirv(a); tube(c, p[0][0] + dx * (len - 14), p[0][1] + 6 + dy * (len - 14), a, 18, 64, 64, PANT_D, 5);
       if (!side) { path(c, [[p[0][0] + dx * 30 + (k === 'L' ? -1 : 1) * 10, p[0][1] + 20], [p[0][0] + dx * 40 + (k === 'L' ? -1 : 1) * 18, p[0][1] + 44]]); stroke(c, 3, DENIM_D); } };
-    const waist = () => { c.beginPath(); c.roundRect(-hipW - 30, -14, (hipW + 30) * 2, 44, 10); fillStroke(c, DENIM, 6);
-      if (!side && !back) { path(c, [[0, -10], [0, 26]]); stroke(c, 3, DENIM_D); path(c, [[-hipW - 26, 10], [-hipW - 6, -10]]); stroke(c, 3, DENIM_D); path(c, [[hipW + 26, 10], [hipW + 6, -10]]); stroke(c, 3, DENIM_D); } };
+    const waist = () => { c.beginPath(); c.roundRect(-hipW - 30, -14, (hipW + 30) * 2, 44, 10); fillStroke(c, o.skirt || PANT, 6);
+      if (o.skirt) { const w = hipW + 34, kx = (legPts.L[2][0] + legPts.R[2][0]) / 2, ky = Math.max(legPts.L[2][1], legPts.R[2][1]) - (o.hem == null ? 16 : o.hem), sw = Math.sin(t * 2.2) * 5, hw = w + (o.flare == null ? 34 : o.flare); c.beginPath(); c.moveTo(-w, -8); c.quadraticCurveTo(kx * 0.4 - w - 8, ky * 0.5, kx - hw + sw, ky); c.quadraticCurveTo(kx + sw, ky + 16, kx + hw + sw, ky); c.quadraticCurveTo(kx * 0.4 + w + 8, ky * 0.5, w, -8); c.closePath(); fillStroke(c, o.skirt, 6); for (const u of [-0.45, 0.1, 0.5]) { path(c, [[u * w, 30], [kx + u * hw + sw, ky - 6]]); stroke(c, 3, 'rgba(0,0,0,0.25)'); } }
+      if (!o.pants && !o.skirt && !side && !back) { path(c, [[0, -10], [0, 26]]); stroke(c, 3, DENIM_D); path(c, [[-hipW - 26, 10], [-hipW - 6, -10]]); stroke(c, 3, DENIM_D); path(c, [[hipW + 26, 10], [hipW + 6, -10]]); stroke(c, 3, DENIM_D); } };
     const drawArm = (k, part) => { const p = armPts[k], a1 = Math.atan2(p[1][0] - p[0][0], p[1][1] - p[0][1]), a2 = Math.atan2(p[2][0] - p[1][0], p[2][1] - p[1][1]);
-      if (part !== 'sleeve') { limbLine(c, [p[0], p[1], p[2]], 6.5); if (!o['pocket' + k]) { hand(c, p[2][0], p[2][1], a2, o.fist); const held = o['held' + k]; if (held) { c.save(); held(c, p[2][0], p[2][1], a2); c.restore(); } } }
+      if (part !== 'sleeve') { limbLine(c, [p[0], p[1], p[2]], 6.5); if (o.longSleeve) { tube(c, p[1][0], p[1][1], a2, L.fore * 0.8, 32, 34, SH, 6); tube(c, p[0][0], p[0][1] - 4, a1, L.upper + 4, 40, 33, SH, 6); ell(c, p[1][0], p[1][1], 14, 14, SH, 0); } if (!o['pocket' + k]) { hand(c, p[2][0], p[2][1], a2, o.fist); const held = o['held' + k]; if (held) { c.save(); held(c, p[2][0], p[2][1], a2); c.restore(); } } }
       out.hands[k === 'L' ? 0 : 1] = toCanvas(p[2][0], p[2][1]);
-      if (part !== 'limb') tube(c, p[0][0], p[0][1] - 4, a1, L.upper * 0.48, 40, 44, SHIRT, 6); };
+      if (part !== 'limb' && !o.longSleeve) tube(c, p[0][0], p[0][1] - 4, a1, L.upper * 0.48, 40, 44, SH, 6); };
     const tee = () => { c.save(); c.translate(0, 0); const w = shW, hw = hipW + 34, cl = Math.cos(lean), sl = Math.sin(lean);
       const P = (u, v) => [u * cl - v * sl * 0 + sl * -v, v * cl + u * sl]; // rotate (u, v) by lean around the hip
       const R = (u, v) => [u * cl - v * sl, u * sl + v * cl];
       const pts = side ? [R(-w + 2, -L.spine + 4), R(w - 2, -L.spine + 4), R(w + 4, -96), R(w + 8, 16), R(-w - 6, 16), R(-w - 4, -96)]
         : [R(-w, -L.spine + 10), R(-18, -L.spine - 2), R(18, -L.spine - 2), R(w, -L.spine + 10), R(w + 2, -70), R(hw, 16), R(-hw, 16), R(-w - 2, -70)];
-      path(c, pts, true); fillStroke(c, o.shirt || SHIRT, 6);
+      path(c, pts, true); fillStroke(c, SH, 6);
       if (o.light !== undefined && o.light !== null) { c.save(); path(c, pts, true); c.clip(); const lx = o.light; const g = c.createLinearGradient(-w * 1.2 * lx, 0, w * 1.2 * lx, 0); g.addColorStop(0, 'rgba(255,255,255,0.10)'); g.addColorStop(0.55, 'rgba(255,255,255,0)'); g.addColorStop(1, 'rgba(0,0,0,0.25)'); c.fillStyle = g; c.fillRect(-200, -300, 400, 400); c.restore(); }
-      if (!back && !side) { const a = R(-16, -L.spine - 1), b = R(16, -L.spine - 1), m = R(0, -L.spine + 14); c.beginPath(); c.moveTo(...a); c.quadraticCurveTo(...m, ...b); stroke(c, 4, SHIRT_HI); }
-      const h1 = R(-hw + 8, 4), h2 = R(hw - 8, 4); path(c, [h1, h2]); stroke(c, 3, SHIRT_HI);
+      if (!back && !side) { const a = R(-16, -L.spine - 1), b = R(16, -L.spine - 1), m = R(0, -L.spine + 14); c.beginPath(); c.moveTo(...a); c.quadraticCurveTo(...m, ...b); stroke(c, 4, SHH); }
+      const h1 = R(-hw + 8, 4), h2 = R(hw - 8, 4); path(c, [h1, h2]); stroke(c, 3, SHH); if (o.front && !back) o.front(c, R, side, d);
       c.restore(); };
     const pocketArms = ['L', 'R'].filter((k) => o['pocket' + k]), freeArms = ['L', 'R'].filter((k) => !o['pocket' + k]);
     // ----- paint order -----
@@ -241,7 +251,7 @@
     else { for (const k of freeArms) if (!(side && k === farK) && !(o.behind || []).includes(k) && !(o.armsOver)) drawArm(k, 'limb'); drawHead(c, headC[0], headC[1], f, o, t);
       if (o.armsOver) for (const k of freeArms) if (!(side && k === farK)) drawArm(k, 'limb'); }
     // re-draw sleeves over the limb tops so the sleeve edge reads
-    for (const k of freeArms) if (!(side && k === farK) && !back) { const p = armPts[k], a1 = Math.atan2(p[1][0] - p[0][0], p[1][1] - p[0][1]); tube(c, p[0][0], p[0][1] - 4, a1, L.upper * 0.48, 40, 44, o.shirt || SHIRT, 6); }
+    for (const k of freeArms) if (!(side && k === farK) && !back) { const p = armPts[k], a1 = Math.atan2(p[1][0] - p[0][0], p[1][1] - p[0][1]); if (!o.longSleeve) tube(c, p[0][0], p[0][1] - 4, a1, L.upper * 0.48, 40, 44, SH, 6); }
     c.restore();
     return out; }
 
@@ -314,5 +324,5 @@
     return o; }
 
   function head(c, x, y, s, face, t = 0, o = {}) { const f = typeof face === 'object' ? face : (FACES[face || 'smirk'] || FACES.smirk); c.save(); c.translate(x, y); c.scale(s, s); drawHead(c, 0, 0, f, o, t); c.restore(); }
-  window.ZStick = { draw, head, pose, blend, POSES, FACES, ik, colors: { INK, SHIRT, DENIM, DENIM_D, WHITE }, dims: L, version: '1.0' };
+  window.ZStick = { draw, head, pose, blend, POSES, FACES, ik, colors: { INK, SHIRT, DENIM, DENIM_D, WHITE }, dims: L, version: '1.1' };
 })();

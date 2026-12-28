@@ -25,7 +25,9 @@ const FONTS = [['Cinzel', 700, 'cinzel-latin-700-normal.woff2'], ['Cinzel', 900,
   // AK_ Cut-paper toy theatre documentary fonts (OFL): an 1810s fat face and a warm label sans
   ['Mukta', 800, 'mukta-devanagari-800-normal.woff2'], ['Abril Fatface', 400, 'abril-fatface-latin-400-normal.woff2'], ['Alegreya Sans', 500, 'alegreya-sans-latin-500-normal.woff2'], ['Alegreya Sans', 800, 'alegreya-sans-latin-800-normal.woff2'],
   // AK_ Stickman B10 Slice of Life captions (OFL)
-  ['Poppins', 600, 'poppins-latin-600-normal.woff2'], ['Poppins', 800, 'poppins-latin-800-normal.woff2']];
+  ['Poppins', 600, 'poppins-latin-600-normal.woff2'], ['Poppins', 800, 'poppins-latin-800-normal.woff2'],
+  // AK_ Stickman B5 Character Explainer titles (OFL)
+  ['Anton', 400, 'anton-latin-400-normal.woff2']];
 (async () => {
   fs.mkdirSync(outdir, { recursive: true });
   const fontDir = process.env.FONT_DIR || path.join(__dirname, '..', 'fonts');

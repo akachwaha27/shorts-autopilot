@@ -1,0 +1,3 @@
+PH = __PH__; DURATION = 8;
+sc(0, (ctx, t) => { bg(ctx, C.gold); }, { full: 1 });
+kitExport({ thumbnail: (ctx) => { bg(ctx, '#F2B632'); rays(ctx, 640, 640, 'rgba(255,255,255,0.35)', 22, 0.1, 1900); brick(ctx, 610, 640, 2.35, { rot: -0.05, label: 0 }); g(ctx, 560, 730, 1, (c) => { S(c, box(-430, -170, 900, 330, 14), C.cream, { lw: 12 }); txt(c, 'GRAPE BRICK', 20, 0, 170, { f: F.slab, max: 820 }); }, -0.05); big(ctx, 'DO NOT', 640, 165, 215, 1, { hl: 1, rot: -0.04 }); big(ctx, 'MAKE WINE', 640, 410, 235, 1, { c: C.ink, plate: '#FFFDF8', rot: -0.03, max: 1200 }); headshot(ctx, 'zed', 1540, 660, 3.5, { face: { eyes: 'wink', brows: [0.25, -0.05, 10, 0], mouth: 'smirk' }, noShadow: 1 }); jug(ctx, 1260, 1075, 1.45, { bub: 1 }); } });
