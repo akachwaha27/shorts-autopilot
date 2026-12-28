@@ -5333,5 +5333,33 @@
   "qc": "QC PASS (short, 43.2s) -16.5 LUFS, -1.1 dBTP, frozen 0.0%",
   "loudness": "-16.5 LUFS / -1.1 dBTP",
   "drop": "drop/20261227-stickman-treadmill"
+ },
+ {
+  "date": "2026-12-27",
+  "id": "20261227-narwhal-tusk",
+  "kind": "short",
+  "style": "Isometric Infographic (Lemo-Opuscar iso engine; Arctic palette: pale ice-grey ground, sea teal-blue, ice white, mottled slate narwhal, ivory tusk as the one reserved hue, nerve mustard, coral accent; flat three-tone blocks, no neon)",
+  "style_sample": null,
+  "topic": "Why does a narwhal have a tooth through its lip? (tusk = a tooth, usually the left canine, erupting through the upper lip, up to ~3 m (NHM London); ~10 million fluid-filled tubules, nerve core open to the sea, detects temperature/pressure/particles (Smithsonian Ocean); salinity changes changed heart rate in tests (Nweeia et al., Anatomical Record 2014, Harvard Gazette); DFO/WWF drone footage, Tremblay Sound, Nunavut, released May 2017: narwhals tap and stun Arctic cod; Inuit traded tusks to Europeans as unicorn horn (NHM); Danish coronation throne made of narwhal tusk for Frederik III in the 1660s (kongehuset.dk))",
+  "title": "Why Do Narwhals Grow a 3-Meter Tooth? 🦷",
+  "seconds": 51.0,
+  "words": 147,
+  "voice": "af_heart (Kokoro natural mode); last explainer short was am_fenrir",
+  "proven_by": "Zack D. Films: What Exactly IS a Narwhal Horn? (RhNObaeb2H4, 17.3M views, vidIQ search Dec 27 2026); also Odd Animal Specimens: What is a Narwhal Horn? (5.2M). Same subject only; script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's top lane (animal 'Why/How' question + number + emoji, title.py 100) + myth-flip hook ('you've been calling it a horn') + yt-shorts loop: twist chain tooth -> open tooth -> feels the sea -> proof (heart rate, drone) -> history payoff (unicorn horn, throne), ends on a yes/no 'did you think it was a horn too?' that loops to the hook shot",
+  "retention_plan": "open loop at 0 s (NOT A UNICORN + 'you've been calling it a horn') closed at 47-50 s (HORN? / TOOTH! / YOU TOO?); 16 scenes + in-shot pops about every 1-1.5 s; mid-point reward = heart monitor jumps + HEART RATE CHANGED stamp with punch-in at 30.6 s (60%); finish reward yes/no question; last 0.55 s = the hook shot for a seamless loop",
+  "first_frame": "A big finished narwhal head rising out of a teal Arctic sea board with ice floes and ripples, ivory spiral tusk pointing up through the frame, body a dim silhouette under the water; 'NOT A UNICORN' at full size on top",
+  "hook": "You've been calling it a horn. It's a tooth, growing right through its lip.",
+  "hook_score": 40,
+  "title_score": 100,
+  "qc": "QC PASS (short, 51.0s) -16.1 LUFS, -3.4 dBTP, frozen 0.0%",
+  "loudness": "-16.1 LUFS integrated, -3.4 dBTP (measured, not heard)",
+  "review": "3 passes (see made/20261227-narwhal-tusk/review.md): picture pass on test frames (board painter order, framing, room rebuilt), final-file picture + sound pass (2 still insets fixed), fresh-eyes story agent (8 of 12 notes fixed incl. re-voiced hook 33->40)",
+  "storyboard": "none (unattended run)",
+  "engine": "canvas harness + Lemo-Opuscar iso-infographic engine (bundled with lemo_engine.sh)",
+  "music": "music_bed.py curious",
+  "credits_used": 0,
+  "sheet_id": "S173",
+  "drop": "drop/20261227-narwhal-tusk"
  }
 ]

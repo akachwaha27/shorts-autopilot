@@ -1,0 +1,54 @@
+{
+ "kind": "short",
+ "title": "Why Do Narwhals Grow a 3-Meter Tooth? 🦷",
+ "description": "Why does a narwhal have a tusk? That 'horn' is really a tooth that grows right through its lip, packed with millions of tiny tunnels that may let the whale feel the ocean.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #narwhal #animals #science",
+ "hashtags": [
+  "#shorts",
+  "#narwhal",
+  "#animals",
+  "#science"
+ ],
+ "tags": [
+  "narwhal",
+  "narwhal tusk",
+  "why do narwhals have tusks",
+  "narwhal horn",
+  "narwhal tooth",
+  "unicorn of the sea",
+  "narwhal facts",
+  "animal facts",
+  "whale facts",
+  "arctic animals",
+  "ocean animals",
+  "science shorts"
+ ],
+ "pinned_comment": "Be honest: did you think it was a horn too? Yes or no? 🦷👇",
+ "thumbnail_text": "NOT A UNICORN",
+ "style": "Isometric Infographic (Lemo-Opuscar iso engine; Arctic palette: pale ice-grey ground, sea teal-blue, ice white, mottled slate narwhal, ivory tusk as the one reserved hue, nerve mustard, coral accent; flat three-tone blocks, no neon)",
+ "topic": "Why does a narwhal have a tooth through its lip? (tusk = a tooth, usually the left canine, erupting through the upper lip, up to ~3 m (NHM London); ~10 million fluid-filled tubules, nerve core open to the sea, detects temperature/pressure/particles (Smithsonian Ocean); salinity changes changed heart rate in tests (Nweeia et al., Anatomical Record 2014, Harvard Gazette); DFO/WWF drone footage, Tremblay Sound, Nunavut, released May 2017: narwhals tap and stun Arctic cod; Inuit traded tusks to Europeans as unicorn horn (NHM); Danish coronation throne made of narwhal tusk for Frederik III in the 1660s (kongehuset.dk))",
+ "script": "You've been calling it a horn. It's a tooth, growing right through its lip. That's a narwhal. And that spike? Its left canine, spiraling up to three meters long. Taller than the ceiling in your room. So why grow a tooth like that? Your teeth are sealed in hard enamel. A narwhal's tusk is the opposite. It's open. Scientists think seawater seeps into ten million tiny tunnels, down to the nerves. So the tooth can feel the ocean. In one test, the water got saltier, and the whale's heart rate changed. And in 2017, drones over Canada caught them using it. Tap, tap. A quick smack, and an Arctic cod is stunned. Dinner. Centuries ago, Europe had no idea. Traders sold the tusks as unicorn horns. Denmark's kings even sat on a throne made of them. So be honest. Did you think it was a horn too?",
+ "key_facts": [
+  "The tusk is a tooth (usually the left canine) that grows through the upper lip, up to about 3 m (NHM London; Harvard Gazette)",
+  "About 10 million fluid-filled tubules run its length; its nerve core connects to the outside (Smithsonian Ocean)",
+  "In tests, changing the salinity of water on the tusk changed the whale's heart rate (Nweeia et al. 2014)",
+  "2017 drone footage at Tremblay Sound, Nunavut showed narwhals tapping and stunning Arctic cod (Fisheries and Oceans Canada)",
+  "Tusks were traded to Europe as unicorn horn (NHM)",
+  "The Danish coronation throne (1660s, Frederik III) is made of narwhal tusk (kongehuset.dk)"
+ ],
+ "sources": [
+  "https://ocean.si.edu/ocean-life/marine-mammals/narwhal-unicorn-sea",
+  "https://www.nhm.ac.uk/discover/narwhals-mysterious-unicorns-of-the-sea.html",
+  "https://news.harvard.edu/gazette/story/2014/03/secrets-of-the-narwhal-tusk/",
+  "https://www.canada.ca/en/fisheries-oceans/news/2017/05/canadian_scientificfootageconfirmsuseofnarwhaltusk.html",
+  "https://kongehuset.dk/en/menu/news/the-history-behind-the-anointing-throne"
+ ],
+ "proven_by": "Zack D. Films: What Exactly IS a Narwhal Horn? (RhNObaeb2H4, 17.3M views, vidIQ search Dec 27 2026); also Odd Animal Specimens: What is a Narwhal Horn? (5.2M). Same subject only; script, visuals and title are Zorbly's own.",
+ "recipe": "Zorbly's top lane (animal 'Why/How' question + number + emoji, title.py 100) + myth-flip hook ('you've been calling it a horn') + yt-shorts loop: twist chain tooth -> open tooth -> feels the sea -> proof (heart rate, drone) -> history payoff (unicorn horn, throne), ends on a yes/no 'did you think it was a horn too?' that loops to the hook shot",
+ "voice": "af_heart",
+ "category": "27",
+ "hook": "You've been calling it a horn. It's a tooth, growing right through its lip.",
+ "hook_score": "40 (hookscore; first version 33, re-worded and re-voiced)",
+ "title_score": "100 (title.py, thumb 'NOT A UNICORN')",
+ "first_frame": "A big finished narwhal head rising out of a teal Arctic sea board with ice floes and ripples, ivory spiral tusk pointing up through the frame, body a dim silhouette under the water; 'NOT A UNICORN' at full size on top",
+ "engine": "canvas harness + Lemo-Opuscar iso-infographic engine (bundled with lemo_engine.sh)"
+}
