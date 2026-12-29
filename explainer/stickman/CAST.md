@@ -22,6 +22,16 @@ Hair: side, ponytail, pigtails, bob, long, short, spiky, tuft, curl, mop, bun, c
 !, ?, zzz, vein, steam, sparkle, blush, bulb. Zed (zorbly_stick.js) stays the channel's hero; the cast are the people around him.
 Not built yet: the fully illustrated cartoon kids (images 7-11, set-people sheet), police costumes and a chibi style (vecteezy police/chibi sheets).
 
+## Costumes (zorbly_cast.js)
+
+Any character can wear these; mix freely: `C.make({ style: 'bean', wear: 'robber', hat: 'beanie', mask: 'bandit' })`.
+
+- `hat`: beanie, copcap, hardhat, chef, crown, party, cowboy, cap, tophat, helmet (`hatColor` to recolour). Hats replace front hair; set `hairUnderHat: 1` to keep it.
+- `mask`: bandit, shades, goggles.
+- `wear` (bean and scribble bodies): robber, prisoner (`number`), cop (belt, buttons, star badge), vest (hi-vis), apron, suit, doctor, sport (`number`).
+- Ready-made: `cast.robber`, `cast.cop` (first used in the 10 s test "the guard dog has a price").
+- Add new costumes when a script needs them: a hat goes in `hatWear`, a body costume in `bodyWear`.
+
 ## The Zorbly zoo (zorbly_zoo.js)
 
 27 original animals in the soft flat two-tone style of Ashu's vecteezy animal sheet (our own designs built from parts, never traced). Sheet: `zoo_sheet.jpg`.

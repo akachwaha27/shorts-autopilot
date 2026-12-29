@@ -177,6 +177,7 @@
       const bean = () => { c.beginPath(); c.moveTo(0, -bh); c.bezierCurveTo(bw * 1.25, -bh, bw * 1.2, bh, 0, bh); c.bezierCurveTo(-bw * 1.2, bh, -bw * 1.25, -bh, 0, -bh); c.closePath(); };
       bean(); if (st === 'bean') { c.fillStyle = ch.body || '#f7c948'; c.fill(); c.save(); c.clip(); c.beginPath(); c.ellipse(bw * 0.45, bh * 0.15, bw * 0.45, bh * 1.0, 0, 0, TAU); c.fillStyle = 'rgba(0,0,0,0.08)'; c.fill(); c.beginPath(); c.ellipse(-bw * 0.4, -bh * 0.35, bw * 0.18, bh * 0.35, 0.2, 0, TAU); c.fillStyle = 'rgba(255,255,255,0.25)'; c.fill(); c.restore(); }
       else { c.save(); c.clip(); c.translate(-bw * 1.3, -bh); hatch(c, ch.body || '#7ddc4a', bw * 2.6, bh * 2, t, 7); c.restore(); }
+      if (ch.wear) bodyWear(c, ch, bw, bh, ink, lw, bean, t);
       bean(); c.lineWidth = lw * 0.9; c.strokeStyle = ink; c.stroke(); if (ch.tie) { c.beginPath(); c.moveTo(-8, -bh + 6); c.lineTo(8, -bh + 6); c.lineTo(4, -bh + 18); c.lineTo(10, -bh + 60); c.lineTo(0, -bh + 72); c.lineTo(-10, -bh + 60); c.lineTo(-4, -bh + 18); c.closePath(); c.fillStyle = ch.tie; c.fill(); c.lineWidth = 3; c.stroke(); }
       c.restore(); }
     else if (st === 'kid') { const top = nk, sw = P.shW + 6;
@@ -215,13 +216,50 @@
     if (st === 'sticker') { path(c, hp, W); c.closePath(); c.lineWidth = 6; c.strokeStyle = 'rgba(255,255,255,0.0)'; c.stroke(); }
     if (ch.ears) for (const sd of [-1, 1]) { c.beginPath(); c.ellipse(sd * R * 0.98, R * 0.05, R * 0.13, R * 0.2, 0, -Math.PI / 2 * sd - Math.PI / 2, Math.PI / 2 * -sd + Math.PI / 2 + (sd > 0 ? 0 : 0)); c.fillStyle = skin; c.fill(); c.lineWidth = lw * 0.6; c.strokeStyle = ink; c.stroke(); }
     if (ch.cheeks) for (const sd of [-1, 1]) { c.beginPath(); c.ellipse(sd * R * 0.52, R * 0.22, R * 0.14, R * 0.09, 0, 0, TAU); c.fillStyle = 'rgba(240,120,120,0.35)'; c.fill(); }
+    if (ch.mask) maskWear(c, ch.mask, R, ink);
     face(c, o.face || ch.face || 'happy', R, ink, t, ch, o);
-    hair(c, ch, R, ink, lw * 1.6, t, false);
+    if (!ch.hat || ch.hairUnderHat) hair(c, ch, R, ink, lw * 1.6, t, false);
+    if (ch.hat) hatWear(c, ch, R, ink, lw, t);
     if (ch.glasses) for (const sd of [-1, 1]) { c.beginPath(); c.arc(sd * R * 0.33, -R * 0.1, R * 0.2, 0, TAU); c.lineWidth = lw * 0.6; c.strokeStyle = ink; c.stroke(); }
     out.head = Object.assign(toCanvas(0, 0), { r: R * s }); c.restore();
     if (armsOver) { arm('L'); arm('R'); }
     c.restore(); return out;
   }
+  // ---------- costumes (Dec 28 2026): ch.hat, ch.mask, ch.wear — mix freely, e.g. make({ style:'bean', wear:'robber', hat:'beanie', mask:'bandit' }) ----------
+  // hats: beanie | copcap | hardhat | chef | crown | party | cowboy | cap | tophat | helmet.   masks: bandit | shades | goggles.
+  // wear (bean/scribble bodies): robber | cop | vest | apron | suit | doctor | sport | prisoner.
+  const star = (c, x, y, r, col, ink) => { c.beginPath(); for (let i = 0; i < 10; i++) { const rr = i % 2 ? r * 0.45 : r, a = -Math.PI / 2 + i * Math.PI / 5; c.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } c.closePath(); c.fillStyle = col; c.fill(); c.lineWidth = 2; c.strokeStyle = ink; c.stroke(); };
+  function bodyWear(c, ch, bw, bh, ink, lw, bean, t) { const w = ch.wear; c.save(); bean(); c.clip();
+    const band = (y0, y1, col) => { c.fillStyle = col; c.fillRect(-bw * 1.4, y0, bw * 2.8, y1 - y0); };
+    if (w === 'robber' || w === 'prisoner') { const col = w === 'robber' ? '#24242a' : '#f2a23a'; for (let y = -bh; y < bh; y += 34) band(y, y + 17, col); }
+    if (w === 'cop') { band(bh * 0.45, bh * 0.62, '#1d2433'); c.fillStyle = '#e8c547'; c.fillRect(-12, bh * 0.45, 24, bh * 0.17); for (let i = 0; i < 4; i++) { c.beginPath(); c.arc(0, -bh * 0.6 + i * bh * 0.28, 4, 0, TAU); c.fillStyle = '#e8c547'; c.fill(); } c.beginPath(); c.moveTo(-bw * 0.6, -bh); c.lineTo(0, -bh * 0.7); c.lineTo(bw * 0.6, -bh); c.lineWidth = 4; c.strokeStyle = ink; c.stroke(); }
+    if (w === 'vest') { c.fillStyle = '#f2d23a'; c.fillRect(-bw * 1.4, -bh * 0.8, bw * 2.8, bh * 1.6); band(-bh * 0.1, bh * 0.05, '#d8dde3'); band(bh * 0.35, bh * 0.5, '#d8dde3'); }
+    if (w === 'apron') { c.fillStyle = '#fff'; c.fillRect(-bw * 0.6, -bh * 0.55, bw * 1.2, bh * 1.8); c.strokeStyle = ink; c.lineWidth = 3; c.strokeRect(-bw * 0.6, -bh * 0.55, bw * 1.2, bh * 1.8); c.strokeRect(-bw * 0.3, bh * 0.1, bw * 0.6, bh * 0.3); }
+    if (w === 'suit' || w === 'doctor') { const col = w === 'suit' ? '#2c3442' : '#ffffff'; c.fillStyle = col; c.beginPath(); c.moveTo(-bw * 1.4, -bh); c.lineTo(-6, -bh * 0.85); c.lineTo(-4, bh * 1.2); c.lineTo(-bw * 1.4, bh * 1.2); c.fill(); c.beginPath(); c.moveTo(bw * 1.4, -bh); c.lineTo(6, -bh * 0.85); c.lineTo(4, bh * 1.2); c.lineTo(bw * 1.4, bh * 1.2); c.fill(); c.strokeStyle = ink; c.lineWidth = 3; c.beginPath(); c.moveTo(-6, -bh * 0.85); c.lineTo(-4, bh * 1.2); c.moveTo(6, -bh * 0.85); c.lineTo(4, bh * 1.2); c.stroke(); if (w === 'doctor') { c.fillStyle = '#e8435a'; c.fillRect(bw * 0.3, -bh * 0.35, 16, 5); c.fillRect(bw * 0.3 + 5.5, -bh * 0.35 - 5.5, 5, 16); } }
+    if (w === 'sport') { band(-bh * 0.15, bh * 0.05, '#ffffff'); c.font = `800 ${bh * 0.5}px Fredoka, sans-serif`; c.fillStyle = '#fff'; c.textAlign = 'center'; c.fillText(ch.number || '7', 0, bh * 0.6); }
+    c.restore();
+    if (w === 'cop') star(c, bw * 0.45, -bh * 0.42, 13, '#e8c547', ink);
+    if (w === 'prisoner') { c.font = `800 22px Fredoka, sans-serif`; c.fillStyle = ink; c.textAlign = 'center'; c.fillText(ch.number || '0042', 0, -bh * 0.25); } }
+  function maskWear(c, m, R, ink) { const ex = R * 0.32, ey = -R * 0.12;
+    if (m === 'bandit') { c.beginPath(); c.moveTo(-R * 1.02, ey - R * 0.2); c.quadraticCurveTo(0, ey - R * 0.32, R * 1.02, ey - R * 0.2); c.lineTo(R * 1.0, ey + R * 0.16); c.quadraticCurveTo(0, ey + R * 0.26, -R * 1.0, ey + R * 0.16); c.closePath(); c.fillStyle = '#1e1e24'; c.fill();
+      for (const sd of [-1, 1]) { c.beginPath(); c.ellipse(sd * ex, ey, R * 0.15, R * 0.12, 0, 0, TAU); c.fillStyle = '#fff'; c.fill(); }
+      c.beginPath(); c.moveTo(-R * 0.98, ey); c.quadraticCurveTo(-R * 1.3, ey + R * 0.1, -R * 1.35, ey + R * 0.45); c.lineWidth = R * 0.08; c.strokeStyle = '#1e1e24'; c.lineCap = 'round'; c.stroke(); }
+    if (m === 'shades') { for (const sd of [-1, 1]) { c.beginPath(); c.ellipse(sd * ex, ey, R * 0.22, R * 0.15, 0, 0, TAU); c.fillStyle = '#16161c'; c.fill(); } c.beginPath(); c.moveTo(-ex + R * 0.2, ey - R * 0.04); c.lineTo(ex - R * 0.2, ey - R * 0.04); c.lineWidth = 4; c.strokeStyle = '#16161c'; c.stroke(); }
+    if (m === 'goggles') { c.fillStyle = '#5a5a66'; c.fillRect(-R, ey - R * 0.06, R * 2, R * 0.12); for (const sd of [-1, 1]) { c.beginPath(); c.arc(sd * ex, ey, R * 0.22, 0, TAU); c.fillStyle = 'rgba(170,220,255,0.6)'; c.fill(); c.lineWidth = 5; c.strokeStyle = '#5a5a66'; c.stroke(); } } }
+  function hatWear(c, ch, R, ink, lw, t) { const h = ch.hat, col = ch.hatColor, ol = () => { c.lineWidth = Math.max(3, lw * 0.8); c.strokeStyle = ink; c.lineJoin = 'round'; c.stroke(); };
+    const dome = (rx, top, fill) => { c.beginPath(); c.moveTo(-rx, -R * 0.35); c.bezierCurveTo(-rx, -R * top, rx, -R * top, rx, -R * 0.35); c.closePath(); c.fillStyle = fill; c.fill(); ol(); };
+    if (h === 'beanie') { dome(R * 1.04, 1.55, col || '#2b2b33'); c.beginPath(); c.roundRect(-R * 1.08, -R * 0.5, R * 2.16, R * 0.26, R * 0.1); c.fillStyle = shadeC(col || '#2b2b33', 0.25); c.fill(); ol(); }
+    if (h === 'copcap') { c.beginPath(); c.moveTo(-R * 0.85, -R * 0.55); c.lineTo(-R * 1.05, -R * 1.15); c.quadraticCurveTo(0, -R * 1.45, R * 1.05, -R * 1.15); c.lineTo(R * 0.85, -R * 0.55); c.closePath(); c.fillStyle = col || '#25355c'; c.fill(); ol();
+      c.beginPath(); c.roundRect(-R * 0.9, -R * 0.68, R * 1.8, R * 0.2, 4); c.fillStyle = '#16192a'; c.fill(); ol(); c.beginPath(); c.ellipse(R * 0.1, -R * 0.42, R * 0.75, R * 0.14, 0.05, 0, Math.PI); c.fillStyle = '#16192a'; c.fill(); ol(); star(c, 0, -R * 0.95, R * 0.17, '#e8c547', ink); }
+    if (h === 'hardhat') { dome(R * 0.95, 1.6, col || '#f2c22e'); c.beginPath(); c.roundRect(-R * 1.2, -R * 0.48, R * 2.4, R * 0.16, 6); c.fillStyle = col || '#f2c22e'; c.fill(); ol(); }
+    if (h === 'chef') { c.beginPath(); c.rect(-R * 0.7, -R * 1.1, R * 1.4, R * 0.55); c.fillStyle = '#fff'; c.fill(); ol(); for (const [x, y, r] of [[-0.5, -1.3, 0.38], [0, -1.55, 0.45], [0.5, -1.3, 0.38]]) { c.beginPath(); c.arc(R * x, R * y, R * r, 0, TAU); c.fillStyle = '#fff'; c.fill(); ol(); } c.beginPath(); c.rect(-R * 0.68, -R * 1.08, R * 1.36, R * 0.5); c.fill(); }
+    if (h === 'crown') { c.beginPath(); c.moveTo(-R * 0.6, -R * 0.75); for (let i = 0; i <= 4; i++) { c.lineTo(-R * 0.6 + i * R * 0.3, -R * (i % 2 ? 1.05 : 1.4)); } c.lineTo(R * 0.6, -R * 0.75); c.closePath(); c.fillStyle = col || '#f2c22e'; c.fill(); ol(); }
+    if (h === 'party') { c.save(); c.rotate(0.25); c.beginPath(); c.moveTo(-R * 0.45, -R * 0.82); c.lineTo(0, -R * 1.9); c.lineTo(R * 0.45, -R * 0.82); c.closePath(); c.fillStyle = col || '#e8435a'; c.fill(); ol(); c.beginPath(); c.arc(0, -R * 1.92, R * 0.13, 0, TAU); c.fillStyle = '#f2c22e'; c.fill(); c.restore(); }
+    if (h === 'cowboy') { c.beginPath(); c.ellipse(0, -R * 0.7, R * 1.5, R * 0.22, 0, 0, TAU); c.fillStyle = col || '#a8703a'; c.fill(); ol(); dome(R * 0.7, 1.75, col || '#a8703a'); }
+    if (h === 'cap') { dome(R * 1.0, 1.5, col || '#e8435a'); c.beginPath(); c.ellipse(R * 0.8, -R * 0.42, R * 0.6, R * 0.13, 0, 0, TAU); c.fillStyle = col || '#e8435a'; c.fill(); ol(); }
+    if (h === 'tophat') { c.beginPath(); c.ellipse(0, -R * 0.75, R * 1.1, R * 0.16, 0, 0, TAU); c.fillStyle = col || '#1e1e24'; c.fill(); ol(); c.beginPath(); c.rect(-R * 0.6, -R * 1.8, R * 1.2, R * 1.05); c.fillStyle = col || '#1e1e24'; c.fill(); ol(); }
+    if (h === 'helmet') { dome(R * 1.08, 1.6, col || '#e8e8ee'); c.beginPath(); c.rect(-R * 0.15, -R * 1.1, R * 0.3, R * 0.6); c.fillStyle = '#e8435a'; c.fill(); } }
+  const shadeC = (hex, k) => { const n = parseInt(hex.slice(1), 16); const f = (v) => Math.round(Math.max(0, Math.min(255, k < 0 ? v * (1 + k) : v + (255 - v) * k))); return `rgb(${f((n >> 16) & 255)},${f((n >> 8) & 255)},${f(n & 255)})`; };
   // ---------- the cast ----------
   const make = (o) => Object.assign({ style: 'bean', seed: Math.random() * 10 }, o);
   const cast = {
@@ -248,6 +286,8 @@
     // stickers (big glossy eyes, sticker outline)
     nori: make({ style: 'sticker', bigEyes: 1, hair: 'bob', hairColor: '#8a5a32', skin: '#f6d3b3', body: '#f15b6c', pattern: 'stripes', seed: 16 }),
     max: make({ style: 'sticker', bigEyes: 1, hair: 'headband', hairColor: '#3f8fd6', skin: '#f6d3b3', body: '#e8462e', pattern: 'dots', seed: 17 }),
+    robber: make({ style: 'bean', body: '#f2f2f2', wear: 'robber', hat: 'beanie', mask: 'bandit', shoe: '#2b2b33', shadow: 1, seed: 19 }),
+    cop: make({ style: 'bean', body: '#4f7fd0', wear: 'cop', hat: 'copcap', shoe: '#1d2433', shadow: 1, seed: 20 }),
     bea: make({ style: 'sticker', bigEyes: 1, hair: 'bun', hairColor: '#d08a3a', skin: '#f6d3b3', body: '#f7d23e', seed: 18 }),
   };
   window.ZCast = { draw, make, cast, FACE, styles: Object.keys(PROP), version: '1.0' };
