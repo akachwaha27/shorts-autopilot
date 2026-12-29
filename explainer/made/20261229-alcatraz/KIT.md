@@ -1,0 +1,1 @@
+kit.js = made/20261229-alcatraz/kit_a.js (hand-cut box()/ell()) + made/20261215-cold-war-bear/geo.json + kit_n + kit_d (apollo-11) + kit_p + kit_z (rekit.sh). lib = symlink to stickman-video-director assets/b-audio-library. phrases.json = padded voice (pad.py).

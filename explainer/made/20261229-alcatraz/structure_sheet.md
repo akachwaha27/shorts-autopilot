@@ -1,0 +1,3 @@
+# Structure sheet (references studied, never copied)
+Mark Rober, How to Escape Alcatraz With Basic Engineering (pLtHyLlLt4Y, 43.8M, 24:07): stunt re-creation; 6 numbered steps, each history bite then test; heads 1:41, hole 4:09, workshop 8:42, raft 11:00, roof 13:40, water 16:49, leak at 20:34 is the peak; verdict (30-minute tide window) only in the last 90 s. BuzzFeed Unsolved (qr4MSVxfYBE, 17.3M, 23:18): two hosts, chronological, then theories.
+Ours differs: the frame is the man who did NOT get out (Allen West) and one unknown number, the time they touched the water; West's cement is planted in ch1, set in ch4, springs in ch5 and flips its meaning in ch7. Spine = soap dominoes (each cause carved in a soap bar) + a clock face with no hands.

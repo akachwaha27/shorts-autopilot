@@ -5543,5 +5543,66 @@
   "run_slot": "19:37 Why/How animal explainer",
   "sheet_id": null,
   "fact_check": "facts from Fabian et al. 2024 (Nature Communications) read via NSF PAR full text, NPR and Mongabay; the 85 m / 2 of 50 figure is an earlier finding cited in the paper, voiced as 'one study'"
+ },
+ {
+  "date": "2026-12-29",
+  "id": "20261229-alcatraz",
+  "kind": "long",
+  "style": "1962 Cut-Paper Title Sequence (our own code: scissor-cut paper shapes, hard flat shadows, jumping cut-out letters; bay teal, prison green, alarm orange, mustard)",
+  "topic": "The June 1962 Alcatraz escape told through Allen West, the fourth man, trapped by the cement he used to patch his own vent; one unknown number (what time the raft was launched) decides whether they lived, joined to the 2014 Delft/Deltares tide model; soap-domino chain salt, spoon, vacuum, curtain, raincoats, cement, time",
+  "title": "Why the 4th Man Never Left Alcatraz",
+  "seconds": 1410.5,
+  "words": 3581,
+  "proven_by": "Mark Rober: How to Escape Alcatraz With Basic Engineering (43,796,360 views, vidIQ Dec 29 2026) https://www.youtube.com/watch?v=pLtHyLlLt4Y ; BuzzFeed Unsolved: The Incredible Alcatraz Prison Break (17,281,299 views) https://www.youtube.com/watch?v=qr4MSVxfYBE",
+  "recipe": "Proven-story documentary with our own frame: the man who did NOT get out; a soap head falls off a bed at 0:00; two planted objects (cement, a clock with no hands) that only meet in the last 20%; the known answer (10 PM = drowned) flipped by the tide; title shape 'Why the Nth X Never Y' (title.py 100 with thumb 3 GOT OUT)",
+  "chapters": [
+   [
+    0,
+    "The head on the floor"
+   ],
+   [
+    78.13,
+    "Chapter 1: The Rock"
+   ],
+   [
+    184.57,
+    "Chapter 2: Four Neighbors"
+   ],
+   [
+    366.93,
+    "Chapter 3: Music Hour"
+   ],
+   [
+    559.1,
+    "Chapter 4: The Workshop"
+   ],
+   [
+    757.4,
+    "Chapter 5: 9:37"
+   ],
+   [
+    939.23,
+    "Chapter 6: The Search"
+   ],
+   [
+    1124.03,
+    "Chapter 7: What Time Was It?"
+   ]
+  ],
+  "qc": "QC PASS (long, 1410.5s) loudness -15.9 LUFS true peak -2.7 dBTP frozen 16.6s of 1410s (1.2%), 27 stretches >= 0.5 s",
+  "validate": "VALIDATE PASS (long, 1410.5s)",
+  "loudness": "-15.9 LUFS / -2.7 dBTP, per-minute spread 0.5 dB (measured, not heard)",
+  "engine": "canvas harness; new kit made/20261229-alcatraz/kit_n.js + kit_z.js (595 scenes); ch2-7 written by 3 subagents from BRIEF.md",
+  "stickman_day": false,
+  "credits_used": 0,
+  "voice": "Kokoro am_michael (speed 0.96), coin flip = male; last doc was af_bella; 8 short quoted lines in bm_lewis",
+  "music": "Kevin MacLeod library tracks (CC BY 4.0, credited) per emotion section, 1.2 s crossfades, planned silences, +2.5 dB swells; foley from the drawn sets plus word-timed key actions",
+  "title_score": "100 (title.py)",
+  "thumbnail_text": "3 GOT OUT",
+  "retention_plan": "t=0 a guard's hand and a sleeping head that falls off at 5 s (it's soap); fourth man at 31 s; two planted objects (cement, a clock with no hands); chapter peaks: the first chip, through the wall, 'we're going tonight', the vent lid crash + empty roof, teeth marks, tide split-screen 22:05 (last 6%); soap-domino replay; sink callback",
+  "fact_check": "separate agent (factcheck.md, 14 web calls): 43 items (9 must), applied before voicing; preflight_script PASS",
+  "review": "review.md: story agent before the full render (25 items); new agent on 1,416 frames of final.mp4 (6 must + 10 nice, 10 applied); sound measured",
+  "drop": "drop/20261229-alcatraz",
+  "storyboard": "none (unattended run)"
  }
 ]
