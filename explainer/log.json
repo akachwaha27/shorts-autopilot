@@ -5508,5 +5508,40 @@
   "qc": "QC PASS (short, 44.0s) -16.2 LUFS, -3.7 dBTP, frozen 0.0%",
   "loudness": "-16.2 LUFS / -3.7 dBTP",
   "drop": "drop/20261228-stickman-printer"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "20261228-moth-lamp",
+  "kind": "short",
+  "style": "Watercolor Brush (Lemo-Opuscar style guide, ink and wash on warm paper; summer-night porch palette: indigo night, slate-blue clapboards, warm lamp cream, dusty umber moth with one marigold accent = the yellow underwing; no neon, no glow)",
+  "style_sample": null,
+  "topic": "Why moths circle lamps (Fabian, Sondhi et al., Nature Communications 15:689, 2024): insects keep their backs (dorsal side) toward the brightest light = the sky; near a lamp this gives orbiting, stalling and inverting (light below -> flip and crash); high-speed video 500-1000 fps, motion capture, Costa Rica field work; a UV bulb shining up onto a sheet overhead let insects fly normally; earlier finding cited: only 2 of 50 moths released 85 m from a light ended there; moon-navigation idea untested",
+  "title": "Why Do Moths Circle Your Lamp? 💡",
+  "seconds": 55.6,
+  "words": 150,
+  "voice": "am_michael (Kokoro natural mode); last explainer short was af_bella",
+  "proven_by": "Pliny: 'why are bugs attracted to light?' (11.3M views, Short, youtube.com/shorts/XRE9e1maTgo); also Zack D. Films 'Why Bugs Fly Into Lights' (12.0M views, kBOZ57jQcl8). Checked with vidIQ search Dec 28 2026. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly's winning 'Why do X your Y?' animal title (title.py 94) + myth-flip hook ('Moths don't love your lamp. It's a trap.') + yt-shorts loop: finished moth orbiting a lamp at t=0 with NOT ATTRACTED, mid-point reward = flip-and-crash at 58%, ends on 'love, or a trap?' over the opening picture",
+  "retention_plan": "open loop at 0 s (NOT ATTRACTED + 'It's a trap') closed by 'they trap the ones close by' at 43 s and the closing question; 28 shots + in-shot pops about every 1-1.5 s; mid-point reward = flip upside down and crash with impact, punch and shake at 32.8 s (59%); finish reward LOVE? / TRAP? cards over the opening lamp; last 0.45 s = the hook scene for a seamless loop",
+  "first_frame": "A slate-blue clapboard porch wall at night with a big brass lantern in the centre and a large brown moth with marigold underwings caught on a dashed painted orbit round it, 'NOT ATTRACTED' at full size on top",
+  "hook": "Moths don't love your lamp. It's a trap.",
+  "hook_score": 39,
+  "title_score": 94,
+  "qc": "QC PASS (short, 55.6s) -16.1 LUFS, -3.2 dBTP, frozen 0.0%",
+  "loudness": "-16.1 LUFS integrated, -3.2 dBTP; 10-s windows -15.7 to -17.2 (measured, not heard)",
+  "review": "3 passes (see made/20261228-moth-lamp/review.md): picture pass (9 layout fixes), sound pass (nothing to fix), fresh-eyes story agent (9 of 10 notes fixed, incl. side-view moth with BACK arrow, re-voiced lines 4 and 13-14, hook text NOT ATTRACTED)",
+  "storyboard": "none (unattended run)",
+  "engine": "canvas harness; kit = made/20261219-russian-revolution kit_a..g (VW/VH swapped, GEO empty) + new moth rigs in story.js (mothF front, mothS side, mothT top)",
+  "music": "music_bed.py curious",
+  "credits_used": 0,
+  "sources": [
+   "https://www.nature.com/articles/s41467-024-44785-3",
+   "https://www.npr.org/2024/01/30/1227172719/moths-to-a-flame-insects-fly-in-circles-around-artificial-light",
+   "https://news.mongabay.com/2024/02/like-a-moth-to-a-flame-science-finally-explains-why-insects-flock-to-artificial-lights/"
+  ],
+  "drop": "drop/20261228-moth-lamp",
+  "run_slot": "19:37 Why/How animal explainer",
+  "sheet_id": null,
+  "fact_check": "facts from Fabian et al. 2024 (Nature Communications) read via NSF PAR full text, NPR and Mongabay; the 85 m / 2 of 50 figure is an earlier finding cited in the paper, voiced as 'one study'"
  }
 ]
