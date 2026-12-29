@@ -36334,12 +36334,12 @@
   "pinned_comment": "Would you wear an 85 g raincoat made of seal guts, or keep your rain jacket? 🦭👇",
   "platforms": {
    "Facebook": {
-    "link": null,
-    "status": "waits until public on YouTube"
+    "link": "https://www.facebook.com/reel/1168010059373217",
+    "status": "published"
    },
    "Instagram": {
-    "link": null,
-    "status": "waits until public on YouTube"
+    "link": "https://www.instagram.com/reel/DhjBiaRpkPs/",
+    "status": "published"
    },
    "TikTok": {
     "link": null,
@@ -36381,7 +36381,7 @@
   "thumbnail_text": "100% INTESTINE",
   "title": "How Did Seal Guts Keep Hunters Dry? 🦭",
   "trend_source": "",
-  "updated": "2026-12-23T07:53:19.110001+00:00",
+  "updated": "2026-12-29T21:17:04.574431+00:00",
   "uploaded_at": "2026-12-23T07:53:19.110020+00:00",
   "virality_score": null,
   "voice": "af_bella (speed 1.04)",
@@ -39524,5 +39524,70 @@
   "uploaded_at": "",
   "virality_score": null,
   "voice": "am_fenrir (Kokoro natural mode)"
+ },
+ "2026-12-29-105": {
+  "angle": "Stickman Wordless Comedy",
+  "approved_by": "",
+  "category": "23",
+  "credits": [
+   "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
+  ],
+  "date": "2026-12-29",
+  "description": "One banana at the self checkout: no beep, then two beeps, an unexpected item, a declined card, it scans ME, bags me, and prints a receipt longer than the store.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Local Forecast - Elevator\", \"Monkeys Spinning Monkeys\" and \"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: Kenney, OwlishMedia, bart, Aeva, artisticdude, supergeek, Venn Stone (CC0).\n\n#shorts #stickman #selfcheckout #relatable\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #stickman #selfcheckout #relatable\n\n— Credits & disclosure —\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+  "file": {
+   "name": "2026-12-29-105.mp4",
+   "tag": "videos-2026-12-29",
+   "type": "release"
+  },
+  "format": "animated",
+  "hashtags": [
+   "#shorts",
+   "#stickman",
+   "#selfcheckout",
+   "#relatable"
+  ],
+  "hook_text": "",
+  "id": "2026-12-29-105",
+  "idea_title": "me vs the self checkout: 1 banana, no beep, double beep, unexpected item (a fly), ignored help light, declined card, it scans and bags him, endless receipt, then it resets (wordless physical comedy)",
+  "key_facts": [
+   "Original wordless stickman comedy; no narration, no captions."
+  ],
+  "pinned_comment": "What does YOUR self checkout always yell at you about? 🛒👇",
+  "platforms": {},
+  "primary_keyword": "",
+  "redos": 0,
+  "scheduled_for": "",
+  "script": "(wordless) badge: me vs the self checkout",
+  "status": "awaiting_approval",
+  "subtitles_srt": null,
+  "tags": [
+   "self checkout",
+   "self checkout fail",
+   "unexpected item in bagging area",
+   "grocery store",
+   "card declined",
+   "long receipt",
+   "self checkout meme",
+   "supermarket humor",
+   "stickman animation",
+   "stickman comedy",
+   "funny animation",
+   "relatable animation",
+   "wordless animation",
+   "cartoon comedy",
+   "zorbly"
+  ],
+  "thumb": {
+   "name": "2026-12-29-105-thumb.jpg",
+   "tag": "videos-2026-12-29",
+   "type": "release"
+  },
+  "thumbnail_text": "ITEM 001",
+  "title": "self checkout: 1 banana, 3 errors 🍌",
+  "trend_source": "",
+  "updated": "2026-12-29T21:13:54.875864+00:00",
+  "uploaded_at": "",
+  "virality_score": null,
+  "voice": "Kokoro"
  }
 }
