@@ -30,3 +30,5 @@ Before building, write `$W/production.md` (copied to made/<id>/) with:
 3. Chapter-by-chapter sheet (cold open, acts, climax, resolution/bridge). Per scene: chapter and scene # | timestamp | energy (LOW / RISING / HIGH / BREATH); full narration with delivery tags; visuals, acting, continuity; camera and editing (shot type, parallax, J/L-cut, interrupt cue); on-screen graphics and captions; music and SFX (stem changes, ducking, silence drops, exact sounds); the chapter re-hook line.
 4. Build notes instead of outside-generator prompts: voice direction summary, per-act music plan (music_bed.py moods), kit characters and styles. Write generator prompts only on a paid-generator Stickman style.
 5. Long-form retention audit, checked against the finished film: (a) 0-5 s click confirmation, (b) a re-hook every 60-90 s, (c) high/low contrast, (d) no static stretch over 7 s, (e) a clean curiosity-bridge ending. Fix any "no" before the drop; record it in the log row as `studio_audit`.
+
+Worked example (cold open only): `explainer/studio/examples/emu-war-cold-open/` (production.md, script.txt, story.js, sound.py).

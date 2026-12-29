@@ -37,6 +37,7 @@
     koala: { kind: 'upright', col: '#b4b8c0', belly: '#e6e8ec', h: 180, w: 140, face: null, ears: 'koala', nose: '#3a3a42', arms: 1, legs: 1 },
     kangaroo: { kind: 'upright', col: '#d9853e', belly: '#f2c896', h: 260, w: 130, face: null, ears: 'tall', tail: 'kangaroo', arms: 1, legs: 'hop' },
     flamingo: { kind: 'flamingo', col: '#f4a0a8', dark: '#e07a88', beak: '#2a2a2a' },
+    emu: { kind: 'emu', col: '#6a5444', dark: '#4e3c30', face: '#8aa0b8', leg: '#8d8f96', beak: '#3a3030', w: 160 },
     owl: { kind: 'upright', col: '#a8805a', belly: '#f2deb8', h: 170, w: 140, beak: '#f2b23a', ears: 'tufts', bigEyes: 1, flippers: 1 },
   };
   // ---------- faces ----------
@@ -221,11 +222,29 @@
   function flamingo(c, sp, o, t) { const sw = Math.sin(t * 1.6) * 0.04; limb(c, [[0, -150], [-4, -75], [0, 0]], 7, sp.dark); limb(c, [[0, -130], [-40, -110], [-6, -100]], 7, sp.dark); blob(c, 6, -2, 16, 5, sp.dark);
     c.save(); c.translate(0, -170); c.rotate(sw); blob(c, 0, 0, 70, 36, sp.col, -0.15); blob(c, -30, -6, 44, 22, sp.dark, -0.4); limb(c, [[40, -10], [80, -60], [50, -130], [70, -170]].slice(0, 3), 14, sp.col); limb(c, [[50, -130], [62, -175]], 14, sp.col); c.restore();
     c.save(); c.translate(70 + sw * 60, -350); blob(c, 0, 0, 22, 20, sp.col); c.beginPath(); c.moveTo(14, -4); c.quadraticCurveTo(44, 0, 40, 24); c.lineTo(30, 26); c.quadraticCurveTo(30, 8, 12, 8); c.fillStyle = '#fff'; c.fill(); c.beginPath(); c.moveTo(36, 12); c.lineTo(40, 24); c.lineTo(30, 26); c.fillStyle = sp.beak; c.fill(); const F = typeof o.face === 'object' ? o.face : (FACE[o.face || 'happy'] || FACE.happy); eyes(c, 4, -4, 3.5, F[0], t, 0.2, o.look); extras(c, [...(F[2] || []), ...(o.extras || [])], 40, t); c.restore(); return {}; }
+  function emu(c, sp, o, t) { const pose = o.pose || 'stand', run = pose === 'run' ? 1 : pose === 'walk' ? 0.5 : 0, ph = t * (run ? 7 + run * 9 : 0), bob = run ? Math.abs(Math.sin(ph)) * 10 : Math.sin(t * 2) * 2;
+    const hipY = -190 - bob;
+    for (const [k, off] of [[0, 0], [1, Math.PI]]) { const sw = run ? Math.sin(ph + off) * (0.35 + run * 0.3) : (k ? 0.08 : -0.08), lift = run ? Math.max(0, Math.cos(ph + off)) * 40 : 0;
+      const kx = -10 + Math.sin(sw) * 60 + 18, ky = hipY + 95, fx = Math.sin(sw) * 120, fy = -lift; limb(c, [[-6, hipY + 20], [kx, ky], [fx, fy]], 13, k ? shade(sp.leg, -0.15) : sp.leg);
+      c.strokeStyle = k ? shade(sp.leg, -0.15) : sp.leg; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); for (const a of [-0.5, 0, 0.5]) { c.moveTo(fx, fy); c.lineTo(fx + Math.cos(a) * 26, fy + Math.sin(a) * 8 + 2); } c.stroke(); }
+    // shaggy body
+    c.save(); c.translate(0, hipY - 30); c.rotate(-0.12 + (run ? 0.1 : 0)); blob(c, 0, 0, 110, 78, sp.col);
+    c.strokeStyle = sp.dark; c.lineWidth = 5; c.lineCap = 'round'; for (let i = 0; i < 22; i++) { const a = i / 22 * Math.PI + 0.1, r = 70 + (i % 3) * 8; c.beginPath(); c.moveTo(Math.cos(a) * r * 1.4 * 0.75 - 10, Math.sin(a) * r * 0.75 + 10); c.lineTo(Math.cos(a) * r * 1.45 * 0.8 - 14, Math.sin(a) * r * 0.85 + 24 + Math.sin(t * 6 + i) * 2); c.stroke(); }
+    for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(-104 + i * 6, -10 + i * 8); c.lineTo(-130 + i * 4, 10 + i * 10); c.stroke(); }
+    blob(c, 10, -38, 80, 24, 'rgba(255,255,255,0.08)'); c.restore();
+    // neck + head (peck lowers it)
+    const peck = pose === 'peck' ? 0.5 + 0.5 * Math.sin(t * 8) : 0, look = o.headTilt || 0;
+    const nx0 = 80, ny0 = hipY - 70, hx = 130 + peck * 60, hy = hipY - 230 + peck * 250 + (run ? Math.sin(ph * 2) * 6 : Math.sin(t * 1.7) * 4);
+    limb(c, [[nx0, ny0], [nx0 + 50, (ny0 + hy) / 2 + 20], [hx - 6, hy + 14]], 30, sp.col); limb(c, [[nx0 + 26, ny0 - 40], [nx0 + 44, (ny0 + hy) / 2 + 10], [hx, hy + 18]], 12, sp.face);
+    c.save(); c.translate(hx, hy); c.rotate(look); blob(c, 0, 0, 34, 28, sp.face); blob(c, -14, -16, 26, 14, sp.dark);
+    c.beginPath(); c.moveTo(26, -4); c.quadraticCurveTo(58, 2, 52, 10); c.lineTo(26, 12); c.closePath(); c.fillStyle = sp.beak; c.fill();
+    const F = typeof o.face === 'object' ? o.face : (FACE[o.face || 'neutral'] || FACE.neutral); blob(c, 8, -4, 11, 12, '#fff'); eyes(c, 9, -4, 4.5, F[0], t, o.seed || 0.6, o.look || [1, 0]);
+    extras(c, [...(F[2] || []), ...(o.extras || [])], 46, t); const out = { mouth: c.getTransform().transformPoint(new DOMPoint(50, 6)) }; c.restore(); return out; }
   // ---------- entry ----------
   function draw(c, x, y, s, species, o = {}, t = 0) { const sp = typeof species === 'object' ? species : SP[species]; if (!sp) throw new Error('ZZoo: no species ' + species);
     c.save(); c.translate(x, y); if (o.shadow !== false) { c.save(); c.scale(1, 0.16); c.beginPath(); c.arc(0, 0, (sp.len || sp.w * 1.6 || 260) * 0.55 * s, 0, TAU); c.fillStyle = 'rgba(0,0,0,0.10)'; c.fill(); c.restore(); }
     c.scale(s * (o.flip || 1), s * (o.squash || 1)); if (o.rot) c.rotate(o.rot);
-    const r = sp.kind === 'quad' ? quad(c, sp, o, t) : sp.kind === 'croc' ? croc(c, sp, o, t) : sp.kind === 'flamingo' ? flamingo(c, sp, o, t) : upright(c, sp, o, t);
+    const r = sp.kind === 'quad' ? quad(c, sp, o, t) : sp.kind === 'croc' ? croc(c, sp, o, t) : sp.kind === 'flamingo' ? flamingo(c, sp, o, t) : sp.kind === 'emu' ? emu(c, sp, o, t) : upright(c, sp, o, t);
     c.restore(); return r || {}; }
   window.ZZoo = { draw, species: SP, list: () => Object.keys(SP), FACE, version: '1.0' };
 })();

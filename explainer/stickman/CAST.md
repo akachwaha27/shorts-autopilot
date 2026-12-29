@@ -26,20 +26,20 @@ Not built yet: the fully illustrated cartoon kids (images 7-11, set-people sheet
 
 Any character can wear these; mix freely: `C.make({ style: 'bean', wear: 'robber', hat: 'beanie', mask: 'bandit' })`.
 
-- `hat`: beanie, copcap, hardhat, chef, crown, party, cowboy, cap, tophat, helmet (`hatColor` to recolour). Hats replace front hair; set `hairUnderHat: 1` to keep it.
+- `hat`: beanie, copcap, hardhat, chef, crown, party, cowboy, cap, tophat, helmet, slouch (Australian slouch hat) (`hatColor` to recolour). Hats replace front hair; set `hairUnderHat: 1` to keep it.
 - `mask`: bandit, shades, goggles.
-- `wear` (bean and scribble bodies): robber, prisoner (`number`), cop (belt, buttons, star badge), vest (hi-vis), apron, suit, doctor, sport (`number`).
-- Ready-made: `cast.robber`, `cast.cop` (first used in the 10 s test "the guard dog has a price").
+- `wear` (bean and scribble bodies): robber, prisoner (`number`), cop (belt, buttons, star badge), vest (hi-vis), apron, suit, doctor, sport (`number`), soldier (khaki, 1910s-30s).
+- Ready-made: `cast.robber`, `cast.cop`, `cast.digger` (Australian soldier, Emu War test) (first used in the 10 s test "the guard dog has a price").
 - Add new costumes when a script needs them: a hat goes in `hatWear`, a body costume in `bodyWear`.
 
 ## The Zorbly zoo (zorbly_zoo.js)
 
-27 original animals in the soft flat two-tone style of Ashu's vecteezy animal sheet (our own designs built from parts, never traced). Sheet: `zoo_sheet.jpg`.
+28 original animals in the soft flat two-tone style of Ashu's vecteezy animal sheet (our own designs built from parts, never traced). Sheet: `zoo_sheet.jpg`.
 
 - Load after the cast: `cat zorbly_stick.js film.js zorbly_cast.js zorbly_zoo.js > pre.js`.
 - `ZZoo.draw(ctx, x, y, s, 'dog', { pose: 'walk', face: 'happy', flip: -1 }, t)`: x,y is the ground point; faces right unless `flip: -1`. Returns `{ mouth }` in canvas px (for a held prop or a bark puff).
 - Quadrupeds (dog, puppy, cat, fox, lion, tiger, bear, polarbear, panda, redpanda, elephant, giraffe, zebra, deer, moose, rhino, hippo, camel, bison) take poses stand, walk, run, sit, lie, beg, jump (`u` 0..1 = jump progress), sleep.
-- Upright animals (penguin, monkey, gorilla, koala, kangaroo, owl) take stand, walk, wave, cheer. croc (`mouthOpen` 0..1) and flamingo are one-off shapes.
+- Upright animals (penguin, monkey, gorilla, koala, kangaroo, owl) take stand, walk, wave, cheer. croc (`mouthOpen` 0..1), flamingo and emu (stand, walk, run, peck) are one-off shapes.
 - Faces: happy, grin, laugh, sad, cry, shocked, surprised, scared, angry, furious, confused, love, sleepy, asleep, excited, smug, wink, yawn, puppy, determined, suspicious, eating, disgust, tongue. Extras `['!','?','zzz','sweat','tears','hearts']`.
 - Other options: `wag`, `earDrop` (sad flop ears), `trunkUp`, `headTilt`, `look:[dx,dy]`, `squash`, `rot`, `shadow:false`.
 - Scale: about 0.4 for a quadruped next to a Zed at s≈0.6; the gorilla and croc are big, so scale them down.

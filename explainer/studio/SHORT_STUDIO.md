@@ -41,3 +41,5 @@ Before building, write `$W/production.md` (copied to made/<id>/ with the other t
 3. Scene-by-scene sheet: scene # | timestamp | energy (LOW / RISING / HIGH / DROP); visuals, acting and continuity; camera and editing (shot size, angle, move, zoom %, transition); dialogue or VO with tags (wordless: "none" + the acting beat); on-screen text and placement; music and SFX (cue, ducking, silence drops, exact sounds).
 4. Build notes instead of outside-generator prompts: the kit characters, costumes and species used, the sound-library ids and synths. Write generator prompts only when the run uses a paid generator style.
 5. Self-audit, checked against the rendered video: (a) 0-1.5 s hook strength, (b) character and prop continuity, (c) high/low contrast, (d) seamless loop / strong ending. Fix any "no" before the drop; record the audit in the log row as `studio_audit`.
+
+Worked example: `explainer/studio/examples/cat-laser-10s/` (production.md, story.js, sound.py).

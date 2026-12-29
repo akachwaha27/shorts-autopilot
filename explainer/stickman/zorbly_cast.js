@@ -226,8 +226,8 @@
     c.restore(); return out;
   }
   // ---------- costumes (Dec 28 2026): ch.hat, ch.mask, ch.wear — mix freely, e.g. make({ style:'bean', wear:'robber', hat:'beanie', mask:'bandit' }) ----------
-  // hats: beanie | copcap | hardhat | chef | crown | party | cowboy | cap | tophat | helmet.   masks: bandit | shades | goggles.
-  // wear (bean/scribble bodies): robber | cop | vest | apron | suit | doctor | sport | prisoner.
+  // hats: beanie | copcap | hardhat | chef | crown | party | cowboy | cap | tophat | helmet | slouch.   masks: bandit | shades | goggles.
+  // wear (bean/scribble bodies): robber | cop | vest | apron | suit | doctor | sport | prisoner | soldier.
   const star = (c, x, y, r, col, ink) => { c.beginPath(); for (let i = 0; i < 10; i++) { const rr = i % 2 ? r * 0.45 : r, a = -Math.PI / 2 + i * Math.PI / 5; c.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } c.closePath(); c.fillStyle = col; c.fill(); c.lineWidth = 2; c.strokeStyle = ink; c.stroke(); };
   function bodyWear(c, ch, bw, bh, ink, lw, bean, t) { const w = ch.wear; c.save(); bean(); c.clip();
     const band = (y0, y1, col) => { c.fillStyle = col; c.fillRect(-bw * 1.4, y0, bw * 2.8, y1 - y0); };
@@ -236,6 +236,7 @@
     if (w === 'vest') { c.fillStyle = '#f2d23a'; c.fillRect(-bw * 1.4, -bh * 0.8, bw * 2.8, bh * 1.6); band(-bh * 0.1, bh * 0.05, '#d8dde3'); band(bh * 0.35, bh * 0.5, '#d8dde3'); }
     if (w === 'apron') { c.fillStyle = '#fff'; c.fillRect(-bw * 0.6, -bh * 0.55, bw * 1.2, bh * 1.8); c.strokeStyle = ink; c.lineWidth = 3; c.strokeRect(-bw * 0.6, -bh * 0.55, bw * 1.2, bh * 1.8); c.strokeRect(-bw * 0.3, bh * 0.1, bw * 0.6, bh * 0.3); }
     if (w === 'suit' || w === 'doctor') { const col = w === 'suit' ? '#2c3442' : '#ffffff'; c.fillStyle = col; c.beginPath(); c.moveTo(-bw * 1.4, -bh); c.lineTo(-6, -bh * 0.85); c.lineTo(-4, bh * 1.2); c.lineTo(-bw * 1.4, bh * 1.2); c.fill(); c.beginPath(); c.moveTo(bw * 1.4, -bh); c.lineTo(6, -bh * 0.85); c.lineTo(4, bh * 1.2); c.lineTo(bw * 1.4, bh * 1.2); c.fill(); c.strokeStyle = ink; c.lineWidth = 3; c.beginPath(); c.moveTo(-6, -bh * 0.85); c.lineTo(-4, bh * 1.2); c.moveTo(6, -bh * 0.85); c.lineTo(4, bh * 1.2); c.stroke(); if (w === 'doctor') { c.fillStyle = '#e8435a'; c.fillRect(bw * 0.3, -bh * 0.35, 16, 5); c.fillRect(bw * 0.3 + 5.5, -bh * 0.35 - 5.5, 5, 16); } }
+    if (w === 'soldier') { c.fillStyle = '#9a8a5a'; c.fillRect(-bw * 1.4, -bh, bw * 2.8, bh * 2); band(bh * 0.35, bh * 0.5, '#5a4a2a'); c.fillStyle = '#d8c27a'; c.fillRect(-8, bh * 0.35, 16, bh * 0.15); for (const sd of [-1, 1]) { c.strokeStyle = '#6a5a3a'; c.lineWidth = 3; c.strokeRect(sd * bw * 0.45 - 16, -bh * 0.5, 32, 26); } for (let i = 0; i < 3; i++) { c.beginPath(); c.arc(0, -bh * 0.7 + i * bh * 0.3, 4, 0, TAU); c.fillStyle = '#d8c27a'; c.fill(); } }
     if (w === 'sport') { band(-bh * 0.15, bh * 0.05, '#ffffff'); c.font = `800 ${bh * 0.5}px Fredoka, sans-serif`; c.fillStyle = '#fff'; c.textAlign = 'center'; c.fillText(ch.number || '7', 0, bh * 0.6); }
     c.restore();
     if (w === 'cop') star(c, bw * 0.45, -bh * 0.42, 13, '#e8c547', ink);
@@ -258,6 +259,7 @@
     if (h === 'cowboy') { c.beginPath(); c.ellipse(0, -R * 0.7, R * 1.5, R * 0.22, 0, 0, TAU); c.fillStyle = col || '#a8703a'; c.fill(); ol(); dome(R * 0.7, 1.75, col || '#a8703a'); }
     if (h === 'cap') { dome(R * 1.0, 1.5, col || '#e8435a'); c.beginPath(); c.ellipse(R * 0.8, -R * 0.42, R * 0.6, R * 0.13, 0, 0, TAU); c.fillStyle = col || '#e8435a'; c.fill(); ol(); }
     if (h === 'tophat') { c.beginPath(); c.ellipse(0, -R * 0.75, R * 1.1, R * 0.16, 0, 0, TAU); c.fillStyle = col || '#1e1e24'; c.fill(); ol(); c.beginPath(); c.rect(-R * 0.6, -R * 1.8, R * 1.2, R * 1.05); c.fillStyle = col || '#1e1e24'; c.fill(); ol(); }
+    if (h === 'slouch') { c.beginPath(); c.ellipse(0, -R * 0.68, R * 1.45, R * 0.2, 0, 0, TAU); c.fillStyle = col || '#8a7550'; c.fill(); ol(); dome(R * 0.8, 1.65, col || '#8a7550'); c.fillStyle = '#3a3020'; c.fillRect(-R * 0.8, -R * 0.82, R * 1.6, R * 0.14); c.beginPath(); c.moveTo(-R * 0.55, -R * 0.75); c.quadraticCurveTo(-R * 1.0, -R * 1.25, -R * 0.75, -R * 1.5); c.lineTo(-R * 0.4, -R * 0.9); c.closePath(); c.fillStyle = col || '#8a7550'; c.fill(); ol(); }
     if (h === 'helmet') { dome(R * 1.08, 1.6, col || '#e8e8ee'); c.beginPath(); c.rect(-R * 0.15, -R * 1.1, R * 0.3, R * 0.6); c.fillStyle = '#e8435a'; c.fill(); } }
   const shadeC = (hex, k) => { const n = parseInt(hex.slice(1), 16); const f = (v) => Math.round(Math.max(0, Math.min(255, k < 0 ? v * (1 + k) : v + (255 - v) * k))); return `rgb(${f((n >> 16) & 255)},${f((n >> 8) & 255)},${f(n & 255)})`; };
   // ---------- the cast ----------
@@ -287,6 +289,7 @@
     nori: make({ style: 'sticker', bigEyes: 1, hair: 'bob', hairColor: '#8a5a32', skin: '#f6d3b3', body: '#f15b6c', pattern: 'stripes', seed: 16 }),
     max: make({ style: 'sticker', bigEyes: 1, hair: 'headband', hairColor: '#3f8fd6', skin: '#f6d3b3', body: '#e8462e', pattern: 'dots', seed: 17 }),
     robber: make({ style: 'bean', body: '#f2f2f2', wear: 'robber', hat: 'beanie', mask: 'bandit', shoe: '#2b2b33', shadow: 1, seed: 19 }),
+    digger: make({ style: 'bean', body: '#9a8a5a', wear: 'soldier', hat: 'slouch', shoe: '#4a3a2a', shadow: 1, seed: 22 }),
     cop: make({ style: 'bean', body: '#4f7fd0', wear: 'cop', hat: 'copcap', shoe: '#1d2433', shadow: 1, seed: 20 }),
     bea: make({ style: 'sticker', bigEyes: 1, hair: 'bun', hairColor: '#d08a3a', skin: '#f6d3b3', body: '#f7d23e', seed: 18 }),
   };
