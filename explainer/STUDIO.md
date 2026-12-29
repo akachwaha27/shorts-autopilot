@@ -297,6 +297,7 @@ the rotating documentary styles).
 - **The Zorbly cast (Ashu, Dec 28 2026)**: 18 original supporting characters in 7 styles (line, bean, scribble, kid, crayon, doodle,
   sticker) in `explainer/stickman/zorbly_cast.js` (`ZCast`, guide `stickman/CAST.md`, sheet `stickman/cast_sheet.jpg`). They take Zed's
   poses and face names, so any Short can give Zed a family, friends, a boss or a crowd. Pick one style per video for the side cast.
+- **Studio brief (Ashu, Dec 29 2026)**: every Stickman Short also follows `explainer/studio/SHORT_STUDIO.md` (see "Studio briefs: every video"): write production.md first, lock the bible from our cast, costume and zoo kits, energy-tag every scene, a pattern interrupt every 1.5-3 s, a 0.2-0.4 s silence before each punchline, a twist plus seamless loop, and record `studio_audit`.
 - **Reference study (Ashu, Dec 28 2026)**: Ashu sent 5 reference Shorts (@avenuanimations mosquito, three @ricoanimations stickman memes, a 3D
   creature short). Read `explainer/stickman/REFERENCE_STUDY.md` before every Stickman Short and apply it: stretch-scream faces (`headSY` + face
   `mega`) on the biggest reaction of each act, a blurred foreground layer (`Film.fgHead`/`Film.dof`) in 3+ shots, a muted world with ONE accent
@@ -307,6 +308,9 @@ the rotating documentary styles).
   hook (draw-on begins from the next idea), and test t = 0, 0.3, 1.0 like every Short.
 - Deliver through the same path: final.mp4 + meta.json (`kind`, `style`, `engine: "stickman-video-director"`, `proven_by`, `recipe`),
   qc.py / validate.py, `make_drop.py`, log.json, stories.json (documentaries) and explainer/made/<id>/ (text files only).
+
+## Studio briefs: every video (Ashu, Dec 29 2026)
+Ashu wants every Short and every long video planned and made like a full studio, still fully unattended. Before building, read and follow the matching brief: `explainer/studio/SHORT_STUDIO.md` for every Short (Stickman and explainer), `explainer/studio/LONG_STUDIO.md` for every documentary. Each run writes `production.md` (concept and packaging, locked character bible, scene-by-scene sheet with energy levels, build notes, self-audit), builds from it, checks the audit against the render, copies production.md to made/<id>/ and records `studio_audit` in the log row. The task prompt and this file still decide format, length, voice and proven-topic rules.
 
 ## Retention and reward: every video (Ashu, Dec 18 2026)
 Keep the viewer rewarded the whole way through. Check these in the script and again on the test frames; note in the log row
