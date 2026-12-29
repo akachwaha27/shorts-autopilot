@@ -1,0 +1,55 @@
+{
+ "kind": "short",
+ "title": "How Did 1 Math Mistake Shut Off a Jet? ✈️",
+ "description": "The Gimli Glider: how did a pounds-vs-kilograms fuel mistake leave Air Canada Flight 143 with half its fuel, and how did the pilots glide a powerless Boeing 767 onto a race track in 1983?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #gimliglider #aviation #history",
+ "hashtags": [
+  "#shorts",
+  "#gimliglider",
+  "#aviation",
+  "#history"
+ ],
+ "tags": [
+  "gimli glider",
+  "air canada flight 143",
+  "plane ran out of fuel",
+  "boeing 767 no engines",
+  "pounds vs kilograms",
+  "metric conversion mistake",
+  "plane glided to land",
+  "plane landed on race track",
+  "aviation history",
+  "aviation stories",
+  "true stories",
+  "history facts",
+  "zorbly"
+ ],
+ "pinned_comment": "Pounds or kilograms: would you have caught the mistake? ✈️👇",
+ "thumbnail_text": "0 ENGINES LEFT",
+ "style": "Mid-century Cartoon (1983 summer-sky palette: powder-blue sky, cream jet with a logo-free tomato tail, mustard fuel, teal metric, meadow green, asphalt; off-register print; no neon)",
+ "topic": "The Gimli Glider (Air Canada Flight 143, 23 July 1983: a new Boeing 767 during Canada's switch to metric; fuel worked out with 1.77 (pounds per litre) instead of 0.8 (kilograms per litre), so it carried about half the fuel needed; both engines failed after the first warning at 41,000 ft; Captain Robert Pearson was an experienced glider pilot, First Officer Maurice Quintal had served at RCAF Station Gimli; the old base's runway was being used as a race track on a sports-car club family day; Pearson used a forward slip; the nose gear collapsed and the nose scraped with sparks; boys on bicycles got out of the way; 61 passengers and 8 crew all survived with no serious injuries; the jet was repaired and flew until 2008 (CBC Archives, AOPA, Today I Found Out, Amusing Planet))",
+ "script": "You're at 41,000 feet when your fuel runs out. Why? One wrong unit. July 1983. A brand-new Boeing 767. And Canada was switching to metric. The fuel had to be in kilograms. The crew used the number for pounds. So the jet took off with about half the fuel it needed. One engine quits. Then the other. Silence. A giant glider, with 69 people on board. Lucky break one? The captain flew gliders for fun. Lucky break two? His co-pilot knew an old air base nearby. Gimli. But Gimli was now a race track. On family day. Too high and too fast, he used a glider trick. He tipped the jet sideways, to drop fast. The nose wheel collapsed. Sparks. Kids on bikes scattered. It stopped short of the crowd. All 69 survived. And the jet? It flew for 25 more years. So, pounds or kilograms. Would you have caught it?",
+ "key_facts": [
+  "23 July 1983, Air Canada Flight 143, a new Boeing 767; Canada was converting to metric (CBC Archives)",
+  "Fuel was calculated with 1.77 lb/L instead of 0.8 kg/L, so the plane had about half the fuel it needed (CBC Archives; Today I Found Out)",
+  "The first fuel warning came at 41,000 ft; one engine failed, then the other minutes later (Today I Found Out; AOPA)",
+  "The jet stopped short of the racers and their families (AOPA: about 500 ft away; Today I Found Out: under 100 ft from spectators)",
+  "Captain Robert Pearson was an experienced glider pilot; First Officer Maurice Quintal had been stationed at the old RCAF base at Gimli (Today I Found Out; AOPA)",
+  "Part of the old runway was a drag strip used by a sports-car club on its family day; boys on bicycles got out of the way (AOPA; Today I Found Out)",
+  "Pearson used a sideslip (forward slip) to lose height; the nose gear did not lock and collapsed, and the nose scraped along the runway (AOPA; CBC)",
+  "All 69 people (61 passengers, 8 crew) survived with no serious injuries (AOPA)",
+  "The aircraft was repaired and returned to service, retired in 2008 (CBC Archives)"
+ ],
+ "sources": [
+  "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039",
+  "https://www.aopa.org/news-and-media/all-news/2000/july/pilot/the-gimli-glider",
+  "https://www.todayifoundout.com/index.php/2014/05/time-commercial-aircraft-ran-fuel-mid-flight-gimli-glider/"
+ ],
+ "category": "27",
+ "voice": "am_fenrir (Kokoro natural mode)",
+ "proven_by": "RealLifeLore: An Airplane Ran Out of Fuel at 41,000 Feet. Here's What Happened Next (GlkCofOyxUA, 6.3M views; view count read from rosetta.to's stored copy, Dec 27 2026; vidIQ had 0 credits). Script, visuals and title are Zorbly's own.",
+ "recipe": "Story bank used up, so a new proven 'one small mistake, huge stakes, unbelievable survival' story (6.3M long video) in Zorbly's best title shape (How Did + number + one emoji, 41 chars, title.py 98); hook puts the viewer at 41,000 ft ('You're...', hookscore 55) and asks Why in 3 s; mid-point reward at 61% (Gimli is a race track on family day); comment question is a two-choice LB / KG pick over the hook frame so the replay loops",
+ "first_frame": "A big cream airliner seen head-on, fully drawn and centred, gliding with both engine fans dead (slow windmill, no exhaust), logo-free tomato tail, sunburst sky; '0 ENGINES LEFT' tomato card at full size at the top and a navy '41,000 FT' card below; sway, rays and streaks moving from frame 0",
+ "hook": "You're at 41,000 feet when your fuel runs out. Why? One wrong unit.",
+ "storyboard": "skipped (unattended run)",
+ "engine": "Lemo-Opuscar midcentury-toon toon.js (MIT) + own story.js"
+}

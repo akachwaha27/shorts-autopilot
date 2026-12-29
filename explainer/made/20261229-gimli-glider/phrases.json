@@ -1,0 +1,732 @@
+[
+ {
+  "s": 0.25,
+  "e": 4.67,
+  "text": "You're at 41,000 feet when your fuel runs out. Why? One wrong unit.",
+  "words": [
+   [
+    "youre",
+    0.25
+   ],
+   [
+    "at",
+    0.69
+   ],
+   [
+    "41000",
+    0.87
+   ],
+   [
+    "feet",
+    1.31
+   ],
+   [
+    "when",
+    1.67
+   ],
+   [
+    "your",
+    2.02
+   ],
+   [
+    "fuel",
+    2.37
+   ],
+   [
+    "runs",
+    2.73
+   ],
+   [
+    "out",
+    3.08
+   ],
+   [
+    "why",
+    3.35
+   ],
+   [
+    "one",
+    3.61
+   ],
+   [
+    "wrong",
+    3.88
+   ],
+   [
+    "unit",
+    4.32
+   ]
+  ]
+ },
+ {
+  "s": 5.18,
+  "e": 10.14,
+  "text": "July 1983. A brand-new Boeing 767.",
+  "words": [
+   [
+    "july",
+    5.18
+   ],
+   [
+    "1983",
+    5.94
+   ],
+   [
+    "a",
+    6.7
+   ],
+   [
+    "brandnew",
+    6.89
+   ],
+   [
+    "boeing",
+    8.42
+   ],
+   [
+    "767",
+    9.57
+   ]
+  ]
+ },
+ {
+  "s": 10.32,
+  "e": 12.06,
+  "text": "And Canada was switching to metric.",
+  "words": [
+   [
+    "and",
+    10.32
+   ],
+   [
+    "canada",
+    10.5
+   ],
+   [
+    "was",
+    10.86
+   ],
+   [
+    "switching",
+    11.04
+   ],
+   [
+    "to",
+    11.58
+   ],
+   [
+    "metric",
+    11.7
+   ]
+  ]
+ },
+ {
+  "s": 12.54,
+  "e": 14.09,
+  "text": "The fuel had to be in kilograms.",
+  "words": [
+   [
+    "the",
+    12.54
+   ],
+   [
+    "fuel",
+    12.73
+   ],
+   [
+    "had",
+    12.97
+   ],
+   [
+    "to",
+    13.16
+   ],
+   [
+    "be",
+    13.28
+   ],
+   [
+    "in",
+    13.41
+   ],
+   [
+    "kilograms",
+    13.53
+   ]
+  ]
+ },
+ {
+  "s": 14.28,
+  "e": 15.9,
+  "text": "The crew used the number for pounds.",
+  "words": [
+   [
+    "the",
+    14.28
+   ],
+   [
+    "crew",
+    14.45
+   ],
+   [
+    "used",
+    14.67
+   ],
+   [
+    "the",
+    14.89
+   ],
+   [
+    "number",
+    15.06
+   ],
+   [
+    "for",
+    15.4
+   ],
+   [
+    "pounds",
+    15.56
+   ]
+  ]
+ },
+ {
+  "s": 16.66,
+  "e": 19.44,
+  "text": "So the jet took off with about half the fuel it needed.",
+  "words": [
+   [
+    "so",
+    16.66
+   ],
+   [
+    "the",
+    16.79
+   ],
+   [
+    "jet",
+    16.98
+   ],
+   [
+    "took",
+    17.18
+   ],
+   [
+    "off",
+    17.44
+   ],
+   [
+    "with",
+    17.63
+   ],
+   [
+    "about",
+    17.89
+   ],
+   [
+    "half",
+    18.21
+   ],
+   [
+    "the",
+    18.47
+   ],
+   [
+    "fuel",
+    18.66
+   ],
+   [
+    "it",
+    18.92
+   ],
+   [
+    "needed",
+    19.05
+   ]
+  ]
+ },
+ {
+  "s": 19.83,
+  "e": 21.59,
+  "text": "One engine quits. Then the other.",
+  "words": [
+   [
+    "one",
+    19.83
+   ],
+   [
+    "engine",
+    20.03
+   ],
+   [
+    "quits",
+    20.44
+   ],
+   [
+    "then",
+    20.77
+   ],
+   [
+    "the",
+    21.05
+   ],
+   [
+    "other",
+    21.25
+   ]
+  ]
+ },
+ {
+  "s": 21.97,
+  "e": 25.48,
+  "text": "Silence. A giant glider, with 69 people on board.",
+  "words": [
+   [
+    "silence",
+    21.97
+   ],
+   [
+    "a",
+    22.62
+   ],
+   [
+    "giant",
+    22.71
+   ],
+   [
+    "glider",
+    23.17
+   ],
+   [
+    "with",
+    23.73
+   ],
+   [
+    "69",
+    24.1
+   ],
+   [
+    "people",
+    24.28
+   ],
+   [
+    "on",
+    24.83
+   ],
+   [
+    "board",
+    25.02
+   ]
+  ]
+ },
+ {
+  "s": 25.85,
+  "e": 28.67,
+  "text": "Lucky break one? The captain flew gliders for fun.",
+  "words": [
+   [
+    "lucky",
+    25.85
+   ],
+   [
+    "break",
+    26.2
+   ],
+   [
+    "one",
+    26.55
+   ],
+   [
+    "the",
+    26.76
+   ],
+   [
+    "captain",
+    26.97
+   ],
+   [
+    "flew",
+    27.47
+   ],
+   [
+    "gliders",
+    27.75
+   ],
+   [
+    "for",
+    28.24
+   ],
+   [
+    "fun",
+    28.45
+   ]
+  ]
+ },
+ {
+  "s": 28.93,
+  "e": 32.34,
+  "text": "Lucky break two? His co-pilot knew an old air base nearby.",
+  "words": [
+   [
+    "lucky",
+    28.93
+   ],
+   [
+    "break",
+    29.31
+   ],
+   [
+    "two",
+    29.69
+   ],
+   [
+    "his",
+    29.91
+   ],
+   [
+    "copilot",
+    30.14
+   ],
+   [
+    "knew",
+    30.67
+   ],
+   [
+    "an",
+    30.98
+   ],
+   [
+    "old",
+    31.13
+   ],
+   [
+    "air",
+    31.36
+   ],
+   [
+    "base",
+    31.58
+   ],
+   [
+    "nearby",
+    31.89
+   ]
+  ]
+ },
+ {
+  "s": 32.92,
+  "e": 33.57,
+  "text": "Gimli.",
+  "words": [
+   [
+    "gimli",
+    32.92
+   ]
+  ]
+ },
+ {
+  "s": 34.44,
+  "e": 36.93,
+  "text": "But Gimli was now a race track. On family day.",
+  "words": [
+   [
+    "but",
+    34.44
+   ],
+   [
+    "gimli",
+    34.66
+   ],
+   [
+    "was",
+    35.01
+   ],
+   [
+    "now",
+    35.22
+   ],
+   [
+    "a",
+    35.44
+   ],
+   [
+    "race",
+    35.51
+   ],
+   [
+    "track",
+    35.79
+   ],
+   [
+    "on",
+    36.15
+   ],
+   [
+    "family",
+    36.29
+   ],
+   [
+    "day",
+    36.72
+   ]
+  ]
+ },
+ {
+  "s": 37.4,
+  "e": 39.94,
+  "text": "Too high and too fast, he used a glider trick.",
+  "words": [
+   [
+    "too",
+    37.4
+   ],
+   [
+    "high",
+    37.62
+   ],
+   [
+    "and",
+    37.91
+   ],
+   [
+    "too",
+    38.13
+   ],
+   [
+    "fast",
+    38.34
+   ],
+   [
+    "he",
+    38.64
+   ],
+   [
+    "used",
+    38.78
+   ],
+   [
+    "a",
+    39.07
+   ],
+   [
+    "glider",
+    39.14
+   ],
+   [
+    "trick",
+    39.58
+   ]
+  ]
+ },
+ {
+  "s": 40.52,
+  "e": 42.8,
+  "text": "He tipped the jet sideways, to drop fast.",
+  "words": [
+   [
+    "he",
+    40.52
+   ],
+   [
+    "tipped",
+    40.66
+   ],
+   [
+    "the",
+    41.09
+   ],
+   [
+    "jet",
+    41.3
+   ],
+   [
+    "sideways",
+    41.51
+   ],
+   [
+    "to",
+    42.09
+   ],
+   [
+    "drop",
+    42.23
+   ],
+   [
+    "fast",
+    42.51
+   ]
+  ]
+ },
+ {
+  "s": 43.78,
+  "e": 46.96,
+  "text": "The nose wheel collapsed. Sparks. Kids on bikes scattered.",
+  "words": [
+   [
+    "the",
+    43.78
+   ],
+   [
+    "nose",
+    43.98
+   ],
+   [
+    "wheel",
+    44.25
+   ],
+   [
+    "collapsed",
+    44.59
+   ],
+   [
+    "sparks",
+    45.2
+   ],
+   [
+    "kids",
+    45.61
+   ],
+   [
+    "on",
+    45.88
+   ],
+   [
+    "bikes",
+    46.02
+   ],
+   [
+    "scattered",
+    46.35
+   ]
+  ]
+ },
+ {
+  "s": 47.6,
+  "e": 50.64,
+  "text": "It stopped short of the crowd. All 69 survived.",
+  "words": [
+   [
+    "it",
+    47.6
+   ],
+   [
+    "stopped",
+    47.77
+   ],
+   [
+    "short",
+    48.34
+   ],
+   [
+    "of",
+    48.75
+   ],
+   [
+    "the",
+    48.92
+   ],
+   [
+    "crowd",
+    49.16
+   ],
+   [
+    "all",
+    49.57
+   ],
+   [
+    "69",
+    49.82
+   ],
+   [
+    "survived",
+    49.98
+   ]
+  ]
+ },
+ {
+  "s": 50.77,
+  "e": 53.25,
+  "text": "And the jet? It flew for 25 more years.",
+  "words": [
+   [
+    "and",
+    50.77
+   ],
+   [
+    "the",
+    51.02
+   ],
+   [
+    "jet",
+    51.28
+   ],
+   [
+    "it",
+    51.54
+   ],
+   [
+    "flew",
+    51.71
+   ],
+   [
+    "for",
+    52.05
+   ],
+   [
+    "25",
+    52.31
+   ],
+   [
+    "more",
+    52.48
+   ],
+   [
+    "years",
+    52.82
+   ]
+  ]
+ },
+ {
+  "s": 53.38,
+  "e": 55.91,
+  "text": "So, pounds or kilograms. Would you have caught it?",
+  "words": [
+   [
+    "so",
+    53.38
+   ],
+   [
+    "pounds",
+    53.51
+   ],
+   [
+    "or",
+    53.9
+   ],
+   [
+    "kilograms",
+    54.03
+   ],
+   [
+    "would",
+    54.61
+   ],
+   [
+    "you",
+    54.94
+   ],
+   [
+    "have",
+    55.13
+   ],
+   [
+    "caught",
+    55.39
+   ],
+   [
+    "it",
+    55.78
+   ]
+  ]
+ }
+]
