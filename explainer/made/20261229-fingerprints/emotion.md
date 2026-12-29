@@ -1,0 +1,1 @@
+hook shocked 4 -> curious 3 (why?) -> tease 3 -> calm explain 2 (lab, contact) -> curious 3 (womb, twins) -> rising 3 (real job? feeling) -> buzz/x100 4 -> quiet 2 (nerves) -> PEAK amazed 5 (koalas, 66%) -> funny 4 (framed... yet) -> curious 3 -> suspense 3 (loop/whorl/arch question, loops to frame 0)

@@ -5604,5 +5604,33 @@
   "review": "review.md: story agent before the full render (25 items); new agent on 1,416 frames of final.mp4 (6 must + 10 nice, 10 applied); sound measured",
   "drop": "drop/20261229-alcatraz",
   "storyboard": "none (unattended run)"
+ },
+ {
+  "date": "2026-12-29",
+  "id": "20261229-fingerprints",
+  "kind": "short",
+  "sheet_id": "S174",
+  "style": "Cut-Paper Diorama (warm ink-pad daylight palette: kraft desk, apricot and cream paper, ink-pad navy, coral, mustard, sage and eucalyptus greens, grey koala; raised paper-strip fingerprint ridges with drop shadows; no neon)",
+  "style_sample": null,
+  "topic": "Why do you have fingerprints? Warman & Ennos 2009 (Perspex on a fingertip: ridges cut contact area by ~1/3, so less friction on smooth surfaces); ridges form from the 3rd fetal month (MedlinePlus), identical twins differ; Scheibert et al. 2009 Science: ridged artificial fingertip, vibrations up to 100x stronger on fine texture (Pacinian corpuscles); koala prints nearly indistinguishable from human ones (Henneberg 1996), no documented crime-scene mix-up (Snopes); loops ~60%, whorls ~35%, arches ~5%.",
+  "title": "Why Do Your Fingerprints Make Your Grip Worse? 🖐️",
+  "seconds": 55.4,
+  "words": 149,
+  "voice": "af_heart (Kokoro natural mode); last explainer short was am_michael",
+  "proven_by": "Elizabeth and Briceida Learning & Fun: 'Why Do We Have Fingerprints? 🔍 You're One of a Kind!' Short, 3,842,883 views (published 2026-12-11, vidIQ search 2026-12-29) https://www.youtube.com/shorts/4dp-Pl6ohhc; also JunyTony 'Why Do We Have Fingerprints?' 5,569,532 views",
+  "recipe": "Myth-flip body hook ('Your fingerprints make your grip worse') + early tease of the mid-point animal twist (koala) at 5 s, reveal at 66%; comment-bait ending that asks viewers to check their own finger",
+  "retention_plan": "open loop at 0 s (MYTH: BETTER GRIP + 'So why do you have them?') answered at 23 s ('Feeling'); second loop opened at 6 s ('wait till you see a koala's') closed at 37 s; 33 shots, a new picture every ~1-2 s with in-shot pops; mid-point reward = koala reveal with punch-in, shake and rays at 37.2 s (67%); finish reward = LOOP?/WHORL?/ARCH? buttons as the finger's pattern morphs; last 0.45 s = the hook scene for a seamless loop",
+  "first_frame": "A huge paper fingertip with raised whorl ridges filling the centre of a warm apricot frame, a glass tumbler sliding away beside it with speed lines, 'MYTH: BETTER GRIP' at full size on top",
+  "hook": "Your fingerprints make your grip worse. On anything smooth. So why do you have them?",
+  "hook_score": 47,
+  "title_score": 80,
+  "qc": "QC PASS (short, 55.4s) -16.1 LUFS, -3.6 dBTP, frozen 0.0%",
+  "loudness": "-16.1 LUFS integrated, -3.6 dBTP (measured, not heard)",
+  "review": "3 passes + round 2 (see made/20261229-fingerprints/review.md); story agent fixes: smooth-only hedge on screen, ICE->METAL, chart, UP TO x100, same-colour prints",
+  "fact_check": "story agent checked every claim/label against facts.md",
+  "storyboard": "none (unattended run)",
+  "engine": "canvas harness + kit.js from made/20261225-balloon-escape",
+  "fps": 60,
+  "drop": "drop/20261229-fingerprints"
  }
 ]
