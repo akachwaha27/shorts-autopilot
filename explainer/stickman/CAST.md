@@ -20,4 +20,16 @@ names (+ `idea` light bulb). New one-off character: `ZCast.make({ style, body, h
 
 Hair: side, ponytail, pigtails, bob, long, short, spiky, tuft, curl, mop, bun, cap, headband. Extras on faces: tears, sweat,
 !, ?, zzz, vein, steam, sparkle, blush, bulb. Zed (zorbly_stick.js) stays the channel's hero; the cast are the people around him.
-Not built yet: the fully illustrated cartoon kids (images 7-11, set-people sheet) and animals (vecteezy folders, pending).
+Not built yet: the fully illustrated cartoon kids (images 7-11, set-people sheet), police costumes and a chibi style (vecteezy police/chibi sheets).
+
+## The Zorbly zoo (zorbly_zoo.js)
+
+27 original animals in the soft flat two-tone style of Ashu's vecteezy animal sheet (our own designs built from parts, never traced). Sheet: `zoo_sheet.jpg`.
+
+- Load after the cast: `cat zorbly_stick.js film.js zorbly_cast.js zorbly_zoo.js > pre.js`.
+- `ZZoo.draw(ctx, x, y, s, 'dog', { pose: 'walk', face: 'happy', flip: -1 }, t)`: x,y is the ground point; faces right unless `flip: -1`. Returns `{ mouth }` in canvas px (for a held prop or a bark puff).
+- Quadrupeds (dog, puppy, cat, fox, lion, tiger, bear, polarbear, panda, redpanda, elephant, giraffe, zebra, deer, moose, rhino, hippo, camel, bison) take poses stand, walk, run, sit, lie, beg, jump (`u` 0..1 = jump progress), sleep.
+- Upright animals (penguin, monkey, gorilla, koala, kangaroo, owl) take stand, walk, wave, cheer. croc (`mouthOpen` 0..1) and flamingo are one-off shapes.
+- Faces: happy, grin, laugh, sad, cry, shocked, surprised, scared, angry, furious, confused, love, sleepy, asleep, excited, smug, wink, yawn, puppy, determined, suspicious, eating, disgust, tongue. Extras `['!','?','zzz','sweat','tears','hearts']`.
+- Other options: `wag`, `earDrop` (sad flop ears), `trunkUp`, `headTilt`, `look:[dx,dy]`, `squash`, `rot`, `shadow:false`.
+- Scale: about 0.4 for a quadruped next to a Zed at s≈0.6; the gorilla and croc are big, so scale them down.

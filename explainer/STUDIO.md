@@ -293,6 +293,7 @@ the rotating documentary styles).
   and the Studio retention export when content/retention/<youtube_id>.csv exists). Write down what the best ones share (premise
   kind, first gag time, number of gags, payoff, length) and what the weakest share, apply it, and say it in the log row
   (`learned_from`). After the drop add ONE comedy lesson (timing, camera, sound or premise) to lessons.md.
+- **The Zorbly zoo (Ashu, Dec 28 2026)**: 27 original flat-style animals with poses and faces (`stickman/zorbly_zoo.js`, guide in `stickman/CAST.md`). Use them for any animal in a Stickman Short instead of drawing a custom rig.
 - **The Zorbly cast (Ashu, Dec 28 2026)**: 18 original supporting characters in 7 styles (line, bean, scribble, kid, crayon, doodle,
   sticker) in `explainer/stickman/zorbly_cast.js` (`ZCast`, guide `stickman/CAST.md`, sheet `stickman/cast_sheet.jpg`). They take Zed's
   poses and face names, so any Short can give Zed a family, friends, a boss or a crowd. Pick one style per video for the side cast.
