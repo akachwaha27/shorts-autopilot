@@ -5687,5 +5687,33 @@
   "qc": "QC PASS (short, 45.0s) -16.3 LUFS, -3.8 dBTP, frozen 0.0%",
   "loudness": "-16.3 LUFS, -3.8 dBTP",
   "drop": "drop/20261229-stickman-self-checkout"
+ },
+ {
+  "date": "2026-12-29",
+  "id": "20261229-cat-grass",
+  "kind": "short",
+  "sheet_id": null,
+  "style": "Flat-Vector Science (morning-kitchen palette: sage-striped wall, cream, terracotta pots, fresh grass greens, ginger tabby with cream muzzle and green eyes; jungle greens for the chimp scenes; flat shapes with one hard shade crescent; no neon, no glow)",
+  "style_sample": null,
+  "topic": "Why do cats eat grass? Hart, Hart & Thigpen (UC Davis, 2019): 1,021 owners who watched their cats 3+ h a day; 71% saw plant eating 6+ times; cats acted normal before ~91% of plant-eating; ~27% frequently vomited after; cats under 3 ate plants daily 39% vs 27% for 4+; proposed inherited parasite purge (non-digestible plants raise gut muscle activity, pushing worms out), as seen in wild carnivores and primates; chimps swallow rough, bristly leaves whole and expel them with nodule worms/tapeworms (Huffman & Caton 2001).",
+  "title": "Why Does Your Cat Eat Grass? 🌱",
+  "seconds": 50.7,
+  "words": 146,
+  "voice": "af_bella (Kokoro natural mode); last explainer short was am_fenrir",
+  "proven_by": "AumSum's Science: 'Why does a Cat Eat Grass? | #aumsum #kids #shorts #science' Short, 39,961,965 views (published 2025-02-07, vidIQ search 2026-12-29) https://www.youtube.com/shorts/hhOjN65Y6TY",
+  "recipe": "Paradox hook ('a meat-eater eating grass') + myth flip with one survey number at 10 s + an animal twist at 60% (chimps swallowing hairy leaves, worms come out); relatable pet behaviour (viral-recipes.md) and a two-choice comment question (grass or houseplants)",
+  "retention_plan": "open loop at 0 s (100% CARNIVORE? + 'so why does it eat your grass?') answered at 19.5 s (worm flush); myth flip at 9 s (91% looked fine); ~26 shots, a new picture every ~1-1.5 s with in-shot cuts and pops; mid-point reward = chimp leaves coming out with worms, stamp + shake at 36.7 s (72%); finish reward = GRASS?/PLANTS? buttons as the cat looks from one to the other; last 0.55 s = the hook scene for a seamless loop",
+  "first_frame": "A huge ginger tabby face filling the frame, chewing a grass blade that hangs from its mouth, two terracotta pots of cat grass in front, '100% CARNIVORE?' at full size on top",
+  "hook": "Your cat's a meat-eater. So why does it eat your grass?",
+  "hook_score": 46,
+  "title_score": 94,
+  "qc": "QC PASS (short, 50.7s) -15.9 LUFS, -3.3 dBTP, frozen 0.0%",
+  "loudness": "-15.9 LUFS integrated, -3.3 dBTP, 10 s windows -16.5 to -15.0 (measured, not heard)",
+  "review": "4 passes: picture (4 test rounds: framing, invisible worms, hidden heads, empty floors), sound (measured), story agent (7-s gut hold, NOT SICK overstatement, 88% vs 91, cage-bar trunks, caption splits, cropped kitten, dead tail) all fixed, re-check clean",
+  "studio_audit": "hook 0-1.5 s yes (finished subject + 2-word hook from frame 0); continuity yes (one ginger tabby, faces right in side shots); high/low yes (dark 'THEN WHY?' low at 17 s, chimp/worms peak at 36 s, quiet 'old habit' before the question); loop yes (ends on the hook scene)",
+  "storyboard": "none (unattended run)",
+  "engine": "canvas harness",
+  "fps": 60,
+  "drop": "drop/20261229-cat-grass"
  }
 ]
