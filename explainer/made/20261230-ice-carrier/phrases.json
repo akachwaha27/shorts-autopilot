@@ -1,0 +1,724 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.78,
+  "text": "You'd never guess what Britain tried to build a warship out of. Ice.",
+  "words": [
+   [
+    "youd",
+    0.25
+   ],
+   [
+    "never",
+    0.52
+   ],
+   [
+    "guess",
+    0.85
+   ],
+   [
+    "what",
+    1.18
+   ],
+   [
+    "britain",
+    1.45
+   ],
+   [
+    "tried",
+    1.91
+   ],
+   [
+    "to",
+    2.25
+   ],
+   [
+    "build",
+    2.38
+   ],
+   [
+    "a",
+    2.71
+   ],
+   [
+    "warship",
+    2.78
+   ],
+   [
+    "out",
+    3.25
+   ],
+   [
+    "of",
+    3.45
+   ],
+   [
+    "ice",
+    3.58
+   ]
+  ]
+ },
+ {
+  "s": 3.87,
+  "e": 5.68,
+  "text": "And frozen wood pulp stopped a bullet.",
+  "words": [
+   [
+    "and",
+    3.87
+   ],
+   [
+    "frozen",
+    4.05
+   ],
+   [
+    "wood",
+    4.4
+   ],
+   [
+    "pulp",
+    4.63
+   ],
+   [
+    "stopped",
+    4.87
+   ],
+   [
+    "a",
+    5.28
+   ],
+   [
+    "bullet",
+    5.33
+   ]
+  ]
+ },
+ {
+  "s": 5.79,
+  "e": 11.56,
+  "text": "It's 1942. U-boats are sinking ships mid-Atlantic, where planes can't reach.",
+  "words": [
+   [
+    "its",
+    5.79
+   ],
+   [
+    "1942",
+    6.08
+   ],
+   [
+    "uboats",
+    6.47
+   ],
+   [
+    "are",
+    7.06
+   ],
+   [
+    "sinking",
+    7.35
+   ],
+   [
+    "ships",
+    8.04
+   ],
+   [
+    "midatlantic",
+    8.52
+   ],
+   [
+    "where",
+    9.6
+   ],
+   [
+    "planes",
+    10.09
+   ],
+   [
+    "cant",
+    10.68
+   ],
+   [
+    "reach",
+    11.07
+   ]
+  ]
+ },
+ {
+  "s": 11.72,
+  "e": 13.11,
+  "text": "And steel is running short.",
+  "words": [
+   [
+    "and",
+    11.72
+   ],
+   [
+    "steel",
+    11.91
+   ],
+   [
+    "is",
+    12.23
+   ],
+   [
+    "running",
+    12.35
+   ],
+   [
+    "short",
+    12.8
+   ]
+  ]
+ },
+ {
+  "s": 13.47,
+  "e": 17.08,
+  "text": "Inventor Geoffrey Pyke has a wild fix: ice. It floats!",
+  "words": [
+   [
+    "inventor",
+    13.47
+   ],
+   [
+    "geoffrey",
+    14.16
+   ],
+   [
+    "pyke",
+    14.85
+   ],
+   [
+    "has",
+    15.19
+   ],
+   [
+    "a",
+    15.45
+   ],
+   [
+    "wild",
+    15.53
+   ],
+   [
+    "fix",
+    15.88
+   ],
+   [
+    "ice",
+    16.13
+   ],
+   [
+    "it",
+    16.39
+   ],
+   [
+    "floats",
+    16.56
+   ]
+  ]
+ },
+ {
+  "s": 17.72,
+  "e": 20.72,
+  "text": "Ice cracks, so scientists freeze it with wood pulp.",
+  "words": [
+   [
+    "ice",
+    17.72
+   ],
+   [
+    "cracks",
+    17.94
+   ],
+   [
+    "so",
+    18.38
+   ],
+   [
+    "scientists",
+    18.53
+   ],
+   [
+    "freeze",
+    19.26
+   ],
+   [
+    "it",
+    19.7
+   ],
+   [
+    "with",
+    19.84
+   ],
+   [
+    "wood",
+    20.13
+   ],
+   [
+    "pulp",
+    20.43
+   ]
+  ]
+ },
+ {
+  "s": 20.93,
+  "e": 23.08,
+  "text": "Just fourteen percent. They call it pykrete.",
+  "words": [
+   [
+    "just",
+    20.93
+   ],
+   [
+    "fourteen",
+    21.17
+   ],
+   [
+    "percent",
+    21.65
+   ],
+   [
+    "they",
+    22.07
+   ],
+   [
+    "call",
+    22.3
+   ],
+   [
+    "it",
+    22.54
+   ],
+   [
+    "pykrete",
+    22.66
+   ]
+  ]
+ },
+ {
+  "s": 23.72,
+  "e": 26.85,
+  "text": "The plan? An aircraft carrier two thousand feet long.",
+  "words": [
+   [
+    "the",
+    23.72
+   ],
+   [
+    "plan",
+    23.94
+   ],
+   [
+    "an",
+    24.23
+   ],
+   [
+    "aircraft",
+    24.38
+   ],
+   [
+    "carrier",
+    24.96
+   ],
+   [
+    "two",
+    25.47
+   ],
+   [
+    "thousand",
+    25.69
+   ],
+   [
+    "feet",
+    26.27
+   ],
+   [
+    "long",
+    26.56
+   ]
+  ]
+ },
+ {
+  "s": 27.75,
+  "e": 29.01,
+  "text": "Then: the big demo.",
+  "words": [
+   [
+    "then",
+    27.75
+   ],
+   [
+    "the",
+    28.11
+   ],
+   [
+    "big",
+    28.38
+   ],
+   [
+    "demo",
+    28.65
+   ]
+  ]
+ },
+ {
+  "s": 29.3,
+  "e": 33.61,
+  "text": "In front of top Allied commanders, Lord Mountbatten pulls out a pistol.",
+  "words": [
+   [
+    "in",
+    29.3
+   ],
+   [
+    "front",
+    29.45
+   ],
+   [
+    "of",
+    29.82
+   ],
+   [
+    "top",
+    29.97
+   ],
+   [
+    "allied",
+    30.19
+   ],
+   [
+    "commanders",
+    30.63
+   ],
+   [
+    "lord",
+    31.38
+   ],
+   [
+    "mountbatten",
+    31.67
+   ],
+   [
+    "pulls",
+    32.49
+   ],
+   [
+    "out",
+    32.86
+   ],
+   [
+    "a",
+    33.09
+   ],
+   [
+    "pistol",
+    33.16
+   ]
+  ]
+ },
+ {
+  "s": 33.78,
+  "e": 35.15,
+  "text": "Bang. The ice shatters.",
+  "words": [
+   [
+    "bang",
+    33.78
+   ],
+   [
+    "the",
+    34.09
+   ],
+   [
+    "ice",
+    34.31
+   ],
+   [
+    "shatters",
+    34.54
+   ]
+  ]
+ },
+ {
+  "s": 35.72,
+  "e": 37.03,
+  "text": "Bang. The pykrete...",
+  "words": [
+   [
+    "bang",
+    35.72
+   ],
+   [
+    "the",
+    36.1
+   ],
+   [
+    "pykrete",
+    36.38
+   ]
+  ]
+ },
+ {
+  "s": 37.99,
+  "e": 41.78,
+  "text": "The bullet bounces off. A general wrote it buzzed round their legs.",
+  "words": [
+   [
+    "the",
+    37.99
+   ],
+   [
+    "bullet",
+    38.2
+   ],
+   [
+    "bounces",
+    38.62
+   ],
+   [
+    "off",
+    39.11
+   ],
+   [
+    "a",
+    39.32
+   ],
+   [
+    "general",
+    39.39
+   ],
+   [
+    "wrote",
+    39.88
+   ],
+   [
+    "it",
+    40.24
+   ],
+   [
+    "buzzed",
+    40.38
+   ],
+   [
+    "round",
+    40.8
+   ],
+   [
+    "their",
+    41.15
+   ],
+   [
+    "legs",
+    41.5
+   ]
+  ]
+ },
+ {
+  "s": 42.2,
+  "e": 44.56,
+  "text": "A test ship was built on a lake in Canada.",
+  "words": [
+   [
+    "a",
+    42.2
+   ],
+   [
+    "test",
+    42.28
+   ],
+   [
+    "ship",
+    42.57
+   ],
+   [
+    "was",
+    42.87
+   ],
+   [
+    "built",
+    43.09
+   ],
+   [
+    "on",
+    43.46
+   ],
+   [
+    "a",
+    43.6
+   ],
+   [
+    "lake",
+    43.68
+   ],
+   [
+    "in",
+    43.97
+   ],
+   [
+    "canada",
+    44.12
+   ]
+  ]
+ },
+ {
+  "s": 45.22,
+  "e": 48.72,
+  "text": "The real one needed freezers, steel and mountains of wood.",
+  "words": [
+   [
+    "the",
+    45.22
+   ],
+   [
+    "real",
+    45.44
+   ],
+   [
+    "one",
+    45.74
+   ],
+   [
+    "needed",
+    45.96
+   ],
+   [
+    "freezers",
+    46.41
+   ],
+   [
+    "steel",
+    47.01
+   ],
+   [
+    "and",
+    47.38
+   ],
+   [
+    "mountains",
+    47.6
+   ],
+   [
+    "of",
+    48.27
+   ],
+   [
+    "wood",
+    48.42
+   ]
+  ]
+ },
+ {
+  "s": 49.08,
+  "e": 51.27,
+  "text": "Cancelled. Late 1943.",
+  "words": [
+   [
+    "cancelled",
+    49.08
+   ],
+   [
+    "late",
+    50.24
+   ],
+   [
+    "1943",
+    50.75
+   ]
+  ]
+ },
+ {
+  "s": 52.04,
+  "e": 55.28,
+  "text": "And that little test ship? It took three summers to melt.",
+  "words": [
+   [
+    "and",
+    52.04
+   ],
+   [
+    "that",
+    52.26
+   ],
+   [
+    "little",
+    52.55
+   ],
+   [
+    "test",
+    52.98
+   ],
+   [
+    "ship",
+    53.27
+   ],
+   [
+    "it",
+    53.55
+   ],
+   [
+    "took",
+    53.7
+   ],
+   [
+    "three",
+    53.98
+   ],
+   [
+    "summers",
+    54.34
+   ],
+   [
+    "to",
+    54.85
+   ],
+   [
+    "melt",
+    54.99
+   ]
+  ]
+ },
+ {
+  "s": 55.89,
+  "e": 58.01,
+  "text": "Would you sail on a ship made of ice?",
+  "words": [
+   [
+    "would",
+    55.89
+   ],
+   [
+    "you",
+    56.27
+   ],
+   [
+    "sail",
+    56.49
+   ],
+   [
+    "on",
+    56.8
+   ],
+   [
+    "a",
+    56.95
+   ],
+   [
+    "ship",
+    57.02
+   ],
+   [
+    "made",
+    57.33
+   ],
+   [
+    "of",
+    57.63
+   ],
+   [
+    "ice",
+    57.78
+   ]
+  ]
+ }
+]

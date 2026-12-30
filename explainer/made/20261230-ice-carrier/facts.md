@@ -1,0 +1,12 @@
+# Facts (Project Habakkuk)
+- Geoffrey Pyke proposed an ice ship (1942), passed by Mountbatten to Churchill. https://en.wikipedia.org/wiki/Project_Habakkuk
+- Purpose: aircraft in the mid-Atlantic where land planes could not reach U-boats; steel short. (Wikipedia; Amusing Planet)
+- Pykrete: 14% wood pulp, 86% water; stronger than ice, slower melting. (Wikipedia)
+- Early design 2,000 ft x 300 ft; final 2.2 million tons, 40 ft walls, up to 150 aircraft. (Wikipedia)
+- Quebec Conference Aug 1943: Mountbatten shot ice (shattered), then pykrete; bullet ricocheted; Brooke: "buzzed round our legs like an angry bee"; Perutz's account differs. (Wikipedia; Amusing Planet says grazed Adm. King's trouser leg)
+- Prototype on Patricia Lake, Alberta: 60 x 30 ft, 1,000 tons, kept cold by a 1-hp motor. (Wikipedia)
+- Needed refrigeration (pykrete sags above -16 C), 300,000 t wood pulp, 10,000 t steel. (Wikipedia; Amusing Planet)
+- December 1943 board: impractical because of enormous production resources. (Wikipedia)
+- Prototype took three hot summers to melt. (Wikipedia)
+- Titanic length 882 ft (common reference).
+- Proof: RealLifeLore "The Insane Plan to Build an Aircraft Carrier Out of Ice" 1.4M views. https://rosetta.to/u/reallifelore/the-insane-plan-to-build-an-aircraft-carrier-out-of-ice

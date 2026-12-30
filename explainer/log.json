@@ -5804,5 +5804,32 @@
   "studio_audit": "hook 0-1.5 s yes (finished upside-down cat + 3-word hook at 0/0.3/1.0); continuity yes (one tabby rig, one palette, one tower); high/low yes (flail gag and the 36 s twist vs the quiet NY setup and hedge scenes); loop yes (ends on 'its feet', cuts to the hook composition)",
   "no_storyboard": "unattended run: no storyboard step",
   "drop": "drop/20261230-cat-feet"
+ },
+ {
+  "date": "2026-12-30",
+  "id": "20261230-ice-carrier",
+  "kind": "short",
+  "sheet_id": null,
+  "style": "Cut-Paper Diorama (cold Atlantic palette: grey-blue sea and sky, pale ice blues, wood-pulp tan, navy and khaki uniforms, brick-red stamps; no neon)",
+  "style_sample": null,
+  "topic": "Project Habakkuk (1942-43): Geoffrey Pyke proposed an ice aircraft carrier to cover the mid-Atlantic air gap against U-boats while steel was short; pykrete = ~14% wood pulp frozen with water, stronger and slower-melting than ice; planned ~2,000 ft long (Titanic 882 ft); Mountbatten's pistol demo at the 1943 Quebec Conference: ice shattered, the bullet ricocheted off the pykrete (Brooke's diary: 'buzzed round our legs'); 60x30 ft, 1,000-ton prototype on Patricia Lake, Alberta; needed refrigeration, steel and huge amounts of wood pulp; dropped in December 1943; the prototype took three summers to melt (Wikipedia, Amusing Planet).",
+  "title": "How Did Frozen Wood Stop a Bullet in 1943? 🧊",
+  "seconds": 58.9,
+  "words": 149,
+  "voice": "am_michael (Kokoro natural mode, speed 1.1); last explainer short was bm_george",
+  "proven_by": "RealLifeLore: The Insane Plan to Build an Aircraft Carrier Out of Ice (1.4M views, Mar 2019) https://www.youtube.com/watch?v=CF9af8AtxLY",
+  "recipe": "One-liner backfired-plan story (story bank lane: Cobra Effect / Emu War / Pepsi jet): finished subject + 2-word hook at t=0, title 'How did X...' with a year, myth-twist mid-point (bullet bounces), loop question back to the hook.",
+  "retention_plan": "open loop at 0 s (ice warship + 'frozen wood pulp stopped a bullet' tease) closed at 38-43 s; new picture every ~1-1.5 s (26 scenes + punches); mid-point reward at 38 s (65%): ricochet past the generals' legs after a 1.2 s music silence; finish reward = three-summers twist + YES / NO WAY buttons; last 0.45 s = hook frame for a seamless loop",
+  "first_frame": "A big pale-blue ice aircraft carrier with planes on deck rolling on a grey Atlantic, 'ICEBERG / WARSHIP?!' at full size on top",
+  "hook": "You'd never guess what Britain tried to build a warship out of. Ice.",
+  "hook_score": 54,
+  "title_score": 94,
+  "qc": "QC PASS (short, 58.9s) -16.0 LUFS, -2.9 dBTP, frozen 0.0%",
+  "loudness": "-16.0 LUFS integrated, -2.9 dBTP (measured, not heard)",
+  "review": "4 passes: picture (3 test rounds), sound (measured), story agent (10 notes: ice/pykrete contradiction in line 2 + title, unhedged ricochet legend, bullet path at head height, dead door shot, flat lines, clipped chips, small map labels, pie timing, cropped pistol) fixed with a full re-voice + re-render; re-check clean",
+  "studio_audit": "hook yes, continuity yes, high/low yes, loop yes (production.md)",
+  "storyboard": "none (unattended run)",
+  "engine": "atlas cut-paper template + made/20261229-fingerprints/kit.js",
+  "drop": "drop/20261230-ice-carrier"
  }
 ]
