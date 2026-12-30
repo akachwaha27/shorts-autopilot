@@ -1,0 +1,10 @@
+# LOOK: Stickman B10 "Slice of Life", warm island branch - The Pig War
+- People = faceless, solid soft-white stick people (#F8F7F1) with a faint warm glow. NO faces ever (hair, beard, whiskers, hats, coats tell who is who: CAST). Emotion = posture, tilt, hands, hops, sweat.
+- THE PIG = the only big-eyed star: black, white socks, pink snout, unimpressed lid 0.2-0.3, always chewing a potato. Before 15 June 1859: alive. After: ghost: 1 (white, small wing, halo, floating, still chewing) quietly watching the armies. Never shown shot, hurt or lying dead: the shot = smoke over the leaves, birds flying up, a rolling bitten potato, a pig-shaped gap.
+- World = isle(): Pacific Northwest strait, snowy range, firs, yellow-green grass, wild flowers. Sepia vignette is automatic.
+- Colour arc: ch1-2 morn/noon (fresh); ch3 gold -> noon -> shot; ch4 noon -> dusk; ch5 dusk -> night -> dawn after the decision; ch6 fog -> noon (bright, silly) -> dawn; ch7 dusk/grey for Gettysburg (no jokes), palace red, dawn at the end.
+- Ink: AMBER #F6B73C = key word; RED = no / stamps; dark chip #262A38 = labels, dates. White Poppins 800 captions, 2-5 words.
+- Sides: American = blue #2F4468 coats, hardee hat / kepi, US flag, blue land on maps. British = navy coats with gold cap band (sailors straw hats, marines red), white ensign, terracotta land on maps. Disputed islands = gold. On two-shots: Americans LEFT, British RIGHT (ships right).
+- Motifs: ten dominoes with icons (dchain): labels stay '?' until told (ch1 end known 1; ch2 end 3; ch3 end 7; ch4 end 9 with WAR tilting; ch5 the hand). Griffin's journal "All quiet." Marcy's letter. The channel word. Potatoes everywhere.
+- Chapter card = wooden board over the potato patch, pig trotting by. Quiet card = night island.
+- Never draw: faces, blood, wounds, bodies, an animal being hit, a gun pointed at a person at close range, caricature of Hawaiian, Haida or Coast Salish people (they are drawn like everyone else, with dignity, never the joke), neon, pixel, chibi.
