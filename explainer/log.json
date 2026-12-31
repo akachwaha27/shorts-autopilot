@@ -5971,5 +5971,32 @@
   "storyboard": "none (unattended run)",
   "engine": "canvas harness (made/20261229-cat-grass helpers + new crab rig)",
   "drop": "drop/20261231-crab-molt"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "20261231-dancing-plague",
+  "kind": "short",
+  "sheet_id": null,
+  "style": "Chalkboard Lesson (dusk grey-blue slate palette: #2d3742 slate, chalk white, ochre for dates and props, rust for alarms and red shoes, pale blue notes; serious history tone, no neon)",
+  "style_sample": null,
+  "topic": "The dancing plague of 1518 (Strasbourg, July-Sept 1518): Frau Troffea began dancing in the street around 14 July and danced for nearly a week; more than 30 joined within days and by August estimates ran from 50 to as many as 400 (historian John Waller's figure); physicians blamed 'hot blood' and prescribed more dancing; the council opened guild halls, built a stage, hired musicians and strong men to hold dancers up, which seemed to draw more dancers; later accounts claim deaths (up to 15 a day) but Strasbourg's contemporary records mention none; the council then banned public dancing and sent dancers to a shrine of St Vitus, where they wore red shoes; it ended in September; cause unknown (mass psychogenic illness after famine is the leading theory; ergot is disputed) (Wikipedia, History.com, National Geographic)",
+  "title": "How Did 1 Woman Make a City Dance? 💃",
+  "seconds": 54.1,
+  "words": 150,
+  "voice": "am_fenrir (Kokoro natural mode); last explainer short was bm_george",
+  "proven_by": "Weird History: The Plague That Made People Dance Themselves to Death (2.5M views) https://www.youtube.com/watch?v=TKhVE-pP7hA",
+  "recipe": "Zorbly winners: one clear finished subject at 0 s + 'Why ... you ... ?' 30-50 char question title with a year; one-liner strange-history story with the absurd cure as the hook and a comment question that loops back to the hook",
+  "retention_plan": "open loop at 0 s ('the city hired you a band') closed at 27-31 s (doctors prescribe dancing, council hires musicians); mid-point reward at 64% ('it got worse', music silence then punch + crowd flood); quiet low in the records scene; ending question 'the heat, or the band?' loops into the hook frame (same dancer, same framing)",
+  "first_frame": "a big finished chalk woman in a 1518 coif and long skirt, already dancing, centered on a grey-blue slate, with 'A WHOLE CITY DANCED' and '1518'",
+  "hook": "In 1518, if you couldn't stop dancing, the city hired you a band.",
+  "hook_score": 50,
+  "title_score": 100,
+  "qc": "QC PASS (short, 54.1s) -16.1 LUFS, -3.4 dBTP, frozen 0.0%",
+  "loudness": "-16.1 LUFS integrated, -3.4 dBTP (measured, not heard)",
+  "review": "4 passes (made/20261231-dancing-plague/review.md): test-frame rounds fixed x-ray overlaps, table-leg feet, blob shoes, crops; story agent changed the title (old one promised an answer the film says nobody has), softened the description, hook text, heat squiggles that read as $$$$, the book that read as a door",
+  "studio_audit": "hook yes; continuity yes (one person rig, one palette); high/low yes (band -> worse peak -> quiet records); loop yes",
+  "storyboard": "none (unattended run)",
+  "engine": "canvas harness (made/20261210-stress-brain chalk engine recoloured + new person/doctor/musician rigs)",
+  "drop": "drop/20261231-dancing-plague"
  }
 ]

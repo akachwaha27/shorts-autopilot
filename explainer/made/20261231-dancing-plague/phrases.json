@@ -1,0 +1,728 @@
+[
+ {
+  "s": 0.25,
+  "e": 5.25,
+  "text": "In 1518, if you couldn't stop dancing, the city hired you a band.",
+  "words": [
+   [
+    "in",
+    0.25
+   ],
+   [
+    "1518",
+    0.45
+   ],
+   [
+    "if",
+    0.86
+   ],
+   [
+    "you",
+    1.07
+   ],
+   [
+    "couldnt",
+    1.37
+   ],
+   [
+    "stop",
+    2.09
+   ],
+   [
+    "dancing",
+    2.5
+   ],
+   [
+    "the",
+    3.21
+   ],
+   [
+    "city",
+    3.52
+   ],
+   [
+    "hired",
+    3.92
+   ],
+   [
+    "you",
+    4.43
+   ],
+   [
+    "a",
+    4.74
+   ],
+   [
+    "band",
+    4.84
+   ]
+  ]
+ },
+ {
+  "s": 5.37,
+  "e": 9.05,
+  "text": "July. Strasbourg. A woman steps into the street, and starts to dance.",
+  "words": [
+   [
+    "july",
+    5.37
+   ],
+   [
+    "strasbourg",
+    5.64
+   ],
+   [
+    "a",
+    6.32
+   ],
+   [
+    "woman",
+    6.39
+   ],
+   [
+    "steps",
+    6.73
+   ],
+   [
+    "into",
+    7.07
+   ],
+   [
+    "the",
+    7.35
+   ],
+   [
+    "street",
+    7.55
+   ],
+   [
+    "and",
+    7.96
+   ],
+   [
+    "starts",
+    8.17
+   ],
+   [
+    "to",
+    8.58
+   ],
+   [
+    "dance",
+    8.71
+   ]
+  ]
+ },
+ {
+  "s": 9.18,
+  "e": 10.66,
+  "text": "No music. No smile.",
+  "words": [
+   [
+    "no",
+    9.18
+   ],
+   [
+    "music",
+    9.39
+   ],
+   [
+    "no",
+    9.92
+   ],
+   [
+    "smile",
+    10.13
+   ]
+  ]
+ },
+ {
+  "s": 10.95,
+  "e": 12.51,
+  "text": "She keeps going for nearly a week.",
+  "words": [
+   [
+    "she",
+    10.95
+   ],
+   [
+    "keeps",
+    11.12
+   ],
+   [
+    "going",
+    11.41
+   ],
+   [
+    "for",
+    11.7
+   ],
+   [
+    "nearly",
+    11.87
+   ],
+   [
+    "a",
+    12.22
+   ],
+   [
+    "week",
+    12.27
+   ]
+  ]
+ },
+ {
+  "s": 13.49,
+  "e": 14.75,
+  "text": "Then her neighbours join in.",
+  "words": [
+   [
+    "then",
+    13.49
+   ],
+   [
+    "her",
+    13.71
+   ],
+   [
+    "neighbours",
+    13.88
+   ],
+   [
+    "join",
+    14.42
+   ],
+   [
+    "in",
+    14.64
+   ]
+  ]
+ },
+ {
+  "s": 14.92,
+  "e": 15.97,
+  "text": "Over thirty in days.",
+  "words": [
+   [
+    "over",
+    14.92
+   ],
+   [
+    "thirty",
+    15.18
+   ],
+   [
+    "in",
+    15.57
+   ],
+   [
+    "days",
+    15.71
+   ]
+  ]
+ },
+ {
+  "s": 16.21,
+  "e": 19.75,
+  "text": "By August, by one historian's count, maybe four hundred.",
+  "words": [
+   [
+    "by",
+    16.21
+   ],
+   [
+    "august",
+    16.37
+   ],
+   [
+    "by",
+    16.86
+   ],
+   [
+    "one",
+    17.02
+   ],
+   [
+    "historians",
+    17.26
+   ],
+   [
+    "count",
+    18.06
+   ],
+   [
+    "maybe",
+    18.46
+   ],
+   [
+    "four",
+    18.87
+   ],
+   [
+    "hundred",
+    19.19
+   ]
+  ]
+ },
+ {
+  "s": 20.14,
+  "e": 21.95,
+  "text": "Feet swollen. Bloody. Still dancing.",
+  "words": [
+   [
+    "feet",
+    20.14
+   ],
+   [
+    "swollen",
+    20.39
+   ],
+   [
+    "bloody",
+    20.83
+   ],
+   [
+    "still",
+    21.2
+   ],
+   [
+    "dancing",
+    21.51
+   ]
+  ]
+ },
+ {
+  "s": 22.07,
+  "e": 25.04,
+  "text": "So the city asks its doctors. Their verdict? Hot blood.",
+  "words": [
+   [
+    "so",
+    22.07
+   ],
+   [
+    "the",
+    22.21
+   ],
+   [
+    "city",
+    22.41
+   ],
+   [
+    "asks",
+    22.69
+   ],
+   [
+    "its",
+    22.97
+   ],
+   [
+    "doctors",
+    23.17
+   ],
+   [
+    "their",
+    23.66
+   ],
+   [
+    "verdict",
+    24.0
+   ],
+   [
+    "hot",
+    24.49
+   ],
+   [
+    "blood",
+    24.7
+   ]
+  ]
+ },
+ {
+  "s": 25.83,
+  "e": 27.18,
+  "text": "And the cure? Dance it out.",
+  "words": [
+   [
+    "and",
+    25.83
+   ],
+   [
+    "the",
+    26.03
+   ],
+   [
+    "cure",
+    26.24
+   ],
+   [
+    "dance",
+    26.5
+   ],
+   [
+    "it",
+    26.84
+   ],
+   [
+    "out",
+    26.97
+   ]
+  ]
+ },
+ {
+  "s": 27.26,
+  "e": 31.37,
+  "text": "So the council opens guild halls, builds a stage, and hires musicians.",
+  "words": [
+   [
+    "so",
+    27.26
+   ],
+   [
+    "the",
+    27.41
+   ],
+   [
+    "council",
+    27.63
+   ],
+   [
+    "opens",
+    28.14
+   ],
+   [
+    "guild",
+    28.51
+   ],
+   [
+    "halls",
+    28.88
+   ],
+   [
+    "builds",
+    29.24
+   ],
+   [
+    "a",
+    29.69
+   ],
+   [
+    "stage",
+    29.76
+   ],
+   [
+    "and",
+    30.13
+   ],
+   [
+    "hires",
+    30.35
+   ],
+   [
+    "musicians",
+    30.71
+   ]
+  ]
+ },
+ {
+  "s": 32.01,
+  "e": 33.97,
+  "text": "Even strong men to hold the dancers up.",
+  "words": [
+   [
+    "even",
+    32.01
+   ],
+   [
+    "strong",
+    32.26
+   ],
+   [
+    "men",
+    32.64
+   ],
+   [
+    "to",
+    32.83
+   ],
+   [
+    "hold",
+    32.96
+   ],
+   [
+    "the",
+    33.21
+   ],
+   [
+    "dancers",
+    33.4
+   ],
+   [
+    "up",
+    33.85
+   ]
+  ]
+ },
+ {
+  "s": 34.81,
+  "e": 36.69,
+  "text": "Wait... it got worse! More people joined.",
+  "words": [
+   [
+    "wait",
+    34.81
+   ],
+   [
+    "it",
+    35.06
+   ],
+   [
+    "got",
+    35.19
+   ],
+   [
+    "worse",
+    35.38
+   ],
+   [
+    "more",
+    35.69
+   ],
+   [
+    "people",
+    35.94
+   ],
+   [
+    "joined",
+    36.32
+   ]
+  ]
+ },
+ {
+  "s": 37.17,
+  "e": 42.57,
+  "text": "Later stories say some danced until they died, but city records never mention deaths.",
+  "words": [
+   [
+    "later",
+    37.17
+   ],
+   [
+    "stories",
+    37.55
+   ],
+   [
+    "say",
+    38.09
+   ],
+   [
+    "some",
+    38.32
+   ],
+   [
+    "danced",
+    38.63
+   ],
+   [
+    "until",
+    39.1
+   ],
+   [
+    "they",
+    39.48
+   ],
+   [
+    "died",
+    39.79
+   ],
+   [
+    "but",
+    40.1
+   ],
+   [
+    "city",
+    40.33
+   ],
+   [
+    "records",
+    40.64
+   ],
+   [
+    "never",
+    41.18
+   ],
+   [
+    "mention",
+    41.56
+   ],
+   [
+    "deaths",
+    42.11
+   ]
+  ]
+ },
+ {
+  "s": 42.74,
+  "e": 46.42,
+  "text": "So the council bans dancing, and sends them to a shrine, in red shoes.",
+  "words": [
+   [
+    "so",
+    42.74
+   ],
+   [
+    "the",
+    42.88
+   ],
+   [
+    "council",
+    43.08
+   ],
+   [
+    "bans",
+    43.56
+   ],
+   [
+    "dancing",
+    43.83
+   ],
+   [
+    "and",
+    44.31
+   ],
+   [
+    "sends",
+    44.51
+   ],
+   [
+    "them",
+    44.85
+   ],
+   [
+    "to",
+    45.12
+   ],
+   [
+    "a",
+    45.26
+   ],
+   [
+    "shrine",
+    45.33
+   ],
+   [
+    "in",
+    45.74
+   ],
+   [
+    "red",
+    45.87
+   ],
+   [
+    "shoes",
+    46.08
+   ]
+  ]
+ },
+ {
+  "s": 46.58,
+  "e": 47.86,
+  "text": "By September, it stops.",
+  "words": [
+   [
+    "by",
+    46.58
+   ],
+   [
+    "september",
+    46.72
+   ],
+   [
+    "it",
+    47.36
+   ],
+   [
+    "stops",
+    47.51
+   ]
+  ]
+ },
+ {
+  "s": 48.51,
+  "e": 50.57,
+  "text": "Famine? Fear? Nobody knows for sure.",
+  "words": [
+   [
+    "famine",
+    48.51
+   ],
+   [
+    "fear",
+    48.95
+   ],
+   [
+    "nobody",
+    49.25
+   ],
+   [
+    "knows",
+    49.69
+   ],
+   [
+    "for",
+    50.06
+   ],
+   [
+    "sure",
+    50.28
+   ]
+  ]
+ },
+ {
+  "s": 50.92,
+  "e": 53.08,
+  "text": "So who would you blame? The heat, or the band?",
+  "words": [
+   [
+    "so",
+    50.92
+   ],
+   [
+    "who",
+    51.05
+   ],
+   [
+    "would",
+    51.24
+   ],
+   [
+    "you",
+    51.56
+   ],
+   [
+    "blame",
+    51.75
+   ],
+   [
+    "the",
+    52.06
+   ],
+   [
+    "heat",
+    52.25
+   ],
+   [
+    "or",
+    52.51
+   ],
+   [
+    "the",
+    52.63
+   ],
+   [
+    "band",
+    52.82
+   ]
+  ]
+ }
+]
