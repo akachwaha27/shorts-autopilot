@@ -742,194 +742,6 @@
       "uploaded_at": "2026-12-09T12:58:06.973227+00:00",
       "slot": "2026-12-10T02:15:00+00:00"
     },
-    "2026-12-24-103": {
-      "topic": {
-        "title": "Mercury in tuna: methylmercury in predatory fish is typically over a million times higher than in the water (USGS); sources coal combustion and volcanoes, deposited from the air; microbes methylate it; it concentrates up the food chain; FDA means: canned light 0.126 ppm, canned albacore 0.350, bigeye 0.689 (5.5x); cooking and trimming fat do not reduce it, it sits in the muscle (Texas DSHS); ~3,000 tuna samples 1971-2022 show stable mercury despite lower airborne mercury, likely legacy mercury mixing up from deep water (ACS ES&T Letters 2024).",
-        "format": "animated",
-        "angle": "Data Storytelling (Pacific survey-logbook palette: sea-foam bone paper, navy ink, coral-red and slate-blue pencil leads, steel tuna, yellowfin gold, kelp green, mercury silver; no neon)"
-      },
-      "package": {
-        "title": "How Does Mercury Get Into Your Tuna? \ud83d\udc1f",
-        "description": "How does mercury get into your tuna, and why can a big tuna hold a million times more methylmercury than seawater?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #tuna #mercury #science\n\nSources: https://www.usgs.gov/water-science-school/science/mercury-contamination-aquatic-environments | https://www.fda.gov/food/metals/mercury-levels-commercial-fish-and-shellfish-1990-2012 | https://phys.org/news/2024-02-mercury-tuna-unchanged.html\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: Kenney, Rubberduck, artisticdude, Antum (CC0).\nAnimated in the Data Storytelling style.\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#tuna",
-          "#mercury",
-          "#science"
-        ],
-        "tags": [
-          "mercury in tuna",
-          "tuna mercury",
-          "how does mercury get into fish",
-          "methylmercury",
-          "biomagnification",
-          "food chain",
-          "bigeye tuna",
-          "canned tuna",
-          "ocean science",
-          "fish facts",
-          "science shorts",
-          "why is tuna high in mercury",
-          "zorbly"
-        ],
-        "category": "27",
-        "pinned_comment": "Canned light or bigeye steak: which one do you actually eat? \ud83d\udc1f\ud83d\udc47",
-        "thumbnail_text": "1 : 1,000,000",
-        "hook_text": "",
-        "primary_keyword": "",
-        "script": "Why can your tuna hold a million times more mercury than seawater? It starts in the sky. And cleaner air hasn't fixed it. Coal smoke. Volcanoes. Mercury rains into the sea. Tiny bacteria turn it into methylmercury, the kind bodies keep. Plankton soak it up. Small fish eat the plankton. Bigger fish eat the small fish. And it barely leaves their bodies, so every meal stacks on the last. The tuna eats at the top of that ladder. A bigeye tuna steak averages over five times more than canned light tuna. Can you cook it out? Nope. It's locked in the meat, not the fat. Now the weird part: the air got cleaner, but tuna mercury has stayed flat since nineteen seventy-one. Almost three thousand samples. Fifty years. Scientists think the deep ocean keeps mixing up mercury from decades ago. Your tuna sandwich: still eating it? Yes or no, below.",
-        "key_facts": [
-          "Methylmercury in predatory fish is \"typically more than one million times higher than methylmercury levels in water\" (USGS Water Science School: https://www.usgs.gov/water-science-school/science/mercury-contamination-aquatic-environments)",
-          "Mercury sources: natural (volcanic activity, rock weathering) and human (coal-combustion power generation, industrial waste); main route into most waters is atmospheric deposition (rain, snow, dry particles) (USGS, same page)",
-          "Microorganisms in soil and water convert mercury to methylmercury (\"methylation\"); it becomes increasingly concentrated up the food chain: tiny organisms absorb it, small fish eat them, larger fish eat smaller fish (USGS, same page)",
-          "Methylmercury is absorbed ~95% from the gut and leaves the human body slowly (half-life ~50 days) (CDC biomonitoring: https://www.cdc.gov/biomonitoring/Mercury_BiomonitoringSummary.html) -- used only as \"barely leaves their bodies\" for fish (bioaccumulation: intake faster than elimination; USGS 'increasingly concentrated')",
-          "FDA mean mercury (ppm, 1990-2012): canned light tuna 0.126; canned albacore 0.350; fresh/frozen bigeye 0.689 (=5.5x canned light); yellowfin 0.354; skipjack 0.144 (https://www.fda.gov/food/metals/mercury-levels-commercial-fish-and-shellfish-1990-2012)",
-          "Mercury accumulates primarily in the muscle (fillet); \"Trimming skin and fat and cooking method do not reduce mercury exposure\" (Texas DSHS: https://www.dshs.texas.gov/sites/default/files/seafood/PDF2/CleanandCookFishProperlytoReduceExposure.pdf)",
-          "Tuna mercury nearly unchanged since 1971: nearly 3,000 tuna muscle samples, 1971-2022, Pacific/Atlantic/Indian, skipjack/bigeye/yellowfin; airborne mercury decreased globally over the period; team theorizes upward mixing of \"legacy\" mercury from deeper water emitted years or decades earlier (ACS Environmental Science & Technology Letters 2024; https://phys.org/news/2024-02-mercury-tuna-unchanged.html, https://www.acs.org/pressroom/presspacs/2024/february/mercury-levels-in-tuna-remain-nearly-unchanged-since-1971.html)"
-        ],
-        "voice": "am_michael (speed 1.06)",
-        "format": "animated",
-        "style": "Data Storytelling (Pacific survey-logbook palette: sea-foam bone paper, navy ink, coral-red and slate-blue pencil leads, steel tuna, yellowfin gold, kelp green, mercury silver; no neon)"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261224-tuna-mercury",
-      "redos": 0,
-      "updated": "2026-12-24T20:00:18.736581+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Data Storytelling (Pacific survey-logbook palette: sea-foam bone paper, navy ink, coral-red and slate-blue pencil leads, steel tuna, yellowfin gold, kelp green, mercury silver; no neon) style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-24",
-        "name": "2026-12-24-103.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-24",
-        "name": "2026-12-24-103-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:04,120\nWhy can your tuna hold a million times more mercury than seawater?\n\n2\n00:00:04,590 --> 00:00:07,720\nIt starts in the sky. And cleaner air hasn't fixed it.\n\n3\n00:00:08,190 --> 00:00:11,450\nCoal smoke. Volcanoes. Mercury rains into the sea.\n\n4\n00:00:11,600 --> 00:00:15,870\nTiny bacteria turn it into methylmercury, the kind bodies keep.\n\n5\n00:00:16,250 --> 00:00:19,180\nPlankton soak it up. Small fish eat the plankton.\n\n6\n00:00:19,310 --> 00:00:21,140\nBigger fish eat the small fish.\n\n7\n00:00:21,260 --> 00:00:24,970\nAnd it barely leaves their bodies, so every meal stacks on the last.\n\n8\n00:00:25,830 --> 00:00:28,040\nThe tuna eats at the top of that ladder.\n\n9\n00:00:28,260 --> 00:00:32,940\nA bigeye tuna steak averages over five times more than canned light tuna.\n\n10\n00:00:33,490 --> 00:00:34,600\nCan you cook it out?\n\n11\n00:00:35,400 --> 00:00:37,660\nNope. It's locked in the meat, not the fat.\n\n12\n00:00:37,940 --> 00:00:44,610\nNow the weird part: the air got cleaner, but tuna mercury has stayed flat since nineteen seventy-one.\n\n13\n00:00:44,780 --> 00:00:47,230\nAlmost three thousand samples. Fifty years.\n\n14\n00:00:47,360 --> 00:00:51,760\nScientists think the deep ocean keeps mixing up mercury from decades ago.\n\n15\n00:00:52,110 --> 00:00:55,740\nYour tuna sandwich: still eating it? Yes or no, below.\n\n",
-      "tg_msg": 1666,
-      "approved_by": "auto",
-      "description_full": "How does mercury get into your tuna, and why can a big tuna hold a million times more methylmercury than seawater?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #tuna #mercury #science\n\nSources: https://www.usgs.gov/water-science-school/science/mercury-contamination-aquatic-environments | https://www.fda.gov/food/metals/mercury-levels-commercial-fish-and-shellfish-1990-2012 | https://phys.org/news/2024-02-mercury-tuna-unchanged.html\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: Kenney, Rubberduck, artisticdude, Antum (CC0).\nAnimated in the Data Storytelling style.\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #tuna #mercury #science\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Data Storytelling (Pacific survey-logbook palette: sea-foam bone paper, navy ink, coral-red and slate-blue pencil leads, steel tuna, yellowfin gold, kelp green, mercury silver; no neon) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/3KUg6xx3YtM",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "Facebook": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-24T20:00:18.736599+00:00",
-      "slot": "2026-12-27T02:15:00+00:00"
-    },
-    "2026-12-24-104": {
-      "topic": {
-        "title": "Juliane Koepcke and LANSA Flight 508 (24 Dec 1971, Lima to Pucallpa, Peru: lightning struck and the plane broke up; Koepcke, 17, graduated the day before, fell about 3,000 m (10,000 ft) still strapped into her window seat in a row of three, which experts think acted like a parachute or helicopter; broken collarbone, deep arm cut, concussion; lost one sandal and her glasses; a bag of sweets was her only food; her parents were biologists and she had lived at the Panguana station; followed water downstream as her father taught her; after 9 days found a lumberjack shelter with a boat; the workers returned the next day and took her out by canoe; rescued after 11 days; 92 aboard, the only survivor (up to 14 others survived the crash but died before rescue); later studied biology and researched bats in Peru, directs Panguana (Wikipedia, HowStuffWorks, Amusing Planet))",
-        "format": "animated",
-        "angle": "Flat-Vector Science (storm-and-rainforest palette: slate storm blue, rain grey, deep canopy greens, river teal, mud umber, terracotta dress, muted airline-blue seats, amber accents; serious faces; no neon)"
-      },
-      "package": {
-        "title": "How Did She Survive Falling 10,000 Feet? \u2708\ufe0f",
-        "description": "How did 17-year-old Juliane Koepcke survive falling 10,000 feet from LANSA Flight 508 on Christmas Eve 1971, then 11 days in the Amazon rainforest?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #juliane #survival #history\n\nFollow Zorbly AI for a new Short every day.",
-        "hashtags": [
-          "#shorts",
-          "#juliane",
-          "#survival",
-          "#history"
-        ],
-        "tags": [
-          "juliane koepcke",
-          "girl who fell from the sky",
-          "lansa flight 508",
-          "survived plane crash",
-          "fell 10000 feet",
-          "plane crash survivor",
-          "amazon jungle survival",
-          "christmas eve 1971",
-          "sole survivor",
-          "survival story",
-          "true story",
-          "history facts",
-          "zorbly"
-        ],
-        "category": "27",
-        "pinned_comment": "Lost in the jungle: would you walk, or wait for rescue? \ud83c\udf34\ud83d\udc47",
-        "thumbnail_text": "NO PARACHUTE",
-        "hook_text": "You fall ten thousand feet with no parachute. How do you survive?",
-        "primary_keyword": "",
-        "script": "You fall ten thousand feet with no parachute. How do you survive? On Christmas Eve, a seventeen-year-old did. And the fall wasn't the hardest part. 1971. Juliane Koepcke and her mom fly to her dad, over Peru. Then lightning hits the plane. It breaks apart. Suddenly she's outside. Still buckled into her seat. Her row of seats spins. Experts think that slowed her. She wakes on the jungle floor. Broken collarbone. One sandal. Her only food? A bag of sweets. But she grew up in the rainforest. Her father's advice. Find water, and follow it downstream. She walks, and wades, for nine days. Then she finds a boat, and a hut. Next day, forest workers find her. Ninety-two people were aboard, including her mom. She was the only survivor. Years later, she came back, to study bats in Peru's rainforest. So, lost in the jungle, would you walk, or wait?",
-        "key_facts": [
-          "24 December 1971, LANSA Flight 508, Lima to Pucallpa, Peru; lightning struck and the plane broke apart (Wikipedia; HowStuffWorks)",
-          "She was flying with her mother to join her father; her mother was among those who died (Wikipedia)",
-          "She fell about 3,000 m / 10,000 ft still strapped into her window seat, attached to two seats in a row of three; experts thought it acted like a parachute or helicopter and slowed her fall (Wikipedia)",
-          "Injuries: broken collarbone, deep cut on the arm, eye injury, concussion (Wikipedia; HowStuffWorks)",
-          "She had one sandal and a packet of sweets from the wreckage was her only food (HowStuffWorks; Amusing Planet)",
-          "Her parents were biologists; she had grown up partly at their Panguana research station in the rainforest; her father had told her to follow water downstream to find people: \"Always look for a stream... Follow the stream to a river\" (Amusing Planet)",
-          "After nine days she found a forest workers' shelter with a boat; the workers returned the next day and took her by canoe; 11 days in all (Wikipedia; HowStuffWorks)",
-          "92 people aboard, she was the only survivor (HowStuffWorks)",
-          "She later studied biology, wrote her doctorate on bats in Peru and directed Panguana (Wikipedia)"
-        ],
-        "voice": "af_heart (Kokoro, natural mode)",
-        "format": "animated",
-        "style": "Flat-Vector Science (storm-and-rainforest palette: slate storm blue, rain grey, deep canopy greens, river teal, mud umber, terracotta dress, muted airline-blue seats, amber accents; serious faces; no neon)"
-      },
-      "status": "published",
-      "by": "claude",
-      "source": "claude",
-      "branch": "drop/20261224-sky-fall",
-      "redos": 0,
-      "updated": "2026-12-25T00:50:19.194281+00:00",
-      "credits": [
-        "Animation: code-drawn in Claude (Flat-Vector Science (storm-and-rainforest palette: slate storm blue, rain grey, deep canopy greens, river teal, mud umber, terracotta dress, muted airline-blue seats, amber accents; serious faces; no neon) style). Voice: Kokoro text-to-speech."
-      ],
-      "file": {
-        "type": "release",
-        "tag": "videos-2026-12-24",
-        "name": "2026-12-24-104.mp4"
-      },
-      "thumb": {
-        "type": "release",
-        "tag": "videos-2026-12-24",
-        "name": "2026-12-24-104-thumb.jpg"
-      },
-      "srt": "1\n00:00:00,250 --> 00:00:03,920\nYou fall ten thousand feet with no parachute. How do you survive?\n\n2\n00:00:04,460 --> 00:00:08,990\nOn Christmas Eve, a seventeen-year-old did. And the fall wasn't the hardest part.\n\n3\n00:00:09,160 --> 00:00:13,980\n1971. Juliane Koepcke and her mom fly to her dad, over Peru.\n\n4\n00:00:14,140 --> 00:00:16,550\nThen lightning hits the plane. It breaks apart.\n\n5\n00:00:17,380 --> 00:00:20,370\nSuddenly she's outside. Still buckled into her seat.\n\n6\n00:00:21,000 --> 00:00:24,040\nHer row of seats spins. Experts think that slowed her.\n\n7\n00:00:24,720 --> 00:00:28,630\nShe wakes on the jungle floor. Broken collarbone. One sandal.\n\n8\n00:00:29,290 --> 00:00:31,210\nHer only food? A bag of sweets.\n\n9\n00:00:31,370 --> 00:00:33,060\nBut she grew up in the rainforest.\n\n10\n00:00:33,580 --> 00:00:37,400\nHer father's advice. Find water, and follow it downstream.\n\n11\n00:00:37,890 --> 00:00:39,980\nShe walks, and wades, for nine days.\n\n12\n00:00:40,820 --> 00:00:42,600\nThen she finds a boat, and a hut.\n\n13\n00:00:42,770 --> 00:00:44,690\nNext day, forest workers find her.\n\n14\n00:00:45,390 --> 00:00:49,730\nNinety-two people were aboard, including her mom. She was the only survivor.\n\n15\n00:00:50,230 --> 00:00:54,000\nYears later, she came back, to study bats in Peru's rainforest.\n\n16\n00:00:54,780 --> 00:00:57,570\nSo, lost in the jungle, would you walk, or wait?\n\n",
-      "tg_msg": 1679,
-      "approved_by": "auto",
-      "description_full": "How did 17-year-old Juliane Koepcke survive falling 10,000 feet from LANSA Flight 508 on Christmas Eve 1971, then 11 days in the Amazon rainforest?\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #juliane #survival #history\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #juliane #survival #history\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Flat-Vector Science (storm-and-rainforest palette: slate storm blue, rain grey, deep canopy greens, river teal, mud umber, terracotta dress, muted airline-blue seats, amber accents; serious faces; no neon) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
-      "results": {
-        "YouTube": [
-          "https://youtube.com/shorts/0tKoOIa2A3c",
-          "private"
-        ],
-        "Instagram": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "Facebook": [
-          null,
-          "waits until public on YouTube"
-        ],
-        "TikTok": [
-          null,
-          "skipped (not configured)"
-        ]
-      },
-      "uploaded_at": "2026-12-25T00:50:19.194300+00:00",
-      "slot": "2026-12-27T15:15:00+00:00"
-    },
     "2026-12-25-101": {
       "topic": {
         "title": "Freddy the tortoise's 3D-printed shell (Brazil: a 2015 forest fire burned her legs and ~85% of her shell; named after Freddy Krueger for the burns; two bouts of pneumonia, 45 days without eating; vet Rodrigo Rabello considered euthanasia; the Sao Paulo volunteer group Animal Avengers (Cicero Moraes, Paulo Miamoto, Yuri Caldera, Rabello) photographed her and a healthy tortoise, designed a shell on a computer, 3D-printed it in four interlocking pieces of corn-based plastic, hand-painted with non-toxic paint; Guinness: first 3D-printed tortoise shell; a tortoise shell is part of its skeleton, ribs and spine fused with 50+ bony plates (IFLScience, Guinness, My Modern Met, 3D Printing Industry, ScienceABC))",
@@ -3861,12 +3673,12 @@
         "format": "long",
         "style": "Illuminated Manuscript (our own code: ink outline, flat pigment, gold-leaf and lapis diaper grounds, ivy frame, marginalia rabbits and snails)"
       },
-      "status": "awaiting_approval",
+      "status": "published",
       "by": "claude",
       "source": "claude",
       "branch": "drop/20261231-bucket-war",
       "redos": 0,
-      "updated": "2026-12-31T10:30:51.196592+00:00",
+      "updated": "2026-12-31T18:11:54.938120+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Illuminated Manuscript (our own code: ink outline, flat pigment, gold-leaf and lapis diaper grounds, ivy frame, marginalia rabbits and snails) style). Voice: Kokoro text-to-speech."
       ],
@@ -3881,7 +3693,84 @@
         "name": "2026-12-31-102-thumb.jpg"
       },
       "srt": "1\n00:00:00,250 --> 00:00:01,840\nThere's a hippo in the palace.\n\n2\n00:00:02,009 --> 00:00:04,780\nMantua, northern Italy, the early sixteen hundreds.\n\n3\n00:00:04,940 --> 00:00:07,510\nA German traveler walks through a hall full of treasures,\n\n4\n00:00:07,960 --> 00:00:10,780\nand behind a curtain, he finds a stuffed hippopotamus.\n\n5\n00:00:11,630 --> 00:00:12,870\nAnd on its back, bolt upright,\n\n6\n00:00:13,430 --> 00:00:14,460\nthere's a man.\n\n7\n00:00:15,300 --> 00:00:16,590\nNot a statue.\n\n8\n00:00:16,800 --> 00:00:19,070\nA real one, three hundred years old.\n\n9\n00:00:19,850 --> 00:00:21,640\nHis name was Passerino.\n\n10\n00:00:21,950 --> 00:00:23,420\nIt means little sparrow.\n\n11\n00:00:23,520 --> 00:00:24,770\nAnd long before the hippo,\n\n12\n00:00:25,080 --> 00:00:26,880\nhe won the strangest war in Italy.\n\n13\n00:00:27,550 --> 00:00:29,130\nThe war of the bucket.\n\n14\n00:00:29,910 --> 00:00:31,550\nNow, maybe you've heard that one.\n\n15\n00:00:32,119 --> 00:00:34,700\nOne night, soldiers from Modena sneak into Bologna,\n\n16\n00:00:35,050 --> 00:00:37,270\nsteal the bucket from the city well, and run for it.\n\n17\n00:00:37,420 --> 00:00:38,980\nBologna says, give it back!\n\n18\n00:00:39,550 --> 00:00:40,950\nModena says, no.\n\n19\n00:00:41,140 --> 00:00:43,540\nSo more than twenty thousand men march to war,\n\n20\n00:00:44,000 --> 00:00:46,220\nand around two thousand of them never come home.\n\n21\n00:00:47,660 --> 00:00:48,750\nFor a bucket.\n\n22\n00:00:49,050 --> 00:00:50,700\nThat's the story, anyway.\n\n23\n00:00:50,780 --> 00:00:53,590\nAnd the most famous part of it is probably made up.\n\n24\n00:00:54,520 --> 00:00:56,080\nThere is a real bucket.\n\n25\n00:00:56,380 --> 00:00:58,680\nYou can go and look at it, in Modena, today.\n\n26\n00:00:59,000 --> 00:01:00,530\nThe battle's real, too.\n\n27\n00:01:01,120 --> 00:01:03,210\nBut the bucket didn't start the war.\n\n28\n00:01:03,390 --> 00:01:04,400\nSo what did?\n\n29\n00:01:05,080 --> 00:01:06,410\nWho made up the rest?\n\n30\n00:01:07,270 --> 00:01:09,440\nAnd how do you win the biggest battle of your life,\n\n31\n00:01:09,990 --> 00:01:11,120\nand end up on a hippo?\n\n32\n00:01:11,580 --> 00:01:13,030\nTo get there, we have to go back,\n\n33\n00:01:13,120 --> 00:01:15,470\nand knock over the first domino in the line.\n\n34\n00:01:16,250 --> 00:01:17,660\nAnd it's not a bucket.\n\n35\n00:01:18,670 --> 00:01:19,730\nIt's a king.\n\n36\n00:01:20,530 --> 00:01:22,180\nFirst, though, meet the neighbors.\n\n37\n00:01:22,370 --> 00:01:25,320\nModena and Bologna sit on the same old Roman road,\n\n38\n00:01:25,720 --> 00:01:27,320\nabout twenty-three miles apart.\n\n39\n00:01:27,720 --> 00:01:29,150\nYou could walk it in a day.\n\n40\n00:01:29,510 --> 00:01:31,050\nBologna's the big one.\n\n41\n00:01:31,280 --> 00:01:33,900\nIt's rich, it's got the oldest university in Europe,\n\n42\n00:01:34,300 --> 00:01:36,160\nand it's absolutely full of towers.\n\n43\n00:01:36,660 --> 00:01:38,910\nFamily towers, up to a hundred and eighty of them,\n\n44\n00:01:39,270 --> 00:01:40,870\nbecause if your neighbor builds a tall one,\n\n45\n00:01:41,220 --> 00:01:42,320\nthen you need a taller one.\n\n46\n00:01:43,090 --> 00:01:44,080\nAnd Modena?\n\n47\n00:01:44,640 --> 00:01:46,230\nModena's the small one.\n\n48\n00:01:47,040 --> 00:01:49,480\nAnd in Italy, back then, you had to pick a team.\n\n49\n00:01:50,110 --> 00:01:51,890\nTeam Pope, or team Emperor.\n\n50\n00:01:52,310 --> 00:01:55,250\nBoth of them wanted to be in charge of northern Italy.\n\n51\n00:01:55,650 --> 00:01:57,230\nNeither of them lived there.\n\n52\n00:01:57,400 --> 00:01:59,250\nThe Pope's side were called the Guelphs.\n\n53\n00:01:59,870 --> 00:02:01,820\nThe Emperor's side were the Ghibellines.\n\n54\n00:02:02,030 --> 00:02:05,470\nTradition says you could even tell them apart by their castle walls.\n\n55\n00:02:05,980 --> 00:02:07,740\nSquare on top? That's a Guelph.\n\n56\n00:02:08,160 --> 00:02:10,440\nShaped like a swallow's tail? Ghibelline.\n\n57\n00:02:11,210 --> 00:02:13,180\nBut here's how you really picked a side.\n\n58\n00:02:13,840 --> 00:02:16,030\nYou looked at the big, scary city next door,\n\n59\n00:02:16,370 --> 00:02:17,670\nand you joined the other team.\n\n60\n00:02:18,320 --> 00:02:19,890\nBologna was for the Pope.\n\n61\n00:02:20,070 --> 00:02:22,280\nSo Modena, naturally, loved the Emperor.\n\n62\n00:02:23,100 --> 00:02:25,300\nAnd for a while, that was a pretty good deal.\n\n63\n00:02:25,950 --> 00:02:27,520\nThe Emperor had armies.\n\n64\n00:02:27,710 --> 00:02:29,160\nThe Emperor had money.\n\n65\n00:02:29,430 --> 00:02:31,460\nThe Emperor even sent his own son.\n\n66\n00:02:31,600 --> 00:02:33,380\nAnd that was a mistake.\n\n67\n00:02:34,340 --> 00:02:36,960\nBecause Bologna was about to catch a king.\n\n68\n00:02:37,950 --> 00:02:40,060\nAnd they had no plans to give him back.\n\n69\n00:02:44,020 --> 00:02:46,560\nIt's the twenty-sixth of May, twelve forty-nine.\n\n70\n00:02:46,940 --> 00:02:49,160\nSeventy-six years before our bucket.\n\n71\n00:02:49,330 --> 00:02:51,410\nThe Emperor's son is called Enzo.\n\n72\n00:02:51,690 --> 00:02:54,020\nHe's the king of Sardinia, he writes love poems,\n\n73\n00:02:54,100 --> 00:02:57,640\nand he's leading the Emperor's army right outside Modena.\n\n74\n00:02:57,760 --> 00:02:59,160\nAnd it's going badly.\n\n75\n00:02:59,390 --> 00:03:01,250\nBologna hits them, and they fall back,\n\n76\n00:03:01,530 --> 00:03:03,120\nand the retreat becomes a race.\n\n77\n00:03:03,200 --> 00:03:05,540\nAnd then they reach a stream, called the Fossalta.\n\n78\n00:03:06,400 --> 00:03:07,680\nAnd it's in flood.\n\n79\n00:03:07,930 --> 00:03:10,270\nHundreds of men are trapped against the water.\n\n80\n00:03:10,770 --> 00:03:12,310\nEnzo nearly makes it.\n\n81\n00:03:12,580 --> 00:03:14,280\nHe's right at the gates of Modena,\n\n82\n00:03:14,590 --> 00:03:15,920\nwhen he's knocked off his horse.\n\n83\n00:03:17,310 --> 00:03:18,160\nAnd just like that,\n\n84\n00:03:18,240 --> 00:03:19,490\nBologna owns a king.\n\n85\n00:03:20,300 --> 00:03:21,940\nThey put on a parade, of course.\n\n86\n00:03:22,490 --> 00:03:25,050\nEnzo has to walk into the city behind an ox cart,\n\n87\n00:03:25,470 --> 00:03:26,410\nand the story goes,\n\n88\n00:03:26,740 --> 00:03:29,250\nhis golden hair hung all the way down to his belt.\n\n89\n00:03:29,630 --> 00:03:31,400\nHis father is Frederick the Second,\n\n90\n00:03:31,780 --> 00:03:33,670\none of the most powerful men in Europe.\n\n91\n00:03:33,770 --> 00:03:35,730\nSo Frederick writes to Bologna.\n\n92\n00:03:36,010 --> 00:03:37,380\nFirst, he's charming.\n\n93\n00:03:37,540 --> 00:03:38,850\nThen he's terrifying.\n\n94\n00:03:38,970 --> 00:03:40,450\nThen he's charming again.\n\n95\n00:03:41,410 --> 00:03:43,640\nAnd Bologna writes back, more or less, this.\n\n96\n00:03:44,270 --> 00:03:45,920\nWe have held Enzo.\n\n97\n00:03:46,160 --> 00:03:47,050\nWe hold him.\n\n98\n00:03:47,230 --> 00:03:48,490\nAnd we shall hold him.\n\n99\n00:03:49,300 --> 00:03:50,390\nAnd they do.\n\n100\n00:03:50,650 --> 00:03:52,220\nNot for a year, not for five.\n\n101\n00:03:52,430 --> 00:03:54,620\nThey decide to keep him until he dies.\n\n102\n00:03:54,900 --> 00:03:57,010\nHe gets a palace, with a very good lock.\n\n103\n00:03:57,620 --> 00:03:59,990\nSixteen guards, in shifts of fifteen days,\n\n104\n00:04:00,430 --> 00:04:03,190\nand every one of them has to be at least thirty years old.\n\n105\n00:04:03,420 --> 00:04:04,780\nNo silly boys.\n\n106\n00:04:04,960 --> 00:04:06,680\nAnd later, there's a new rule.\n\n107\n00:04:07,360 --> 00:04:09,800\nThe guards aren't allowed to play games with him.\n\n108\n00:04:10,290 --> 00:04:11,970\nAnd they aren't allowed to talk to him.\n\n109\n00:04:12,960 --> 00:04:14,520\nBut he's still got his poems.\n\n110\n00:04:14,950 --> 00:04:16,560\nOne of them starts like this.\n\n111\n00:04:17,019 --> 00:04:19,829\nA time comes when the one who falls, shall rise.\n\n112\n00:04:20,589 --> 00:04:23,040\nThere's a legend that he tried to make it come true.\n\n113\n00:04:23,570 --> 00:04:25,170\nThey say he hid in a wine barrel,\n\n114\n00:04:25,400 --> 00:04:26,750\nstrapped to a porter's back.\n\n115\n00:04:27,100 --> 00:04:28,270\nHe's through the door.\n\n116\n00:04:28,530 --> 00:04:29,670\nHe's down the stairs.\n\n117\n00:04:29,950 --> 00:04:31,080\nHe's nearly out.\n\n118\n00:04:31,930 --> 00:04:33,440\nThen a woman looks up at the barrel,\n\n119\n00:04:34,450 --> 00:04:36,420\nand sees one long, golden curl.\n\n120\n00:04:37,020 --> 00:04:38,710\nBack upstairs he went.\n\n121\n00:04:38,940 --> 00:04:42,130\nEnzo died in Bologna, in twelve seventy-two.\n\n122\n00:04:43,240 --> 00:04:45,970\nHe'd been a prisoner for more than twenty-two years.\n\n123\n00:04:46,050 --> 00:04:47,400\nAnd then the city that locked him up\n\n124\n00:04:47,540 --> 00:04:48,670\nburied him in a crown.\n\n125\n00:04:49,580 --> 00:04:51,200\nThey were very proud of him, you see.\n\n126\n00:04:51,320 --> 00:04:53,810\nAnd every summer, some say in honor of that parade,\n\n127\n00:04:54,080 --> 00:04:55,330\nBologna threw a party.\n\n128\n00:04:55,670 --> 00:04:57,420\nHorse races, fireworks,\n\n129\n00:04:57,480 --> 00:04:59,740\nand roast pork, thrown off a balcony, at the crowd.\n\n130\n00:05:00,720 --> 00:05:03,370\nThat party went on for about five hundred years.\n\n131\n00:05:03,520 --> 00:05:05,970\nSo you can imagine how Modena felt about it.\n\n132\n00:05:06,900 --> 00:05:09,190\nAnd remember this, because we'll need it later.\n\n133\n00:05:09,470 --> 00:05:11,570\nIn these wars, winning isn't enough.\n\n134\n00:05:11,740 --> 00:05:13,350\nYou have to be rude about it.\n\n135\n00:05:14,040 --> 00:05:16,490\nWhen Florence attacked Arezzo, in twelve eighty-nine,\n\n136\n00:05:16,860 --> 00:05:18,410\nthey threw donkeys over the walls.\n\n137\n00:05:19,760 --> 00:05:21,210\nWearing bishops' hats.\n\n138\n00:05:21,290 --> 00:05:22,910\nAnd it never really stops.\n\n139\n00:05:23,210 --> 00:05:27,290\nIn twelve ninety-eight, Bologna's raiders creep up to Modena in the dark.\n\n140\n00:05:27,890 --> 00:05:29,860\nEvery dog for miles goes crazy!\n\n141\n00:05:30,490 --> 00:05:33,910\nThey bark so loudly that nobody can hear the guards shouting.\n\n142\n00:05:34,810 --> 00:05:36,820\nSo the elders of Modena hold a meeting,\n\n143\n00:05:37,180 --> 00:05:38,520\nand they take firm action.\n\n144\n00:05:39,450 --> 00:05:40,780\nThey ban the dogs.\n\n145\n00:05:41,710 --> 00:05:42,660\nAll of them.\n\n146\n00:05:42,810 --> 00:05:44,180\nSo that's where we are.\n\n147\n00:05:44,770 --> 00:05:46,500\nOne city that locked up a king.\n\n148\n00:05:47,030 --> 00:05:48,670\nOne city with no dogs.\n\n149\n00:05:48,850 --> 00:05:50,990\nAnd between them, a line of little castles,\n\n150\n00:05:51,270 --> 00:05:52,840\nthat everybody thinks are theirs.\n\n151\n00:05:53,490 --> 00:05:57,220\nAll it needs now is somebody small, clever, and a bit reckless.\n\n152\n00:05:58,570 --> 00:05:59,980\nAnd here he comes.\n\n153\n00:06:03,950 --> 00:06:05,780\nOctober, thirteen twelve.\n\n154\n00:06:06,020 --> 00:06:07,930\nA new lord rides into Modena.\n\n155\n00:06:08,250 --> 00:06:11,350\nRinaldo Bonacolsi, but nobody calls him that.\n\n156\n00:06:11,990 --> 00:06:13,750\nThey call him Passerino.\n\n157\n00:06:14,000 --> 00:06:15,280\nThe little sparrow.\n\n158\n00:06:15,580 --> 00:06:17,510\nA local historian says he was small,\n\n159\n00:06:17,910 --> 00:06:19,960\nbut wiry, cunning, and full of energy.\n\n160\n00:06:20,280 --> 00:06:21,500\nHe ran things with his brother,\n\n161\n00:06:21,820 --> 00:06:23,220\nwhose nickname was Butirone,\n\n162\n00:06:23,760 --> 00:06:25,430\nwhich sounds an awful lot like butter.\n\n163\n00:06:26,300 --> 00:06:27,840\nThe sparrow and the butter.\n\n164\n00:06:28,460 --> 00:06:30,270\nThese two already ran Mantua.\n\n165\n00:06:30,460 --> 00:06:34,040\nThen they bought a fancy title from the Emperor, to make it official.\n\n166\n00:06:34,610 --> 00:06:36,950\nThe price was twenty thousand gold florins.\n\n167\n00:06:37,090 --> 00:06:39,390\nAnd to be fair to the sparrow, he's good at this.\n\n168\n00:06:39,780 --> 00:06:41,740\nHe finishes Modena's city walls.\n\n169\n00:06:42,100 --> 00:06:43,900\nUnder him, they finish the great white tower\n\n170\n00:06:44,000 --> 00:06:45,540\nthat's still there today.\n\n171\n00:06:45,640 --> 00:06:49,610\nAnd in thirteen thirteen, he brings in a friend to help run the city.\n\n172\n00:06:49,980 --> 00:06:53,080\nA nice, reliable man, called Luigi Gonzaga.\n\n173\n00:06:54,300 --> 00:06:55,780\nHold on to that name.\n\n174\n00:06:56,420 --> 00:07:00,460\nLuigi's going to be very important, and not in a nice way.\n\n175\n00:07:01,420 --> 00:07:03,730\nBut there's somebody who can't stand the sparrow.\n\n176\n00:07:03,860 --> 00:07:05,200\nAnd he's the Pope.\n\n177\n00:07:05,490 --> 00:07:09,240\nJohn the Twenty-Second bans everyone from using that fancy title.\n\n178\n00:07:09,700 --> 00:07:11,760\nPasserino, naturally, had one.\n\n179\n00:07:12,070 --> 00:07:14,700\nThe Pope orders him to come and explain himself.\n\n180\n00:07:15,390 --> 00:07:17,090\nPasserino doesn't turn up.\n\n181\n00:07:17,860 --> 00:07:21,500\nSo, in January, thirteen twenty-four, he's thrown out of the Church.\n\n182\n00:07:21,610 --> 00:07:23,330\nAnd then the Pope goes further.\n\n183\n00:07:23,620 --> 00:07:26,090\nAnyone who hurts this man, or wrecks his property,\n\n184\n00:07:26,490 --> 00:07:28,450\ngets a special pardon from the Church.\n\n185\n00:07:29,010 --> 00:07:31,070\nThe kind they gave to crusaders.\n\n186\n00:07:31,820 --> 00:07:34,320\nAnd Bologna, remember, is on the Pope's team.\n\n187\n00:07:34,570 --> 00:07:36,310\nJuly, thirteen twenty-five.\n\n188\n00:07:36,570 --> 00:07:39,470\nBologna's men cross the border, and burn the fields.\n\n189\n00:07:39,780 --> 00:07:41,980\nAugust, they're back, for two whole weeks.\n\n190\n00:07:42,180 --> 00:07:44,640\nIn September, the sparrow's side hits back.\n\n191\n00:07:45,380 --> 00:07:49,080\nAnd if you're a farmer on that border, it doesn't matter who's winning.\n\n192\n00:07:49,290 --> 00:07:50,400\nIt's your wheat.\n\n193\n00:07:51,360 --> 00:07:54,650\nAnd then, at the end of September, comes the moment that matters.\n\n194\n00:07:55,350 --> 00:07:59,160\nOn a hill between the two cities, there's a castle, called Monteveglio.\n\n195\n00:07:59,500 --> 00:08:01,040\nIt belongs to Bologna.\n\n196\n00:08:01,320 --> 00:08:02,830\nIt's strong, and it's high up.\n\n197\n00:08:03,020 --> 00:08:05,040\nYou could throw an army at that hill for months.\n\n198\n00:08:05,820 --> 00:08:07,530\nModena doesn't need an army.\n\n199\n00:08:08,080 --> 00:08:11,030\nBecause, the way I picture it, it's late, and it's quiet,\n\n200\n00:08:11,480 --> 00:08:14,000\nand somebody inside is walking down to the gate.\n\n201\n00:08:14,940 --> 00:08:16,340\nAnd they open it.\n\n202\n00:08:17,420 --> 00:08:20,080\nAnd now Monteveglio's flying the wrong flag.\n\n203\n00:08:20,630 --> 00:08:23,520\nOne version says it was two soldiers from the garrison.\n\n204\n00:08:23,820 --> 00:08:27,690\nWhat we do know is that two of the castle's own commanders lost their heads for it.\n\n205\n00:08:27,950 --> 00:08:30,410\nThe sources can't agree on who gave the order.\n\n206\n00:08:31,170 --> 00:08:32,450\nSo there it is.\n\n207\n00:08:32,659 --> 00:08:35,270\nThat's most likely what turned the raids into a war.\n\n208\n00:08:35,429 --> 00:08:36,580\nNot a bucket.\n\n209\n00:08:37,549 --> 00:08:38,490\nA gate.\n\n210\n00:08:39,409 --> 00:08:41,280\nAnd Bologna can't let it go.\n\n211\n00:08:41,539 --> 00:08:43,190\nIf one castle can be stolen that easily,\n\n212\n00:08:43,260 --> 00:08:44,750\nwhich one's next?\n\n213\n00:08:45,370 --> 00:08:46,880\nSo it calls up everyone.\n\n214\n00:08:47,430 --> 00:08:51,340\nEvery ally, every neighborhood, every man who can hold something sharp.\n\n215\n00:08:51,540 --> 00:08:53,780\nSome say twenty thousand men on foot.\n\n216\n00:08:54,470 --> 00:08:56,180\nSome say thirty thousand.\n\n217\n00:08:56,390 --> 00:08:58,660\nPasserino has about five thousand.\n\n218\n00:08:59,500 --> 00:09:01,720\nSo the sparrow does what any small bird would do,\n\n219\n00:09:01,960 --> 00:09:04,090\nif it was smart, and it had some cash.\n\n220\n00:09:04,640 --> 00:09:06,420\nHe teams up with a hawk.\n\n221\n00:09:07,300 --> 00:09:09,010\nAnd the hawk's twenty-two years old,\n\n222\n00:09:09,750 --> 00:09:12,420\nand he's just done something unbelievable to Florence.\n\n223\n00:09:16,380 --> 00:09:18,520\nHis name's Azzone Visconti.\n\n224\n00:09:18,740 --> 00:09:20,990\nHe's from Milan, his family runs the place,\n\n225\n00:09:21,240 --> 00:09:22,420\nand he's a sword for hire.\n\n226\n00:09:23,040 --> 00:09:26,950\nThat autumn, the lord of Lucca promises him sixteen thousand gold florins,\n\n227\n00:09:27,420 --> 00:09:30,280\nand he crosses the mountains with about a thousand horsemen.\n\n228\n00:09:30,820 --> 00:09:32,400\nAlmost all of them are German.\n\n229\n00:09:32,600 --> 00:09:34,660\nAnd almost all of them do this for a living.\n\n230\n00:09:35,300 --> 00:09:37,770\nOn the twenty-third of September, thirteen twenty-five,\n\n231\n00:09:38,160 --> 00:09:39,720\nat a place called Altopascio,\n\n232\n00:09:40,020 --> 00:09:41,750\nthey help smash the army of Florence.\n\n233\n00:09:42,720 --> 00:09:44,900\nAnd then comes the unbelievable bit.\n\n234\n00:09:45,150 --> 00:09:47,500\nThe winners ride up to the walls of Florence.\n\n235\n00:09:47,770 --> 00:09:49,090\nThey don't attack.\n\n236\n00:09:49,870 --> 00:09:51,380\nThey hold a sports day.\n\n237\n00:09:51,550 --> 00:09:54,730\nRaces, right outside the walls, with the whole city watching.\n\n238\n00:09:55,150 --> 00:09:56,960\nSome on horses, some on foot.\n\n239\n00:09:57,120 --> 00:09:59,510\nAnd nobody in Florence dares to come out.\n\n240\n00:10:00,360 --> 00:10:01,940\nAzzone takes notes.\n\n241\n00:10:02,050 --> 00:10:04,870\nAnd then he turns his horse around, and heads for Modena.\n\n242\n00:10:04,960 --> 00:10:06,520\nAnd he's not the only one.\n\n243\n00:10:06,810 --> 00:10:08,980\nRinaldo d'Este comes from Ferrara.\n\n244\n00:10:09,150 --> 00:10:11,190\nAnd the lord of Verona turns up, too.\n\n245\n00:10:11,420 --> 00:10:13,100\nHis name is Cangrande.\n\n246\n00:10:13,640 --> 00:10:15,030\nIt means big dog.\n\n247\n00:10:15,910 --> 00:10:17,760\nIn the city that banned dogs.\n\n248\n00:10:17,860 --> 00:10:19,280\nSo Big Dog has a look around,\n\n249\n00:10:19,860 --> 00:10:21,190\nand then Big Dog goes home.\n\n250\n00:10:21,960 --> 00:10:23,600\nKeep an eye on him, though.\n\n251\n00:10:23,770 --> 00:10:24,970\nSo now, count.\n\n252\n00:10:25,150 --> 00:10:27,960\nBologna, on foot, twenty to thirty thousand.\n\n253\n00:10:28,620 --> 00:10:30,930\nModena, on foot, about five thousand.\n\n254\n00:10:31,730 --> 00:10:33,450\nOn horseback, it's close to even,\n\n255\n00:10:33,810 --> 00:10:36,170\nbut a lot of Modena's horsemen are professionals.\n\n256\n00:10:36,410 --> 00:10:39,270\nBologna's army is mostly just, well, Bologna.\n\n257\n00:10:39,800 --> 00:10:43,060\nMilitia. Ordinary men, with whatever weapon they could find.\n\n258\n00:10:43,600 --> 00:10:47,050\nThey camp around Monteveglio, and they want their castle back.\n\n259\n00:10:47,130 --> 00:10:49,960\nAnd between them and the sparrow, there's a river, the Panaro.\n\n260\n00:10:50,160 --> 00:10:52,090\nCross it here, and Bologna's waiting.\n\n261\n00:10:52,210 --> 00:10:54,230\nCross it there, and Bologna's waiting.\n\n262\n00:10:55,190 --> 00:10:56,780\nSo on the fourteenth of November,\n\n263\n00:10:57,090 --> 00:10:58,720\nPasserino puts on a show.\n\n264\n00:10:59,010 --> 00:11:01,220\nHe marches up to the river, nice and loud,\n\n265\n00:11:01,640 --> 00:11:03,780\nand he makes it look like everybody's crossing.\n\n266\n00:11:04,210 --> 00:11:07,160\nOne version even has him lighting fake campfires.\n\n267\n00:11:07,270 --> 00:11:08,760\nAnd Bologna falls for it!\n\n268\n00:11:09,070 --> 00:11:11,690\nThey send a big part of the army running to stop him.\n\n269\n00:11:12,950 --> 00:11:14,730\nBut there's nobody there to stop.\n\n270\n00:11:15,290 --> 00:11:18,130\nBecause the real army has gone south, in the dark.\n\n271\n00:11:18,560 --> 00:11:22,230\nThousands of men, and thousands of horses, trying to be quiet.\n\n272\n00:11:22,830 --> 00:11:24,650\nTwo locals help them on the way.\n\n273\n00:11:24,980 --> 00:11:28,870\nOne of them is called Muzzarello, and I promise I'm not making that up.\n\n274\n00:11:29,150 --> 00:11:31,000\nThey reach a village called Marano,\n\n275\n00:11:31,400 --> 00:11:32,850\nand they slip across the water.\n\n276\n00:11:33,800 --> 00:11:35,530\nBy the time Bologna works it out,\n\n277\n00:11:35,870 --> 00:11:37,880\nthe sparrow's on the wrong side of the river.\n\n278\n00:11:38,220 --> 00:11:39,170\nTheir side.\n\n279\n00:11:39,360 --> 00:11:42,750\nAnd he doesn't go to Monteveglio, where they're waiting for him.\n\n280\n00:11:43,260 --> 00:11:45,150\nHe goes for the next castle along.\n\n281\n00:11:46,020 --> 00:11:47,190\nZappolino.\n\n282\n00:11:47,290 --> 00:11:50,220\nSo Bologna has to turn around, and get there first.\n\n283\n00:11:50,590 --> 00:11:53,180\nMessengers are galloping north, come back, come back!\n\n284\n00:11:53,370 --> 00:11:56,070\nAnd late in the afternoon, on the fifteenth of November,\n\n285\n00:11:56,530 --> 00:11:58,630\nthe two armies finally look at each other.\n\n286\n00:11:59,580 --> 00:12:01,520\nAnd everybody relaxes a little.\n\n287\n00:12:01,720 --> 00:12:03,450\nBecause the sun's going down.\n\n288\n00:12:03,560 --> 00:12:06,210\nAnd hardly anybody starts a battle at sunset.\n\n289\n00:12:06,770 --> 00:12:08,460\nYou put up your tents, you eat something,\n\n290\n00:12:08,460 --> 00:12:09,510\nyou fight in the morning.\n\n291\n00:12:10,350 --> 00:12:12,240\nBut Passerino's doing the math.\n\n292\n00:12:12,510 --> 00:12:14,860\nBy morning, all those missing men will be back.\n\n293\n00:12:15,040 --> 00:12:16,260\nTonight, they aren't.\n\n294\n00:12:16,850 --> 00:12:19,930\nHe's got maybe two hours, until it's properly dark.\n\n295\n00:12:20,910 --> 00:12:22,000\nAnd he looks at the sun,\n\n296\n00:12:22,090 --> 00:12:23,270\nand he looks at that hill.\n\n297\n00:12:24,250 --> 00:12:26,270\nAnd the little sparrow says, now.\n\n298\n00:12:30,250 --> 00:12:31,470\nThe trumpets go!\n\n299\n00:12:31,560 --> 00:12:34,940\nAnd on the hill, thousands of tired men stop thinking about dinner.\n\n300\n00:12:35,750 --> 00:12:37,690\nUp here, the castle of Zappolino.\n\n301\n00:12:38,170 --> 00:12:40,060\nOn the slope below it, Bologna.\n\n302\n00:12:40,570 --> 00:12:42,660\nA great big crowd, with a lot of spears,\n\n303\n00:12:43,100 --> 00:12:46,140\nand half its captains still shouting at people to get in line.\n\n304\n00:12:46,290 --> 00:12:47,690\nAnd down here, Modena.\n\n305\n00:12:47,970 --> 00:12:49,840\nFive thousand on foot, in the middle.\n\n306\n00:12:49,930 --> 00:12:52,580\nAnd the horsemen, on the side, holding very still.\n\n307\n00:12:53,980 --> 00:12:55,010\nTwo hours.\n\n308\n00:12:55,140 --> 00:12:57,030\nAnd the sparrow's men come up the hill.\n\n309\n00:12:57,620 --> 00:12:59,680\nAt first, honestly, Bologna holds.\n\n310\n00:13:00,370 --> 00:13:02,040\nThere are just so many of them.\n\n311\n00:13:02,280 --> 00:13:05,220\nYou push one line back, and there's another line behind it,\n\n312\n00:13:05,290 --> 00:13:06,670\nand another one behind that.\n\n313\n00:13:06,860 --> 00:13:08,510\nThink about who's in that line.\n\n314\n00:13:09,200 --> 00:13:10,420\nIt's not a knight.\n\n315\n00:13:10,700 --> 00:13:13,830\nIt's a man with a shop, and his neighbor, and his neighbor's son.\n\n316\n00:13:14,390 --> 00:13:15,620\nHe walked here.\n\n317\n00:13:15,900 --> 00:13:17,040\nHis feet hurt.\n\n318\n00:13:17,240 --> 00:13:18,870\nHe's never done this before.\n\n319\n00:13:19,820 --> 00:13:21,550\nAnd the sun's touching the hills.\n\n320\n00:13:22,250 --> 00:13:23,020\nOne hour.\n\n321\n00:13:23,310 --> 00:13:25,980\nIt's hard, and it's close, and nobody's giving way.\n\n322\n00:13:26,560 --> 00:13:30,220\nAnd if it stays like this until dark, Modena's in trouble.\n\n323\n00:13:30,310 --> 00:13:32,390\nBecause in the morning, the others come back.\n\n324\n00:13:33,370 --> 00:13:35,620\nAnd that's when somebody at the back of Bologna's army\n\n325\n00:13:35,740 --> 00:13:37,480\nhears something behind him.\n\n326\n00:13:39,240 --> 00:13:40,230\nIt's hooves.\n\n327\n00:13:40,510 --> 00:13:42,310\nThe horsemen have gone around the side!\n\n328\n00:13:42,570 --> 00:13:44,530\nThey're behind the lines, they're coming downhill,\n\n329\n00:13:44,840 --> 00:13:46,080\nand they do this for a living.\n\n330\n00:13:47,000 --> 00:13:50,020\nAnd that whole, huge army finds out, all at once,\n\n331\n00:13:50,700 --> 00:13:52,040\nthat an army has a back.\n\n332\n00:13:52,950 --> 00:13:54,490\nIt doesn't break slowly.\n\n333\n00:13:54,810 --> 00:13:56,460\nIt goes like a wall goes.\n\n334\n00:13:56,860 --> 00:13:58,680\nOne stone, and then all of them.\n\n335\n00:13:58,770 --> 00:14:00,150\nAnd everybody runs!\n\n336\n00:14:00,390 --> 00:14:01,860\nThere goes the center.\n\n337\n00:14:02,060 --> 00:14:04,610\nTheir commander, Malatestino, gets captured.\n\n338\n00:14:04,800 --> 00:14:07,300\nThe only safe place in the world is Bologna.\n\n339\n00:14:07,480 --> 00:14:09,480\nBologna's twelve miles away.\n\n340\n00:14:10,690 --> 00:14:11,890\nAnd it's dark.\n\n341\n00:14:12,790 --> 00:14:14,190\nAnd then it's over.\n\n342\n00:14:15,020 --> 00:14:17,010\nThe whole thing took about two hours.\n\n343\n00:14:17,690 --> 00:14:20,930\nA man called Griffoni wrote Bologna's own chronicle.\n\n344\n00:14:21,410 --> 00:14:23,630\nHe says they lost more than a thousand men.\n\n345\n00:14:24,140 --> 00:14:27,700\nCounting both sides, some say two thousand, or even three.\n\n346\n00:14:28,800 --> 00:14:30,490\nMost of them weren't soldiers.\n\n347\n00:14:30,590 --> 00:14:33,100\nAnd in the morning, a lot of shops didn't open.\n\n348\n00:14:35,530 --> 00:14:36,840\nThere were more men on that hill\n\n349\n00:14:37,010 --> 00:14:38,830\nthan there were at the Battle of Hastings.\n\n350\n00:14:39,480 --> 00:14:42,320\nIt was one of the bigger battles of medieval Italy.\n\n351\n00:14:42,410 --> 00:14:44,550\nAnd you've probably never heard its real name,\n\n352\n00:14:44,930 --> 00:14:46,680\nbecause somebody gave it a funnier one.\n\n353\n00:14:47,500 --> 00:14:49,430\nSo let's stop there, for one second.\n\n354\n00:14:49,910 --> 00:14:52,400\nWe've had a king, a pope, a gate, and a river.\n\n355\n00:14:52,640 --> 00:14:54,900\nWe've had two hours, on a hill, at sunset.\n\n356\n00:14:55,580 --> 00:14:59,400\nAnd has anyone, on either side, said one word about a bucket?\n\n357\n00:15:01,050 --> 00:15:01,780\nNo.\n\n358\n00:15:02,000 --> 00:15:02,980\nNot yet.\n\n359\n00:15:03,740 --> 00:15:05,560\nIf you like finding out what really happened,\n\n360\n00:15:05,630 --> 00:15:09,150\nsubscribe, because there's plenty more where this came from.\n\n361\n00:15:09,760 --> 00:15:12,620\nAnd now, Modena's army is at the bottom of that hill,\n\n362\n00:15:13,120 --> 00:15:15,930\nwith nothing between them and Bologna's front door.\n\n363\n00:15:17,170 --> 00:15:18,630\nSo they go and knock.\n\n364\n00:15:22,580 --> 00:15:23,600\nCrespellano.\n\n365\n00:15:23,790 --> 00:15:24,570\nZola.\n\n366\n00:15:24,880 --> 00:15:26,200\nCastelfranco.\n\n367\n00:15:26,990 --> 00:15:29,710\nModena knocks down castle after castle on the way.\n\n368\n00:15:29,840 --> 00:15:31,860\nThen they break the dam on Bologna's river,\n\n369\n00:15:32,240 --> 00:15:33,760\nand they reach the western gate.\n\n370\n00:15:34,190 --> 00:15:36,200\nIt's called Porta San Felice.\n\n371\n00:15:36,580 --> 00:15:38,480\nIt means the gate of Saint Happy.\n\n372\n00:15:39,010 --> 00:15:40,840\nThey burn the houses outside it.\n\n373\n00:15:41,790 --> 00:15:43,650\nAnd Bologna slams it shut.\n\n374\n00:15:43,830 --> 00:15:46,850\nAnd behind it, there's a whole city, holding its breath.\n\n375\n00:15:47,440 --> 00:15:49,830\nThe army's gone. The commander's gone.\n\n376\n00:15:49,950 --> 00:15:51,580\nAnd outside, there are drums.\n\n377\n00:15:52,510 --> 00:15:54,030\nSo they wait for the ladders.\n\n378\n00:15:54,230 --> 00:15:55,310\nAnd they wait.\n\n379\n00:15:56,750 --> 00:15:58,080\nAnd nobody comes.\n\n380\n00:15:58,220 --> 00:16:00,300\nBecause Passerino can't do it.\n\n381\n00:16:00,460 --> 00:16:03,820\nHe's got a few thousand tired men, and that's a very big wall.\n\n382\n00:16:04,020 --> 00:16:06,540\nHe can win a battle, but he can't take Bologna.\n\n383\n00:16:07,380 --> 00:16:08,930\nSo what do you do, when you've won,\n\n384\n00:16:08,930 --> 00:16:09,850\nand you can't get in?\n\n385\n00:16:10,500 --> 00:16:12,850\nWell, Azzone Visconti has an idea.\n\n386\n00:16:12,980 --> 00:16:14,340\nHe's seen this done.\n\n387\n00:16:14,850 --> 00:16:16,080\nThey hold a horse race!\n\n388\n00:16:16,280 --> 00:16:17,850\nRight there. Under the walls.\n\n389\n00:16:18,250 --> 00:16:21,370\nNo ladders, no siege. Just a day at the races.\n\n390\n00:16:21,510 --> 00:16:24,510\nAnd all of Bologna has to stand up there, and watch.\n\n391\n00:16:25,040 --> 00:16:28,600\nOne chronicle from Modena tells us exactly why they did it.\n\n392\n00:16:29,080 --> 00:16:30,640\nFor eternal memory.\n\n393\n00:16:30,820 --> 00:16:33,330\nAnd for the eternal shame of the Bolognese.\n\n394\n00:16:34,170 --> 00:16:36,270\nI did say you have to be rude about it.\n\n395\n00:16:37,230 --> 00:16:38,550\nAnd now, finally.\n\n396\n00:16:38,750 --> 00:16:40,870\nJust outside that gate, there's a well.\n\n397\n00:16:41,090 --> 00:16:44,270\nAn ordinary well, where ordinary people get their water.\n\n398\n00:16:44,460 --> 00:16:45,930\nAnd look what's hanging in it.\n\n399\n00:16:47,030 --> 00:16:48,170\nA bucket.\n\n400\n00:16:49,110 --> 00:16:50,460\nIt isn't gold.\n\n401\n00:16:50,660 --> 00:16:52,000\nIt isn't holy.\n\n402\n00:16:52,290 --> 00:16:54,250\nIt's just a small, wooden bucket.\n\n403\n00:16:54,610 --> 00:16:57,810\nAnd somebody from Modena looks at it, and he looks at the wall,\n\n404\n00:16:58,050 --> 00:16:59,830\nand you can almost see the idea land.\n\n405\n00:17:00,790 --> 00:17:02,480\nThey can't take the city.\n\n406\n00:17:03,130 --> 00:17:04,740\nSo they take its bucket.\n\n407\n00:17:04,890 --> 00:17:08,200\nAnd off it goes, twenty-three miles home, like the crown of France.\n\n408\n00:17:08,339 --> 00:17:10,579\nOr at least, that's how Modena tells it.\n\n409\n00:17:11,210 --> 00:17:14,280\nAnd we'll come back to that, because something's not right here.\n\n410\n00:17:15,079 --> 00:17:16,569\nBut first, the prize.\n\n411\n00:17:16,750 --> 00:17:19,520\nWhat do you win, for the greatest victory of your life?\n\n412\n00:17:20,040 --> 00:17:23,790\nModena's got twenty-six of Bologna's important men, locked up.\n\n413\n00:17:24,050 --> 00:17:26,750\nIt's got Monteveglio, and some other castles, too.\n\n414\n00:17:26,890 --> 00:17:29,990\nThen, eleven weeks later, in January, there's a peace deal.\n\n415\n00:17:31,420 --> 00:17:33,470\nAnd Passerino gives it all back.\n\n416\n00:17:34,100 --> 00:17:35,050\nAll of it.\n\n417\n00:17:35,300 --> 00:17:36,330\nThe castles.\n\n418\n00:17:36,560 --> 00:17:38,240\nMonteveglio, and the rest.\n\n419\n00:17:38,980 --> 00:17:41,410\nAfter all of that, the map hardly moves.\n\n420\n00:17:42,280 --> 00:17:43,870\nSo why would he do that?\n\n421\n00:17:44,430 --> 00:17:47,260\nSome historians think it was just the least bad choice.\n\n422\n00:17:47,370 --> 00:17:48,890\nAnd some think it's simpler.\n\n423\n00:17:49,810 --> 00:17:51,670\nThey think somebody paid him.\n\n424\n00:17:52,290 --> 00:17:55,130\nA private ransom, straight into the sparrow's pocket.\n\n425\n00:17:55,990 --> 00:17:57,090\nWe don't know.\n\n426\n00:17:57,210 --> 00:17:58,620\nBut look at what's left.\n\n427\n00:17:58,780 --> 00:18:00,320\nNot a castle. Not a field.\n\n428\n00:18:00,430 --> 00:18:03,670\nOut of that whole war, Modena says it kept just one thing.\n\n429\n00:18:05,040 --> 00:18:06,390\nAnd you know what it is.\n\n430\n00:18:06,500 --> 00:18:09,150\nAnd Passerino, the hero of Zappolino,\n\n431\n00:18:10,080 --> 00:18:11,800\nhas two and a half years to live.\n\n432\n00:18:15,780 --> 00:18:17,560\nIt falls apart so fast.\n\n433\n00:18:17,720 --> 00:18:20,360\nBy the next summer, the Pope's army is attacking Modena.\n\n434\n00:18:20,570 --> 00:18:23,160\nBy autumn, Parma's gone. Reggio's gone.\n\n435\n00:18:23,260 --> 00:18:26,280\nAnd in June, thirteen twenty-seven, Modena gives up,\n\n436\n00:18:26,630 --> 00:18:28,480\nand opens its gates to the Church.\n\n437\n00:18:28,840 --> 00:18:33,300\nThe sparrow's lost the city, nineteen months after the battle that made him famous.\n\n438\n00:18:34,230 --> 00:18:35,860\nBut he's still got Mantua.\n\n439\n00:18:36,080 --> 00:18:37,850\nHe's still got his old friends.\n\n440\n00:18:38,400 --> 00:18:40,170\nRemember Luigi?\n\n441\n00:18:41,080 --> 00:18:43,550\nThe sixteenth of August, thirteen twenty-eight.\n\n442\n00:18:44,200 --> 00:18:48,270\nLuigi Gonzaga comes through the streets of Mantua, with his three sons,\n\n443\n00:18:48,490 --> 00:18:49,800\nand hundreds of soldiers.\n\n444\n00:18:49,940 --> 00:18:51,430\nAnd who lent him the soldiers?\n\n445\n00:18:52,110 --> 00:18:53,450\nThe lord of Verona.\n\n446\n00:18:54,280 --> 00:18:55,430\nBig Dog.\n\n447\n00:18:56,950 --> 00:18:59,850\nPasserino was killed that day, in his own city.\n\n448\n00:19:00,510 --> 00:19:03,230\nHe'd trusted the wrong friend for fifteen years.\n\n449\n00:19:04,050 --> 00:19:06,950\nAnd Luigi's family moved into the palace, and they stayed.\n\n450\n00:19:07,540 --> 00:19:09,480\nFor three hundred and eighty years.\n\n451\n00:19:09,670 --> 00:19:10,860\nAnd they kept him.\n\n452\n00:19:11,000 --> 00:19:14,790\nOr at least, a body that everybody said was his, like a lucky charm.\n\n453\n00:19:14,920 --> 00:19:17,070\nBecause there was a prophecy, people said.\n\n454\n00:19:17,900 --> 00:19:20,360\nWhoever gets rid of him, loses Mantua.\n\n455\n00:19:21,260 --> 00:19:24,160\nAnd then, one day, somebody in the family gets a hippo.\n\n456\n00:19:24,560 --> 00:19:26,710\nIt was shot on the Nile, in the year sixteen hundred,\n\n457\n00:19:26,990 --> 00:19:28,370\nstuffed, and shipped to Italy.\n\n458\n00:19:28,510 --> 00:19:31,390\nAnd somebody decides that these two things belong together.\n\n459\n00:19:32,460 --> 00:19:34,330\nSo that's how you end up on a hippo.\n\n460\n00:19:34,790 --> 00:19:35,720\nYou win the battle,\n\n461\n00:19:35,720 --> 00:19:36,900\nand you lose the friend.\n\n462\n00:19:37,660 --> 00:19:40,230\nThe legend says the last duchess got tired of him,\n\n463\n00:19:40,620 --> 00:19:42,080\nand had him thrown in the river.\n\n464\n00:19:42,190 --> 00:19:45,860\nAnd in seventeen oh eight, the Gonzagas lost Mantua, for good.\n\n465\n00:19:46,210 --> 00:19:47,410\nI'm just saying.\n\n466\n00:19:48,300 --> 00:19:49,950\nSo that leaves one question.\n\n467\n00:19:50,560 --> 00:19:52,900\nWho told us it was all about a bucket?\n\n468\n00:19:53,680 --> 00:19:54,940\nIt was a poet.\n\n469\n00:19:55,220 --> 00:19:58,620\nAlessandro Tassoni, from Modena, and he's a piece of work.\n\n470\n00:19:58,840 --> 00:20:00,830\nHe once beat up a painter in Bologna.\n\n471\n00:20:01,020 --> 00:20:04,220\nHe wrote nine wills, and one of them cuts out his own son.\n\n472\n00:20:04,300 --> 00:20:08,590\nAnd around sixteen fourteen, he starts making fun of grand, heroic poems.\n\n473\n00:20:09,220 --> 00:20:10,450\nBy writing one.\n\n474\n00:20:10,760 --> 00:20:13,760\nHe takes the Trojan War, and he swaps out Helen of Troy.\n\n475\n00:20:14,580 --> 00:20:15,620\nFor a bucket.\n\n476\n00:20:15,930 --> 00:20:17,400\nThe gods pick sides.\n\n477\n00:20:17,600 --> 00:20:21,540\nKing Enzo comes charging in, and he'd been dead for fifty-three years.\n\n478\n00:20:21,850 --> 00:20:24,620\nThere's a cowardly count, who bought his title with a ham,\n\n479\n00:20:25,110 --> 00:20:28,660\nand he's based on a real father and son, that Tassoni couldn't stand.\n\n480\n00:20:29,580 --> 00:20:30,690\nAnd it's a hit.\n\n481\n00:20:30,980 --> 00:20:33,620\nRome suspends it for a while, which never hurts.\n\n482\n00:20:33,800 --> 00:20:35,260\nThere's even an opera.\n\n483\n00:20:35,420 --> 00:20:38,640\nAnd somewhere along the way, people lose the poem, and they keep the plot.\n\n484\n00:20:38,740 --> 00:20:41,680\nBologna and Modena fought a war over a bucket.\n\n485\n00:20:42,610 --> 00:20:44,240\nAnd Tassoni saw it coming.\n\n486\n00:20:44,750 --> 00:20:46,800\nHe left a warning, about his readers.\n\n487\n00:20:47,860 --> 00:20:50,660\nIdiots will only look at the surface of the jokes.\n\n488\n00:20:52,270 --> 00:20:53,240\nThat's us.\n\n489\n00:20:53,520 --> 00:20:54,960\nHe was talking about us.\n\n490\n00:20:55,910 --> 00:20:58,080\nSo go back to thirteen twenty-five.\n\n491\n00:20:58,550 --> 00:20:59,940\nLook for the bucket.\n\n492\n00:21:00,250 --> 00:21:04,140\nGriffoni, writing in Bologna, has the battle, the dead, the prisoners.\n\n493\n00:21:05,380 --> 00:21:06,920\nHe doesn't have a bucket.\n\n494\n00:21:07,780 --> 00:21:10,440\nAnd no major chronicle from the time has it either.\n\n495\n00:21:11,060 --> 00:21:15,290\nMaybe it's a real trophy, and Bologna was just too embarrassed to mention it.\n\n496\n00:21:15,500 --> 00:21:16,970\nMaybe it came later.\n\n497\n00:21:17,830 --> 00:21:19,360\nNobody can prove it.\n\n498\n00:21:19,450 --> 00:21:21,860\nBut we can finally put the dominoes in order.\n\n499\n00:21:22,080 --> 00:21:23,900\nA king that nobody gave back.\n\n500\n00:21:24,080 --> 00:21:25,770\nA sparrow. An angry pope.\n\n501\n00:21:26,180 --> 00:21:28,080\nA gate, opened from the inside!\n\n502\n00:21:28,640 --> 00:21:29,830\nA hawk for hire.\n\n503\n00:21:30,030 --> 00:21:31,760\nA river, crossed in the dark.\n\n504\n00:21:32,070 --> 00:21:33,610\nTwo hours, at sunset!\n\n505\n00:21:34,520 --> 00:21:36,100\nAnd right at the end of the line,\n\n506\n00:21:36,970 --> 00:21:38,180\none small bucket.\n\n507\n00:21:39,120 --> 00:21:40,840\nIt was never the first domino.\n\n508\n00:21:41,920 --> 00:21:43,930\nIt's the only one still standing.\n\n509\n00:21:44,720 --> 00:21:46,070\nThe sparrow's gone.\n\n510\n00:21:46,380 --> 00:21:48,480\nThe hippo's in a museum, in Pavia.\n\n511\n00:21:49,070 --> 00:21:52,020\nThe Gonzagas are gone, and so are most of the towers.\n\n512\n00:21:52,150 --> 00:21:56,210\nAnd in November, twenty twenty-five, seven hundred years after the battle,\n\n513\n00:21:56,320 --> 00:21:58,670\nBologna and Modena planned a peace dinner, together.\n\n514\n00:21:59,440 --> 00:22:00,540\nAnd the bucket?\n\n515\n00:22:01,430 --> 00:22:03,130\nIt's in Modena's town hall.\n\n516\n00:22:03,470 --> 00:22:05,110\nNo, they haven't given it back.\n\n517\n00:22:06,010 --> 00:22:08,570\nSo the bucket war wasn't really about a bucket.\n\n518\n00:22:08,720 --> 00:22:12,960\nBut in eighteen fifty-nine, America and Britain nearly went to war over a pig.\n\n519\n00:22:13,420 --> 00:22:15,700\nAnd that one really did start with the pig.\n\n520\n00:22:16,070 --> 00:22:17,700\nThe story's right here.\n\n",
-      "tg_msg": 1839
+      "tg_msg": 1839,
+      "approved_by": "auto",
+      "description_full": "Did Italy really fight a war over a stolen bucket? This animated War of the Bucket documentary tells the true story of Modena, Bologna and the Battle of Zappolino in 1325: a king who was never given back, a lord called the Little Sparrow, a castle gate opened from the inside, and the poet who made the bucket famous.\n\n0:00 The man on the hippo\n1:20 Chapter 1: Two Cities, One Road\n2:41 Chapter 2: The King They Kept\n6:01 Chapter 3: The Little Sparrow\n9:13 Chapter 4: The Hawk and the River\n12:27 Chapter 5: Two Hours of Daylight\n15:19 Chapter 6: The Party at the Gate\n18:13 Chapter 7: The Last One Standing\n\nSources:\nhttps://en.wikipedia.org/wiki/Battle_of_Zappolino\nhttps://www.treccani.it/enciclopedia/bonacolsi-rainaldo-detto-passerino_(Dizionario-Biografico)/\nhttps://www.treccani.it/enciclopedia/enzo-di-svevia-re-di-sardegna_(Dizionario-Biografico)/\nhttps://www.treccani.it/enciclopedia/alessandro-tassoni_(Dizionario-Biografico)/\nhttps://www.finestresullarte.info/en/travelnotebooks/1988v_what-a-seventeenth-century-wunderkammer-looked-like-the-gonzaga-s-metamorphosis-gallery.php\nhttps://www.thecollector.com/medieval-legend-war-bucket/\n\nHistorians disagree on the numbers (20,000 or 30,000 men on foot for Bologna; about 2,000 to 3,000 dead), and nobody can prove when the bucket was taken. The night at the castle gate is pictured, not recorded; the barrel escape, the prophecy and the duchess are legends. Quoted lines are short, translated and re-voiced. Every picture is an original drawing. Watch \"How 1 Pig Almost Started a War in 1859\" on the channel next.\n\nMusic (edited to fit) by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0): Ambler, Cipher, Darkest Child, Decisions, Five Armies, Heartbreaking, Hitman, Impact Moderato, Investigations, Jaunty Gumption, Marty Gots A Plan, Merry Go, Monkeys Spinning Monkeys, Morning, Quirky Dog, Sneaky Adventure, Sneaky Snitch, Teller Of The Tales, Volatile Reaction.\nSound: CC0 recordings (Kenney, rubberduck, OwlishMedia, StarNinjas and others) or made in code. Animated in an illuminated manuscript style.\n\n#history #medieval #documentary\n\nFollow Zorbly AI for a new Short every day.\n\n#history #medieval #documentary\n\n\u2014 Credits & disclosure \u2014\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Illuminated Manuscript (our own code: ink outline, flat pigment, gold-leaf and lapis diaper grounds, ivy frame, marginalia rabbits and snails) style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+      "results": {
+        "YouTube": [
+          "https://youtube.com/shorts/rY8XDc5YGBY",
+          "private \u00b7 thumbnail \u2705"
+        ]
+      },
+      "uploaded_at": "2026-12-31T18:11:54.938137+00:00",
+      "slot": "2027-01-05T02:15:00+00:00"
+    },
+    "2026-12-31-103": {
+      "topic": {
+        "title": "How does a crab climb out of its own shell? (molting: swells with seawater, seam splits, carapace lifts like a lid, backs out pulling legs, gills and eyestalks, leaves stomach lining behind (NOAA); claw muscle shrinks up to 78% in land crabs/lobsters so the claw can be withdrawn (Mykles lab, CSU); blue crab about a third bigger, hardens in days (Chesapeake Bay Program))",
+        "format": "animated",
+        "angle": "Flat-Vector Science"
+      },
+      "package": {
+        "title": "How Do Crabs Escape Their Own Shells? \ud83e\udd80",
+        "description": "How does a crab climb out of its own shell to grow? It swells with seawater, cracks its old skeleton open and backs out, even shrinking its claw muscle to squeeze through the joints.\n\nFollow Zorbly for a new mystery every day.\n\nSources:\nhttps://www.fisheries.noaa.gov/alaska/science-data/alaska-shellfish-growth-research\nhttps://mykleslab.biology.colostate.edu/current_research_muscle.html\nhttps://chesapeakebay.net/news/blog/clues-of-a-growing-blue-crab\n\nAnimated in the Flat-Vector Science style.\n\n#shorts #crab #animalfacts #ocean\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#crab",
+          "#animalfacts",
+          "#ocean"
+        ],
+        "tags": [
+          "crab molting",
+          "how do crabs molt",
+          "crab shell",
+          "blue crab",
+          "crab claw",
+          "soft shell crab",
+          "exoskeleton",
+          "animal facts",
+          "ocean animals",
+          "marine biology",
+          "crustacean",
+          "science shorts",
+          "zorbly"
+        ],
+        "category": "27",
+        "pinned_comment": "Would you climb out of your own skeleton to grow a third bigger? Yes, or no way? \ud83e\udd80",
+        "thumbnail_text": "OUTGREW ITS ARMOR",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "Your skeleton grows with you. A crab's doesn't. So it climbs out of it. Stomach lining and all. For weeks, it grows a soft new shell under the old one. Then it gulps seawater, and swells. Crack! The old shell splits along a seam, and the top lifts like a lid. Now the hard part. Every leg, every gill, even both eyestalks, has to slide out. But that giant claw is too fat for the narrow joints. So the crab shrinks it. In land crabs, up to seventy-eight percent of the claw muscle breaks down first. Then out it slips, leaving even its old stomach lining behind. Now it's soft. Any hungry fish could eat it. So it hides, and a blue crab swells about a third bigger. Within a few days, it's armored again. Would you climb out of your skeleton to grow? Yes, or no way?",
+        "key_facts": [
+          "Molting crabs swell with seawater; the shell splits at a seam and the carapace opens like a lid; the crab backs out and leaves the old shell, esophagus, stomach lining and end of the intestine (NOAA Fisheries)",
+          "Claw muscle shrinks by as much as 78% of its mass before molting in land crabs and lobsters, to withdraw the claw (Mykles lab, Colorado State)",
+          "A newly shed blue crab is about a third bigger; the shell hardens in a day or two (Chesapeake Bay Program); very soft at first, hardens within a few days (NOAA)"
+        ],
+        "voice": "bm_george",
+        "format": "animated",
+        "style": "Flat-Vector Science"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20261231-crab-molt",
+      "redos": 0,
+      "updated": "2026-12-31T18:08:04.054476+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Flat-Vector Science style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2026-12-31",
+        "name": "2026-12-31-103.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2026-12-31",
+        "name": "2026-12-31-103-thumb.jpg"
+      },
+      "srt": "1\n00:00:00,250 --> 00:00:02,980\nYour skeleton grows with you. A crab's doesn't.\n\n2\n00:00:03,100 --> 00:00:05,760\nSo it climbs out of it. Stomach lining and all.\n\n3\n00:00:05,910 --> 00:00:09,020\nFor weeks, it grows a soft new shell under the old one.\n\n4\n00:00:09,100 --> 00:00:11,300\nThen it gulps seawater, and swells.\n\n5\n00:00:11,690 --> 00:00:15,760\nCrack! The old shell splits along a seam, and the top lifts like a lid.\n\n6\n00:00:16,340 --> 00:00:17,910\nNow the hard part.\n\n7\n00:00:18,180 --> 00:00:22,310\nEvery leg, every gill, even both eyestalks, has to slide out.\n\n8\n00:00:22,390 --> 00:00:25,750\nBut that giant claw is too fat for the narrow joints.\n\n9\n00:00:26,680 --> 00:00:27,990\nSo the crab shrinks it.\n\n10\n00:00:28,620 --> 00:00:33,650\nIn land crabs, up to seventy-eight percent of the claw muscle breaks down first.\n\n11\n00:00:33,760 --> 00:00:37,350\nThen out it slips, leaving even its old stomach lining behind.\n\n12\n00:00:37,460 --> 00:00:40,170\nNow it's soft. Any hungry fish could eat it.\n\n13\n00:00:40,270 --> 00:00:43,470\nSo it hides, and a blue crab swells about a third bigger.\n\n14\n00:00:43,620 --> 00:00:45,900\nWithin a few days, it's armored again.\n\n15\n00:00:46,220 --> 00:00:49,860\nWould you climb out of your skeleton to grow? Yes, or no way?\n\n",
+      "tg_msg": 1841
     }
   },
   "history": [
@@ -3971,7 +3860,7 @@
   "visual_searches": {
     "2026-10-25": 3
   },
-  "signals_day": "2026-12-30",
+  "signals_day": "2026-12-31",
   "drops_done": {
     "drop/20261025-autumn-leaves": "2026-10-25-101",
     "drop/20261025-roman-hypocaust": "2026-10-25-102",
@@ -4274,7 +4163,8 @@
     "drop/20261230-stickman-flatpack": "2026-12-30-105",
     "drop/20261230-ice-carrier": "2026-12-30-106",
     "drop/20261230-dog-spin": "2026-12-31-101",
-    "drop/20261231-bucket-war": "2026-12-31-102"
+    "drop/20261231-bucket-war": "2026-12-31-102",
+    "drop/20261231-crab-molt": "2026-12-31-103"
   },
   "refs_day": "2026-12-31",
   "carousel_day": "2026-12-25",
@@ -4319,11 +4209,7 @@
     "2026-10-26-108": {},
     "2026-10-12-2-1": {},
     "2026-10-26-104": {},
-    "2026-10-28-101": {},
-    "2026-11-09-104": {
-      "Instagram": 2,
-      "Facebook": 1
-    }
+    "2026-10-28-101": {}
   },
   "xpost_archive": {
     "2026-11-18-101": "2026-12-08T03:38:47.815858+00:00",
@@ -4425,15 +4311,12 @@
     "2026-11-15-101": "2026-12-29T04:10:54.838696+00:00",
     "2026-12-22-103": "2026-12-29T20:42:34.302602+00:00",
     "2026-12-23-101": "2026-12-29T21:18:00.667845+00:00",
-    "2026-12-23-103": "2026-12-30T16:40:01.387867+00:00"
+    "2026-12-23-103": "2026-12-30T16:40:01.387867+00:00",
+    "2026-11-09-104": "2026-12-31T18:11:40.163925+00:00",
+    "2026-12-24-103": "2026-12-31T18:19:25.698230+00:00",
+    "2026-12-24-104": "2026-12-31T18:20:01.155395+00:00"
   },
   "xpost_slots": {
-    "2026-12-27": [
-      "00:00",
-      "06:30",
-      "14:30",
-      "17:00"
-    ],
     "2026-12-29": [
       "00:00",
       "03:30",
@@ -4441,9 +4324,12 @@
     ],
     "2026-12-30": [
       "00:00"
+    ],
+    "2026-12-31": [
+      "17:00"
     ]
   },
-  "xpost_backlog_last": "2026-12-30T01:38:20.342766+00:00",
+  "xpost_backlog_last": "2026-12-31T18:11:40.220770+00:00",
   "drops_failed": {
     "drop/20261226-chernobyl": "6704b4b7af3d1b66d881dc12686d97091eecbd9d",
     "drop/20261230-ice-carrier": "3e23da3244b15290741ef2f500e1711ef5f82525"
