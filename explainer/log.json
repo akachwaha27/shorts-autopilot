@@ -5944,5 +5944,32 @@
   "studio_audit": "0-5 s confirms title: yes (hippo + bucket, fixed after review); re-hook every 60-90 s: yes; high/low contrast: yes; nothing static over 7 s: yes; curiosity-bridge ending: yes",
   "drop": "drop/20261231-bucket-war",
   "storyboard": "none (unattended run)"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "20261231-crab-molt",
+  "kind": "short",
+  "sheet_id": "S175",
+  "style": "Flat-Vector Science (Chesapeake shallows palette: sea-glass teal water, sand gold, eelgrass greens, olive-blue blue crab with blue legs and red claw tips, pale blue-grey soft new crab, bleached old shell, bronze red drum; flat shapes with one hard shade crescent; no neon, no glow)",
+  "style_sample": null,
+  "topic": "How does a crab climb out of its own shell? (molting: swells with seawater, seam splits, carapace lifts like a lid, backs out pulling legs, gills and eyestalks, leaves stomach lining behind (NOAA); claw muscle shrinks up to 78% in land crabs/lobsters so the claw can be withdrawn (Mykles lab, CSU); blue crab about a third bigger, hardens in days (Chesapeake Bay Program))",
+  "title": "How Do Crabs Escape Their Own Shells? 🦀",
+  "seconds": 50.7,
+  "words": 148,
+  "voice": "bm_george (Kokoro natural mode, speed 1.08); last explainer short was af_heart",
+  "proven_by": "MinuteEarth: Molting Is Horrifying (1,028,121 views in 19 days, 15.4x channel median, published 2026-12-11) https://www.youtube.com/watch?v=C7NEj5te4L4 (content/reference_signals.json)",
+  "recipe": "Zorbly winners: 'How/Why' animal question with one number; MinuteEarth's 15.4x molting outlier shows the subject is breaking out now; hook = hidden paradox (your skeleton grows, a crab's doesn't)",
+  "retention_plan": "open loop at 0 s (shell already lifting + 'a crab's doesn't') closed by the escape at 34 s; stomach lining promised at 4 s, paid at 37 s; a new picture or label every ~1-1.5 s; music silence + CRACK at 11.7 s; mid-point reward at 28.6-30.5 s (57-60%): silence, muscle deflates, -78% counter + impact; cliffhanger (soft = lunch) at 38 s; finish = YES / NO WAY buttons from 'Would'; last 0.55 s = hook composition for the loop",
+  "first_frame": "a big olive-blue blue crab, claws up and waving, its old carapace already lifting off a pale new crab underneath, on sand in sea-glass water; 'OUTGREW ITS ARMOR' pill at full size",
+  "hook": "Your skeleton grows with you. A crab's doesn't.",
+  "hook_score": 43,
+  "title_score": 94,
+  "qc": "QC PASS (short, 50.7s) -16.1 LUFS, -3.5 dBTP, frozen 0.0%",
+  "loudness": "-16.1 LUFS integrated, -3.5 dBTP (measured, not heard)",
+  "review": "4 passes (see made/20261231-crab-molt/review.md): picture (crack read as a grin, lid invisible, crab and claw off the edges, shell colour continuity), sound (10 quiet events boosted, 2 left as texture), fresh-eyes story agent (14 notes, 11 fixed: lining x-ray moved to the old shell, backwards cues, counter on the spoken 78, fish/crab staging), final frames clean",
+  "studio_audit": "hook yes; continuity yes (one rig, three palettes); high/low yes (crack -> hard part; stuck -> silence -> 78%); loop yes",
+  "storyboard": "none (unattended run)",
+  "engine": "canvas harness (made/20261229-cat-grass helpers + new crab rig)",
+  "drop": "drop/20261231-crab-molt"
  }
 ]
