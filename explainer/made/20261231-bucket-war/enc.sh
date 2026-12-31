@@ -1,0 +1,1 @@
+cd /home/claude/xwork/20261231-bucket-war; ffmpeg -nostdin -y -loglevel error -f concat -safe 0 -i list.txt -c:v libx264 -preset veryfast -crf 23 -maxrate 1900k -bufsize 7600k -af aresample=192000,alimiter=limit=0.76:level=disabled:attack=2:release=60,aresample=48000 -c:a aac -b:a 160k -movflags +faststart final.mp4 2> enc.log; echo done > enc.done

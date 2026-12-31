@@ -1,0 +1,1 @@
+kit.js = kit_a.js + made/20261215-cold-war-bear/geo.json (as const GEO) + kit_i.js + kit_d.js + kit_j.js (rekit.sh). Fonts: Almendra, Uncial Antiqua, Grenze Gotisch (added to render.js). lib = symlink to stickman-video-director assets/b-audio-library. phrases.json = padded voice (pad.py).

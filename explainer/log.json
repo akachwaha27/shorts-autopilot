@@ -5882,5 +5882,67 @@
   "music": "Quirky Dog - Kevin MacLeod (CC BY 4.0)",
   "no_storyboard": "unattended run: no storyboard step",
   "drop": "drop/20261230-dog-spin"
+ },
+ {
+  "date": "2026-12-31",
+  "id": "20261231-bucket-war",
+  "kind": "long",
+  "style": "Illuminated Manuscript (our own code: ink outline, flat pigment, gold-leaf and lapis diaper grounds, ivy frame, marginalia rabbits and snails)",
+  "topic": "The War of the Bucket (Modena vs Bologna, 1249-1328 and the 1622 poem), told as a mystery: who is the man on the stuffed hippo, what really started the war, and who made up the bucket; chain of falling towers king, sparrow, pope, gate, hawk, river, sunset, ending at the bucket",
+  "title": "How 1 Bucket Started a War (It Didn't)",
+  "seconds": 1345.3,
+  "words": 3561,
+  "proven_by": "OverSimplified: The War of the Bucket (29,927,819 views, vidIQ Dec 31 2026) https://www.youtube.com/watch?v=Cln0J87vulU",
+  "recipe": "Proven-story documentary with our own frame: a mystery object at 0:00 (a man on a stuffed hippo), the famous legend told and doubted in the first minute, a spine of falling towers that ends at the only thing left standing; myth vs reality title shape",
+  "chapters": [
+   [
+    0,
+    "The man on the hippo"
+   ],
+   [
+    80.41,
+    "Chapter 1: Two Cities, One Road"
+   ],
+   [
+    161.37,
+    "Chapter 2: The King They Kept"
+   ],
+   [
+    361.3,
+    "Chapter 3: The Little Sparrow"
+   ],
+   [
+    553.73,
+    "Chapter 4: The Hawk and the River"
+   ],
+   [
+    747.6,
+    "Chapter 5: Two Hours of Daylight"
+   ],
+   [
+    919.93,
+    "Chapter 6: The Party at the Gate"
+   ],
+   [
+    1093.13,
+    "Chapter 7: The Last One Standing"
+   ]
+  ],
+  "qc": "QC PASS (long, 1345.3s) loudness -15.9 LUFS true peak -1.4 dBTP frozen 6.7s of 1345s (0.5%), 9 stretches >= 0.5 s",
+  "validate": "VALIDATE PASS (long, 1345.3s)",
+  "loudness": "loudness -15.9 LUFS, true peak -1.4 dBTP (measured, not heard)",
+  "engine": "canvas harness; new kit made/20261231-bucket-war/kit_i.js + kit_j.js (670 scenes); ch2-7 written by 3 subagents from BRIEF.md",
+  "stickman_day": false,
+  "credits_used": 0,
+  "voice": "Kokoro bf_isabella (speed 1.0), coin flip = female; last doc was bm_daniel; 2 short quoted passages in bm_lewis",
+  "music": "Kevin MacLeod library tracks (CC BY 4.0, credited) per emotion section, 1.2 s crossfades, planned silences, +2.5 dB swells; foley from the drawn sets plus word-timed key actions",
+  "title_score": "100 (title.py)",
+  "thumbnail_text": "SO WHAT DID?",
+  "retention_plan": "t=0 stuffed hippo + bucket; a man on its back at 13 s; legend told and doubted by 0:52; master loop (who is he, what started it, who made it up); chapter peaks: they catch a king, golden curl, the gate opens, \"now\", the cavalry behind the line, taking the bucket, tower-domino replay with the bucket left standing (last 6%); extra: they have not given it back; pig bridge + 7.5 s end screen",
+  "fact_check": "separate agent (factcheck.md, 15 web lookups): 17 must / 40 should / 10 nice, applied before voicing; preflight_script PASS",
+  "review": "review.md: story agent before the render (45 items, 42 fixed), sound measured and re-mixed, new agent on 1,340 frames of final.mp4 (10 must/should, all fixed)",
+  "studio_audit": "0-5 s confirms title: yes (hippo + bucket, fixed after review); re-hook every 60-90 s: yes; high/low contrast: yes; nothing static over 7 s: yes; curiosity-bridge ending: yes",
+  "drop": "drop/20261231-bucket-war",
+  "storyboard": "none (unattended run)"
  }
 ]

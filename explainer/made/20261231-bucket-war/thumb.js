@@ -1,0 +1,3 @@
+PH = __PH__; DURATION = 4;
+sc(0, (ctx, t) => { diaper(ctx, 'lap'); rays(ctx, 560, 560, 'rgba(248,221,147,0.92)', 18, 0.12, 1500); landP(ctx, 900, { col: C.greenD, h: 10, flowers: 0, tufts: 8 }); steed(ctx, 1190, 1010, 0.7, { gait: 'gallop', col: C.brown, cap: C.gold, dev: 'mod', who: 'modS', rider: { held: 'spear', arm: 'spear', mood: 'angry' } }); steed(ctx, 1640, 1010, 0.7, { gait: 'gallop', dir: -1, ph: 0.3, col: C.brownL, cap: C.white, dev: 'bol', who: 'bolS', rider: { held: 'spear', arm: 'spear', mood: 'angry' } }); bucketP(ctx, 560, 1010, 3.7, { face: 'smug', rot: -0.08 }); big(ctx, 'SO WHAT', 1390, 190, 230, 1, { max: 790, c: C.red }); big(ctx, 'DID?', 1390, 440, 290, 1, { max: 800, c: C.red }); }, { nopush: true });
+kitExport({});

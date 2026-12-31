@@ -1,0 +1,2496 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.08,
+  "text": "October, thirteen twelve.",
+  "words": [
+   [
+    "october",
+    0.25
+   ],
+   [
+    "thirteen",
+    0.86
+   ],
+   [
+    "twelve",
+    1.56
+   ]
+  ]
+ },
+ {
+  "s": 2.32,
+  "e": 4.23,
+  "text": "A new lord rides into Modena.",
+  "words": [
+   [
+    "a",
+    2.32
+   ],
+   [
+    "new",
+    2.4
+   ],
+   [
+    "lord",
+    2.65
+   ],
+   [
+    "rides",
+    2.98
+   ],
+   [
+    "into",
+    3.4
+   ],
+   [
+    "modena",
+    3.73
+   ]
+  ]
+ },
+ {
+  "s": 4.55,
+  "e": 7.65,
+  "text": "Rinaldo Bonacolsi, but nobody calls him that.",
+  "words": [
+   [
+    "rinaldo",
+    4.55
+   ],
+   [
+    "bonacolsi",
+    5.13
+   ],
+   [
+    "but",
+    5.89
+   ],
+   [
+    "nobody",
+    6.14
+   ],
+   [
+    "calls",
+    6.64
+   ],
+   [
+    "him",
+    7.06
+   ],
+   [
+    "that",
+    7.32
+   ]
+  ]
+ },
+ {
+  "s": 8.29,
+  "e": 10.05,
+  "text": "They call him Passerino.",
+  "words": [
+   [
+    "they",
+    8.29
+   ],
+   [
+    "call",
+    8.64
+   ],
+   [
+    "him",
+    8.99
+   ],
+   [
+    "passerino",
+    9.25
+   ]
+  ]
+ },
+ {
+  "s": 10.3,
+  "e": 11.58,
+  "text": "The little sparrow.",
+  "words": [
+   [
+    "the",
+    10.3
+   ],
+   [
+    "little",
+    10.54
+   ],
+   [
+    "sparrow",
+    11.02
+   ]
+  ]
+ },
+ {
+  "s": 11.88,
+  "e": 13.81,
+  "text": "A local historian says he was small,",
+  "words": [
+   [
+    "a",
+    11.88
+   ],
+   [
+    "local",
+    11.95
+   ],
+   [
+    "historian",
+    12.28
+   ],
+   [
+    "says",
+    12.88
+   ],
+   [
+    "he",
+    13.15
+   ],
+   [
+    "was",
+    13.28
+   ],
+   [
+    "small",
+    13.48
+   ]
+  ]
+ },
+ {
+  "s": 14.21,
+  "e": 16.26,
+  "text": "but wiry, cunning, and full of energy.",
+  "words": [
+   [
+    "but",
+    14.21
+   ],
+   [
+    "wiry",
+    14.42
+   ],
+   [
+    "cunning",
+    14.71
+   ],
+   [
+    "and",
+    15.2
+   ],
+   [
+    "full",
+    15.41
+   ],
+   [
+    "of",
+    15.69
+   ],
+   [
+    "energy",
+    15.84
+   ]
+  ]
+ },
+ {
+  "s": 16.58,
+  "e": 17.8,
+  "text": "He ran things with his brother,",
+  "words": [
+   [
+    "he",
+    16.58
+   ],
+   [
+    "ran",
+    16.68
+   ],
+   [
+    "things",
+    16.82
+   ],
+   [
+    "with",
+    17.12
+   ],
+   [
+    "his",
+    17.31
+   ],
+   [
+    "brother",
+    17.46
+   ]
+  ]
+ },
+ {
+  "s": 18.12,
+  "e": 19.52,
+  "text": "whose nickname was Butirone,",
+  "words": [
+   [
+    "whose",
+    18.12
+   ],
+   [
+    "nickname",
+    18.41
+   ],
+   [
+    "was",
+    18.88
+   ],
+   [
+    "butirone",
+    19.05
+   ]
+  ]
+ },
+ {
+  "s": 20.06,
+  "e": 21.73,
+  "text": "which sounds an awful lot like butter.",
+  "words": [
+   [
+    "which",
+    20.06
+   ],
+   [
+    "sounds",
+    20.33
+   ],
+   [
+    "an",
+    20.65
+   ],
+   [
+    "awful",
+    20.76
+   ],
+   [
+    "lot",
+    21.03
+   ],
+   [
+    "like",
+    21.19
+   ],
+   [
+    "butter",
+    21.4
+   ]
+  ]
+ },
+ {
+  "s": 22.6,
+  "e": 24.14,
+  "text": "The sparrow and the butter.",
+  "words": [
+   [
+    "the",
+    22.6
+   ],
+   [
+    "sparrow",
+    22.81
+   ],
+   [
+    "and",
+    23.3
+   ],
+   [
+    "the",
+    23.51
+   ],
+   [
+    "butter",
+    23.72
+   ]
+  ]
+ },
+ {
+  "s": 24.76,
+  "e": 26.57,
+  "text": "These two already ran Mantua.",
+  "words": [
+   [
+    "these",
+    24.76
+   ],
+   [
+    "two",
+    25.13
+   ],
+   [
+    "already",
+    25.36
+   ],
+   [
+    "ran",
+    25.89
+   ],
+   [
+    "mantua",
+    26.12
+   ]
+  ]
+ },
+ {
+  "s": 26.76,
+  "e": 30.34,
+  "text": "Then they bought a fancy title from the Emperor, to make it official.",
+  "words": [
+   [
+    "then",
+    26.76
+   ],
+   [
+    "they",
+    27.02
+   ],
+   [
+    "bought",
+    27.28
+   ],
+   [
+    "a",
+    27.67
+   ],
+   [
+    "fancy",
+    27.74
+   ],
+   [
+    "title",
+    28.06
+   ],
+   [
+    "from",
+    28.39
+   ],
+   [
+    "the",
+    28.65
+   ],
+   [
+    "emperor",
+    28.85
+   ],
+   [
+    "to",
+    29.3
+   ],
+   [
+    "make",
+    29.43
+   ],
+   [
+    "it",
+    29.69
+   ],
+   [
+    "official",
+    29.82
+   ]
+  ]
+ },
+ {
+  "s": 30.91,
+  "e": 33.25,
+  "text": "The price was twenty thousand gold florins.",
+  "words": [
+   [
+    "the",
+    30.91
+   ],
+   [
+    "price",
+    31.11
+   ],
+   [
+    "was",
+    31.43
+   ],
+   [
+    "twenty",
+    31.63
+   ],
+   [
+    "thousand",
+    32.02
+   ],
+   [
+    "gold",
+    32.53
+   ],
+   [
+    "florins",
+    32.79
+   ]
+  ]
+ },
+ {
+  "s": 33.39,
+  "e": 35.69,
+  "text": "And to be fair to the sparrow, he's good at this.",
+  "words": [
+   [
+    "and",
+    33.39
+   ],
+   [
+    "to",
+    33.58
+   ],
+   [
+    "be",
+    33.71
+   ],
+   [
+    "fair",
+    33.83
+   ],
+   [
+    "to",
+    34.09
+   ],
+   [
+    "the",
+    34.22
+   ],
+   [
+    "sparrow",
+    34.41
+   ],
+   [
+    "hes",
+    34.86
+   ],
+   [
+    "good",
+    35.05
+   ],
+   [
+    "at",
+    35.31
+   ],
+   [
+    "this",
+    35.44
+   ]
+  ]
+ },
+ {
+  "s": 36.08,
+  "e": 38.04,
+  "text": "He finishes Modena's city walls.",
+  "words": [
+   [
+    "he",
+    36.08
+   ],
+   [
+    "finishes",
+    36.23
+   ],
+   [
+    "modenas",
+    36.83
+   ],
+   [
+    "city",
+    37.36
+   ],
+   [
+    "walls",
+    37.66
+   ]
+  ]
+ },
+ {
+  "s": 38.4,
+  "e": 40.2,
+  "text": "Under him, they finish the great white tower",
+  "words": [
+   [
+    "under",
+    38.4
+   ],
+   [
+    "him",
+    38.65
+   ],
+   [
+    "they",
+    38.8
+   ],
+   [
+    "finish",
+    39.0
+   ],
+   [
+    "the",
+    39.3
+   ],
+   [
+    "great",
+    39.45
+   ],
+   [
+    "white",
+    39.7
+   ],
+   [
+    "tower",
+    39.95
+   ]
+  ]
+ },
+ {
+  "s": 40.3,
+  "e": 41.84,
+  "text": "that's still there today.",
+  "words": [
+   [
+    "thats",
+    40.3
+   ],
+   [
+    "still",
+    40.69
+   ],
+   [
+    "there",
+    41.07
+   ],
+   [
+    "today",
+    41.46
+   ]
+  ]
+ },
+ {
+  "s": 41.94,
+  "e": 45.91,
+  "text": "And in thirteen thirteen, he brings in a friend to help run the city.",
+  "words": [
+   [
+    "and",
+    41.94
+   ],
+   [
+    "in",
+    42.16
+   ],
+   [
+    "thirteen",
+    42.31
+   ],
+   [
+    "thirteen",
+    42.89
+   ],
+   [
+    "he",
+    43.48
+   ],
+   [
+    "brings",
+    43.63
+   ],
+   [
+    "in",
+    44.07
+   ],
+   [
+    "a",
+    44.22
+   ],
+   [
+    "friend",
+    44.29
+   ],
+   [
+    "to",
+    44.73
+   ],
+   [
+    "help",
+    44.88
+   ],
+   [
+    "run",
+    45.17
+   ],
+   [
+    "the",
+    45.39
+   ],
+   [
+    "city",
+    45.61
+   ]
+  ]
+ },
+ {
+  "s": 46.28,
+  "e": 49.38,
+  "text": "A nice, reliable man, called Luigi Gonzaga.",
+  "words": [
+   [
+    "a",
+    46.28
+   ],
+   [
+    "nice",
+    46.37
+   ],
+   [
+    "reliable",
+    46.74
+   ],
+   [
+    "man",
+    47.47
+   ],
+   [
+    "called",
+    47.74
+   ],
+   [
+    "luigi",
+    48.29
+   ],
+   [
+    "gonzaga",
+    48.74
+   ]
+  ]
+ },
+ {
+  "s": 50.6,
+  "e": 52.08,
+  "text": "Hold on to that name.",
+  "words": [
+   [
+    "hold",
+    50.6
+   ],
+   [
+    "on",
+    50.97
+   ],
+   [
+    "to",
+    51.16
+   ],
+   [
+    "that",
+    51.34
+   ],
+   [
+    "name",
+    51.71
+   ]
+  ]
+ },
+ {
+  "s": 52.72,
+  "e": 56.76,
+  "text": "Luigi's going to be very important, and not in a nice way.",
+  "words": [
+   [
+    "luigis",
+    52.72
+   ],
+   [
+    "going",
+    53.27
+   ],
+   [
+    "to",
+    53.73
+   ],
+   [
+    "be",
+    53.91
+   ],
+   [
+    "very",
+    54.1
+   ],
+   [
+    "important",
+    54.46
+   ],
+   [
+    "and",
+    55.29
+   ],
+   [
+    "not",
+    55.57
+   ],
+   [
+    "in",
+    55.84
+   ],
+   [
+    "a",
+    56.03
+   ],
+   [
+    "nice",
+    56.12
+   ],
+   [
+    "way",
+    56.49
+   ]
+  ]
+ },
+ {
+  "s": 57.72,
+  "e": 60.03,
+  "text": "But there's somebody who can't stand the sparrow.",
+  "words": [
+   [
+    "but",
+    57.72
+   ],
+   [
+    "theres",
+    57.9
+   ],
+   [
+    "somebody",
+    58.25
+   ],
+   [
+    "who",
+    58.73
+   ],
+   [
+    "cant",
+    58.9
+   ],
+   [
+    "stand",
+    59.14
+   ],
+   [
+    "the",
+    59.44
+   ],
+   [
+    "sparrow",
+    59.61
+   ]
+  ]
+ },
+ {
+  "s": 60.16,
+  "e": 61.5,
+  "text": "And he's the Pope.",
+  "words": [
+   [
+    "and",
+    60.16
+   ],
+   [
+    "hes",
+    60.47
+   ],
+   [
+    "the",
+    60.78
+   ],
+   [
+    "pope",
+    61.09
+   ]
+  ]
+ },
+ {
+  "s": 61.79,
+  "e": 65.54,
+  "text": "John the Twenty-Second bans everyone from using that fancy title.",
+  "words": [
+   [
+    "john",
+    61.79
+   ],
+   [
+    "the",
+    62.07
+   ],
+   [
+    "twentysecond",
+    62.28
+   ],
+   [
+    "bans",
+    63.11
+   ],
+   [
+    "everyone",
+    63.39
+   ],
+   [
+    "from",
+    63.94
+   ],
+   [
+    "using",
+    64.22
+   ],
+   [
+    "that",
+    64.57
+   ],
+   [
+    "fancy",
+    64.84
+   ],
+   [
+    "title",
+    65.19
+   ]
+  ]
+ },
+ {
+  "s": 66.0,
+  "e": 68.06,
+  "text": "Passerino, naturally, had one.",
+  "words": [
+   [
+    "passerino",
+    66.0
+   ],
+   [
+    "naturally",
+    66.77
+   ],
+   [
+    "had",
+    67.55
+   ],
+   [
+    "one",
+    67.8
+   ]
+  ]
+ },
+ {
+  "s": 68.37,
+  "e": 71.0,
+  "text": "The Pope orders him to come and explain himself.",
+  "words": [
+   [
+    "the",
+    68.37
+   ],
+   [
+    "pope",
+    68.57
+   ],
+   [
+    "orders",
+    68.84
+   ],
+   [
+    "him",
+    69.25
+   ],
+   [
+    "to",
+    69.45
+   ],
+   [
+    "come",
+    69.58
+   ],
+   [
+    "and",
+    69.85
+   ],
+   [
+    "explain",
+    70.06
+   ],
+   [
+    "himself",
+    70.53
+   ]
+  ]
+ },
+ {
+  "s": 71.69,
+  "e": 73.39,
+  "text": "Passerino doesn't turn up.",
+  "words": [
+   [
+    "passerino",
+    71.69
+   ],
+   [
+    "doesnt",
+    72.42
+   ],
+   [
+    "turn",
+    72.9
+   ],
+   [
+    "up",
+    73.23
+   ]
+  ]
+ },
+ {
+  "s": 74.16,
+  "e": 77.8,
+  "text": "So, in January, thirteen twenty-four, he's thrown out of the Church.",
+  "words": [
+   [
+    "so",
+    74.16
+   ],
+   [
+    "in",
+    74.3
+   ],
+   [
+    "january",
+    74.44
+   ],
+   [
+    "thirteen",
+    74.93
+   ],
+   [
+    "twentyfour",
+    75.49
+   ],
+   [
+    "hes",
+    76.19
+   ],
+   [
+    "thrown",
+    76.4
+   ],
+   [
+    "out",
+    76.82
+   ],
+   [
+    "of",
+    77.03
+   ],
+   [
+    "the",
+    77.17
+   ],
+   [
+    "church",
+    77.38
+   ]
+  ]
+ },
+ {
+  "s": 77.91,
+  "e": 79.63,
+  "text": "And then the Pope goes further.",
+  "words": [
+   [
+    "and",
+    77.91
+   ],
+   [
+    "then",
+    78.12
+   ],
+   [
+    "the",
+    78.39
+   ],
+   [
+    "pope",
+    78.6
+   ],
+   [
+    "goes",
+    78.87
+   ],
+   [
+    "further",
+    79.15
+   ]
+  ]
+ },
+ {
+  "s": 79.92,
+  "e": 82.39,
+  "text": "Anyone who hurts this man, or wrecks his property,",
+  "words": [
+   [
+    "anyone",
+    79.92
+   ],
+   [
+    "who",
+    80.29
+   ],
+   [
+    "hurts",
+    80.48
+   ],
+   [
+    "this",
+    80.78
+   ],
+   [
+    "man",
+    81.03
+   ],
+   [
+    "or",
+    81.22
+   ],
+   [
+    "wrecks",
+    81.34
+   ],
+   [
+    "his",
+    81.71
+   ],
+   [
+    "property",
+    81.9
+   ]
+  ]
+ },
+ {
+  "s": 82.79,
+  "e": 84.75,
+  "text": "gets a special pardon from the Church.",
+  "words": [
+   [
+    "gets",
+    82.79
+   ],
+   [
+    "a",
+    83.04
+   ],
+   [
+    "special",
+    83.11
+   ],
+   [
+    "pardon",
+    83.55
+   ],
+   [
+    "from",
+    83.93
+   ],
+   [
+    "the",
+    84.18
+   ],
+   [
+    "church",
+    84.37
+   ]
+  ]
+ },
+ {
+  "s": 85.31,
+  "e": 87.37,
+  "text": "The kind they gave to crusaders.",
+  "words": [
+   [
+    "the",
+    85.31
+   ],
+   [
+    "kind",
+    85.55
+   ],
+   [
+    "they",
+    85.87
+   ],
+   [
+    "gave",
+    86.18
+   ],
+   [
+    "to",
+    86.5
+   ],
+   [
+    "crusaders",
+    86.66
+   ]
+  ]
+ },
+ {
+  "s": 88.12,
+  "e": 90.62,
+  "text": "And Bologna, remember, is on the Pope's team.",
+  "words": [
+   [
+    "and",
+    88.12
+   ],
+   [
+    "bologna",
+    88.34
+   ],
+   [
+    "remember",
+    88.86
+   ],
+   [
+    "is",
+    89.44
+   ],
+   [
+    "on",
+    89.59
+   ],
+   [
+    "the",
+    89.74
+   ],
+   [
+    "popes",
+    89.96
+   ],
+   [
+    "team",
+    90.32
+   ]
+  ]
+ },
+ {
+  "s": 90.87,
+  "e": 92.61,
+  "text": "July, thirteen twenty-five.",
+  "words": [
+   [
+    "july",
+    90.87
+   ],
+   [
+    "thirteen",
+    91.18
+   ],
+   [
+    "twentyfive",
+    91.82
+   ]
+  ]
+ },
+ {
+  "s": 92.87,
+  "e": 95.77,
+  "text": "Bologna's men cross the border, and burn the fields.",
+  "words": [
+   [
+    "bolognas",
+    92.87
+   ],
+   [
+    "men",
+    93.44
+   ],
+   [
+    "cross",
+    93.65
+   ],
+   [
+    "the",
+    94.0
+   ],
+   [
+    "border",
+    94.22
+   ],
+   [
+    "and",
+    94.64
+   ],
+   [
+    "burn",
+    94.85
+   ],
+   [
+    "the",
+    95.13
+   ],
+   [
+    "fields",
+    95.35
+   ]
+  ]
+ },
+ {
+  "s": 96.08,
+  "e": 98.28,
+  "text": "August, they're back, for two whole weeks.",
+  "words": [
+   [
+    "august",
+    96.08
+   ],
+   [
+    "theyre",
+    96.49
+   ],
+   [
+    "back",
+    96.9
+   ],
+   [
+    "for",
+    97.18
+   ],
+   [
+    "two",
+    97.39
+   ],
+   [
+    "whole",
+    97.59
+   ],
+   [
+    "weeks",
+    97.94
+   ]
+  ]
+ },
+ {
+  "s": 98.48,
+  "e": 100.94,
+  "text": "In September, the sparrow's side hits back.",
+  "words": [
+   [
+    "in",
+    98.48
+   ],
+   [
+    "september",
+    98.63
+   ],
+   [
+    "the",
+    99.28
+   ],
+   [
+    "sparrows",
+    99.49
+   ],
+   [
+    "side",
+    100.07
+   ],
+   [
+    "hits",
+    100.36
+   ],
+   [
+    "back",
+    100.65
+   ]
+  ]
+ },
+ {
+  "s": 101.68,
+  "e": 105.38,
+  "text": "And if you're a farmer on that border, it doesn't matter who's winning.",
+  "words": [
+   [
+    "and",
+    101.68
+   ],
+   [
+    "if",
+    101.89
+   ],
+   [
+    "youre",
+    102.02
+   ],
+   [
+    "a",
+    102.37
+   ],
+   [
+    "farmer",
+    102.43
+   ],
+   [
+    "on",
+    102.84
+   ],
+   [
+    "that",
+    102.98
+   ],
+   [
+    "border",
+    103.25
+   ],
+   [
+    "it",
+    103.67
+   ],
+   [
+    "doesnt",
+    103.8
+   ],
+   [
+    "matter",
+    104.21
+   ],
+   [
+    "whos",
+    104.62
+   ],
+   [
+    "winning",
+    104.9
+   ]
+  ]
+ },
+ {
+  "s": 105.59,
+  "e": 106.7,
+  "text": "It's your wheat.",
+  "words": [
+   [
+    "its",
+    105.59
+   ],
+   [
+    "your",
+    105.87
+   ],
+   [
+    "wheat",
+    106.24
+   ]
+  ]
+ },
+ {
+  "s": 107.66,
+  "e": 110.95,
+  "text": "And then, at the end of September, comes the moment that matters.",
+  "words": [
+   [
+    "and",
+    107.66
+   ],
+   [
+    "then",
+    107.86
+   ],
+   [
+    "at",
+    108.12
+   ],
+   [
+    "the",
+    108.24
+   ],
+   [
+    "end",
+    108.44
+   ],
+   [
+    "of",
+    108.63
+   ],
+   [
+    "september",
+    108.76
+   ],
+   [
+    "comes",
+    109.34
+   ],
+   [
+    "the",
+    109.66
+   ],
+   [
+    "moment",
+    109.86
+   ],
+   [
+    "that",
+    110.24
+   ],
+   [
+    "matters",
+    110.5
+   ]
+  ]
+ },
+ {
+  "s": 111.65,
+  "e": 115.46,
+  "text": "On a hill between the two cities, there's a castle, called Monteveglio.",
+  "words": [
+   [
+    "on",
+    111.65
+   ],
+   [
+    "a",
+    111.78
+   ],
+   [
+    "hill",
+    111.85
+   ],
+   [
+    "between",
+    112.12
+   ],
+   [
+    "the",
+    112.6
+   ],
+   [
+    "two",
+    112.8
+   ],
+   [
+    "cities",
+    113.01
+   ],
+   [
+    "theres",
+    113.42
+   ],
+   [
+    "a",
+    113.82
+   ],
+   [
+    "castle",
+    113.89
+   ],
+   [
+    "called",
+    114.3
+   ],
+   [
+    "monteveglio",
+    114.71
+   ]
+  ]
+ },
+ {
+  "s": 115.8,
+  "e": 117.34,
+  "text": "It belongs to Bologna.",
+  "words": [
+   [
+    "it",
+    115.8
+   ],
+   [
+    "belongs",
+    115.97
+   ],
+   [
+    "to",
+    116.57
+   ],
+   [
+    "bologna",
+    116.74
+   ]
+  ]
+ },
+ {
+  "s": 117.62,
+  "e": 119.13,
+  "text": "It's strong, and it's high up.",
+  "words": [
+   [
+    "its",
+    117.62
+   ],
+   [
+    "strong",
+    117.84
+   ],
+   [
+    "and",
+    118.27
+   ],
+   [
+    "its",
+    118.48
+   ],
+   [
+    "high",
+    118.7
+   ],
+   [
+    "up",
+    118.98
+   ]
+  ]
+ },
+ {
+  "s": 119.32,
+  "e": 121.34,
+  "text": "You could throw an army at that hill for months.",
+  "words": [
+   [
+    "you",
+    119.32
+   ],
+   [
+    "could",
+    119.48
+   ],
+   [
+    "throw",
+    119.75
+   ],
+   [
+    "an",
+    120.01
+   ],
+   [
+    "army",
+    120.12
+   ],
+   [
+    "at",
+    120.33
+   ],
+   [
+    "that",
+    120.44
+   ],
+   [
+    "hill",
+    120.65
+   ],
+   [
+    "for",
+    120.86
+   ],
+   [
+    "months",
+    121.02
+   ]
+  ]
+ },
+ {
+  "s": 122.12,
+  "e": 123.83,
+  "text": "Modena doesn't need an army.",
+  "words": [
+   [
+    "modena",
+    122.12
+   ],
+   [
+    "doesnt",
+    122.59
+   ],
+   [
+    "need",
+    123.05
+   ],
+   [
+    "an",
+    123.37
+   ],
+   [
+    "army",
+    123.52
+   ]
+  ]
+ },
+ {
+  "s": 124.38,
+  "e": 127.33,
+  "text": "Because, the way I picture it, it's late, and it's quiet,",
+  "words": [
+   [
+    "because",
+    124.38
+   ],
+   [
+    "the",
+    124.88
+   ],
+   [
+    "way",
+    125.1
+   ],
+   [
+    "i",
+    125.32
+   ],
+   [
+    "picture",
+    125.39
+   ],
+   [
+    "it",
+    125.89
+   ],
+   [
+    "its",
+    126.04
+   ],
+   [
+    "late",
+    126.25
+   ],
+   [
+    "and",
+    126.54
+   ],
+   [
+    "its",
+    126.75
+   ],
+   [
+    "quiet",
+    126.97
+   ]
+  ]
+ },
+ {
+  "s": 127.78,
+  "e": 130.3,
+  "text": "and somebody inside is walking down to the gate.",
+  "words": [
+   [
+    "and",
+    127.78
+   ],
+   [
+    "somebody",
+    127.97
+   ],
+   [
+    "inside",
+    128.49
+   ],
+   [
+    "is",
+    128.88
+   ],
+   [
+    "walking",
+    129.01
+   ],
+   [
+    "down",
+    129.46
+   ],
+   [
+    "to",
+    129.72
+   ],
+   [
+    "the",
+    129.85
+   ],
+   [
+    "gate",
+    130.04
+   ]
+  ]
+ },
+ {
+  "s": 131.24,
+  "e": 132.64,
+  "text": "And they open it.",
+  "words": [
+   [
+    "and",
+    131.24
+   ],
+   [
+    "they",
+    131.57
+   ],
+   [
+    "open",
+    132.0
+   ],
+   [
+    "it",
+    132.43
+   ]
+  ]
+ },
+ {
+  "s": 133.72,
+  "e": 136.38,
+  "text": "And now Monteveglio's flying the wrong flag.",
+  "words": [
+   [
+    "and",
+    133.72
+   ],
+   [
+    "now",
+    133.94
+   ],
+   [
+    "monteveglios",
+    134.16
+   ],
+   [
+    "flying",
+    135.05
+   ],
+   [
+    "the",
+    135.49
+   ],
+   [
+    "wrong",
+    135.71
+   ],
+   [
+    "flag",
+    136.08
+   ]
+  ]
+ },
+ {
+  "s": 136.93,
+  "e": 139.82,
+  "text": "One version says it was two soldiers from the garrison.",
+  "words": [
+   [
+    "one",
+    136.93
+   ],
+   [
+    "version",
+    137.12
+   ],
+   [
+    "says",
+    137.57
+   ],
+   [
+    "it",
+    137.83
+   ],
+   [
+    "was",
+    137.96
+   ],
+   [
+    "two",
+    138.15
+   ],
+   [
+    "soldiers",
+    138.34
+   ],
+   [
+    "from",
+    138.85
+   ],
+   [
+    "the",
+    139.11
+   ],
+   [
+    "garrison",
+    139.3
+   ]
+  ]
+ },
+ {
+  "s": 140.12,
+  "e": 143.99,
+  "text": "What we do know is that two of the castle's own commanders lost their heads for it.",
+  "words": [
+   [
+    "what",
+    140.12
+   ],
+   [
+    "we",
+    140.36
+   ],
+   [
+    "do",
+    140.48
+   ],
+   [
+    "know",
+    140.6
+   ],
+   [
+    "is",
+    140.83
+   ],
+   [
+    "that",
+    140.95
+   ],
+   [
+    "two",
+    141.19
+   ],
+   [
+    "of",
+    141.37
+   ],
+   [
+    "the",
+    141.49
+   ],
+   [
+    "castles",
+    141.67
+   ],
+   [
+    "own",
+    142.08
+   ],
+   [
+    "commanders",
+    142.26
+   ],
+   [
+    "lost",
+    142.86
+   ],
+   [
+    "their",
+    143.09
+   ],
+   [
+    "heads",
+    143.39
+   ],
+   [
+    "for",
+    143.69
+   ],
+   [
+    "it",
+    143.87
+   ]
+  ]
+ },
+ {
+  "s": 144.25,
+  "e": 146.71,
+  "text": "The sources can't agree on who gave the order.",
+  "words": [
+   [
+    "the",
+    144.25
+   ],
+   [
+    "sources",
+    144.45
+   ],
+   [
+    "cant",
+    144.93
+   ],
+   [
+    "agree",
+    145.21
+   ],
+   [
+    "on",
+    145.55
+   ],
+   [
+    "who",
+    145.68
+   ],
+   [
+    "gave",
+    145.89
+   ],
+   [
+    "the",
+    146.16
+   ],
+   [
+    "order",
+    146.37
+   ]
+  ]
+ },
+ {
+  "s": 147.47,
+  "e": 148.75,
+  "text": "So there it is.",
+  "words": [
+   [
+    "so",
+    147.47
+   ],
+   [
+    "there",
+    147.71
+   ],
+   [
+    "it",
+    148.29
+   ],
+   [
+    "is",
+    148.52
+   ]
+  ]
+ },
+ {
+  "s": 148.96,
+  "e": 151.57,
+  "text": "That's most likely what turned the raids into a war.",
+  "words": [
+   [
+    "thats",
+    148.96
+   ],
+   [
+    "most",
+    149.28
+   ],
+   [
+    "likely",
+    149.53
+   ],
+   [
+    "what",
+    149.91
+   ],
+   [
+    "turned",
+    150.17
+   ],
+   [
+    "the",
+    150.55
+   ],
+   [
+    "raids",
+    150.74
+   ],
+   [
+    "into",
+    151.06
+   ],
+   [
+    "a",
+    151.31
+   ],
+   [
+    "war",
+    151.38
+   ]
+  ]
+ },
+ {
+  "s": 151.73,
+  "e": 152.88,
+  "text": "Not a bucket.",
+  "words": [
+   [
+    "not",
+    151.73
+   ],
+   [
+    "a",
+    152.08
+   ],
+   [
+    "bucket",
+    152.19
+   ]
+  ]
+ },
+ {
+  "s": 153.85,
+  "e": 154.79,
+  "text": "A gate.",
+  "words": [
+   [
+    "a",
+    153.85
+   ],
+   [
+    "gate",
+    154.03
+   ]
+  ]
+ },
+ {
+  "s": 155.71,
+  "e": 157.58,
+  "text": "And Bologna can't let it go.",
+  "words": [
+   [
+    "and",
+    155.71
+   ],
+   [
+    "bologna",
+    155.98
+   ],
+   [
+    "cant",
+    156.6
+   ],
+   [
+    "let",
+    156.95
+   ],
+   [
+    "it",
+    157.22
+   ],
+   [
+    "go",
+    157.4
+   ]
+  ]
+ },
+ {
+  "s": 157.84,
+  "e": 159.49,
+  "text": "If one castle can be stolen that easily,",
+  "words": [
+   [
+    "if",
+    157.84
+   ],
+   [
+    "one",
+    157.94
+   ],
+   [
+    "castle",
+    158.09
+   ],
+   [
+    "can",
+    158.4
+   ],
+   [
+    "be",
+    158.56
+   ],
+   [
+    "stolen",
+    158.66
+   ],
+   [
+    "that",
+    158.97
+   ],
+   [
+    "easily",
+    159.18
+   ]
+  ]
+ },
+ {
+  "s": 159.56,
+  "e": 161.05,
+  "text": "which one's next?",
+  "words": [
+   [
+    "which",
+    159.56
+   ],
+   [
+    "ones",
+    160.13
+   ],
+   [
+    "next",
+    160.59
+   ]
+  ]
+ },
+ {
+  "s": 161.67,
+  "e": 163.18,
+  "text": "So it calls up everyone.",
+  "words": [
+   [
+    "so",
+    161.67
+   ],
+   [
+    "it",
+    161.83
+   ],
+   [
+    "calls",
+    161.99
+   ],
+   [
+    "up",
+    162.38
+   ],
+   [
+    "everyone",
+    162.54
+   ]
+  ]
+ },
+ {
+  "s": 163.73,
+  "e": 167.64,
+  "text": "Every ally, every neighborhood, every man who can hold something sharp.",
+  "words": [
+   [
+    "every",
+    163.73
+   ],
+   [
+    "ally",
+    164.06
+   ],
+   [
+    "every",
+    164.33
+   ],
+   [
+    "neighborhood",
+    164.67
+   ],
+   [
+    "every",
+    165.48
+   ],
+   [
+    "man",
+    165.82
+   ],
+   [
+    "who",
+    166.02
+   ],
+   [
+    "can",
+    166.22
+   ],
+   [
+    "hold",
+    166.42
+   ],
+   [
+    "something",
+    166.69
+   ],
+   [
+    "sharp",
+    167.3
+   ]
+  ]
+ },
+ {
+  "s": 167.84,
+  "e": 170.08,
+  "text": "Some say twenty thousand men on foot.",
+  "words": [
+   [
+    "some",
+    167.84
+   ],
+   [
+    "say",
+    168.14
+   ],
+   [
+    "twenty",
+    168.36
+   ],
+   [
+    "thousand",
+    168.81
+   ],
+   [
+    "men",
+    169.41
+   ],
+   [
+    "on",
+    169.63
+   ],
+   [
+    "foot",
+    169.78
+   ]
+  ]
+ },
+ {
+  "s": 170.77,
+  "e": 172.48,
+  "text": "Some say thirty thousand.",
+  "words": [
+   [
+    "some",
+    170.77
+   ],
+   [
+    "say",
+    171.1
+   ],
+   [
+    "thirty",
+    171.34
+   ],
+   [
+    "thousand",
+    171.83
+   ]
+  ]
+ },
+ {
+  "s": 172.69,
+  "e": 174.96,
+  "text": "Passerino has about five thousand.",
+  "words": [
+   [
+    "passerino",
+    172.69
+   ],
+   [
+    "has",
+    173.39
+   ],
+   [
+    "about",
+    173.63
+   ],
+   [
+    "five",
+    174.02
+   ],
+   [
+    "thousand",
+    174.33
+   ]
+  ]
+ },
+ {
+  "s": 175.8,
+  "e": 178.02,
+  "text": "So the sparrow does what any small bird would do,",
+  "words": [
+   [
+    "so",
+    175.8
+   ],
+   [
+    "the",
+    175.91
+   ],
+   [
+    "sparrow",
+    176.08
+   ],
+   [
+    "does",
+    176.48
+   ],
+   [
+    "what",
+    176.71
+   ],
+   [
+    "any",
+    176.94
+   ],
+   [
+    "small",
+    177.11
+   ],
+   [
+    "bird",
+    177.39
+   ],
+   [
+    "would",
+    177.62
+   ],
+   [
+    "do",
+    177.9
+   ]
+  ]
+ },
+ {
+  "s": 178.26,
+  "e": 180.39,
+  "text": "if it was smart, and it had some cash.",
+  "words": [
+   [
+    "if",
+    178.26
+   ],
+   [
+    "it",
+    178.41
+   ],
+   [
+    "was",
+    178.56
+   ],
+   [
+    "smart",
+    178.79
+   ],
+   [
+    "and",
+    179.17
+   ],
+   [
+    "it",
+    179.4
+   ],
+   [
+    "had",
+    179.55
+   ],
+   [
+    "some",
+    179.78
+   ],
+   [
+    "cash",
+    180.09
+   ]
+  ]
+ },
+ {
+  "s": 180.94,
+  "e": 182.72,
+  "text": "He teams up with a hawk.",
+  "words": [
+   [
+    "he",
+    180.94
+   ],
+   [
+    "teams",
+    181.13
+   ],
+   [
+    "up",
+    181.63
+   ],
+   [
+    "with",
+    181.83
+   ],
+   [
+    "a",
+    182.22
+   ],
+   [
+    "hawk",
+    182.32
+   ]
+  ]
+ },
+ {
+  "s": 183.6,
+  "e": 185.31,
+  "text": "And the hawk's twenty-two years old,",
+  "words": [
+   [
+    "and",
+    183.6
+   ],
+   [
+    "the",
+    183.78
+   ],
+   [
+    "hawks",
+    183.96
+   ],
+   [
+    "twentytwo",
+    184.27
+   ],
+   [
+    "years",
+    184.82
+   ],
+   [
+    "old",
+    185.12
+   ]
+  ]
+ },
+ {
+  "s": 186.05,
+  "e": 188.72,
+  "text": "and he's just done something unbelievable to Florence.",
+  "words": [
+   [
+    "and",
+    186.05
+   ],
+   [
+    "hes",
+    186.22
+   ],
+   [
+    "just",
+    186.4
+   ],
+   [
+    "done",
+    186.64
+   ],
+   [
+    "something",
+    186.88
+   ],
+   [
+    "unbelievable",
+    187.41
+   ],
+   [
+    "to",
+    188.13
+   ],
+   [
+    "florence",
+    188.25
+   ]
+  ]
+ }
+]

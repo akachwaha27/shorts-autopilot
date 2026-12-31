@@ -27,7 +27,9 @@ const FONTS = [['Cinzel', 700, 'cinzel-latin-700-normal.woff2'], ['Cinzel', 900,
   // AK_ Stickman B10 Slice of Life captions (OFL)
   ['Poppins', 600, 'poppins-latin-600-normal.woff2'], ['Poppins', 800, 'poppins-latin-800-normal.woff2'],
   // AK_ Stickman B5 Character Explainer titles (OFL)
-  ['Anton', 400, 'anton-latin-400-normal.woff2']];
+  ['Anton', 400, 'anton-latin-400-normal.woff2'],
+  // AK_ Illuminated Manuscript documentary (OFL)
+  ['Uncial Antiqua', 400, 'uncial-antiqua-latin-400-normal.woff2'], ['Almendra', 400, 'almendra-latin-400-normal.woff2'], ['Almendra', 700, 'almendra-latin-700-normal.woff2'], ['Grenze Gotisch', 800, 'grenze-gotisch-latin-800-normal.woff2']];
 (async () => {
   fs.mkdirSync(outdir, { recursive: true });
   const fontDir = process.env.FONT_DIR || path.join(__dirname, '..', 'fonts');

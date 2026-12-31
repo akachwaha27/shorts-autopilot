@@ -1,0 +1,15 @@
+VALIDATE PASS (long, 1345.3s)
+  pass decode
+  pass length 20-25 min  (22.42 min)
+  pass 1920x1080  (1920x1080)
+  pass audio as long as video  (video 1345.27s audio 1345.27s)
+  pass loudness -17..-14 LUFS  (-15.9 LUFS)
+  pass true peak <= -1 dBTP  (-1.4 dBTP)
+  pass qc.py  (QC PASS (long, 1345.3s))
+  pass meta fields
+  pass title <= 60 chars  (38: How 1 Bucket Started a War (It Didn't))
+  pass 3-6 source URLs  (6)
+  pass hashtags  (#history #medieval #documentary)
+  pass description chapters  (8 chapters, first 0s)
+  pass chapters match meta  (meta 8 / description 8)
+  pass thumbnail >= 1280x720  (1920x1080)
