@@ -1,0 +1,118 @@
+# Sound spot list (20261230-dog-spin)
+Real recordings (stickman-video-director library: Kenney impact/rpg/interface, antoine-nature foliage and grass steps, pauliuw-dog, ez-boings, aeva-boing, slide whistle, record scratch, squeak toy, kevin rimshot); placement in foley.py. Music: "Quirky Dog" Kevin MacLeod (incompetech.com), CC BY 4.0, cut to silence before "On a pillow" and before the 55% reveal. Measured, not heard.
+
+- 0.02s paw step: kenney-impact/footstep_carpet_000.ogg
+- 0.26s paw step: kenney-impact/footstep_carpet_001.ogg
+- 0.5s paw step: kenney-impact/footstep_carpet_003.ogg
+- 0.74s paw step: kenney-impact/footstep_carpet_001.ogg
+- 0.98s paw step: kenney-impact/footstep_carpet_000.ogg
+- 1.22s paw step: kenney-impact/footstep_carpet_001.ogg
+- 1.46s paw step: kenney-impact/footstep_carpet_003.ogg
+- 0.1s happy pant: pauliuw-dog/Dog/Dog 1.wav
+- 1.61s dizzy swish: artisticdude-swishes/swish-3.wav
+- 1.91s slide whistle down: joedeshon-slide-whistle/79671__joedeshon__slide-whistle-down-01.wav
+- 2.71s paw step: kenney-impact/footstep_carpet_000.ogg
+- 2.97s paw step: kenney-impact/footstep_carpet_001.ogg
+- 3.23s paw step: kenney-impact/footstep_carpet_003.ogg
+- 3.49s paw step: kenney-impact/footstep_carpet_001.ogg
+- 3.75s paw step: kenney-impact/footstep_carpet_000.ogg
+- 4.01s paw step: kenney-impact/footstep_carpet_001.ogg
+- 2.83s lumps squish: kenney-impact/impactSoft_medium_001.ogg
+- 3.89s boing x3: ez-boings/bing_01_0.mp3
+- 4.01s boing x3: ez-boings/bung_01.mp3
+- 4.13s boing x3: ez-boings/bing_02.mp3
+- 4.8s record scratch: record-scratch/160909__raccoonanimator__scratch-speed.wav
+- 5.28s reel clatter: kenney-rpg/metalClick.ogg
+- 6.07s wind: antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureOutside.wav
+- 7.75s sign pops: kenney-interface/switch_004.ogg
+- 8.28s boing on beds: aeva-boing/boing.flac
+- 9.37s grass rustle: antoine-nature/Nature Sounds Pack/Foliage/Foliage01.wav
+- 9.76s leaves fall: antoine-nature/Nature Sounds Pack/Foliage/Foliage03.wav
+- 10.44s dirt thud: kenney-impact/impactSoft_heavy_002.ogg
+- 10.9s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass01.wav
+- 11.15s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass02.wav
+- 11.4s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass03.wav
+- 11.65s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass04.wav
+- 11.9s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass05.wav
+- 12.15s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass06.wav
+- 11.78s grass swish: antoine-nature/Nature Sounds Pack/Foliage/Foliage04.wav
+- 12.62s stamp thump: kenney-impact/impactSoft_heavy_000.ogg
+- 13.02s stamp thump: kenney-impact/impactSoft_heavy_001.ogg
+- 13.42s stamp thump: kenney-impact/impactSoft_heavy_002.ogg
+- 13.82s stamp thump: kenney-impact/impactSoft_heavy_000.ogg
+- 14.2s nest ding: kenney-impact/impactBell_heavy_000.ogg
+- 15.61s paw swipe: artisticdude-swishes/swish-5.wav
+- 16.04s stick flies (wood): kenney-impact/impactWood_light_002.ogg
+- 16.14s stone clack: kenney-impact/impactPlate_light_002.ogg
+- 16.53s rustle: antoine-nature/Nature Sounds Pack/Foliage/Foliage02.wav
+- 17.45s alarm eyes: kenney-impact/impactBell_heavy_001.ogg
+- 17.61s snake zips off: artisticdude-swishes/swish-7.wav
+- 17.64s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass01.wav
+- 17.73s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass02.wav
+- 17.82s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass03.wav
+- 17.91s paw on grass: antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass04.wav
+- 19.07s cold wind: antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureNightRainy.wav
+- 19.53s teeth chatter: kenney-impact/impactPlate_light_000.ogg
+- 19.6s teeth chatter: kenney-impact/impactPlate_light_001.ogg
+- 19.67s teeth chatter: kenney-impact/impactPlate_light_002.ogg
+- 19.74s teeth chatter: kenney-impact/impactPlate_light_003.ogg
+- 19.81s teeth chatter: kenney-impact/impactPlate_light_000.ogg
+- 19.88s teeth chatter: kenney-impact/impactPlate_light_001.ogg
+- 19.95s teeth chatter: kenney-impact/impactPlate_light_002.ogg
+- 20.02s teeth chatter: kenney-impact/impactPlate_light_003.ogg
+- 20.09s teeth chatter: kenney-impact/impactPlate_light_000.ogg
+- 20.16s teeth chatter: kenney-impact/impactPlate_light_001.ogg
+- 20.1s curl up, grass crunch: antoine-nature/Nature Sounds Pack/Foliage/Foliage05.wav
+- 21.26s sleepy sigh: pauliuw-dog/Dog/Sad Dog.wav
+- 25.12s toy squeak: bart-squeak-toys/squeak toy/squeak toy - squeak1.wav
+- 23.72s paw step: kenney-impact/footstep_carpet_000.ogg
+- 24.0s paw step: kenney-impact/footstep_carpet_001.ogg
+- 24.28s paw step: kenney-impact/footstep_carpet_003.ogg
+- 24.56s paw step: kenney-impact/footstep_carpet_001.ogg
+- 24.84s paw step: kenney-impact/footstep_carpet_000.ogg
+- 25.12s paw step: kenney-impact/footstep_carpet_001.ogg
+- 26.49s pillow puff: kenney-impact/impactSoft_medium_000.ogg
+- 27.23s rimshot: kevin-rimshot/kdum-keesh.wav
+- 28.14s window shade rolls: kenney-rpg/creak3.ogg
+- 28.42s shade snaps: kenney-rpg/bookClose.ogg
+- 29.64s count tick: kenney-interface/switch_001.ogg
+- 29.73s count tick: kenney-interface/switch_002.ogg
+- 29.82s count tick: kenney-interface/switch_003.ogg
+- 29.91s count tick: kenney-interface/switch_004.ogg
+- 30.0s count tick: kenney-interface/switch_005.ogg
+- 30.09s count tick: kenney-interface/switch_006.ogg
+- 30.14s 62 lands: kenney-impact/impactPunch_medium_001.ogg
+- 31.35s pen gate: kenney-rpg/metalLatch.ogg
+- 31.5s gate clank: kenney-impact/impactMetal_light_002.ogg
+- 33.65s rug unrolls: kenney-rpg/cloth2.ogg
+- 36.02s one dog spins: artisticdude-swishes/swish-2.wav
+- 36.12s bar rises: kenney-interface/switch_005.ogg
+- 38.15s lumpy rug flop: kenney-rpg/clothBelt.ogg
+- 38.61s lumps boing: ez-boings/bung_01.mp3
+- 40.0s spins whoosh: artisticdude-swishes/swish-1.wav
+- 40.1s spins whoosh: artisticdude-swishes/swish-2.wav
+- 40.2s spins whoosh: artisticdude-swishes/swish-3.wav
+- 40.83s bar slams up: kenney-impact/impactPunch_heavy_001.ogg
+- 41.62s digging scratch: kenney-rpg/cloth4.ogg
+- 41.92s dig again: kenney-rpg/cloth1.ogg
+- 41.03s NEARLY 3x stamp: kenney-impact/impactPunch_heavy_002.ogg
+- 42.32s paw step: kenney-impact/footstep_carpet_000.ogg
+- 42.58s paw step: kenney-impact/footstep_carpet_001.ogg
+- 42.84s paw step: kenney-impact/footstep_carpet_003.ogg
+- 43.1s paw step: kenney-impact/footstep_carpet_001.ogg
+- 43.36s paw step: kenney-impact/footstep_carpet_000.ogg
+- 43.62s paw step: kenney-impact/footstep_carpet_001.ogg
+- 44.45s NOPE stamp: kenney-impact/impactPunch_heavy_000.ogg
+- 45.08s blanket shake: kenney-rpg/cloth3.ogg
+- 45.43s blanket flap: kenney-rpg/cloth1.ogg
+- 46.1s flop on pillow: kenney-impact/impactSoft_heavy_001.ogg
+- 46.43s content sigh: pauliuw-dog/Dog/Dog 2.wav
+- 46.38s spin counter tick: kenney-interface/switch_002.ogg
+- 46.38s paw step: kenney-impact/footstep_carpet_000.ogg
+- 46.63s paw step: kenney-impact/footstep_carpet_001.ogg
+- 46.88s paw step: kenney-impact/footstep_carpet_003.ogg
+- 47.13s paw step: kenney-impact/footstep_carpet_001.ogg
+- 48.68s buttons pop: kenney-interface/switch_006.ogg
+- 49.21s bark: pauliuw-dog/Dog/Dog Bark 1.wav
+- 49.78s paw step: kenney-impact/footstep_carpet_000.ogg
+- 50.0s paw step: kenney-impact/footstep_carpet_001.ogg

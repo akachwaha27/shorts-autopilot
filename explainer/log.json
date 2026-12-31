@@ -5855,5 +5855,32 @@
   "title_score": 100,
   "drop": "drop/20261230-stickman-flatpack",
   "credits_used": 0
+ },
+ {
+  "date": "2026-12-30",
+  "id": "20261230-dog-spin",
+  "kind": "short",
+  "sheet_id": null,
+  "style": "1930s Rubber Hose Cartoon (Lemo-Opuscar style guide; cool silver-nitrate greyscale print: blue-grey paper greys, ink black, character white; living room with diamond wallpaper, dusk meadow, frosty night, tiled test room; line boil, film gate and damage; no neon)",
+  "style_sample": null,
+  "topic": "Why dogs circle before lying down: an instinct from wolf ancestors (Dr Wailani Sung via Chewy); trampling grass and leaves insulates from hot or cold ground; checking for threats like snakes and insects, clearing stones and twigs (Dr Elizabeth Stelow via Chewy; Stanley Coren, Psychology Today 2016); Coren's test: 62 dogs, 31 per surface, each in a wire pen with the owner across the room: smooth carpet 19% circled vs loose shag carpet 55%, nearly 3x, some shag dogs dug first.",
+  "title": "Why Does Your Dog Spin Before Bed? 🐶",
+  "seconds": 50.3,
+  "words": 143,
+  "voice": "af_heart (Kokoro natural mode); last explainer short was am_michael",
+  "proven_by": "PawThoughts: 'Why Do Dogs Spin Before They Lie Down?' Short, 7,010,863 views (published 2026-12-14, vidIQ search 2026-12-30) https://www.youtube.com/shorts/r0UANMLuAK4",
+  "recipe": "Relatable pet behaviour re-explained (viral-recipes.md A: 'Why Does Your <pet> <verb>'), hook question + number tease in line 2 (a lumpy rug nearly triples it), wolf-routine mechanism in 3 beats, mid-point gag 'On a pillow' at 53%, a real test as the payoff (19% vs 55% bars), two-choice comment buttons",
+  "retention_plan": "open loop at 0 s (dog mid-spin + 'nearly triples it' tease) closed at 40-42 s (19% vs 55%); a new picture or label every ~1-1.5 s with punches; mid-point reward at 26.6 s (53%): music cut + 'On a pillow.' deadpan + rimshot; biggest reveal at 40 s with a music drop then lift; finish reward = spin counter + 1-2 SPINS / 3 OR MORE buttons; last 0.5 s = hook composition for a seamless loop",
+  "first_frame": "Patch, a big white rubber-hose dog with one dark floppy ear and an eye patch, mid-spin on a lumpy shag rug in a 1930s living room with spin lines around him; 'The Bedtime / SPIN' at full size on top",
+  "hook": "Why does your dog spin before lying down? A lumpy rug nearly triples it.",
+  "hook_score": 55,
+  "title_score": 94,
+  "qc": "QC PASS (short, 50.3s) -15.9 LUFS, -3.4 dBTP, frozen 0.0%",
+  "loudness": "-15.9 LUFS integrated, -3.4 dBTP, 10 s windows -16.2 to -15.4 (measured, not heard)",
+  "review": "3 passes: picture (4 test rounds: cropped heads, tiny split-screen dogs, UI-zone bars, grid cut, plates under captions), sound (measured; 10 quiet foley events boosted to 0), story agent (20 notes: 'proof' overclaim re-voiced as 'test', 3x reference plate, hook caption from 0.2 s, clumped dogs, unreadable header, snake read as worm, counter sync, full-width reveal, spin while counting, comment buttons shown from 46.6 s) fixed; final frames from the delivered file checked",
+  "studio_audit": "hook 0-1.5 s yes (finished dog mid-spin + 3-word hook at 0/0.3/1.0); continuity yes (one Patch rig in side/front/curled views, one wolf rig, one palette); high/low yes (stamp/snake/BRRR/pillow gag/55% reveal vs the quiet night nest, pen and test card); loop yes (ends on 'before it flops?', cuts to the hook spin)",
+  "music": "Quirky Dog - Kevin MacLeod (CC BY 4.0)",
+  "no_storyboard": "unattended run: no storyboard step",
+  "drop": "drop/20261230-dog-spin"
  }
 ]

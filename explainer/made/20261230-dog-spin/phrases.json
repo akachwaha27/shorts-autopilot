@@ -1,0 +1,721 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.25,
+  "text": "Why does your dog spin before lying down?",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "does",
+    0.43
+   ],
+   [
+    "your",
+    0.67
+   ],
+   [
+    "dog",
+    0.92
+   ],
+   [
+    "spin",
+    1.1
+   ],
+   [
+    "before",
+    1.34
+   ],
+   [
+    "lying",
+    1.7
+   ],
+   [
+    "down",
+    2.01
+   ]
+  ]
+ },
+ {
+  "s": 2.76,
+  "e": 4.58,
+  "text": "A lumpy rug nearly triples it.",
+  "words": [
+   [
+    "a",
+    2.76
+   ],
+   [
+    "lumpy",
+    2.83
+   ],
+   [
+    "rug",
+    3.21
+   ],
+   [
+    "nearly",
+    3.44
+   ],
+   [
+    "triples",
+    3.89
+   ],
+   [
+    "it",
+    4.42
+   ]
+  ]
+ },
+ {
+  "s": 4.88,
+  "e": 5.96,
+  "text": "Rewind to the wild.",
+  "words": [
+   [
+    "rewind",
+    4.88
+   ],
+   [
+    "to",
+    5.31
+   ],
+   [
+    "the",
+    5.46
+   ],
+   [
+    "wild",
+    5.67
+   ]
+  ]
+ },
+ {
+  "s": 6.15,
+  "e": 8.61,
+  "text": "Your dog's ancestors had no comfy beds.",
+  "words": [
+   [
+    "your",
+    6.15
+   ],
+   [
+    "dogs",
+    6.47
+   ],
+   [
+    "ancestors",
+    6.79
+   ],
+   [
+    "had",
+    7.5
+   ],
+   [
+    "no",
+    7.74
+   ],
+   [
+    "comfy",
+    7.9
+   ],
+   [
+    "beds",
+    8.3
+   ]
+  ]
+ },
+ {
+  "s": 8.79,
+  "e": 10.83,
+  "text": "Just tall grass, leaves and dirt.",
+  "words": [
+   [
+    "just",
+    8.79
+   ],
+   [
+    "tall",
+    9.1
+   ],
+   [
+    "grass",
+    9.42
+   ],
+   [
+    "leaves",
+    9.81
+   ],
+   [
+    "and",
+    10.28
+   ],
+   [
+    "dirt",
+    10.52
+   ]
+  ]
+ },
+ {
+  "s": 10.93,
+  "e": 12.2,
+  "text": "So they walked in circles,",
+  "words": [
+   [
+    "so",
+    10.93
+   ],
+   [
+    "they",
+    11.05
+   ],
+   [
+    "walked",
+    11.29
+   ],
+   [
+    "in",
+    11.66
+   ],
+   [
+    "circles",
+    11.78
+   ]
+  ]
+ },
+ {
+  "s": 12.48,
+  "e": 14.52,
+  "text": "stamping it all into a flat little nest.",
+  "words": [
+   [
+    "stamping",
+    12.48
+   ],
+   [
+    "it",
+    12.99
+   ],
+   [
+    "all",
+    13.12
+   ],
+   [
+    "into",
+    13.31
+   ],
+   [
+    "a",
+    13.56
+   ],
+   [
+    "flat",
+    13.63
+   ],
+   [
+    "little",
+    13.88
+   ],
+   [
+    "nest",
+    14.26
+   ]
+  ]
+ },
+ {
+  "s": 14.73,
+  "e": 16.4,
+  "text": "Sticks and stones? Pushed aside.",
+  "words": [
+   [
+    "sticks",
+    14.73
+   ],
+   [
+    "and",
+    15.11
+   ],
+   [
+    "stones",
+    15.31
+   ],
+   [
+    "pushed",
+    15.69
+   ],
+   [
+    "aside",
+    16.08
+   ]
+  ]
+ },
+ {
+  "s": 16.54,
+  "e": 18.96,
+  "text": "Snakes and bugs? Spotted before bedtime.",
+  "words": [
+   [
+    "snakes",
+    16.54
+   ],
+   [
+    "and",
+    16.98
+   ],
+   [
+    "bugs",
+    17.2
+   ],
+   [
+    "spotted",
+    17.49
+   ],
+   [
+    "before",
+    18.01
+   ],
+   [
+    "bedtime",
+    18.45
+   ]
+  ]
+ },
+ {
+  "s": 19.15,
+  "e": 23.11,
+  "text": "And on cold nights, that trampled grass kept them off the freezing ground.",
+  "words": [
+   [
+    "and",
+    19.15
+   ],
+   [
+    "on",
+    19.35
+   ],
+   [
+    "cold",
+    19.48
+   ],
+   [
+    "nights",
+    19.75
+   ],
+   [
+    "that",
+    20.14
+   ],
+   [
+    "trampled",
+    20.4
+   ],
+   [
+    "grass",
+    20.93
+   ],
+   [
+    "kept",
+    21.26
+   ],
+   [
+    "them",
+    21.52
+   ],
+   [
+    "off",
+    21.79
+   ],
+   [
+    "the",
+    21.99
+   ],
+   [
+    "freezing",
+    22.18
+   ],
+   [
+    "ground",
+    22.71
+   ]
+  ]
+ },
+ {
+  "s": 23.7,
+  "e": 25.64,
+  "text": "Your dog still does the whole routine.",
+  "words": [
+   [
+    "your",
+    23.7
+   ],
+   [
+    "dog",
+    23.95
+   ],
+   [
+    "still",
+    24.14
+   ],
+   [
+    "does",
+    24.45
+   ],
+   [
+    "the",
+    24.7
+   ],
+   [
+    "whole",
+    24.89
+   ],
+   [
+    "routine",
+    25.2
+   ]
+  ]
+ },
+ {
+  "s": 26.58,
+  "e": 27.35,
+  "text": "On a pillow.",
+  "words": [
+   [
+    "on",
+    26.58
+   ],
+   [
+    "a",
+    26.75
+   ],
+   [
+    "pillow",
+    26.83
+   ]
+  ]
+ },
+ {
+  "s": 28.22,
+  "e": 29.21,
+  "text": "Now the test.",
+  "words": [
+   [
+    "now",
+    28.22
+   ],
+   [
+    "the",
+    28.52
+   ],
+   [
+    "test",
+    28.81
+   ]
+  ]
+ },
+ {
+  "s": 29.45,
+  "e": 32.81,
+  "text": "In one test, sixty-two dogs were each put in a little pen.",
+  "words": [
+   [
+    "in",
+    29.45
+   ],
+   [
+    "one",
+    29.6
+   ],
+   [
+    "test",
+    29.83
+   ],
+   [
+    "sixtytwo",
+    30.14
+   ],
+   [
+    "dogs",
+    30.75
+   ],
+   [
+    "were",
+    31.06
+   ],
+   [
+    "each",
+    31.36
+   ],
+   [
+    "put",
+    31.67
+   ],
+   [
+    "in",
+    31.9
+   ],
+   [
+    "a",
+    32.05
+   ],
+   [
+    "little",
+    32.12
+   ],
+   [
+    "pen",
+    32.58
+   ]
+  ]
+ },
+ {
+  "s": 33.11,
+  "e": 34.8,
+  "text": "Half got a smooth, flat rug.",
+  "words": [
+   [
+    "half",
+    33.11
+   ],
+   [
+    "got",
+    33.43
+   ],
+   [
+    "a",
+    33.67
+   ],
+   [
+    "smooth",
+    33.75
+   ],
+   [
+    "flat",
+    34.23
+   ],
+   [
+    "rug",
+    34.56
+   ]
+  ]
+ },
+ {
+  "s": 35.07,
+  "e": 36.42,
+  "text": "About one in five spun.",
+  "words": [
+   [
+    "about",
+    35.07
+   ],
+   [
+    "one",
+    35.45
+   ],
+   [
+    "in",
+    35.67
+   ],
+   [
+    "five",
+    35.82
+   ],
+   [
+    "spun",
+    36.12
+   ]
+  ]
+ },
+ {
+  "s": 37.11,
+  "e": 39.25,
+  "text": "The other half got a lumpy, shaggy rug.",
+  "words": [
+   [
+    "the",
+    37.11
+   ],
+   [
+    "other",
+    37.33
+   ],
+   [
+    "half",
+    37.68
+   ],
+   [
+    "got",
+    37.97
+   ],
+   [
+    "a",
+    38.18
+   ],
+   [
+    "lumpy",
+    38.25
+   ],
+   [
+    "shaggy",
+    38.61
+   ],
+   [
+    "rug",
+    39.04
+   ]
+  ]
+ },
+ {
+  "s": 40.0,
+  "e": 42.22,
+  "text": "More than half spun! Some even dug first.",
+  "words": [
+   [
+    "more",
+    40.0
+   ],
+   [
+    "than",
+    40.28
+   ],
+   [
+    "half",
+    40.56
+   ],
+   [
+    "spun",
+    40.83
+   ],
+   [
+    "some",
+    41.11
+   ],
+   [
+    "even",
+    41.39
+   ],
+   [
+    "dug",
+    41.67
+   ],
+   [
+    "first",
+    41.87
+   ]
+  ]
+ },
+ {
+  "s": 42.35,
+  "e": 44.69,
+  "text": "So that circle isn't your dog being weird.",
+  "words": [
+   [
+    "so",
+    42.35
+   ],
+   [
+    "that",
+    42.49
+   ],
+   [
+    "circle",
+    42.78
+   ],
+   [
+    "isnt",
+    43.2
+   ],
+   [
+    "your",
+    43.48
+   ],
+   [
+    "dog",
+    43.77
+   ],
+   [
+    "being",
+    43.98
+   ],
+   [
+    "weird",
+    44.33
+   ]
+  ]
+ },
+ {
+  "s": 45.13,
+  "e": 46.32,
+  "text": "It's making the bed.",
+  "words": [
+   [
+    "its",
+    45.13
+   ],
+   [
+    "making",
+    45.37
+   ],
+   [
+    "the",
+    45.84
+   ],
+   [
+    "bed",
+    46.08
+   ]
+  ]
+ },
+ {
+  "s": 46.41,
+  "e": 49.11,
+  "text": "So how many spins does your dog do before it flops?",
+  "words": [
+   [
+    "so",
+    46.41
+   ],
+   [
+    "how",
+    46.55
+   ],
+   [
+    "many",
+    46.75
+   ],
+   [
+    "spins",
+    47.02
+   ],
+   [
+    "does",
+    47.36
+   ],
+   [
+    "your",
+    47.63
+   ],
+   [
+    "dog",
+    47.9
+   ],
+   [
+    "do",
+    48.1
+   ],
+   [
+    "before",
+    48.24
+   ],
+   [
+    "it",
+    48.64
+   ],
+   [
+    "flops",
+    48.78
+   ]
+  ]
+ }
+]
