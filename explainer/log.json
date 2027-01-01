@@ -6108,5 +6108,31 @@
   "storyboard": "none (unattended run)",
   "engine": "canvas harness + Lemo toon.js",
   "drop_branch": "drop/20270101-fog-beetle"
+ },
+ {
+  "date": "2027-01-01",
+  "id": "20270101-plane-ashtray",
+  "kind": "short",
+  "sheet_id": null,
+  "style": "Flat-Vector Science (dusk cabin palette: grey-blue cabin walls, cream plastic, brushed-steel ashtray, brass latch, warning red, mustard pills; muted dusk fields and a Paris silhouette for 1973; flat shapes with one hard shade crescent; no neon)",
+  "style_sample": null,
+  "topic": "Why plane bathrooms still have ashtrays (14 CFR 25.853(g); Varig 820, 11 July 1973, fire from a rear lavatory probably started by a cigarette in the waste bin, 123 of 134 died, FAA AD 74-08-09 banned cigarettes in lavatory bins and required ashtrays; US domestic smoking ban 1990, ashtrays kept for people who sneak one; Feb 2011 Jazz Air Fredericton-Toronto flight held ~9 h for a missing ashtray, the empty plane flew to Halifax for a new one)",
+  "title": "How Did 1 Ashtray Delay a Flight 9 Hours? ✈️",
+  "seconds": 59.0,
+  "words": 149,
+  "voice": "af_heart (Kokoro natural mode, speed 1.03); last explainer short was am_michael",
+  "proven_by": "Zack D. Films: Why Airplane Bathrooms Have Ashtrays 🤔 (15,272,576 views, published 2026-12-23) https://www.youtube.com/watch?v=l6wc3_g3phc (content/reference_signals.json). Script, visuals and title are Zorbly's own. (Story bank used up; the first pick, the WW2 bat bomb, could not be proven: vidIQ had 0 credits and YouTube fetches were rate-limited.)",
+  "recipe": "Zack D. Films 15.3M 'Why X Have Y' paradox Short told as a one-liner story: paradox hook + twist in 3.7 s, the cause (1973), the human reason (people sneak one), a true absurd payoff (nearly 9 hours for an ashtray), OVERKILL/RIGHT comment buttons; title with a number (title.py 98)",
+  "retention_plan": "open loop at 0 s (why is this here?) closed at 37.6-41 s (the ashtray by the door is where a panicked smoker puts it out); a new picture or pop every ~1-1.5 s; grief low at 20-22.7 s; mid-point reward at 37.6-41 s (64-69%): X over the towels, stub-out clank + tick; second peak 'Nine hours. For an ashtray.' (54 s) after a music drop; last 0.55 s = the frame-0 door with the choice buttons",
+  "first_frame": "a plane toilet door filling the frame: a NO SMOKING sign right above a big steel ASH TRAY with its flap rattling, a pulsing red arrow at it, OCCUPIED latch; WHY IS THIS HERE? pill at full size",
+  "hook": "You can't smoke on a plane. But a missing ashtray can ground one.",
+  "hook_score": 42,
+  "title_score": 98,
+  "qc": "QC PASS (short, 59.0s) -16.0 LUFS, -3.1 dBTP, frozen 0.0%",
+  "loudness": "-16.0 LUFS integrated, -3.1 dBTP, -15.8..-16.1 per 10 s (measured, not heard)",
+  "review": "3 passes (made/20270101-plane-ashtray/review.md): picture fixes; story agent round 1 caught the era error (v1 implied smoking was banned in 1973) and 9 more, re-voiced v2; round 2 caught 'After it' ambiguity, missing 'US', title 'Ground a Plane' vs the plane flying to Halifax; re-voiced v3; qc stills fixed",
+  "studio_audit": "hook PASS, continuity PASS, high/low PASS, loop PASS (production.md)",
+  "storyboard": "none (unattended run)",
+  "engine": "canvas harness (made/20261231-crab-molt helpers + new ashtray/door/passenger/jet/turboprop rigs)"
  }
 ]

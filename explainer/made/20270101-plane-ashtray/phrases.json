@@ -1,0 +1,745 @@
+[
+ {
+  "s": 0.25,
+  "e": 1.64,
+  "text": "You can't smoke on a plane.",
+  "words": [
+   [
+    "you",
+    0.25
+   ],
+   [
+    "cant",
+    0.46
+   ],
+   [
+    "smoke",
+    0.74
+   ],
+   [
+    "on",
+    1.08
+   ],
+   [
+    "a",
+    1.22
+   ],
+   [
+    "plane",
+    1.29
+   ]
+  ]
+ },
+ {
+  "s": 1.8,
+  "e": 3.67,
+  "text": "But a missing ashtray can ground one.",
+  "words": [
+   [
+    "but",
+    1.8
+   ],
+   [
+    "a",
+    1.99
+   ],
+   [
+    "missing",
+    2.05
+   ],
+   [
+    "ashtray",
+    2.49
+   ],
+   [
+    "can",
+    2.93
+   ],
+   [
+    "ground",
+    3.11
+   ],
+   [
+    "one",
+    3.49
+   ]
+  ]
+ },
+ {
+  "s": 4.04,
+  "e": 7.13,
+  "text": "US safety rules still require them in plane toilets.",
+  "words": [
+   [
+    "us",
+    4.04
+   ],
+   [
+    "safety",
+    4.18
+   ],
+   [
+    "rules",
+    4.61
+   ],
+   [
+    "still",
+    4.97
+   ],
+   [
+    "require",
+    5.33
+   ],
+   [
+    "them",
+    5.84
+   ],
+   [
+    "in",
+    6.12
+   ],
+   [
+    "plane",
+    6.27
+   ],
+   [
+    "toilets",
+    6.63
+   ]
+  ]
+ },
+ {
+  "s": 8.01,
+  "e": 8.49,
+  "text": "Why?",
+  "words": [
+   [
+    "why",
+    8.01
+   ]
+  ]
+ },
+ {
+  "s": 8.97,
+  "e": 12.26,
+  "text": "In 1973, a Varig jet was landing near Paris,",
+  "words": [
+   [
+    "in",
+    8.97
+   ],
+   [
+    "1973",
+    9.16
+   ],
+   [
+    "a",
+    9.55
+   ],
+   [
+    "varig",
+    9.65
+   ],
+   [
+    "jet",
+    10.13
+   ],
+   [
+    "was",
+    10.42
+   ],
+   [
+    "landing",
+    10.71
+   ],
+   [
+    "near",
+    11.39
+   ],
+   [
+    "paris",
+    11.77
+   ]
+  ]
+ },
+ {
+  "s": 12.26,
+  "e": 15.25,
+  "text": "when smoke poured out of a rear toilet.",
+  "words": [
+   [
+    "when",
+    12.26
+   ],
+   [
+    "smoke",
+    12.64
+   ],
+   [
+    "poured",
+    13.13
+   ],
+   [
+    "out",
+    13.71
+   ],
+   [
+    "of",
+    14.0
+   ],
+   [
+    "a",
+    14.19
+   ],
+   [
+    "rear",
+    14.29
+   ],
+   [
+    "toilet",
+    14.67
+   ]
+  ]
+ },
+ {
+  "s": 15.68,
+  "e": 19.43,
+  "text": "Investigators think a lit cigarette had gone into the trash bin.",
+  "words": [
+   [
+    "investigators",
+    15.68
+   ],
+   [
+    "think",
+    16.6
+   ],
+   [
+    "a",
+    16.96
+   ],
+   [
+    "lit",
+    17.03
+   ],
+   [
+    "cigarette",
+    17.24
+   ],
+   [
+    "had",
+    17.88
+   ],
+   [
+    "gone",
+    18.09
+   ],
+   [
+    "into",
+    18.37
+   ],
+   [
+    "the",
+    18.65
+   ],
+   [
+    "trash",
+    18.86
+   ],
+   [
+    "bin",
+    19.22
+   ]
+  ]
+ },
+ {
+  "s": 20.1,
+  "e": 22.42,
+  "text": "A hundred and twenty-three people died.",
+  "words": [
+   [
+    "a",
+    20.1
+   ],
+   [
+    "hundred",
+    20.18
+   ],
+   [
+    "and",
+    20.68
+   ],
+   [
+    "twentythree",
+    20.9
+   ],
+   [
+    "people",
+    21.7
+   ],
+   [
+    "died",
+    22.13
+   ]
+  ]
+ },
+ {
+  "s": 22.67,
+  "e": 26.41,
+  "text": "Back then, smoking was allowed. After the crash, the rules changed.",
+  "words": [
+   [
+    "back",
+    22.67
+   ],
+   [
+    "then",
+    22.95
+   ],
+   [
+    "smoking",
+    23.23
+   ],
+   [
+    "was",
+    23.73
+   ],
+   [
+    "allowed",
+    23.94
+   ],
+   [
+    "after",
+    24.43
+   ],
+   [
+    "the",
+    24.79
+   ],
+   [
+    "crash",
+    25.0
+   ],
+   [
+    "the",
+    25.35
+   ],
+   [
+    "rules",
+    25.57
+   ],
+   [
+    "changed",
+    25.92
+   ]
+  ]
+ },
+ {
+  "s": 27.04,
+  "e": 29.64,
+  "text": "No cigarettes in the bins. Ashtrays instead.",
+  "words": [
+   [
+    "no",
+    27.04
+   ],
+   [
+    "cigarettes",
+    27.18
+   ],
+   [
+    "in",
+    27.91
+   ],
+   [
+    "the",
+    28.05
+   ],
+   [
+    "bins",
+    28.27
+   ],
+   [
+    "ashtrays",
+    28.56
+   ],
+   [
+    "instead",
+    29.14
+   ]
+  ]
+ },
+ {
+  "s": 29.77,
+  "e": 32.76,
+  "text": "Later, smoking was banned. Some people still sneak one.",
+  "words": [
+   [
+    "later",
+    29.77
+   ],
+   [
+    "smoking",
+    30.11
+   ],
+   [
+    "was",
+    30.58
+   ],
+   [
+    "banned",
+    30.79
+   ],
+   [
+    "some",
+    31.19
+   ],
+   [
+    "people",
+    31.47
+   ],
+   [
+    "still",
+    31.87
+   ],
+   [
+    "sneak",
+    32.21
+   ],
+   [
+    "one",
+    32.55
+   ]
+  ]
+ },
+ {
+  "s": 33.37,
+  "e": 35.14,
+  "text": "When the alarm beeps, they panic.",
+  "words": [
+   [
+    "when",
+    33.37
+   ],
+   [
+    "the",
+    33.64
+   ],
+   [
+    "alarm",
+    33.85
+   ],
+   [
+    "beeps",
+    34.19
+   ],
+   [
+    "they",
+    34.53
+   ],
+   [
+    "panic",
+    34.8
+   ]
+  ]
+ },
+ {
+  "s": 35.54,
+  "e": 36.83,
+  "text": "Where does the cigarette go?",
+  "words": [
+   [
+    "where",
+    35.54
+   ],
+   [
+    "does",
+    35.82
+   ],
+   [
+    "the",
+    36.04
+   ],
+   [
+    "cigarette",
+    36.21
+   ],
+   [
+    "go",
+    36.71
+   ]
+  ]
+ },
+ {
+  "s": 37.6,
+  "e": 38.95,
+  "text": "Not in the paper towels.",
+  "words": [
+   [
+    "not",
+    37.6
+   ],
+   [
+    "in",
+    37.81
+   ],
+   [
+    "the",
+    37.95
+   ],
+   [
+    "paper",
+    38.17
+   ],
+   [
+    "towels",
+    38.52
+   ]
+  ]
+ },
+ {
+  "s": 39.16,
+  "e": 41.01,
+  "text": "In the ashtray, right by the door.",
+  "words": [
+   [
+    "in",
+    39.16
+   ],
+   [
+    "the",
+    39.3
+   ],
+   [
+    "ashtray",
+    39.52
+   ],
+   [
+    "right",
+    40.01
+   ],
+   [
+    "by",
+    40.37
+   ],
+   [
+    "the",
+    40.51
+   ],
+   [
+    "door",
+    40.72
+   ]
+  ]
+ },
+ {
+  "s": 41.52,
+  "e": 43.17,
+  "text": "A missing one is a big deal.",
+  "words": [
+   [
+    "a",
+    41.52
+   ],
+   [
+    "missing",
+    41.6
+   ],
+   [
+    "one",
+    42.15
+   ],
+   [
+    "is",
+    42.38
+   ],
+   [
+    "a",
+    42.54
+   ],
+   [
+    "big",
+    42.62
+   ],
+   [
+    "deal",
+    42.85
+   ]
+  ]
+ },
+ {
+  "s": 43.61,
+  "e": 47.58,
+  "text": "In 2011, a Jazz Air flight in Canada was missing one.",
+  "words": [
+   [
+    "in",
+    43.61
+   ],
+   [
+    "2011",
+    43.8
+   ],
+   [
+    "a",
+    44.19
+   ],
+   [
+    "jazz",
+    44.28
+   ],
+   [
+    "air",
+    44.67
+   ],
+   [
+    "flight",
+    44.96
+   ],
+   [
+    "in",
+    45.54
+   ],
+   [
+    "canada",
+    45.74
+   ],
+   [
+    "was",
+    46.32
+   ],
+   [
+    "missing",
+    46.61
+   ],
+   [
+    "one",
+    47.29
+   ]
+  ]
+ },
+ {
+  "s": 48.23,
+  "e": 50.42,
+  "text": "Passengers waited nearly nine hours.",
+  "words": [
+   [
+    "passengers",
+    48.23
+   ],
+   [
+    "waited",
+    48.94
+   ],
+   [
+    "nearly",
+    49.36
+   ],
+   [
+    "nine",
+    49.79
+   ],
+   [
+    "hours",
+    50.07
+   ]
+  ]
+ },
+ {
+  "s": 50.66,
+  "e": 53.02,
+  "text": "The empty plane flew to Halifax for a new one.",
+  "words": [
+   [
+    "the",
+    50.66
+   ],
+   [
+    "empty",
+    50.86
+   ],
+   [
+    "plane",
+    51.18
+   ],
+   [
+    "flew",
+    51.51
+   ],
+   [
+    "to",
+    51.78
+   ],
+   [
+    "halifax",
+    51.91
+   ],
+   [
+    "for",
+    52.37
+   ],
+   [
+    "a",
+    52.56
+   ],
+   [
+    "new",
+    52.63
+   ],
+   [
+    "one",
+    52.83
+   ]
+  ]
+ },
+ {
+  "s": 53.85,
+  "e": 55.6,
+  "text": "Nine hours. For an ashtray.",
+  "words": [
+   [
+    "nine",
+    53.85
+   ],
+   [
+    "hours",
+    54.19
+   ],
+   [
+    "for",
+    54.6
+   ],
+   [
+    "an",
+    54.85
+   ],
+   [
+    "ashtray",
+    55.02
+   ]
+  ]
+ },
+ {
+  "s": 56.49,
+  "e": 58.34,
+  "text": "Overkill? Or exactly right?",
+  "words": [
+   [
+    "overkill",
+    56.49
+   ],
+   [
+    "or",
+    57.16
+   ],
+   [
+    "exactly",
+    57.33
+   ],
+   [
+    "right",
+    57.92
+   ]
+  ]
+ }
+]

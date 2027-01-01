@@ -1,0 +1,42 @@
+{
+ "kind": "short",
+ "title": "How Did 1 Ashtray Delay a Flight 9 Hours? ✈️",
+ "description": "Why do plane bathrooms still have ashtrays when smoking is banned on planes? A 1973 fire, a rule written for people who smoke anyway, and a missing ashtray that kept passengers waiting nearly nine hours.\n\nFollow Zorbly for a new mystery every day.\n\nSources:\nhttps://money.cnn.com/2017/03/09/news/airplane-ashtrays/\nhttps://en.wikipedia.org/wiki/Varig_Flight_820\nhttps://fearoflanding.com/demystifying/why-do-aircraft-still-have-ashtrays-in-the-lavatory/\nhttps://uk.flightaware.com/squawks/view/1/1_year/new/8371/Missing_ashtray_grounds_Jazz_Air_flight\n\nAnimated in the Flat-Vector Science style.\n\n#shorts #aviation #history #didyouknow",
+ "hashtags": [
+  "#shorts",
+  "#aviation",
+  "#history",
+  "#didyouknow"
+ ],
+ "tags": [
+  "plane ashtray",
+  "airplane bathroom ashtray",
+  "why do planes have ashtrays",
+  "airplane lavatory",
+  "smoking on planes",
+  "aviation facts",
+  "flight delay",
+  "varig 820",
+  "jazz air",
+  "airplane rules",
+  "travel facts",
+  "history shorts",
+  "zorbly"
+ ],
+ "pinned_comment": "Nearly 9 hours for one ashtray: overkill, or exactly right? ✈️",
+ "thumbnail_text": "WHY IS THIS HERE?",
+ "style": "Flat-Vector Science",
+ "topic": "Why plane bathrooms still have ashtrays (14 CFR 25.853(g) requires lavatory ashtrays even though smoking is banned, US domestic ban 1990, so a secret smoker has a safe place to put a cigarette out instead of the trash (CNN Money 2017); Varig 820, 11 July 1973, Boeing 707 near Paris Orly, fire from a rear lavatory probably started by a cigarette in the waste bin, 123 of 134 died, FAA AD 74-08-09 (Wikipedia); Feb 2011 Jazz Air Fredericton-Toronto flight held ~9 h for a missing ashtray, empty plane flown to Halifax for a new one (fearoflanding.com, FlightAware squawk))",
+ "script": "You can't smoke on a plane. But a missing ashtray can ground one. US safety rules still require them in plane toilets. Why? In 1973, a Varig jet was landing near Paris, when smoke poured out of a rear toilet. Investigators think a lit cigarette had gone into the trash bin. A hundred and twenty-three people died. Back then, smoking was allowed. After the crash, the rules changed. No cigarettes in the bins. Ashtrays instead. Later, smoking was banned. Some people still sneak one. When the alarm beeps, they panic. Where does the cigarette go? Not in the paper towels. In the ashtray, right by the door. A missing one is a big deal. In 2011, a Jazz Air flight in Canada was missing one. Passengers waited nearly nine hours. The empty plane flew to Halifax for a new one. Nine hours. For an ashtray. Overkill? Or exactly right?",
+ "key_facts": [
+  "14 CFR 25.853(g): lavatories need self-contained removable ashtrays on or near the door whether or not smoking is allowed; US domestic flights smoke-free since 1990; a safe place to put a lit cigarette out (CNN Money 2017)",
+  "Varig Flight 820, 11 July 1973, Boeing 707 near Paris Orly: fire from a rear lavatory, a lit cigarette thrown in the waste bin may have started it; 123 of 134 died; FAA AD 74-08-09 required placards, no cigarettes in waste bins and ashtrays (Wikipedia)",
+  "Smoking was still allowed on planes in 1973; after Varig 820 the FAA banned cigarettes in lavatory bins and required ashtrays (AD 74-08-09); US domestic flights went smoke-free in 1990 and the ashtray rule stayed (Wikipedia, CNN Money)",
+  "Feb 2011: a Jazz Air Fredericton-Toronto flight was delayed about nine hours (2:50 pm -> 11:45 pm) over a missing ashtray receptacle; the empty plane flew to Halifax for a replacement and back (fearoflanding.com; FlightAware squawk)"
+ ],
+ "category": "27",
+ "voice": "af_heart",
+ "proven_by": "Zack D. Films: Why Airplane Bathrooms Have Ashtrays 🤔 (15,272,576 views, published 2026-12-23) https://www.youtube.com/watch?v=l6wc3_g3phc (content/reference_signals.json)",
+ "recipe": "Zack D. Films 15.3M-view 'Why X Have Y' paradox Short, told as a one-liner story: paradox hook in 3 s, a cause (1973), a human reason, and a true absurd twist (9 hours) with a two-choice comment question; title carries a number (title.py 98)",
+ "engine": "canvas harness (made/20261231-crab-molt helpers + new ashtray/door/passenger/jet/turboprop rigs)"
+}
