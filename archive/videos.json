@@ -38349,12 +38349,12 @@
   "pinned_comment": "Be honest: what does YOUR pet do the second you start working? 🐈💻 👇",
   "platforms": {
    "Facebook": {
-    "link": null,
-    "status": "waits until public on YouTube"
+    "link": "https://www.facebook.com/reel/1873230423717830",
+    "status": "published"
    },
    "Instagram": {
-    "link": null,
-    "status": "waits until public on YouTube"
+    "link": "https://www.instagram.com/reel/DhqwpHNhsY1/",
+    "status": "published"
    },
    "TikTok": {
     "link": null,
@@ -38395,7 +38395,7 @@
   "thumbnail_text": "0 WORK DONE",
   "title": "my cat vs my keyboard: 0 work done 💻",
   "trend_source": "",
-  "updated": "2026-12-27T01:45:27.757015+00:00",
+  "updated": "2027-01-01T21:24:23.540105+00:00",
   "uploaded_at": "2026-12-27T01:45:27.757034+00:00",
   "virality_score": null,
   "voice": "Kokoro",
@@ -41142,5 +41142,69 @@
   "uploaded_at": "",
   "virality_score": null,
   "voice": "af_heart"
+ },
+ "2027-01-01-105": {
+  "angle": "Stickman Wordless Comedy",
+  "approved_by": "",
+  "category": "23",
+  "credits": [
+   "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
+  ],
+  "date": "2027-01-01",
+  "description": "When the automatic sink sensor won't see your hands: he waves, dances, gets a face full of soap, gets blasted into the hand dryer... and then a fly gets perfect water in one second.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Sneaky Snitch\" and \"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: rubberduck, Kenney, OwlishMedia, bart, EZduzziteh (CC0).\n\n#shorts #stickman #relatable #funny\n\nFollow Zorbly AI for a new Short every day.\n\n#shorts #stickman #relatable #funny\n\n— Credits & disclosure —\nOriginal script written with AI assistance, checked by an automated safety review.\nThis video contains AI-generated or AI-assisted content.\nAnimation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech.\nNo other creators' videos were reused; stock footage and images are used under the licenses credited above.",
+  "file": {
+   "name": "2027-01-01-105.mp4",
+   "tag": "videos-2027-01-01",
+   "type": "release"
+  },
+  "format": "animated",
+  "hashtags": [
+   "#shorts",
+   "#stickman",
+   "#relatable",
+   "#funny"
+  ],
+  "hook_text": "",
+  "id": "2027-01-01-105",
+  "idea_title": "me vs the automatic sink: a sensor tap with one eye ignores Zed's waving, gushes only when he pulls away (it becomes a dance), the soap dispenser splats foam in his face, a staring contest ends in a fire-hose jet that blasts him into the hand dryer (face ripples, frizz poof), a FLY gets gentle sparkly water instantly; he catches the fly and uses it as a key card (heart eye, water!), but the dryer ignores him; he wipes his hands on his shorts, walks out, both machines turn on behind him and off when he whips round; he storms back = frame 0 (wordless physical comedy)",
+  "key_facts": [
+   "Original wordless stickman comedy; no narration, no captions."
+  ],
+  "pinned_comment": "Be honest: how many times have you waved at a sink that just ignored you? 🚰👋👇",
+  "platforms": {},
+  "primary_keyword": "",
+  "redos": 0,
+  "scheduled_for": "",
+  "script": "(wordless) badge: me vs the automatic sink",
+  "status": "awaiting_approval",
+  "subtitles_srt": null,
+  "tags": [
+   "automatic sink",
+   "sensor faucet",
+   "motion sensor tap",
+   "automatic faucet not working",
+   "public bathroom",
+   "hand dryer",
+   "soap dispenser",
+   "stickman animation",
+   "stickman comedy",
+   "funny animation",
+   "relatable animation",
+   "wordless animation",
+   "cartoon comedy",
+   "zorbly"
+  ],
+  "thumb": {
+   "name": "2027-01-01-105-thumb.jpg",
+   "tag": "videos-2027-01-01",
+   "type": "release"
+  },
+  "thumbnail_text": "IGNORED",
+  "title": "me vs the automatic sink: 0 water 🚰",
+  "trend_source": "",
+  "updated": "2027-01-01T21:20:58.929071+00:00",
+  "uploaded_at": "",
+  "virality_score": null,
+  "voice": "Kokoro"
  }
 }

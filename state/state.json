@@ -978,7 +978,7 @@
       "source": "claude",
       "branch": "drop/20261226-stickman-cat-keyboard",
       "redos": 0,
-      "updated": "2026-12-27T01:45:27.757015+00:00",
+      "updated": "2027-01-01T21:24:23.540105+00:00",
       "credits": [
         "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
       ],
@@ -1002,12 +1002,12 @@
           "private"
         ],
         "Instagram": [
-          null,
-          "waits until public on YouTube"
+          "https://www.instagram.com/reel/DhqwpHNhsY1/",
+          "published"
         ],
         "Facebook": [
-          null,
-          "waits until public on YouTube"
+          "https://www.facebook.com/reel/1873230423717830",
+          "published"
         ],
         "TikTok": [
           null,
@@ -1015,7 +1015,12 @@
         ]
       },
       "uploaded_at": "2026-12-27T01:45:27.757034+00:00",
-      "slot": "2026-12-30T17:15:00+00:00"
+      "slot": "2026-12-30T17:15:00+00:00",
+      "crosspost_tries": {
+        "Instagram": 2,
+        "Facebook": 1
+      },
+      "crosspost_done": "2027-01-01T21:24:23.540085+00:00"
     },
     "2026-12-27-101": {
       "topic": {
@@ -3673,6 +3678,72 @@
       },
       "srt": "1\n00:00:00,250 --> 00:00:01,640\nYou can't smoke on a plane.\n\n2\n00:00:01,800 --> 00:00:03,670\nBut a missing ashtray can ground one.\n\n3\n00:00:04,040 --> 00:00:07,130\nUS safety rules still require them in plane toilets.\n\n4\n00:00:08,010 --> 00:00:08,490\nWhy?\n\n5\n00:00:08,970 --> 00:00:12,260\nIn 1973, a Varig jet was landing near Paris,\n\n6\n00:00:12,260 --> 00:00:15,250\nwhen smoke poured out of a rear toilet.\n\n7\n00:00:15,680 --> 00:00:19,430\nInvestigators think a lit cigarette had gone into the trash bin.\n\n8\n00:00:20,100 --> 00:00:22,420\nA hundred and twenty-three people died.\n\n9\n00:00:22,670 --> 00:00:26,410\nBack then, smoking was allowed. After the crash, the rules changed.\n\n10\n00:00:27,040 --> 00:00:29,640\nNo cigarettes in the bins. Ashtrays instead.\n\n11\n00:00:29,770 --> 00:00:32,760\nLater, smoking was banned. Some people still sneak one.\n\n12\n00:00:33,370 --> 00:00:35,140\nWhen the alarm beeps, they panic.\n\n13\n00:00:35,540 --> 00:00:36,830\nWhere does the cigarette go?\n\n14\n00:00:37,600 --> 00:00:38,950\nNot in the paper towels.\n\n15\n00:00:39,160 --> 00:00:41,010\nIn the ashtray, right by the door.\n\n16\n00:00:41,520 --> 00:00:43,170\nA missing one is a big deal.\n\n17\n00:00:43,610 --> 00:00:47,580\nIn 2011, a Jazz Air flight in Canada was missing one.\n\n18\n00:00:48,230 --> 00:00:50,420\nPassengers waited nearly nine hours.\n\n19\n00:00:50,660 --> 00:00:53,020\nThe empty plane flew to Halifax for a new one.\n\n20\n00:00:53,850 --> 00:00:55,600\nNine hours. For an ashtray.\n\n21\n00:00:56,490 --> 00:00:58,340\nOverkill? Or exactly right?\n\n",
       "tg_msg": 1882
+    },
+    "2027-01-01-105": {
+      "topic": {
+        "title": "me vs the automatic sink: a sensor tap with one eye ignores Zed's waving, gushes only when he pulls away (it becomes a dance), the soap dispenser splats foam in his face, a staring contest ends in a fire-hose jet that blasts him into the hand dryer (face ripples, frizz poof), a FLY gets gentle sparkly water instantly; he catches the fly and uses it as a key card (heart eye, water!), but the dryer ignores him; he wipes his hands on his shorts, walks out, both machines turn on behind him and off when he whips round; he storms back = frame 0 (wordless physical comedy)",
+        "format": "animated",
+        "angle": "Stickman Wordless Comedy"
+      },
+      "package": {
+        "title": "me vs the automatic sink: 0 water \ud83d\udeb0",
+        "description": "When the automatic sink sensor won't see your hands: he waves, dances, gets a face full of soap, gets blasted into the hand dryer... and then a fly gets perfect water in one second.\n\nFollow Zorbly for a new one every day.\n\nMusic: \"Sneaky Snitch\" and \"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: rubberduck, Kenney, OwlishMedia, bart, EZduzziteh (CC0).\n\n#shorts #stickman #relatable #funny\n\nFollow Zorbly AI for a new Short every day.",
+        "hashtags": [
+          "#shorts",
+          "#stickman",
+          "#relatable",
+          "#funny"
+        ],
+        "tags": [
+          "automatic sink",
+          "sensor faucet",
+          "motion sensor tap",
+          "automatic faucet not working",
+          "public bathroom",
+          "hand dryer",
+          "soap dispenser",
+          "stickman animation",
+          "stickman comedy",
+          "funny animation",
+          "relatable animation",
+          "wordless animation",
+          "cartoon comedy",
+          "zorbly"
+        ],
+        "category": "23",
+        "pinned_comment": "Be honest: how many times have you waved at a sink that just ignored you? \ud83d\udeb0\ud83d\udc4b\ud83d\udc47",
+        "thumbnail_text": "IGNORED",
+        "hook_text": "",
+        "primary_keyword": "",
+        "script": "(wordless) badge: me vs the automatic sink",
+        "key_facts": [
+          "Original wordless stickman comedy; no narration, no captions."
+        ],
+        "voice": "Kokoro",
+        "format": "animated",
+        "style": "Stickman Wordless Comedy"
+      },
+      "status": "awaiting_approval",
+      "by": "claude",
+      "source": "claude",
+      "branch": "drop/20270101-stickman-automatic-sink",
+      "redos": 0,
+      "updated": "2027-01-01T21:20:58.929071+00:00",
+      "credits": [
+        "Animation: code-drawn in Claude (Stickman Wordless Comedy style). Voice: Kokoro text-to-speech."
+      ],
+      "file": {
+        "type": "release",
+        "tag": "videos-2027-01-01",
+        "name": "2027-01-01-105.mp4"
+      },
+      "thumb": {
+        "type": "release",
+        "tag": "videos-2027-01-01",
+        "name": "2027-01-01-105-thumb.jpg"
+      },
+      "srt": null,
+      "tg_msg": 1887
     }
   },
   "history": [
@@ -4072,7 +4143,8 @@
     "drop/20261231-dizzy-spin": "2027-01-01-101",
     "drop/20270101-fog-beetle": "2027-01-01-102",
     "drop/20270101-mincemeat": "2027-01-01-103",
-    "drop/20270101-plane-ashtray": "2027-01-01-104"
+    "drop/20270101-plane-ashtray": "2027-01-01-104",
+    "drop/20270101-stickman-automatic-sink": "2027-01-01-105"
   },
   "refs_day": "2027-01-01",
   "carousel_day": "2026-12-25",
