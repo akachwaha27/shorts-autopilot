@@ -1,0 +1,1 @@
+cd /home/claude/xwork/20270101-mincemeat; ffmpeg -nostdin -y -loglevel error -f concat -safe 0 -i list.txt -c:v libx264 -preset veryfast -crf 23 -maxrate 1900k -bufsize 7600k -c:a aac -b:a 160k -movflags +faststart final.mp4 2> enc.log; echo done > enc.done

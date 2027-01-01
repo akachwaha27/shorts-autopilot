@@ -1,0 +1,1 @@
+cd $(dirname $0); { cat /home/claude/shorts-autopilot/explainer/stickman/zorbly_stick.js /home/claude/shorts-autopilot/explainer/stickman/film.js kit_a.js; echo "const US = {};"; cat med.js kit_z.js kit_m.js kit_e.js; [ -f kit_y.js ] && cat kit_y.js; } > kit.js; node --check kit.js && echo kit ok

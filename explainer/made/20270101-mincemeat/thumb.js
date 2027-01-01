@@ -1,0 +1,3 @@
+PH = __PH__; DURATION = 8;
+sc(0, (ctx) => bg(ctx, C.gold), { full: 1 });
+kitExport({ thumbnail: (ctx) => { bg(ctx, '#2E8FA3'); rays(ctx, 560, 560, 'rgba(255,255,255,0.18)', 22, 0.1, 1900); g(ctx, 560, 640, 1, (c) => { headshot(c, 'martin', 0, 0, 3.35, { noShadow: 1 }); txt(c, '?', 0, 95, 340, { f: F.slab, c: C.red }); }); big(ctx, 'HE NEVER', 1390, 210, 250, 1, { c: C.ink, plate: '#FFFDF6', max: 980, rot: -0.03 }); big(ctx, 'EXISTED', 1400, 470, 250, 1, { hl: 1, rot: -0.03, max: 940 }); briefS(ctx, 1480, 1040, 2.1, { rot: -0.05 }); stamp(ctx, 'FOR HITLER', 1480, 890, 1, { px: 88, rot: -0.1, col: C.red, fill: 'rgba(255,253,246,0.96)' }); } });

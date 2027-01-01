@@ -166,7 +166,7 @@
       else if (o.talk > 0.08) { const q = o.talk; ell(c, fx + (side ? 4 * d : 2 * d), 38, (side ? 11 : 17) - q * 2, 4 + q * 15, '#5a2430', 5); if (q > 0.45) ell(c, fx + (side ? 4 * d : 2 * d), 38 + q * 9, 8, 4, '#ef7f8f', 0); } else drawMouth(c, o.mouth || f.mouth || 'smirk', fx + (side ? 4 * d : 2 * d), 36, t, side);
       if (o.face2) o.face2(c, fx, d, R, side, sp);
       if (f.extras && f.extras.includes('tears')) for (const u of [-1, 1]) { if (side && u === -d) continue; const q = (t * 1.6 + (u > 0 ? 0.5 : 0)) % 1; ell(c, fx + u * sp + u * 6, 6 + q * 40, 5, 8, '#8fd0f4', 3); }
-      if (f.extras && f.extras.includes('vein')) { c.save(); c.translate(fx + 44 * d, -44); for (let k = 0; k < 4; k++) { c.rotate(Math.PI / 2); c.beginPath(); c.moveTo(4, 4); c.quadraticCurveTo(12, 4, 12, 14); stroke(c, 4, '#d8384a'); } c.restore(); }
+      if (f.extras && f.extras.includes('vein')) for (let k = -1; k <= 1; k++) { const a = -0.72 + k * 0.3; path(c, [[fx * 0.3 + Math.cos(a) * (R + 16) , Math.sin(a) * (R + 16)], [fx * 0.3 + Math.cos(a) * (R + 42), Math.sin(a) * (R + 42)]]); stroke(c, 8, '#d8384a'); } // anger = three straight dashes off the head (Jan 1 2027: the old 4-hook manga vein read as a swastika)
     }
     if (o.hat) o.hat(c, R, d, view, t);
     c.restore();

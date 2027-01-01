@@ -1,0 +1,11 @@
+# LOOK: Operation Mincemeat, Stickman B5 Character Explainer, "MOST SECRET file" version (our own canvas code after the stickman-video-director B5 grammar)
+- Warm buff paper #E9DFC8, NAVY ink line #152032, signal red #C7332B = emphasis only (stamps, key words, routes). Khaki = Major Martin; navy = Admiralty; RAF blue = Cholmondeley; sea teal #3E7C8C; Spain = white, terracotta, sand, hot sky; Berlin = field grey-green; brass yellow = lamp and life jacket. No gradients inside props, no glow, no neon.
+- Type: Alfa Slab One headlines (big(), sign(), stamp()), IBM Plex Mono = anything typed (letters, memos, cards, telegrams), Inter Tight labels, Caveat = handwriting. Few words.
+- Two layouts: (1) STAGE: picture in x 40..1340; the open manila FILE fills x 1384+ with live captions and WIN, the host (a Wren in navy, tricorne, auburn hair; WHO key 'dot'). (2) FULL frame: places, action, quiet, peaks (no host, no captions).
+- MAJOR MARTIN = a khaki uniform with an EMPTY DASHED HEAD ('martin' with cap, 'martinv' life jacket for the sea, martinSea()). He never has a face, except 'martinf' (Ronnie Reed's face) on the ID card. This is the film's big idea: a man who isn't there.
+- GLYNDWR MICHAEL ('glyn' cap, 'glynb' bare head, 'glyny' as a boy) is ALWAYS drawn alive, gentle, with his own face; never ill, never dead. After his death: his folded coat and cap, a closed steel door, a candle (hush()). In the last minute of ch7 his face appears where the dashed circle was.
+- THE SIX READERS: readers() cards + the six tick boxes at the top of the file (setRead).
+- THE EYELASH = lash(), huge macro, always the same curve.
+- Number 28, the trout and the hook: fishing = the running joke.
+- Hitler: plain brown tunic, no insignia, mostly from behind or small; never cool, never heroic. No swastikas: Germany = grey-green + a black/white plain flag-less room.
+- Never draw: a dead body, a face on the corpse, blood, autopsy, needles on a body, someone being shot or hit, the sea swallowing a living person; caricature; real logos; neon; pixel art; a gun pointed at anyone; anything hinting HOW Glyndwr died (no rats, no bottles, no food).
