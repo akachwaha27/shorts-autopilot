@@ -1,0 +1,16 @@
+# Sound spot list (synth foley from lib/sound.js + music_bed.py 'curious'; no library recordings this run)
+- 0.0 chair creak + fluid slosh bed under the hook; letters pop; 'ears' whoosh + blip; 'stop' soft thud
+- loops: whoosh into the ear; press + pop per loop (three/tiny/loops); slosh on 'filled'
+- hairs: whoosh dive; slosh; press + pop on seaweed
+- start: creak on 'start'; whooshes per turn; slosh on 'lags'; tape stretch on 'bends'
+- signal: buzz + rising tone (zap up the nerve); ding + impact on 'turning'
+- catchup: whooshes; slosh on 'catches'; jump boing + tock on 'straighten' (boosted +12 dB)
+- stop: fast whooshes, impact + low thud + creak + dust noise on 'stop'
+- doesnt: stamp (STOPPED), slosh, whoosh
+- tea: spoon clinks, slosh, tock + ring on 'stir'
+- other: slosh, tape on 'bend'; ghost: bubble pops, whooshes, stamp STILL
+- eyes: tick per flick; room: whoosh + riser; wobble: 4 presses (steps)
+- ballet: impact on 'how' (mid-point), sparkle, whooshes, steps, success on 'straight'
+- study: letter pops 2013, creak on 'spun', 29 pops, light-switch click + thud on 'dark'
+- rowers: rollers as bars drain; brain: blip on 'area', riser + press + success on 'smaller'
+- training: knob clicks on 'turn' (boosted +20 dB); end: presses + pops per chip, creak into the loop

@@ -6022,5 +6022,33 @@
   "title_score": 100,
   "drop": "drop/20261231-stickman-plastic-packaging",
   "credits_used": 0
+ },
+ {
+  "date": "2026-12-31",
+  "id": "20261231-dizzy-spin",
+  "kind": "short",
+  "sheet_id": null,
+  "style": "Claymation Set (evening den palette: sage-teal wall, honey wood, terracotta hoodie, blue swivel chair; coral inner-ear set with blue fluid; slate night, mauve stage, dark test room, blue-grey river; no neon)",
+  "style_sample": null,
+  "topic": "Why do you get dizzy when you spin? (semicircular canals: fluid lags, catches up, keeps swirling after you stop so the hairs bend the other way (Live Science); eyes flick, room turns; Imperial College 2013, Nigmatullina et al., Cerebral Cortex: 29 ballet dancers vs 20 rowers spun in a dark room, dancers' spinning feeling shorter and a cerebellum area smaller)",
+  "title": "Why Do You Get Dizzy When You Spin? 😵‍💫",
+  "seconds": 55.6,
+  "words": 150,
+  "voice": "af_bella (Kokoro natural mode); last explainer short was am_fenrir",
+  "proven_by": "CdeCiencia: ¿Por qué te mareas al girar? (7,242,058 views, Short, Dec 2025) https://www.youtube.com/shorts/uqdUOwJDwFM (vidIQ viewCount search). Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly winner shape: 'Why do you...?' body question with 'you' (title.py 94, 39 chars); hook = the question + the strange answer in 3 s (hookscore 55); tea-swirl metaphor; ballet-dancer twist as the mid-point (64%); number-chip comment question looping to the hook",
+  "retention_plan": "open loop at 0 s (why dizzy + ear cutaway still swirling) closed at 21-31 s (fluid keeps swirling, hairs bend back); a new picture every ~1-1.5 s; STOP hit at 21.3 s; mid-point reward at 35.3 s (64%): impact + ballet twist; study + brain reveal 38-50 s; finish = 5? 10? 20+? chips from 'How many'; last 0.6 s = hook composition for the loop",
+  "first_frame": "a clay kid in a terracotta hoodie on a blue swivel chair, eyes rolling, mouth open, spin lines over his head, with a round clay cutaway of his inner-ear loop (blue fluid still swirling, hair tuft bent) beside his ear; THE ROOM / ISN'T MOVING at full size",
+  "hook": "Why do you get dizzy? Your ears keep spinning after you stop.",
+  "hook_score": 55,
+  "title_score": 94,
+  "qc": "QC PASS (short, 55.6s) -15.9 LUFS, -3.2 dBTP, frozen 0.0%",
+  "loudness": "-15.9 LUFS integrated, -3.2 dBTP (measured, not heard)",
+  "review": "3 passes (made/20261231-dizzy-spin/review.md): picture (8 fixes), fresh-eyes story agent (10 notes, 9 fixed: brain size shown as dancers vs rowers, bars retitled to duration, arrows beside the hairs, right-angle loops), final file frames + sound measurement (2 quiet FX boosted)",
+  "studio_audit": "hook YES, continuity YES, high/low YES, loop YES (production.md)",
+  "render": "30 fps (clay animation on twos; the clay look renders ~0.8 fps, 60 fps would take ~90 min)",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20261231-dizzy-spin",
+  "lesson": "size difference between two groups shown as a fixed smaller shape inside a labelled dashed outline, never as a shrink animation"
  }
 ]

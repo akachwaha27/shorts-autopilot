@@ -1,0 +1,728 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.42,
+  "text": "Why do you get dizzy? Your ears keep spinning after you stop.",
+  "words": [
+   [
+    "why",
+    0.25
+   ],
+   [
+    "do",
+    0.45
+   ],
+   [
+    "you",
+    0.58
+   ],
+   [
+    "get",
+    0.78
+   ],
+   [
+    "dizzy",
+    0.98
+   ],
+   [
+    "your",
+    1.31
+   ],
+   [
+    "ears",
+    1.57
+   ],
+   [
+    "keep",
+    1.84
+   ],
+   [
+    "spinning",
+    2.1
+   ],
+   [
+    "after",
+    2.63
+   ],
+   [
+    "you",
+    2.96
+   ],
+   [
+    "stop",
+    3.16
+   ]
+  ]
+ },
+ {
+  "s": 3.76,
+  "e": 6.82,
+  "text": "Deep in each ear are three tiny loops, filled with fluid.",
+  "words": [
+   [
+    "deep",
+    3.76
+   ],
+   [
+    "in",
+    4.04
+   ],
+   [
+    "each",
+    4.17
+   ],
+   [
+    "ear",
+    4.44
+   ],
+   [
+    "are",
+    4.65
+   ],
+   [
+    "three",
+    4.85
+   ],
+   [
+    "tiny",
+    5.19
+   ],
+   [
+    "loops",
+    5.46
+   ],
+   [
+    "filled",
+    5.8
+   ],
+   [
+    "with",
+    6.21
+   ],
+   [
+    "fluid",
+    6.48
+   ]
+  ]
+ },
+ {
+  "s": 7.07,
+  "e": 9.9,
+  "text": "Inside, tiny hairs sway in it, like seaweed.",
+  "words": [
+   [
+    "inside",
+    7.07
+   ],
+   [
+    "tiny",
+    7.57
+   ],
+   [
+    "hairs",
+    7.9
+   ],
+   [
+    "sway",
+    8.32
+   ],
+   [
+    "in",
+    8.65
+   ],
+   [
+    "it",
+    8.82
+   ],
+   [
+    "like",
+    8.99
+   ],
+   [
+    "seaweed",
+    9.32
+   ]
+  ]
+ },
+ {
+  "s": 10.35,
+  "e": 14.17,
+  "text": "Start spinning, and the fluid lags behind, and bends the hairs.",
+  "words": [
+   [
+    "start",
+    10.35
+   ],
+   [
+    "spinning",
+    10.73
+   ],
+   [
+    "and",
+    11.34
+   ],
+   [
+    "the",
+    11.57
+   ],
+   [
+    "fluid",
+    11.8
+   ],
+   [
+    "lags",
+    12.18
+   ],
+   [
+    "behind",
+    12.49
+   ],
+   [
+    "and",
+    12.95
+   ],
+   [
+    "bends",
+    13.18
+   ],
+   [
+    "the",
+    13.56
+   ],
+   [
+    "hairs",
+    13.79
+   ]
+  ]
+ },
+ {
+  "s": 14.51,
+  "e": 16.26,
+  "text": "That's the signal: you're turning.",
+  "words": [
+   [
+    "thats",
+    14.51
+   ],
+   [
+    "the",
+    14.84
+   ],
+   [
+    "signal",
+    15.05
+   ],
+   [
+    "youre",
+    15.45
+   ],
+   [
+    "turning",
+    15.79
+   ]
+  ]
+ },
+ {
+  "s": 16.76,
+  "e": 19.93,
+  "text": "Keep spinning, and the fluid catches up. The hairs straighten.",
+  "words": [
+   [
+    "keep",
+    16.76
+   ],
+   [
+    "spinning",
+    17.02
+   ],
+   [
+    "and",
+    17.52
+   ],
+   [
+    "the",
+    17.71
+   ],
+   [
+    "fluid",
+    17.9
+   ],
+   [
+    "catches",
+    18.22
+   ],
+   [
+    "up",
+    18.66
+   ],
+   [
+    "the",
+    18.79
+   ],
+   [
+    "hairs",
+    18.98
+   ],
+   [
+    "straighten",
+    19.3
+   ]
+  ]
+ },
+ {
+  "s": 20.81,
+  "e": 21.66,
+  "text": "Then you stop.",
+  "words": [
+   [
+    "then",
+    20.81
+   ],
+   [
+    "you",
+    21.12
+   ],
+   [
+    "stop",
+    21.35
+   ]
+  ]
+ },
+ {
+  "s": 22.27,
+  "e": 23.55,
+  "text": "But the fluid doesn't.",
+  "words": [
+   [
+    "but",
+    22.27
+   ],
+   [
+    "the",
+    22.5
+   ],
+   [
+    "fluid",
+    22.72
+   ],
+   [
+    "doesnt",
+    23.1
+   ]
+  ]
+ },
+ {
+  "s": 23.81,
+  "e": 26.2,
+  "text": "It keeps swirling, like tea after you stir it.",
+  "words": [
+   [
+    "it",
+    23.81
+   ],
+   [
+    "keeps",
+    23.94
+   ],
+   [
+    "swirling",
+    24.27
+   ],
+   [
+    "like",
+    24.8
+   ],
+   [
+    "tea",
+    25.07
+   ],
+   [
+    "after",
+    25.27
+   ],
+   [
+    "you",
+    25.6
+   ],
+   [
+    "stir",
+    25.8
+   ],
+   [
+    "it",
+    26.06
+   ]
+  ]
+ },
+ {
+  "s": 26.77,
+  "e": 28.45,
+  "text": "Now the hairs bend the other way.",
+  "words": [
+   [
+    "now",
+    26.77
+   ],
+   [
+    "the",
+    26.96
+   ],
+   [
+    "hairs",
+    27.16
+   ],
+   [
+    "bend",
+    27.48
+   ],
+   [
+    "the",
+    27.74
+   ],
+   [
+    "other",
+    27.93
+   ],
+   [
+    "way",
+    28.26
+   ]
+  ]
+ },
+ {
+  "s": 28.91,
+  "e": 31.17,
+  "text": "Your brain feels a spin that isn't happening.",
+  "words": [
+   [
+    "your",
+    28.91
+   ],
+   [
+    "brain",
+    29.16
+   ],
+   [
+    "feels",
+    29.48
+   ],
+   [
+    "a",
+    29.79
+   ],
+   [
+    "spin",
+    29.85
+   ],
+   [
+    "that",
+    30.1
+   ],
+   [
+    "isnt",
+    30.35
+   ],
+   [
+    "happening",
+    30.6
+   ]
+  ]
+ },
+ {
+  "s": 31.55,
+  "e": 34.53,
+  "text": "Your eyes flick sideways. The room turns. You wobble.",
+  "words": [
+   [
+    "your",
+    31.55
+   ],
+   [
+    "eyes",
+    31.83
+   ],
+   [
+    "flick",
+    32.11
+   ],
+   [
+    "sideways",
+    32.47
+   ],
+   [
+    "the",
+    33.04
+   ],
+   [
+    "room",
+    33.25
+   ],
+   [
+    "turns",
+    33.54
+   ],
+   [
+    "you",
+    33.89
+   ],
+   [
+    "wobble",
+    34.11
+   ]
+  ]
+ },
+ {
+  "s": 35.33,
+  "e": 37.86,
+  "text": "So how do ballet dancers spin and walk straight?",
+  "words": [
+   [
+    "so",
+    35.33
+   ],
+   [
+    "how",
+    35.46
+   ],
+   [
+    "do",
+    35.65
+   ],
+   [
+    "ballet",
+    35.78
+   ],
+   [
+    "dancers",
+    36.17
+   ],
+   [
+    "spin",
+    36.63
+   ],
+   [
+    "and",
+    36.89
+   ],
+   [
+    "walk",
+    37.08
+   ],
+   [
+    "straight",
+    37.34
+   ]
+  ]
+ },
+ {
+  "s": 38.42,
+  "e": 43.38,
+  "text": "In 2013, scientists spun 29 ballet dancers in the dark.",
+  "words": [
+   [
+    "in",
+    38.42
+   ],
+   [
+    "2013",
+    38.64
+   ],
+   [
+    "scientists",
+    39.09
+   ],
+   [
+    "spun",
+    40.22
+   ],
+   [
+    "29",
+    40.67
+   ],
+   [
+    "ballet",
+    40.9
+   ],
+   [
+    "dancers",
+    41.57
+   ],
+   [
+    "in",
+    42.36
+   ],
+   [
+    "the",
+    42.59
+   ],
+   [
+    "dark",
+    42.93
+   ]
+  ]
+ },
+ {
+  "s": 43.68,
+  "e": 46.5,
+  "text": "Their dizzy feeling faded faster than rowers' did.",
+  "words": [
+   [
+    "their",
+    43.68
+   ],
+   [
+    "dizzy",
+    44.02
+   ],
+   [
+    "feeling",
+    44.36
+   ],
+   [
+    "faded",
+    44.85
+   ],
+   [
+    "faster",
+    45.19
+   ],
+   [
+    "than",
+    45.6
+   ],
+   [
+    "rowers",
+    45.88
+   ],
+   [
+    "did",
+    46.29
+   ]
+  ]
+ },
+ {
+  "s": 46.65,
+  "e": 49.82,
+  "text": "And a brain area handling the spin signal was smaller.",
+  "words": [
+   [
+    "and",
+    46.65
+   ],
+   [
+    "a",
+    46.86
+   ],
+   [
+    "brain",
+    46.94
+   ],
+   [
+    "area",
+    47.3
+   ],
+   [
+    "handling",
+    47.59
+   ],
+   [
+    "the",
+    48.16
+   ],
+   [
+    "spin",
+    48.38
+   ],
+   [
+    "signal",
+    48.67
+   ],
+   [
+    "was",
+    49.1
+   ],
+   [
+    "smaller",
+    49.32
+   ]
+  ]
+ },
+ {
+  "s": 50.07,
+  "e": 51.68,
+  "text": "Training seems to turn it down.",
+  "words": [
+   [
+    "training",
+    50.07
+   ],
+   [
+    "seems",
+    50.58
+   ],
+   [
+    "to",
+    50.91
+   ],
+   [
+    "turn",
+    51.03
+   ],
+   [
+    "it",
+    51.29
+   ],
+   [
+    "down",
+    51.42
+   ]
+  ]
+ },
+ {
+  "s": 52.06,
+  "e": 54.55,
+  "text": "How many spins can you do before the room moves?",
+  "words": [
+   [
+    "how",
+    52.06
+   ],
+   [
+    "many",
+    52.26
+   ],
+   [
+    "spins",
+    52.52
+   ],
+   [
+    "can",
+    52.85
+   ],
+   [
+    "you",
+    53.04
+   ],
+   [
+    "do",
+    53.24
+   ],
+   [
+    "before",
+    53.37
+   ],
+   [
+    "the",
+    53.76
+   ],
+   [
+    "room",
+    53.96
+   ],
+   [
+    "moves",
+    54.22
+   ]
+  ]
+ }
+]

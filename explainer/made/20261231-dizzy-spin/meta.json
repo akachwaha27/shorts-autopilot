@@ -1,0 +1,44 @@
+{
+ "kind": "short",
+ "title": "Why Do You Get Dizzy When You Spin? 😵‍💫",
+ "description": "Why you get dizzy when you spin: the fluid in your inner ear keeps swirling after you stop, and ballet dancers' brains learn to turn it down.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #science #humanbody #dizzy\n\nSources: https://www.livescience.com/33828-spinning-dizzy.html | https://www.imperial.ac.uk/news/130786/ballet-dancers-brains-adapt-stop-them/ | https://www.popsci.com/scitech/article/2002-04/why-does-room-seem-keep-rotating-after-ive-stopped-spinning-circles\nMusic: Zorbly's own generated bed. Sound effects: synthesized.\nAnimated in the Claymation Set style.",
+ "hashtags": [
+  "#shorts",
+  "#science",
+  "#humanbody",
+  "#dizzy"
+ ],
+ "tags": [
+  "why do you get dizzy",
+  "dizzy when you spin",
+  "inner ear",
+  "semicircular canals",
+  "vestibular system",
+  "ballet dancers dizzy",
+  "why does the room spin",
+  "human body facts",
+  "science shorts",
+  "claymation",
+  "balance",
+  "spinning",
+  "zorbly"
+ ],
+ "pinned_comment": "How many spins before YOUR room starts moving? Drop your number 👇😵‍💫",
+ "thumbnail_text": "THE ROOM ISN'T MOVING",
+ "style": "Claymation Set",
+ "engine": "canvas harness + Claymation Set clay engine (from made/20261226-eiffel-sold)",
+ "topic": "Why do you get dizzy when you spin? (semicircular canals: fluid lags, catches up, keeps swirling after you stop so the hairs bend the other way (Live Science); eyes flick, room turns; Imperial College 2013, Nigmatullina et al., Cerebral Cortex: 29 ballet dancers vs 20 rowers spun in a dark room, dancers' spinning feeling shorter and a cerebellum area smaller)",
+ "script": "Why do you get dizzy? Your ears keep spinning after you stop.\nDeep in each ear are three tiny loops, filled with fluid.\nInside, tiny hairs sway in it, like seaweed.\nStart spinning, and the fluid lags behind, and bends the hairs.\nThat's the signal: you're turning.\nKeep spinning, and the fluid catches up. The hairs straighten.\nThen you stop.\nBut the fluid doesn't.\nIt keeps swirling, like tea after you stir it.\nNow the hairs bend the other way.\nYour brain feels a spin that isn't happening.\nYour eyes flick sideways. The room turns. You wobble.\nSo how do ballet dancers spin and walk straight?\nIn 2013, scientists spun 29 ballet dancers in the dark.\nTheir dizzy feeling faded faster than rowers' did.\nAnd a brain area handling the spin signal was smaller.\nTraining seems to turn it down.\nHow many spins can you do before the room moves?",
+ "key_facts": [
+  "three semicircular canals at right angles, filled with fluid",
+  "hair cells in a jelly cupula bend with the fluid",
+  "fluid lags when you start, catches up, keeps moving when you stop",
+  "2013 Imperial College: 29 ballet dancers vs 20 rowers, spun in a chair in a dark room",
+  "dancers' perceived spinning and eye reflexes were shorter",
+  "a cerebellum area processing vestibular input was smaller in dancers"
+ ],
+ "category": "27",
+ "proven_by": "CdeCiencia: ¿Por qué te mareas al girar? (7,242,058 views, Short, Dec 2025) https://www.youtube.com/shorts/uqdUOwJDwFM (vidIQ viewCount search). Script, visuals and title are Zorbly's own.",
+ "recipe": "Zorbly winner shape: 'Why do you...?' body question with 'you' (title.py 94, 39 chars); hook = the question + the strange answer in 3 s (hookscore 55); tea-swirl metaphor; ballet-dancer twist as the mid-point (64%); number-chip comment question looping to the hook",
+ "voice": "af_bella"
+}
