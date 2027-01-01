@@ -1,0 +1,728 @@
+[
+ {
+  "s": 0.25,
+  "e": 3.65,
+  "text": "You'd never guess how this beetle drinks. It does a headstand.",
+  "words": [
+   [
+    "youd",
+    0.25
+   ],
+   [
+    "never",
+    0.53
+   ],
+   [
+    "guess",
+    0.88
+   ],
+   [
+    "how",
+    1.22
+   ],
+   [
+    "this",
+    1.43
+   ],
+   [
+    "beetle",
+    1.71
+   ],
+   [
+    "drinks",
+    2.13
+   ],
+   [
+    "it",
+    2.54
+   ],
+   [
+    "does",
+    2.68
+   ],
+   [
+    "a",
+    2.96
+   ],
+   [
+    "headstand",
+    3.03
+   ]
+  ]
+ },
+ {
+  "s": 4.2,
+  "e": 6.67,
+  "text": "In a desert. Where it almost never rains.",
+  "words": [
+   [
+    "in",
+    4.2
+   ],
+   [
+    "a",
+    4.35
+   ],
+   [
+    "desert",
+    4.43
+   ],
+   [
+    "where",
+    4.89
+   ],
+   [
+    "it",
+    5.28
+   ],
+   [
+    "almost",
+    5.44
+   ],
+   [
+    "never",
+    5.9
+   ],
+   [
+    "rains",
+    6.29
+   ]
+  ]
+ },
+ {
+  "s": 6.8,
+  "e": 9.03,
+  "text": "The Namib gets about half an inch a year.",
+  "words": [
+   [
+    "the",
+    6.8
+   ],
+   [
+    "namib",
+    7.01
+   ],
+   [
+    "gets",
+    7.36
+   ],
+   [
+    "about",
+    7.63
+   ],
+   [
+    "half",
+    7.98
+   ],
+   [
+    "an",
+    8.26
+   ],
+   [
+    "inch",
+    8.4
+   ],
+   [
+    "a",
+    8.68
+   ],
+   [
+    "year",
+    8.75
+   ]
+  ]
+ },
+ {
+  "s": 10.0,
+  "e": 11.66,
+  "text": "So what does it drink? Fog.",
+  "words": [
+   [
+    "so",
+    10.0
+   ],
+   [
+    "what",
+    10.17
+   ],
+   [
+    "does",
+    10.5
+   ],
+   [
+    "it",
+    10.83
+   ],
+   [
+    "drink",
+    11.0
+   ],
+   [
+    "fog",
+    11.41
+   ]
+  ]
+ },
+ {
+  "s": 12.12,
+  "e": 15.92,
+  "text": "About once a month, near midnight, fog rolls in off the ocean.",
+  "words": [
+   [
+    "about",
+    12.12
+   ],
+   [
+    "once",
+    12.52
+   ],
+   [
+    "a",
+    12.84
+   ],
+   [
+    "month",
+    12.91
+   ],
+   [
+    "near",
+    13.31
+   ],
+   [
+    "midnight",
+    13.63
+   ],
+   [
+    "fog",
+    14.26
+   ],
+   [
+    "rolls",
+    14.5
+   ],
+   [
+    "in",
+    14.89
+   ],
+   [
+    "off",
+    15.05
+   ],
+   [
+    "the",
+    15.29
+   ],
+   [
+    "ocean",
+    15.52
+   ]
+  ]
+ },
+ {
+  "s": 16.52,
+  "e": 17.91,
+  "text": "The beetle climbs a dune.",
+  "words": [
+   [
+    "the",
+    16.52
+   ],
+   [
+    "beetle",
+    16.73
+   ],
+   [
+    "climbs",
+    17.15
+   ],
+   [
+    "a",
+    17.57
+   ],
+   [
+    "dune",
+    17.64
+   ]
+  ]
+ },
+ {
+  "s": 18.83,
+  "e": 20.44,
+  "text": "It turns its back into the wind,",
+  "words": [
+   [
+    "it",
+    18.83
+   ],
+   [
+    "turns",
+    18.96
+   ],
+   [
+    "its",
+    19.29
+   ],
+   [
+    "back",
+    19.48
+   ],
+   [
+    "into",
+    19.74
+   ],
+   [
+    "the",
+    19.99
+   ],
+   [
+    "wind",
+    20.19
+   ]
+  ]
+ },
+ {
+  "s": 20.81,
+  "e": 22.1,
+  "text": "and stands on its head.",
+  "words": [
+   [
+    "and",
+    20.81
+   ],
+   [
+    "stands",
+    21.03
+   ],
+   [
+    "on",
+    21.46
+   ],
+   [
+    "its",
+    21.6
+   ],
+   [
+    "head",
+    21.81
+   ]
+  ]
+ },
+ {
+  "s": 22.37,
+  "e": 26.7,
+  "text": "Fog droplets stick to its back, grow fat, and roll into its mouth.",
+  "words": [
+   [
+    "fog",
+    22.37
+   ],
+   [
+    "droplets",
+    22.63
+   ],
+   [
+    "stick",
+    23.31
+   ],
+   [
+    "to",
+    23.73
+   ],
+   [
+    "its",
+    23.9
+   ],
+   [
+    "back",
+    24.16
+   ],
+   [
+    "grow",
+    24.5
+   ],
+   [
+    "fat",
+    24.83
+   ],
+   [
+    "and",
+    25.09
+   ],
+   [
+    "roll",
+    25.34
+   ],
+   [
+    "into",
+    25.68
+   ],
+   [
+    "its",
+    26.02
+   ],
+   [
+    "mouth",
+    26.28
+   ]
+  ]
+ },
+ {
+  "s": 27.32,
+  "e": 29.21,
+  "text": "It can hold that pose for hours.",
+  "words": [
+   [
+    "it",
+    27.32
+   ],
+   [
+    "can",
+    27.47
+   ],
+   [
+    "hold",
+    27.7
+   ],
+   [
+    "that",
+    28.0
+   ],
+   [
+    "pose",
+    28.3
+   ],
+   [
+    "for",
+    28.61
+   ],
+   [
+    "hours",
+    28.83
+   ]
+  ]
+ },
+ {
+  "s": 29.39,
+  "e": 32.72,
+  "text": "In one night, a beetle can gain up to a third of its weight.",
+  "words": [
+   [
+    "in",
+    29.39
+   ],
+   [
+    "one",
+    29.54
+   ],
+   [
+    "night",
+    29.76
+   ],
+   [
+    "a",
+    30.13
+   ],
+   [
+    "beetle",
+    30.2
+   ],
+   [
+    "can",
+    30.65
+   ],
+   [
+    "gain",
+    30.87
+   ],
+   [
+    "up",
+    31.16
+   ],
+   [
+    "to",
+    31.31
+   ],
+   [
+    "a",
+    31.46
+   ],
+   [
+    "third",
+    31.53
+   ],
+   [
+    "of",
+    31.9
+   ],
+   [
+    "its",
+    32.05
+   ],
+   [
+    "weight",
+    32.27
+   ]
+  ]
+ },
+ {
+  "s": 33.18,
+  "e": 35.66,
+  "text": "That's like you gulping about twenty liters!",
+  "words": [
+   [
+    "thats",
+    33.18
+   ],
+   [
+    "like",
+    33.53
+   ],
+   [
+    "you",
+    33.8
+   ],
+   [
+    "gulping",
+    34.01
+   ],
+   [
+    "about",
+    34.49
+   ],
+   [
+    "twenty",
+    34.84
+   ],
+   [
+    "liters",
+    35.25
+   ]
+  ]
+ },
+ {
+  "s": 36.58,
+  "e": 37.77,
+  "text": "Now, the twist.",
+  "words": [
+   [
+    "now",
+    36.58
+   ],
+   [
+    "the",
+    36.91
+   ],
+   [
+    "twist",
+    37.23
+   ]
+  ]
+ },
+ {
+  "s": 38.06,
+  "e": 41.53,
+  "text": "A famous bumpy beetle inspired fog-catching nets.",
+  "words": [
+   [
+    "a",
+    38.06
+   ],
+   [
+    "famous",
+    38.14
+   ],
+   [
+    "bumpy",
+    38.65
+   ],
+   [
+    "beetle",
+    39.08
+   ],
+   [
+    "inspired",
+    39.58
+   ],
+   [
+    "fogcatching",
+    40.26
+   ],
+   [
+    "nets",
+    41.19
+   ]
+  ]
+ },
+ {
+  "s": 41.64,
+  "e": 46.25,
+  "text": "But in a 2010 fog test, the bumpy one never did a headstand.",
+  "words": [
+   [
+    "but",
+    41.64
+   ],
+   [
+    "in",
+    41.94
+   ],
+   [
+    "a",
+    42.14
+   ],
+   [
+    "2010",
+    42.24
+   ],
+   [
+    "fog",
+    42.65
+   ],
+   [
+    "test",
+    42.95
+   ],
+   [
+    "the",
+    43.35
+   ],
+   [
+    "bumpy",
+    43.65
+   ],
+   [
+    "one",
+    44.15
+   ],
+   [
+    "never",
+    44.45
+   ],
+   [
+    "did",
+    44.95
+   ],
+   [
+    "a",
+    45.25
+   ],
+   [
+    "headstand",
+    45.35
+   ]
+  ]
+ },
+ {
+  "s": 46.6,
+  "e": 48.0,
+  "text": "It just walked around.",
+  "words": [
+   [
+    "it",
+    46.6
+   ],
+   [
+    "just",
+    46.75
+   ],
+   [
+    "walked",
+    47.06
+   ],
+   [
+    "around",
+    47.53
+   ]
+  ]
+ },
+ {
+  "s": 48.26,
+  "e": 52.03,
+  "text": "One study's verdict: the pose matters more than the bumps.",
+  "words": [
+   [
+    "one",
+    48.26
+   ],
+   [
+    "studys",
+    48.51
+   ],
+   [
+    "verdict",
+    49.0
+   ],
+   [
+    "the",
+    49.57
+   ],
+   [
+    "pose",
+    49.82
+   ],
+   [
+    "matters",
+    50.15
+   ],
+   [
+    "more",
+    50.72
+   ],
+   [
+    "than",
+    51.05
+   ],
+   [
+    "the",
+    51.37
+   ],
+   [
+    "bumps",
+    51.62
+   ]
+  ]
+ },
+ {
+  "s": 52.38,
+  "e": 54.35,
+  "text": "Would you stand on your head for a drink?",
+  "words": [
+   [
+    "would",
+    52.38
+   ],
+   [
+    "you",
+    52.69
+   ],
+   [
+    "stand",
+    52.88
+   ],
+   [
+    "on",
+    53.18
+   ],
+   [
+    "your",
+    53.31
+   ],
+   [
+    "head",
+    53.55
+   ],
+   [
+    "for",
+    53.8
+   ],
+   [
+    "a",
+    53.98
+   ],
+   [
+    "drink",
+    54.05
+   ]
+  ]
+ }
+]

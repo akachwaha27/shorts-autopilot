@@ -1,0 +1,7 @@
+# Facts (sources)
+- Namib Desert, southwestern Africa; about 1/2 inch (~12 mm) of rain a year, some years none; fog is the main water source. (Smithsonian 2024 https://www.smithsonianmag.com/blogs/smithsonian-books/2024/04/04/move-over-dune-dandworms/ ; Wikipedia Onymacris unguicularis: "less than 50 mm of rainfall")
+- Fog is irregular, about once a month, usually close to midnight (Smithsonian); fog comes in from the Atlantic Ocean.
+- The fog-basking beetle (Onymacris unguicularis) climbs to the dune crest, takes a head-stand with its back (wing cases) facing the incoming fog, about 23 degrees from horizontal (22.7 +/- 0.65, Norgaard & Dacke 2010), waits three to four hours (Smithsonian); droplets run down grooves toward the mouth.
+- Highest uptake: a 30% change in body weight in one fog event (Smithsonian, Seely et al.), "like a human drinking about 20 liters at once"; Wikipedia: some took in 34% of body weight.
+- Parker & Lawrence 2001 (Nature) described bumps on a Namib beetle's back (identified as Stenocara) collecting fog; it inspired fog-harvesting materials/nets.
+- Norgaard & Dacke 2010, Frontiers in Zoology (https://pmc.ncbi.nlm.nih.gov/articles/PMC2918599): in a fog chamber only O. unguicularis fog-basked; the bumpy Stenocara gracilipes and two others "kept walking around"; bumpy and smooth backs collected similar water per area; "we conclude that the fog-basking behaviour itself is a more important factor than structural adaptations".
