@@ -6282,5 +6282,30 @@
   "engine": "canvas harness, our own Halftone Dossier code (Lemo-Opuscar STYLE.md as the guide; no engine shipped)",
   "fact_check": "story agent checked script and labels against facts.md (PMC3915051, Science News, Mental Floss Ig Nobel)",
   "lesson": "see explainer/lessons.md 2027-01-02 20270102-chicken-tail"
+ },
+ {
+  "date": "2027-01-02",
+  "id": "20270102-olympic-rescue",
+  "kind": "short",
+  "style": "Brick Toy (Lemo-Opuscar style guide, our own three.js code: glossy studded bricks, brick sea in a tray on a real oak desk, softbox highlights, brick-built sailors with printed faces, stop-motion on twos; daylight palette: brick primaries + sea blues; no neon)",
+  "topic": "Lawrence Lemieux, Seoul 1988 Olympics (Busan, 24 Sept 1988, Finn race 5 of 7): in 2nd place he left the course in ~35-knot gusts to pull Singapore's capsized 470 sailors Joseph Chan and Siew Shaw Her from the water, waited for a rescue boat, finished 22nd of 32, was reinstated to 2nd for that race, 11th overall; IOC president Samaranch: 'By your sportsmanship, self-sacrifice and courage, you embody all that is right with the Olympic ideal.'",
+  "title": "Why Would You Leave an Olympic Race in 2nd? ⛵",
+  "seconds": 52.3,
+  "words": 150,
+  "voice": "af_heart (Kokoro natural mode; lines 1 and 14 re-voiced into their own slots); last explainer short was bm_george",
+  "proven_by": "Zack D. Films: Olympian Halts Race To Save Sailors 😮 (1,431,202 views in 5 days, published 2026-12-27, content/reference_signals.json 2027-01-02) https://www.youtube.com/watch?v=zlcmtXGqKKw. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly 'Why would you...?' question title with 'you' (title.py 80; 'quit' scored 98 but overstated it) on a story going viral now; hook asks the question (hookscore 44 after the honesty fix: 'leave', not 'quit') over a finished frame 0: Lemieux hiking out, worried, the capsized boat and a swimmer behind him; DROP + silence on 'Then he sees it', PEAK haul with splashes at 50%, twist (22nd -> 2nd) at 80%, two-choice comment buttons looping to frame 0.",
+  "hook_score": 44,
+  "title_score": 80,
+  "frame0": "Lemieux (red vest, white cap) hiking out on his white Finn, worried face to camera, the capsized red 470 and a sailor waving in the water behind him, text 2ND PLACE / OR THEM?",
+  "style_sample": "none (no Brick Toy sample folder); kit from made/20261228-sloth-poop/kit.js + new kit2.js",
+  "engine": "three.js 0.160 (MIT) brick kit, 30 fps, characters on twos",
+  "qc": "QC PASS (short, 52.3s) -16.0 LUFS, -3.4 dBTP, frozen 0.0%",
+  "loudness": "-16.0 LUFS, -3.4 dBTP (measured, not heard)",
+  "review": "4 passes: test rounds, story agent (11 notes, 9 fixed incl. 'quit'->'leave' and 'judges'->'officials' re-voiced in slot), final frames, sound measures; see made/<id>/review.md",
+  "retention_plan": "open loop at 0 s (2ND PLACE OR THEM?) closed by the two-choice buttons at 49 s; DROP + music silence on 'Then he sees it' (17.5 s); peak haul with splashes at 50%; twist 22ND->2ND at 80%; loop to frame 0",
+  "studio_audit": "hook yes (finished subject + 4-word text at 0/0.3/1 s); continuity yes (red vest/white cap, yellow vests, hurt sailor holds his arm in every shot); high/low yes (drop at 17.5 s, peak 26 s, low 37 s, triumph 42-48 s); loop yes",
+  "storyboard": "none (unattended run)",
+  "sheet_id": null
  }
 ]

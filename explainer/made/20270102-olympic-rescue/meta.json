@@ -1,0 +1,47 @@
+{
+ "kind": "short",
+ "title": "Why Would You Leave an Olympic Race in 2nd? ⛵",
+ "description": "Why did Olympic sailor Lawrence Lemieux leave a race in second place at Seoul 1988? He turned back to pull two injured Singapore sailors out of the waves, and the Olympics honoured him for it.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #olympics #sailing #history\n\nSources: https://en.wikipedia.org/wiki/Lawrence_Lemieux | https://www.cbc.ca/lite/story/1.6097928\nMusic: \"Decisions\" and \"Morning\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: rubberduck, Kenney, OwlishMedia, looneybits, eXpl0it3r (CC0).\nAnimated in the Brick Toy style.",
+ "hashtags": [
+  "#shorts",
+  "#olympics",
+  "#sailing",
+  "#history"
+ ],
+ "tags": [
+  "lawrence lemieux",
+  "olympic sailor rescue",
+  "seoul 1988 olympics",
+  "olympic sportsmanship",
+  "sailor saves two",
+  "finn class sailing",
+  "olympics history",
+  "true story",
+  "sportsmanship",
+  "brick animation",
+  "history shorts",
+  "zorbly"
+ ],
+ "pinned_comment": "Be honest: would you have turned back, or kept racing for the medal? ⛵ TURN BACK or KEEP RACING 👇",
+ "thumbnail_text": "2ND PLACE OR THEM?",
+ "style": "Brick Toy (Lemo-Opuscar style guide, our own three.js code: glossy studded bricks, brick sea in a tray on a real oak desk, softbox highlights, brick-built sailors with printed faces, stop-motion on twos; daylight palette: brick primaries + sea blues; no neon)",
+ "topic": "Lawrence Lemieux, Seoul 1988 Olympics (Busan, 24 Sept 1988, Finn race 5 of 7): in 2nd place he left the course in ~35-knot gusts to pull Singapore's capsized 470 sailors Joseph Chan and Siew Shaw Her from the water, waited for a rescue boat, finished 22nd of 32, was reinstated to 2nd for that race, 11th overall; IOC president Samaranch: 'By your sportsmanship, self-sacrifice and courage, you embody all that is right with the Olympic ideal.'",
+ "script": "Why would you leave an Olympic race in second place? Seoul, 1988. The sailing races off Busan, South Korea. Gusts near thirty five knots. Waves so tall they hid the marker buoys. Canada's Lawrence Lemieux sails a Finn. A boat built for one person. Then he sees it. A boat from Singapore, flipped over. Two sailors in the water, and one is hurt. Lemieux leaves the race. He hauls both men out of the waves, into his one person boat. And he waits with them until a rescue boat arrives. Then he goes back to racing. He crosses the line twenty second, out of thirty two. No medal. He finishes the Games eleventh. But officials gave him back his second place for that race. And the head of the Olympics said he embodied all that is right with the Olympic ideal. So be honest. Would you have turned back?",
+ "key_facts": [
+  "24 Sept 1988, Busan (then Pusan), South Korea, sailing events of the Seoul 1988 Olympics (Busan Yachting Center ~325 km from Seoul). https://en.wikipedia.org/wiki/Lawrence_Lemieux ; https://www.cbc.ca/lite/story/1.6097928",
+  "Finn class = single-handed (one-person) dinghy. Fifth of seven Finn races. (Wikipedia, CBC)",
+  "Wind gusts reached ~35 knots (Wikipedia); winds ~35 knots, steep waves that at times hid the race markers (CBC).",
+  "Lemieux was in second place when he left the course (Wikipedia). CBC/Gary Jobson: he was leading and \"pretty sure he had the bronze medal wrapped up\" (hedged, not used as fact).",
+  "He saw Singapore's capsized 470 dinghy; sailors Joseph Chan and Siew Shaw Her in the water; Wikipedia: injured, needed help. (Wikipedia, CBC)",
+  "He changed course and pulled them from the water, waited until a patrol/rescue boat (CBC: his coach Pat Healy) took over, then returned to racing. (Wikipedia, CBC) -> script says \"waits with them until help arrives\".",
+  "He finished that race 22nd of 32 boats. (Wikipedia)",
+  "The International Yacht Racing Union reinstated him: second place for that race. (Wikipedia)",
+  "He finished 11th overall in the Finn class; no medal. (Wikipedia, CBC)",
+  "28 Sept 1988: IOC president Juan Antonio Samaranch: \"By your sportsmanship, self-sacrifice and courage, you embody all that is right with the Olympic ideal.\" (Wikipedia) Medal name disputed (Pierre de Coubertin medal per CBC; Wikipedia says IOC says not) -> not named.",
+  "Lemieux born 12 Nov 1955, Edmonton, Alberta, Canada. (Wikipedia)"
+ ],
+ "category": "27",
+ "proven_by": "Zack D. Films: Olympian Halts Race To Save Sailors 😮 (1,431,202 views in 5 days, published 2026-12-27, content/reference_signals.json 2027-01-02) https://www.youtube.com/watch?v=zlcmtXGqKKw. Script, visuals and title are Zorbly's own.",
+ "recipe": "Zorbly 'Why would you...?' question title with 'you' (title.py 80; 'quit' scored 98 but overstated it) on a story going viral now; hook asks the question (hookscore 44 after the honesty fix: 'leave', not 'quit') over a finished frame 0: Lemieux hiking out, worried, the capsized boat and a swimmer behind him; DROP + silence on 'Then he sees it', PEAK haul with splashes at 50%, twist (22nd -> 2nd) at 80%, two-choice comment buttons looping to frame 0.",
+ "voice": "af_heart"
+}
