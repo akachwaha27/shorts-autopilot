@@ -1,0 +1,1939 @@
+[
+ {
+  "s": 0.25,
+  "e": 1.17,
+  "text": "She's healthy.",
+  "words": [
+   [
+    "shes",
+    0.25
+   ],
+   [
+    "healthy",
+    0.59
+   ]
+  ]
+ },
+ {
+  "s": 1.47,
+  "e": 2.81,
+  "text": "They call her Elizabeth.",
+  "words": [
+   [
+    "they",
+    1.47
+   ],
+   [
+    "call",
+    1.74
+   ],
+   [
+    "her",
+    2.01
+   ],
+   [
+    "elizabeth",
+    2.21
+   ]
+  ]
+ },
+ {
+  "s": 3.06,
+  "e": 4.42,
+  "text": "The joust's called off.",
+  "words": [
+   [
+    "the",
+    3.06
+   ],
+   [
+    "jousts",
+    3.29
+   ],
+   [
+    "called",
+    3.74
+   ],
+   [
+    "off",
+    4.2
+   ]
+  ]
+ },
+ {
+  "s": 4.57,
+  "e": 5.97,
+  "text": "And the letter gets its S.",
+  "words": [
+   [
+    "and",
+    4.57
+   ],
+   [
+    "the",
+    4.78
+   ],
+   [
+    "letter",
+    4.99
+   ],
+   [
+    "gets",
+    5.41
+   ],
+   [
+    "its",
+    5.69
+   ],
+   [
+    "s",
+    5.9
+   ]
+  ]
+ },
+ {
+  "s": 6.83,
+  "e": 11.09,
+  "text": "People love to say he stormed out in a rage. There's no good evidence for it.",
+  "words": [
+   [
+    "people",
+    6.83
+   ],
+   [
+    "love",
+    7.26
+   ],
+   [
+    "to",
+    7.55
+   ],
+   [
+    "say",
+    7.69
+   ],
+   [
+    "he",
+    7.91
+   ],
+   [
+    "stormed",
+    8.06
+   ],
+   [
+    "out",
+    8.56
+   ],
+   [
+    "in",
+    8.78
+   ],
+   [
+    "a",
+    8.92
+   ],
+   [
+    "rage",
+    8.99
+   ],
+   [
+    "theres",
+    9.28
+   ],
+   [
+    "no",
+    9.72
+   ],
+   [
+    "good",
+    9.86
+   ],
+   [
+    "evidence",
+    10.15
+   ],
+   [
+    "for",
+    10.73
+   ],
+   [
+    "it",
+    10.94
+   ]
+  ]
+ },
+ {
+  "s": 11.52,
+  "e": 13.13,
+  "text": "He does what he did last time.",
+  "words": [
+   [
+    "he",
+    11.52
+   ],
+   [
+    "does",
+    11.66
+   ],
+   [
+    "what",
+    11.94
+   ],
+   [
+    "he",
+    12.22
+   ],
+   [
+    "did",
+    12.36
+   ],
+   [
+    "last",
+    12.57
+   ],
+   [
+    "time",
+    12.85
+   ]
+  ]
+ },
+ {
+  "s": 13.63,
+  "e": 18.11,
+  "text": "We're young. There's time. The boys will follow. Except now, he's forty-two.",
+  "words": [
+   [
+    "were",
+    13.63
+   ],
+   [
+    "young",
+    13.95
+   ],
+   [
+    "theres",
+    14.35
+   ],
+   [
+    "time",
+    14.83
+   ],
+   [
+    "the",
+    15.15
+   ],
+   [
+    "boys",
+    15.39
+   ],
+   [
+    "will",
+    15.71
+   ],
+   [
+    "follow",
+    16.03
+   ],
+   [
+    "except",
+    16.51
+   ],
+   [
+    "now",
+    16.99
+   ],
+   [
+    "hes",
+    17.23
+   ],
+   [
+    "fortytwo",
+    17.47
+   ]
+  ]
+ },
+ {
+  "s": 18.94,
+  "e": 20.11,
+  "text": "So he has a law made.",
+  "words": [
+   [
+    "so",
+    18.94
+   ],
+   [
+    "he",
+    19.09
+   ],
+   [
+    "has",
+    19.25
+   ],
+   [
+    "a",
+    19.49
+   ],
+   [
+    "law",
+    19.56
+   ],
+   [
+    "made",
+    19.8
+   ]
+  ]
+ },
+ {
+  "s": 20.69,
+  "e": 23.88,
+  "text": "Elizabeth's his heir, until there's a boy. Mary's out.",
+  "words": [
+   [
+    "elizabeths",
+    20.69
+   ],
+   [
+    "his",
+    21.49
+   ],
+   [
+    "heir",
+    21.73
+   ],
+   [
+    "until",
+    22.05
+   ],
+   [
+    "theres",
+    22.45
+   ],
+   [
+    "a",
+    22.93
+   ],
+   [
+    "boy",
+    23.01
+   ],
+   [
+    "marys",
+    23.24
+   ],
+   [
+    "out",
+    23.64
+   ]
+  ]
+ },
+ {
+  "s": 24.69,
+  "e": 29.56,
+  "text": "People have to swear an oath to it. One who won't is an old friend, Sir Thomas More.",
+  "words": [
+   [
+    "people",
+    24.69
+   ],
+   [
+    "have",
+    25.15
+   ],
+   [
+    "to",
+    25.46
+   ],
+   [
+    "swear",
+    25.62
+   ],
+   [
+    "an",
+    26.01
+   ],
+   [
+    "oath",
+    26.16
+   ],
+   [
+    "to",
+    26.47
+   ],
+   [
+    "it",
+    26.62
+   ],
+   [
+    "one",
+    26.78
+   ],
+   [
+    "who",
+    27.01
+   ],
+   [
+    "wont",
+    27.24
+   ],
+   [
+    "is",
+    27.55
+   ],
+   [
+    "an",
+    27.71
+   ],
+   [
+    "old",
+    27.86
+   ],
+   [
+    "friend",
+    28.09
+   ],
+   [
+    "sir",
+    28.56
+   ],
+   [
+    "thomas",
+    28.79
+   ],
+   [
+    "more",
+    29.25
+   ]
+  ]
+ },
+ {
+  "s": 30.13,
+  "e": 33.96,
+  "text": "Henry once walked round More's garden, with an arm around his neck.",
+  "words": [
+   [
+    "henry",
+    30.13
+   ],
+   [
+    "once",
+    30.49
+   ],
+   [
+    "walked",
+    30.78
+   ],
+   [
+    "round",
+    31.21
+   ],
+   [
+    "mores",
+    31.57
+   ],
+   [
+    "garden",
+    31.94
+   ],
+   [
+    "with",
+    32.37
+   ],
+   [
+    "an",
+    32.66
+   ],
+   [
+    "arm",
+    32.8
+   ],
+   [
+    "around",
+    33.02
+   ],
+   [
+    "his",
+    33.46
+   ],
+   [
+    "neck",
+    33.67
+   ]
+  ]
+ },
+ {
+  "s": 34.41,
+  "e": 38.49,
+  "text": "More said that if his head would win the king a castle in France, it'd go.",
+  "words": [
+   [
+    "more",
+    34.41
+   ],
+   [
+    "said",
+    34.7
+   ],
+   [
+    "that",
+    34.99
+   ],
+   [
+    "if",
+    35.28
+   ],
+   [
+    "his",
+    35.43
+   ],
+   [
+    "head",
+    35.65
+   ],
+   [
+    "would",
+    35.94
+   ],
+   [
+    "win",
+    36.3
+   ],
+   [
+    "the",
+    36.52
+   ],
+   [
+    "king",
+    36.74
+   ],
+   [
+    "a",
+    37.03
+   ],
+   [
+    "castle",
+    37.11
+   ],
+   [
+    "in",
+    37.55
+   ],
+   [
+    "france",
+    37.69
+   ],
+   [
+    "itd",
+    38.13
+   ],
+   [
+    "go",
+    38.35
+   ]
+  ]
+ },
+ {
+  "s": 39.69,
+  "e": 42.75,
+  "text": "In July, fifteen thirty-five, he's beheaded.",
+  "words": [
+   [
+    "in",
+    39.69
+   ],
+   [
+    "july",
+    39.87
+   ],
+   [
+    "fifteen",
+    40.23
+   ],
+   [
+    "thirtyfive",
+    40.86
+   ],
+   [
+    "hes",
+    41.76
+   ],
+   [
+    "beheaded",
+    42.03
+   ]
+  ]
+ },
+ {
+  "s": 43.54,
+  "e": 44.84,
+  "text": "And there's still no boy.",
+  "words": [
+   [
+    "and",
+    43.54
+   ],
+   [
+    "theres",
+    43.74
+   ],
+   [
+    "still",
+    44.15
+   ],
+   [
+    "no",
+    44.49
+   ],
+   [
+    "boy",
+    44.63
+   ]
+  ]
+ },
+ {
+  "s": 45.11,
+  "e": 46.99,
+  "text": "Anne's lost at least one more baby.",
+  "words": [
+   [
+    "annes",
+    45.11
+   ],
+   [
+    "lost",
+    45.46
+   ],
+   [
+    "at",
+    45.74
+   ],
+   [
+    "least",
+    45.88
+   ],
+   [
+    "one",
+    46.22
+   ],
+   [
+    "more",
+    46.43
+   ],
+   [
+    "baby",
+    46.71
+   ]
+  ]
+ },
+ {
+  "s": 47.63,
+  "e": 50.6,
+  "text": "And then comes January, fifteen thirty-six.",
+  "words": [
+   [
+    "and",
+    47.63
+   ],
+   [
+    "then",
+    47.88
+   ],
+   [
+    "comes",
+    48.22
+   ],
+   [
+    "january",
+    48.65
+   ],
+   [
+    "fifteen",
+    49.24
+   ],
+   [
+    "thirtysix",
+    49.84
+   ]
+  ]
+ },
+ {
+  "s": 51.43,
+  "e": 54.53,
+  "text": "On the seventh, Catherine dies, a long way from court.",
+  "words": [
+   [
+    "on",
+    51.43
+   ],
+   [
+    "the",
+    51.58
+   ],
+   [
+    "seventh",
+    51.8
+   ],
+   [
+    "catherine",
+    52.32
+   ],
+   [
+    "dies",
+    52.98
+   ],
+   [
+    "a",
+    53.28
+   ],
+   [
+    "long",
+    53.35
+   ],
+   [
+    "way",
+    53.64
+   ],
+   [
+    "from",
+    53.86
+   ],
+   [
+    "court",
+    54.16
+   ]
+  ]
+ },
+ {
+  "s": 54.96,
+  "e": 56.65,
+  "text": "She's still saying she's the queen.",
+  "words": [
+   [
+    "shes",
+    54.96
+   ],
+   [
+    "still",
+    55.21
+   ],
+   [
+    "saying",
+    55.52
+   ],
+   [
+    "shes",
+    55.9
+   ],
+   [
+    "the",
+    56.15
+   ],
+   [
+    "queen",
+    56.34
+   ]
+  ]
+ },
+ {
+  "s": 57.41,
+  "e": 60.78,
+  "text": "On the twenty-fourth, Henry's horse goes down, with him on it.",
+  "words": [
+   [
+    "on",
+    57.41
+   ],
+   [
+    "the",
+    57.55
+   ],
+   [
+    "twentyfourth",
+    57.77
+   ],
+   [
+    "henrys",
+    58.63
+   ],
+   [
+    "horse",
+    59.06
+   ],
+   [
+    "goes",
+    59.42
+   ],
+   [
+    "down",
+    59.71
+   ],
+   [
+    "with",
+    59.99
+   ],
+   [
+    "him",
+    60.28
+   ],
+   [
+    "on",
+    60.5
+   ],
+   [
+    "it",
+    60.64
+   ]
+  ]
+ },
+ {
+  "s": 61.23,
+  "e": 63.73,
+  "text": "One report says he doesn't speak for two hours.",
+  "words": [
+   [
+    "one",
+    61.23
+   ],
+   [
+    "report",
+    61.44
+   ],
+   [
+    "says",
+    61.84
+   ],
+   [
+    "he",
+    62.11
+   ],
+   [
+    "doesnt",
+    62.25
+   ],
+   [
+    "speak",
+    62.65
+   ],
+   [
+    "for",
+    62.99
+   ],
+   [
+    "two",
+    63.19
+   ],
+   [
+    "hours",
+    63.39
+   ]
+  ]
+ },
+ {
+  "s": 63.95,
+  "e": 65.11,
+  "text": "Others say he was fine.",
+  "words": [
+   [
+    "others",
+    63.95
+   ],
+   [
+    "say",
+    64.34
+   ],
+   [
+    "he",
+    64.53
+   ],
+   [
+    "was",
+    64.66
+   ],
+   [
+    "fine",
+    64.85
+   ]
+  ]
+ },
+ {
+  "s": 66.08,
+  "e": 68.06,
+  "text": "On the twenty-ninth, they bury Catherine.",
+  "words": [
+   [
+    "on",
+    66.08
+   ],
+   [
+    "the",
+    66.2
+   ],
+   [
+    "twentyninth",
+    66.38
+   ],
+   [
+    "they",
+    67.04
+   ],
+   [
+    "bury",
+    67.28
+   ],
+   [
+    "catherine",
+    67.52
+   ]
+  ]
+ },
+ {
+  "s": 68.17,
+  "e": 70.66,
+  "text": "And that same day, it's said, Anne miscarries.",
+  "words": [
+   [
+    "and",
+    68.17
+   ],
+   [
+    "that",
+    68.39
+   ],
+   [
+    "same",
+    68.67
+   ],
+   [
+    "day",
+    68.95
+   ],
+   [
+    "its",
+    69.17
+   ],
+   [
+    "said",
+    69.38
+   ],
+   [
+    "anne",
+    69.67
+   ],
+   [
+    "miscarries",
+    69.95
+   ]
+  ]
+ },
+ {
+  "s": 71.43,
+  "e": 72.82,
+  "text": "They thought it was a boy.",
+  "words": [
+   [
+    "they",
+    71.43
+   ],
+   [
+    "thought",
+    71.71
+   ],
+   [
+    "it",
+    72.19
+   ],
+   [
+    "was",
+    72.33
+   ],
+   [
+    "a",
+    72.54
+   ],
+   [
+    "boy",
+    72.61
+   ]
+  ]
+ },
+ {
+  "s": 73.75,
+  "e": 76.41,
+  "text": "And there's already a rumor going round about Henry.",
+  "words": [
+   [
+    "and",
+    73.75
+   ],
+   [
+    "theres",
+    73.94
+   ],
+   [
+    "already",
+    74.32
+   ],
+   [
+    "a",
+    74.76
+   ],
+   [
+    "rumor",
+    74.82
+   ],
+   [
+    "going",
+    75.14
+   ],
+   [
+    "round",
+    75.46
+   ],
+   [
+    "about",
+    75.78
+   ],
+   [
+    "henry",
+    76.09
+   ]
+  ]
+ },
+ {
+  "s": 77.05,
+  "e": 79.12,
+  "text": "It says he thinks God won't give him sons.",
+  "words": [
+   [
+    "it",
+    77.05
+   ],
+   [
+    "says",
+    77.18
+   ],
+   [
+    "he",
+    77.43
+   ],
+   [
+    "thinks",
+    77.56
+   ],
+   [
+    "god",
+    77.95
+   ],
+   [
+    "wont",
+    78.15
+   ],
+   [
+    "give",
+    78.41
+   ],
+   [
+    "him",
+    78.67
+   ],
+   [
+    "sons",
+    78.86
+   ]
+  ]
+ },
+ {
+  "s": 79.74,
+  "e": 80.94,
+  "text": "Not with this wife.",
+  "words": [
+   [
+    "not",
+    79.74
+   ],
+   [
+    "with",
+    79.98
+   ],
+   [
+    "this",
+    80.3
+   ],
+   [
+    "wife",
+    80.62
+   ]
+  ]
+ },
+ {
+  "s": 81.88,
+  "e": 85.39,
+  "text": "And one of Anne's own ladies has caught his eye. Her name's Jane.",
+  "words": [
+   [
+    "and",
+    81.88
+   ],
+   [
+    "one",
+    82.09
+   ],
+   [
+    "of",
+    82.31
+   ],
+   [
+    "annes",
+    82.45
+   ],
+   [
+    "own",
+    82.81
+   ],
+   [
+    "ladies",
+    83.02
+   ],
+   [
+    "has",
+    83.45
+   ],
+   [
+    "caught",
+    83.67
+   ],
+   [
+    "his",
+    84.1
+   ],
+   [
+    "eye",
+    84.31
+   ],
+   [
+    "her",
+    84.53
+   ],
+   [
+    "names",
+    84.74
+   ],
+   [
+    "jane",
+    85.1
+   ]
+  ]
+ },
+ {
+  "s": 86.29,
+  "e": 88.58,
+  "text": "On the second of May, they arrest the queen.",
+  "words": [
+   [
+    "on",
+    86.29
+   ],
+   [
+    "the",
+    86.43
+   ],
+   [
+    "second",
+    86.63
+   ],
+   [
+    "of",
+    87.03
+   ],
+   [
+    "may",
+    87.17
+   ],
+   [
+    "they",
+    87.37
+   ],
+   [
+    "arrest",
+    87.64
+   ],
+   [
+    "the",
+    88.04
+   ],
+   [
+    "queen",
+    88.24
+   ]
+  ]
+ },
+ {
+  "s": 88.85,
+  "e": 90.7,
+  "text": "They say she's slept with five men.",
+  "words": [
+   [
+    "they",
+    88.85
+   ],
+   [
+    "say",
+    89.12
+   ],
+   [
+    "shes",
+    89.33
+   ],
+   [
+    "slept",
+    89.6
+   ],
+   [
+    "with",
+    89.95
+   ],
+   [
+    "five",
+    90.22
+   ],
+   [
+    "men",
+    90.49
+   ]
+  ]
+ },
+ {
+  "s": 91.05,
+  "e": 93.31,
+  "text": "They say that one of them's her own brother.",
+  "words": [
+   [
+    "they",
+    91.05
+   ],
+   [
+    "say",
+    91.32
+   ],
+   [
+    "that",
+    91.52
+   ],
+   [
+    "one",
+    91.78
+   ],
+   [
+    "of",
+    91.98
+   ],
+   [
+    "thems",
+    92.12
+   ],
+   [
+    "her",
+    92.45
+   ],
+   [
+    "own",
+    92.65
+   ],
+   [
+    "brother",
+    92.85
+   ]
+  ]
+ },
+ {
+  "s": 93.61,
+  "e": 95.57,
+  "text": "They say she was plotting to kill the king.",
+  "words": [
+   [
+    "they",
+    93.61
+   ],
+   [
+    "say",
+    93.84
+   ],
+   [
+    "she",
+    94.02
+   ],
+   [
+    "was",
+    94.19
+   ],
+   [
+    "plotting",
+    94.36
+   ],
+   [
+    "to",
+    94.82
+   ],
+   [
+    "kill",
+    94.94
+   ],
+   [
+    "the",
+    95.17
+   ],
+   [
+    "king",
+    95.34
+   ]
+  ]
+ },
+ {
+  "s": 96.11,
+  "e": 98.12,
+  "text": "Most historians think it was made up.",
+  "words": [
+   [
+    "most",
+    96.11
+   ],
+   [
+    "historians",
+    96.38
+   ],
+   [
+    "think",
+    97.05
+   ],
+   [
+    "it",
+    97.39
+   ],
+   [
+    "was",
+    97.52
+   ],
+   [
+    "made",
+    97.72
+   ],
+   [
+    "up",
+    97.99
+   ]
+  ]
+ },
+ {
+  "s": 98.77,
+  "e": 101.94,
+  "text": "On about a dozen of the dates, she or the man was somewhere else.",
+  "words": [
+   [
+    "on",
+    98.77
+   ],
+   [
+    "about",
+    98.89
+   ],
+   [
+    "a",
+    99.21
+   ],
+   [
+    "dozen",
+    99.28
+   ],
+   [
+    "of",
+    99.59
+   ],
+   [
+    "the",
+    99.72
+   ],
+   [
+    "dates",
+    99.91
+   ],
+   [
+    "she",
+    100.23
+   ],
+   [
+    "or",
+    100.42
+   ],
+   [
+    "the",
+    100.54
+   ],
+   [
+    "man",
+    100.73
+   ],
+   [
+    "was",
+    100.92
+   ],
+   [
+    "somewhere",
+    101.11
+   ],
+   [
+    "else",
+    101.69
+   ]
+  ]
+ },
+ {
+  "s": 102.7,
+  "e": 104.04,
+  "text": "They take her to the Tower.",
+  "words": [
+   [
+    "they",
+    102.7
+   ],
+   [
+    "take",
+    102.96
+   ],
+   [
+    "her",
+    103.21
+   ],
+   [
+    "to",
+    103.4
+   ],
+   [
+    "the",
+    103.53
+   ],
+   [
+    "tower",
+    103.72
+   ]
+  ]
+ },
+ {
+  "s": 104.39,
+  "e": 106.82,
+  "text": "She's heard that the executioner's very good.",
+  "words": [
+   [
+    "shes",
+    104.39
+   ],
+   [
+    "heard",
+    104.66
+   ],
+   [
+    "that",
+    105.0
+   ],
+   [
+    "the",
+    105.27
+   ],
+   [
+    "executioners",
+    105.47
+   ],
+   [
+    "very",
+    106.28
+   ],
+   [
+    "good",
+    106.55
+   ]
+  ]
+ },
+ {
+  "s": 107.43,
+  "e": 108.83,
+  "text": "And I have a little neck.",
+  "words": [
+   [
+    "and",
+    107.43
+   ],
+   [
+    "i",
+    107.65
+   ],
+   [
+    "have",
+    107.73
+   ],
+   [
+    "a",
+    108.02
+   ],
+   [
+    "little",
+    108.1
+   ],
+   [
+    "neck",
+    108.54
+   ]
+  ]
+ },
+ {
+  "s": 109.25,
+  "e": 111.58,
+  "text": "And she puts her hands around it, and she laughs.",
+  "words": [
+   [
+    "and",
+    109.25
+   ],
+   [
+    "she",
+    109.44
+   ],
+   [
+    "puts",
+    109.62
+   ],
+   [
+    "her",
+    109.87
+   ],
+   [
+    "hands",
+    110.05
+   ],
+   [
+    "around",
+    110.36
+   ],
+   [
+    "it",
+    110.72
+   ],
+   [
+    "and",
+    110.85
+   ],
+   [
+    "she",
+    111.03
+   ],
+   [
+    "laughs",
+    111.22
+   ]
+  ]
+ },
+ {
+  "s": 112.5,
+  "e": 114.6,
+  "text": "The law said a queen could be burned for this.",
+  "words": [
+   [
+    "the",
+    112.5
+   ],
+   [
+    "law",
+    112.67
+   ],
+   [
+    "said",
+    112.85
+   ],
+   [
+    "a",
+    113.08
+   ],
+   [
+    "queen",
+    113.14
+   ],
+   [
+    "could",
+    113.43
+   ],
+   [
+    "be",
+    113.72
+   ],
+   [
+    "burned",
+    113.84
+   ],
+   [
+    "for",
+    114.19
+   ],
+   [
+    "this",
+    114.36
+   ]
+  ]
+ },
+ {
+  "s": 114.77,
+  "e": 116.92,
+  "text": "Henry signs a paper to change that.",
+  "words": [
+   [
+    "henry",
+    114.77
+   ],
+   [
+    "signs",
+    115.16
+   ],
+   [
+    "a",
+    115.54
+   ],
+   [
+    "paper",
+    115.62
+   ],
+   [
+    "to",
+    116.0
+   ],
+   [
+    "change",
+    116.15
+   ],
+   [
+    "that",
+    116.61
+   ]
+  ]
+ },
+ {
+  "s": 117.58,
+  "e": 119.03,
+  "text": "We, moved by pity.",
+  "words": [
+   [
+    "we",
+    117.58
+   ],
+   [
+    "moved",
+    117.81
+   ],
+   [
+    "by",
+    118.37
+   ],
+   [
+    "pity",
+    118.59
+   ]
+  ]
+ },
+ {
+  "s": 119.97,
+  "e": 120.58,
+  "text": "Pity.",
+  "words": [
+   [
+    "pity",
+    119.97
+   ]
+  ]
+ },
+ {
+  "s": 121.51,
+  "e": 123.98,
+  "text": "So they send to Calais, for a man with a sword.",
+  "words": [
+   [
+    "so",
+    121.51
+   ],
+   [
+    "they",
+    121.65
+   ],
+   [
+    "send",
+    121.94
+   ],
+   [
+    "to",
+    122.22
+   ],
+   [
+    "calais",
+    122.36
+   ],
+   [
+    "for",
+    122.78
+   ],
+   [
+    "a",
+    123.0
+   ],
+   [
+    "man",
+    123.07
+   ],
+   [
+    "with",
+    123.28
+   ],
+   [
+    "a",
+    123.56
+   ],
+   [
+    "sword",
+    123.63
+   ]
+  ]
+ },
+ {
+  "s": 124.84,
+  "e": 126.02,
+  "text": "The nineteenth of May.",
+  "words": [
+   [
+    "the",
+    124.84
+   ],
+   [
+    "nineteenth",
+    125.04
+   ],
+   [
+    "of",
+    125.69
+   ],
+   [
+    "may",
+    125.82
+   ]
+  ]
+ },
+ {
+  "s": 126.76,
+  "e": 128.45,
+  "text": "She walks out, onto the green.",
+  "words": [
+   [
+    "she",
+    126.76
+   ],
+   [
+    "walks",
+    126.98
+   ],
+   [
+    "out",
+    127.35
+   ],
+   [
+    "onto",
+    127.57
+   ],
+   [
+    "the",
+    127.86
+   ],
+   [
+    "green",
+    128.08
+   ]
+  ]
+ },
+ {
+  "s": 130.13,
+  "e": 132.01,
+  "text": "She'd been queen for three years.",
+  "words": [
+   [
+    "shed",
+    130.13
+   ],
+   [
+    "been",
+    130.42
+   ],
+   [
+    "queen",
+    130.7
+   ],
+   [
+    "for",
+    131.07
+   ],
+   [
+    "three",
+    131.28
+   ],
+   [
+    "years",
+    131.64
+   ]
+  ]
+ },
+ {
+  "s": 133.77,
+  "e": 135.88,
+  "text": "The next day, Henry gets engaged.",
+  "words": [
+   [
+    "the",
+    133.77
+   ],
+   [
+    "next",
+    134.01
+   ],
+   [
+    "day",
+    134.34
+   ],
+   [
+    "henry",
+    134.58
+   ],
+   [
+    "gets",
+    134.99
+   ],
+   [
+    "engaged",
+    135.32
+   ]
+  ]
+ },
+ {
+  "s": 136.21,
+  "e": 138.03,
+  "text": "Ten days after that, he's married.",
+  "words": [
+   [
+    "ten",
+    136.21
+   ],
+   [
+    "days",
+    136.42
+   ],
+   [
+    "after",
+    136.7
+   ],
+   [
+    "that",
+    137.05
+   ],
+   [
+    "hes",
+    137.33
+   ],
+   [
+    "married",
+    137.54
+   ]
+  ]
+ },
+ {
+  "s": 138.88,
+  "e": 141.46,
+  "text": "And in the palaces, somebody's noticed something.",
+  "words": [
+   [
+    "and",
+    138.88
+   ],
+   [
+    "in",
+    139.07
+   ],
+   [
+    "the",
+    139.2
+   ],
+   [
+    "palaces",
+    139.39
+   ],
+   [
+    "somebodys",
+    139.84
+   ],
+   [
+    "noticed",
+    140.43
+   ],
+   [
+    "something",
+    140.88
+   ]
+  ]
+ },
+ {
+  "s": 141.91,
+  "e": 143.88,
+  "text": "It's in the walls. It's in the windows.",
+  "words": [
+   [
+    "its",
+    141.91
+   ],
+   [
+    "in",
+    142.12
+   ],
+   [
+    "the",
+    142.26
+   ],
+   [
+    "walls",
+    142.47
+   ],
+   [
+    "its",
+    142.83
+   ],
+   [
+    "in",
+    143.04
+   ],
+   [
+    "the",
+    143.18
+   ],
+   [
+    "windows",
+    143.39
+   ]
+  ]
+ },
+ {
+  "s": 144.83,
+  "e": 146.23,
+  "text": "She's still everywhere.",
+  "words": [
+   [
+    "shes",
+    144.83
+   ],
+   [
+    "still",
+    145.13
+   ],
+   [
+    "everywhere",
+    145.5
+   ]
+  ]
+ }
+]

@@ -1,0 +1,97 @@
+import re
+D={1:["It comes from the Queen","They did it twice","Hundreds of monasteries","Old friends","Before him, England","Have sons.","She was sixteen years old, and","Before he's twelve","[soft] There's a painted","In the corner of one","Historians think","And everybody in the room"],
+2:["He jousts with her","[funny] Nobody laughs","[beat] But they're young","They'll have another","The records don't","[beat] That's who","A baby who lives","And after that, there's","He's got a son who","So add it up","The mother's one","She's just back","[beat] But the boy was"],
+3:["Her sister already","And Anne's seen","[quick] Nobody knows how","[beat] Which is funny","And it all falls","[quick] He doesn't bring","[beat] But popes did","The king's in the room","[beat] She's talking","And then she gets","[slow] And whether that's","[beat] So Henry's stuck","What he needs","Technically","There's a big joust"],
+4:["There's no good evidence","Sir Thomas More used","They were friends","[beat] It didn't even","[soft] He's done this","And the man in charge","That's what it says","It's in the ceilings","Watch the dates"],
+5:["Tiny pieces","[quick] Another one turned","It went for seventy","You can see why","He's got no Pope","The letters. The joust","And no son of any","Somebody tests","[happy] And nobody","Everybody in that palace"],
+6:["[beat] There's a famous story","that if she had two","She almost certainly","But people believed","It's Hans","And the door opens","And everybody bows","[happy] If this is","He gives her gowns","It says things","[beat] It's enough","And there's no second","She'd been a girl"],
+7:["She's buried both","[beat] And look who","That boy with","[funny] The wife he's","She's clever, and","And his face","[quick] And so I could","It's a test","His leg's an open","Three children","[quick] He's Jane's brother","The big black","[quick] They used it"],
+8:["[beat] That's it","[beat] And now Mary needs","[soft] You can hear","There's a room, and","[quick] Well, mostly","Nobody's sure","[beat] The last name on","Mary got five","That's longer than","It's gold, and","They'd painted her off"]}
+R={1:{"[quick] and it's going out":"It comes from the Queen of England, and it's going to the great lords of the kingdom.",
+"For this baby, he's":"For this baby, he's thrown out his wife of nearly twenty-four years.",
+"[quick] There'll be six":"[quick] There'll be six wives. Two of them will be executed.",
+"[slow] All of it, for":"[slow] And it all starts with wanting one baby boy.",
+"[beat] So this family's":"[beat] So this family's got one rule. Have sons. Then have spare sons.",
+"She got better":"She got better. She was a widow at sixteen.",
+"He's ten.":"He's ten.",
+"[beat] So he knows, very":"[soft] Within a year, his mother's dead too."},
+2:{"[soft] It was already":"[soft] It was their second loss. There'd been a little girl, the year before.",
+"And there are more":"And there are more to come.",
+"[beat] And look at what":"[beat] And look at what else she does in fifteen thirteen.",
+"Another boy, the year":"Another boy, the year after that. Neither of them lives.",
+"[beat] Just not with":"[beat] Just not with his wife.",
+"He's got a daughter":"[beat] But he was born outside a marriage, so he can't just inherit.",
+"And his wife's turning":"And Henry's wife is turning forty.",
+"[beat] And that's when":"[beat] And there's somebody new at court.",
+"The first time we":"The first time we can spot her there, she's in a play."},
+3:{"[beat] So it's a wedding":"And Anne says, it's a wedding, or it's nothing.",
+"See, Henry's found":"And Henry needs the Pope. Because he's found a verse in the Bible.",
+"His brother. Those five":"His brother. That short little marriage. She swears that nothing ever happened.",
+"[beat] That winter":"[beat] In the winter of fifteen thirty-two, in secret, he marries Anne.",
+"So after twenty-four":"So after nearly twenty-four years, Catherine's told she was never the queen.",
+"He's got a Pope":"[beat] So what Henry needs is a different Pope."},
+4:{"People love":"People love","[beat] People love":"[beat] People love to say he stormed out in a rage. There's no good evidence for it.",
+"[beat] One man won't":"[beat] One of the people who won't is an old friend, Sir Thomas More.",
+"Henry used to turn":"Henry once walked round More's garden, with an arm around his neck.",
+"[soft] More had":"[soft] More told his son-in-law it was nothing to be proud of.",
+"[beat] On the seventh":"[beat] On the seventh, Catherine dies, a long way from court.",
+"[beat] One man at court":"[beat] And there's already a rumor going round about Henry.",
+"He's saying that God":"It says he thinks God won't give him sons.",
+"Not with her":"Not with this wife.",
+"[quick] On some of":"[quick] On about a dozen of the dates, she or the man was somewhere else.",
+"Somebody tells her":"She's heard that the executioner's very good.",
+"It's in the windows":"It's in the walls. It's in the windows."},
+5:{"[beat] She doesn't ask":"[beat] As far as we know, she doesn't ask again.",
+"[beat] And that same":"[beat] And he'd already lost something else, back in July.",
+"Remember the boy":"[soft] Remember his other son? The one he made a duke?",
+"[sad] Henry Fitzroy's":"[sad] Henry Fitzroy died at seventeen.",
+"[beat] So count":"[beat] So count what's left. Two daughters, and he's declared them both illegitimate.",
+"Two daughters. He's":None,
+"He's forty-five":"He's forty-five years old, and he's got nobody to leave it to.",
+"[beat] At the christening":"[beat] At the christening, there's a little girl carrying the baby's robe.",
+"She's in labor":"She's in labor for two days. Maybe three."},
+6:{"She doesn't cry":"One report says she wailed. The official one says she didn't flinch.",
+"[quick] She says, fine":"[quick] Either way, she says yes.",
+"[beat] So he sends out":"[beat] So he sends out a painter, Hans Holbein.",
+"[beat] And that's the moment":"[beat] And that's the moment she works out who she's been ignoring. Afterwards, Henry tells one of his men,",
+"[suspense] A very large":"[suspense] And a very large man in a hood walks in.",
+"[beat] There'd been men":"[beat] There'd been men, before the king, back when she was only a girl.",
+"[beat] That's five":"[beat] That's five wives. And still only one son.",
+"[beat] She outlives Henry":"[beat] She outlives Henry, and every one of his other wives.",
+"She outlives every":None,
+"[funny] And yes":"[funny] And yes, somebody had to do the windows. Again."},
+7:{"[beat] Catherine Parr has":"[beat] Catherine Parr's been married twice, and she's buried both of them.",
+"She's picked Thomas":"She's picked Thomas Seymour. He's Jane's brother. Yes, that Jane.",
+"There's a suit":"There's a suit of Henry's armor, from a couple of years before this.",
+"and they push":"His leg won't heal, and they push him about in a chair.",
+"[beat] And this time":"[beat] And this time, nobody's really expecting a baby.",
+"[beat] One night, she wins":"[beat] The story goes that one night, she pushes it too far.",
+"[beat] Here's the story":None,
+"[slow] And she knows":"[slow] And she knows what happened to Anne Boleyn, and Catherine Howard.",
+"[beat] And is that all":"[beat] And Henry says, is that all it was, sweetheart?",
+"[beat] He'd planned":"[beat] He'd planned a giant tomb. It never got finished. They used part of it for Admiral Nelson.",
+"Two queens dead":"Two queens beheaded, a church broken, a country turned over,"},
+8:{"But in the spring":"","[beat] But in the spring":"[beat] And now Mary needs an heir. And in the spring of fifteen fifty-five, everything's ready.",
+"And there are the letters":"There's a cradle. And there are the letters.",
+"The date? Blank":"The date? Blank. Well, mostly. A few of them already say prince.",
+"[suspense] And that leaves":"[suspense] And that leaves one line, in one law. The last name on the list.",
+"[beat] Edward got":"[beat] Edward got six years. Mary got five.",
+"[beat] And all of it":"[beat] All of that bought one boy. He got six years.",
+"And the other one":"And the other one, by tradition, is Anne Boleyn. Nobody can prove it.",
+"And Henry took a lot":"And if you want the king who got caught because of a banknote,",
+"[up] How they":"[up] the King of France is right here."}}
+tot=0
+for c in range(1,9):
+    L=open(f'ch{c}/script_v1.txt').read().strip().split('\n'); used=set(); out=[]
+    for l in L:
+        d=next((p for p in D[c] if l.startswith(p)),None)
+        if d: used.add(d); continue
+        r=next((p for p in R[c] if l.startswith(p)),None)
+        if r is not None:
+            used.add(r)
+            if R[c][r]: out.append(R[c][r])
+            continue
+        out.append(l)
+    print(c,'unused',[x for x in D[c]+list(R[c]) if x not in used])
+    open(f'ch{c}/script.txt','w').write('\n'.join(out)+'\n'); n=len(re.sub(r'\[\w+\]|@\w','',' '.join(out)).split()); tot+=n; print(c,n)
+print(tot)

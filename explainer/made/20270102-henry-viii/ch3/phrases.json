@@ -1,0 +1,2351 @@
+[
+ {
+  "s": 0.25,
+  "e": 1.55,
+  "text": "Her name's Anne Boleyn.",
+  "words": [
+   [
+    "her",
+    0.25
+   ],
+   [
+    "names",
+    0.47
+   ],
+   [
+    "anne",
+    0.83
+   ],
+   [
+    "boleyn",
+    1.11
+   ]
+  ]
+ },
+ {
+  "s": 1.78,
+  "e": 3.34,
+  "text": "He wants her to be his mistress.",
+  "words": [
+   [
+    "he",
+    1.78
+   ],
+   [
+    "wants",
+    1.91
+   ],
+   [
+    "her",
+    2.22
+   ],
+   [
+    "to",
+    2.41
+   ],
+   [
+    "be",
+    2.53
+   ],
+   [
+    "his",
+    2.66
+   ],
+   [
+    "mistress",
+    2.84
+   ]
+  ]
+ },
+ {
+  "s": 3.49,
+  "e": 5.92,
+  "text": "And Anne says, it's a wedding, or it's nothing.",
+  "words": [
+   [
+    "and",
+    3.49
+   ],
+   [
+    "anne",
+    3.7
+   ],
+   [
+    "says",
+    3.99
+   ],
+   [
+    "its",
+    4.27
+   ],
+   [
+    "a",
+    4.49
+   ],
+   [
+    "wedding",
+    4.56
+   ],
+   [
+    "or",
+    5.06
+   ],
+   [
+    "its",
+    5.2
+   ],
+   [
+    "nothing",
+    5.42
+   ]
+  ]
+ },
+ {
+  "s": 6.06,
+  "e": 9.99,
+  "text": "So Henry starts writing love letters. Seventeen of them survive.",
+  "words": [
+   [
+    "so",
+    6.06
+   ],
+   [
+    "henry",
+    6.2
+   ],
+   [
+    "starts",
+    6.58
+   ],
+   [
+    "writing",
+    7.02
+   ],
+   [
+    "love",
+    7.54
+   ],
+   [
+    "letters",
+    7.84
+   ],
+   [
+    "seventeen",
+    8.36
+   ],
+   [
+    "of",
+    9.02
+   ],
+   [
+    "them",
+    9.17
+   ],
+   [
+    "survive",
+    9.47
+   ]
+  ]
+ },
+ {
+  "s": 10.35,
+  "e": 12.53,
+  "text": "He says he's been hit by the dart of love.",
+  "words": [
+   [
+    "he",
+    10.35
+   ],
+   [
+    "says",
+    10.49
+   ],
+   [
+    "hes",
+    10.78
+   ],
+   [
+    "been",
+    10.99
+   ],
+   [
+    "hit",
+    11.27
+   ],
+   [
+    "by",
+    11.48
+   ],
+   [
+    "the",
+    11.62
+   ],
+   [
+    "dart",
+    11.83
+   ],
+   [
+    "of",
+    12.11
+   ],
+   [
+    "love",
+    12.25
+   ]
+  ]
+ },
+ {
+  "s": 12.91,
+  "e": 15.39,
+  "text": "He draws a little heart, with her initials in it.",
+  "words": [
+   [
+    "he",
+    12.91
+   ],
+   [
+    "draws",
+    13.04
+   ],
+   [
+    "a",
+    13.37
+   ],
+   [
+    "little",
+    13.43
+   ],
+   [
+    "heart",
+    13.82
+   ],
+   [
+    "with",
+    14.15
+   ],
+   [
+    "her",
+    14.41
+   ],
+   [
+    "initials",
+    14.6
+   ],
+   [
+    "in",
+    15.12
+   ],
+   [
+    "it",
+    15.25
+   ]
+  ]
+ },
+ {
+  "s": 15.73,
+  "e": 16.87,
+  "text": "He's thirty-five.",
+  "words": [
+   [
+    "hes",
+    15.73
+   ],
+   [
+    "thirtyfive",
+    15.99
+   ]
+  ]
+ },
+ {
+  "s": 17.86,
+  "e": 20.27,
+  "text": "We've still got his side. We don't have hers.",
+  "words": [
+   [
+    "weve",
+    17.86
+   ],
+   [
+    "still",
+    18.15
+   ],
+   [
+    "got",
+    18.52
+   ],
+   [
+    "his",
+    18.74
+   ],
+   [
+    "side",
+    18.96
+   ],
+   [
+    "we",
+    19.25
+   ],
+   [
+    "dont",
+    19.39
+   ],
+   [
+    "have",
+    19.69
+   ],
+   [
+    "hers",
+    19.98
+   ]
+  ]
+ },
+ {
+  "s": 20.47,
+  "e": 22.8,
+  "text": "And you'll never guess where his letters ended up.",
+  "words": [
+   [
+    "and",
+    20.47
+   ],
+   [
+    "youll",
+    20.65
+   ],
+   [
+    "never",
+    20.94
+   ],
+   [
+    "guess",
+    21.23
+   ],
+   [
+    "where",
+    21.52
+   ],
+   [
+    "his",
+    21.81
+   ],
+   [
+    "letters",
+    21.99
+   ],
+   [
+    "ended",
+    22.39
+   ],
+   [
+    "up",
+    22.69
+   ]
+  ]
+ },
+ {
+  "s": 24.11,
+  "e": 25.27,
+  "text": "In the Pope's library.",
+  "words": [
+   [
+    "in",
+    24.11
+   ],
+   [
+    "the",
+    24.24
+   ],
+   [
+    "popes",
+    24.45
+   ],
+   [
+    "library",
+    24.79
+   ]
+  ]
+ },
+ {
+  "s": 25.45,
+  "e": 29.07,
+  "text": "And Henry needs the Pope. Because he's found a verse in the Bible.",
+  "words": [
+   [
+    "and",
+    25.45
+   ],
+   [
+    "henry",
+    25.67
+   ],
+   [
+    "needs",
+    26.02
+   ],
+   [
+    "the",
+    26.38
+   ],
+   [
+    "pope",
+    26.59
+   ],
+   [
+    "because",
+    26.87
+   ],
+   [
+    "hes",
+    27.37
+   ],
+   [
+    "found",
+    27.58
+   ],
+   [
+    "a",
+    27.94
+   ],
+   [
+    "verse",
+    28.01
+   ],
+   [
+    "in",
+    28.36
+   ],
+   [
+    "the",
+    28.51
+   ],
+   [
+    "bible",
+    28.72
+   ]
+  ]
+ },
+ {
+  "s": 29.58,
+  "e": 33.49,
+  "text": "It says, if a man marries his brother's wife, they shall be childless.",
+  "words": [
+   [
+    "it",
+    29.58
+   ],
+   [
+    "says",
+    29.73
+   ],
+   [
+    "if",
+    30.01
+   ],
+   [
+    "a",
+    30.16
+   ],
+   [
+    "man",
+    30.23
+   ],
+   [
+    "marries",
+    30.45
+   ],
+   [
+    "his",
+    30.95
+   ],
+   [
+    "brothers",
+    31.17
+   ],
+   [
+    "wife",
+    31.75
+   ],
+   [
+    "they",
+    32.04
+   ],
+   [
+    "shall",
+    32.33
+   ],
+   [
+    "be",
+    32.69
+   ],
+   [
+    "childless",
+    32.83
+   ]
+  ]
+ },
+ {
+  "s": 33.75,
+  "e": 35.01,
+  "text": "His brother's widow.",
+  "words": [
+   [
+    "his",
+    33.75
+   ],
+   [
+    "brothers",
+    33.98
+   ],
+   [
+    "widow",
+    34.62
+   ]
+  ]
+ },
+ {
+  "s": 35.31,
+  "e": 37.18,
+  "text": "It's not bad luck. It's a curse!",
+  "words": [
+   [
+    "its",
+    35.31
+   ],
+   [
+    "not",
+    35.56
+   ],
+   [
+    "bad",
+    35.82
+   ],
+   [
+    "luck",
+    36.08
+   ],
+   [
+    "its",
+    36.42
+   ],
+   [
+    "a",
+    36.67
+   ],
+   [
+    "curse",
+    36.76
+   ]
+  ]
+ },
+ {
+  "s": 38.1,
+  "e": 39.58,
+  "text": "There are two small problems.",
+  "words": [
+   [
+    "there",
+    38.1
+   ],
+   [
+    "are",
+    38.41
+   ],
+   [
+    "two",
+    38.59
+   ],
+   [
+    "small",
+    38.78
+   ],
+   [
+    "problems",
+    39.08
+   ]
+  ]
+ },
+ {
+  "s": 40.19,
+  "e": 43.81,
+  "text": "One. They're not childless. Mary's eleven, and she's right there.",
+  "words": [
+   [
+    "one",
+    40.19
+   ],
+   [
+    "theyre",
+    40.41
+   ],
+   [
+    "not",
+    40.86
+   ],
+   [
+    "childless",
+    41.08
+   ],
+   [
+    "marys",
+    41.74
+   ],
+   [
+    "eleven",
+    42.11
+   ],
+   [
+    "and",
+    42.55
+   ],
+   [
+    "shes",
+    42.77
+   ],
+   [
+    "right",
+    43.07
+   ],
+   [
+    "there",
+    43.44
+   ]
+  ]
+ },
+ {
+  "s": 44.01,
+  "e": 48.13,
+  "text": "Two. Another verse says that if your brother dies, you should marry his widow.",
+  "words": [
+   [
+    "two",
+    44.01
+   ],
+   [
+    "another",
+    44.21
+   ],
+   [
+    "verse",
+    44.67
+   ],
+   [
+    "says",
+    45.01
+   ],
+   [
+    "that",
+    45.27
+   ],
+   [
+    "if",
+    45.54
+   ],
+   [
+    "your",
+    45.67
+   ],
+   [
+    "brother",
+    45.94
+   ],
+   [
+    "dies",
+    46.4
+   ],
+   [
+    "you",
+    46.67
+   ],
+   [
+    "should",
+    46.87
+   ],
+   [
+    "marry",
+    47.27
+   ],
+   [
+    "his",
+    47.6
+   ],
+   [
+    "widow",
+    47.8
+   ]
+  ]
+ },
+ {
+  "s": 48.3,
+  "e": 53.29,
+  "text": "So in fifteen twenty-seven, Henry asks the Pope to say that the marriage never counted.",
+  "words": [
+   [
+    "so",
+    48.3
+   ],
+   [
+    "in",
+    48.44
+   ],
+   [
+    "fifteen",
+    48.58
+   ],
+   [
+    "twentyseven",
+    49.08
+   ],
+   [
+    "henry",
+    49.87
+   ],
+   [
+    "asks",
+    50.22
+   ],
+   [
+    "the",
+    50.51
+   ],
+   [
+    "pope",
+    50.72
+   ],
+   [
+    "to",
+    51.01
+   ],
+   [
+    "say",
+    51.15
+   ],
+   [
+    "that",
+    51.36
+   ],
+   [
+    "the",
+    51.65
+   ],
+   [
+    "marriage",
+    51.86
+   ],
+   [
+    "never",
+    52.43
+   ],
+   [
+    "counted",
+    52.79
+   ]
+  ]
+ },
+ {
+  "s": 53.44,
+  "e": 55.97,
+  "text": "And he's picked the worst year in living memory.",
+  "words": [
+   [
+    "and",
+    53.44
+   ],
+   [
+    "hes",
+    53.64
+   ],
+   [
+    "picked",
+    53.84
+   ],
+   [
+    "the",
+    54.24
+   ],
+   [
+    "worst",
+    54.44
+   ],
+   [
+    "year",
+    54.77
+   ],
+   [
+    "in",
+    55.04
+   ],
+   [
+    "living",
+    55.17
+   ],
+   [
+    "memory",
+    55.57
+   ]
+  ]
+ },
+ {
+  "s": 56.95,
+  "e": 60.15,
+  "text": "Because that May, an army smashes its way into Rome.",
+  "words": [
+   [
+    "because",
+    56.95
+   ],
+   [
+    "that",
+    57.5
+   ],
+   [
+    "may",
+    57.81
+   ],
+   [
+    "an",
+    58.04
+   ],
+   [
+    "army",
+    58.2
+   ],
+   [
+    "smashes",
+    58.51
+   ],
+   [
+    "its",
+    59.06
+   ],
+   [
+    "way",
+    59.29
+   ],
+   [
+    "into",
+    59.53
+   ],
+   [
+    "rome",
+    59.84
+   ]
+  ]
+ },
+ {
+  "s": 60.64,
+  "e": 63.97,
+  "text": "The Pope runs for it, along the top of a wall, into a castle.",
+  "words": [
+   [
+    "the",
+    60.64
+   ],
+   [
+    "pope",
+    60.87
+   ],
+   [
+    "runs",
+    61.16
+   ],
+   [
+    "for",
+    61.46
+   ],
+   [
+    "it",
+    61.68
+   ],
+   [
+    "along",
+    61.83
+   ],
+   [
+    "the",
+    62.2
+   ],
+   [
+    "top",
+    62.42
+   ],
+   [
+    "of",
+    62.64
+   ],
+   [
+    "a",
+    62.79
+   ],
+   [
+    "wall",
+    62.86
+   ],
+   [
+    "into",
+    63.16
+   ],
+   [
+    "a",
+    63.45
+   ],
+   [
+    "castle",
+    63.53
+   ]
+  ]
+ },
+ {
+  "s": 64.11,
+  "e": 65.36,
+  "text": "And then he's stuck in there.",
+  "words": [
+   [
+    "and",
+    64.11
+   ],
+   [
+    "then",
+    64.28
+   ],
+   [
+    "hes",
+    64.51
+   ],
+   [
+    "stuck",
+    64.68
+   ],
+   [
+    "in",
+    64.96
+   ],
+   [
+    "there",
+    65.08
+   ]
+  ]
+ },
+ {
+  "s": 66.2,
+  "e": 67.42,
+  "text": "So whose army is it?",
+  "words": [
+   [
+    "so",
+    66.2
+   ],
+   [
+    "whose",
+    66.36
+   ],
+   [
+    "army",
+    66.77
+   ],
+   [
+    "is",
+    67.1
+   ],
+   [
+    "it",
+    67.26
+   ]
+  ]
+ },
+ {
+  "s": 67.98,
+  "e": 70.33,
+  "text": "It belongs to the Emperor, Charles the Fifth.",
+  "words": [
+   [
+    "it",
+    67.98
+   ],
+   [
+    "belongs",
+    68.11
+   ],
+   [
+    "to",
+    68.57
+   ],
+   [
+    "the",
+    68.7
+   ],
+   [
+    "emperor",
+    68.9
+   ],
+   [
+    "charles",
+    69.35
+   ],
+   [
+    "the",
+    69.81
+   ],
+   [
+    "fifth",
+    70.01
+   ]
+  ]
+ },
+ {
+  "s": 70.47,
+  "e": 71.93,
+  "text": "And who's the Emperor's aunt?",
+  "words": [
+   [
+    "and",
+    70.47
+   ],
+   [
+    "whos",
+    70.67
+   ],
+   [
+    "the",
+    70.94
+   ],
+   [
+    "emperors",
+    71.14
+   ],
+   [
+    "aunt",
+    71.67
+   ]
+  ]
+ },
+ {
+  "s": 73.51,
+  "e": 74.24,
+  "text": "Catherine.",
+  "words": [
+   [
+    "catherine",
+    73.51
+   ]
+  ]
+ },
+ {
+  "s": 75.2,
+  "e": 78.33,
+  "text": "So the Pope can't say yes, and he doesn't dare say no.",
+  "words": [
+   [
+    "so",
+    75.2
+   ],
+   [
+    "the",
+    75.36
+   ],
+   [
+    "pope",
+    75.6
+   ],
+   [
+    "cant",
+    75.92
+   ],
+   [
+    "say",
+    76.24
+   ],
+   [
+    "yes",
+    76.49
+   ],
+   [
+    "and",
+    76.73
+   ],
+   [
+    "he",
+    76.97
+   ],
+   [
+    "doesnt",
+    77.13
+   ],
+   [
+    "dare",
+    77.61
+   ],
+   [
+    "say",
+    77.93
+   ],
+   [
+    "no",
+    78.17
+   ]
+  ]
+ },
+ {
+  "s": 78.79,
+  "e": 80.25,
+  "text": "He says he'll think about it.",
+  "words": [
+   [
+    "he",
+    78.79
+   ],
+   [
+    "says",
+    78.93
+   ],
+   [
+    "hell",
+    79.19
+   ],
+   [
+    "think",
+    79.46
+   ],
+   [
+    "about",
+    79.79
+   ],
+   [
+    "it",
+    80.12
+   ]
+  ]
+ },
+ {
+  "s": 80.95,
+  "e": 82.67,
+  "text": "He thinks about it for six years.",
+  "words": [
+   [
+    "he",
+    80.95
+   ],
+   [
+    "thinks",
+    81.08
+   ],
+   [
+    "about",
+    81.48
+   ],
+   [
+    "it",
+    81.81
+   ],
+   [
+    "for",
+    81.94
+   ],
+   [
+    "six",
+    82.14
+   ],
+   [
+    "years",
+    82.33
+   ]
+  ]
+ },
+ {
+  "s": 83.44,
+  "e": 87.14,
+  "text": "June, fifteen twenty-nine. There's finally a trial, in London.",
+  "words": [
+   [
+    "june",
+    83.44
+   ],
+   [
+    "fifteen",
+    83.75
+   ],
+   [
+    "twentynine",
+    84.29
+   ],
+   [
+    "theres",
+    85.06
+   ],
+   [
+    "finally",
+    85.52
+   ],
+   [
+    "a",
+    86.06
+   ],
+   [
+    "trial",
+    86.14
+   ],
+   [
+    "in",
+    86.52
+   ],
+   [
+    "london",
+    86.68
+   ]
+  ]
+ },
+ {
+  "s": 87.26,
+  "e": 90.21,
+  "text": "And the queen gets up, walks all the way across the court,",
+  "words": [
+   [
+    "and",
+    87.26
+   ],
+   [
+    "the",
+    87.46
+   ],
+   [
+    "queen",
+    87.65
+   ],
+   [
+    "gets",
+    87.98
+   ],
+   [
+    "up",
+    88.24
+   ],
+   [
+    "walks",
+    88.38
+   ],
+   [
+    "all",
+    88.7
+   ],
+   [
+    "the",
+    88.9
+   ],
+   [
+    "way",
+    89.1
+   ],
+   [
+    "across",
+    89.29
+   ],
+   [
+    "the",
+    89.69
+   ],
+   [
+    "court",
+    89.88
+   ]
+  ]
+ },
+ {
+  "s": 90.52,
+  "e": 91.9,
+  "text": "and kneels down at his feet.",
+  "words": [
+   [
+    "and",
+    90.52
+   ],
+   [
+    "kneels",
+    90.71
+   ],
+   [
+    "down",
+    91.09
+   ],
+   [
+    "at",
+    91.34
+   ],
+   [
+    "his",
+    91.46
+   ],
+   [
+    "feet",
+    91.65
+   ]
+  ]
+ },
+ {
+  "s": 92.68,
+  "e": 95.77,
+  "text": "I am a poor woman, and a stranger, born out of your dominion.",
+  "words": [
+   [
+    "i",
+    92.68
+   ],
+   [
+    "am",
+    92.74
+   ],
+   [
+    "a",
+    92.88
+   ],
+   [
+    "poor",
+    92.95
+   ],
+   [
+    "woman",
+    93.22
+   ],
+   [
+    "and",
+    93.55
+   ],
+   [
+    "a",
+    93.75
+   ],
+   [
+    "stranger",
+    93.82
+   ],
+   [
+    "born",
+    94.36
+   ],
+   [
+    "out",
+    94.63
+   ],
+   [
+    "of",
+    94.83
+   ],
+   [
+    "your",
+    94.97
+   ],
+   [
+    "dominion",
+    95.23
+   ]
+  ]
+ },
+ {
+  "s": 96.26,
+  "e": 98.43,
+  "text": "I have been to you a true and humble wife.",
+  "words": [
+   [
+    "i",
+    96.26
+   ],
+   [
+    "have",
+    96.33
+   ],
+   [
+    "been",
+    96.6
+   ],
+   [
+    "to",
+    96.87
+   ],
+   [
+    "you",
+    97.01
+   ],
+   [
+    "a",
+    97.21
+   ],
+   [
+    "true",
+    97.28
+   ],
+   [
+    "and",
+    97.55
+   ],
+   [
+    "humble",
+    97.75
+   ],
+   [
+    "wife",
+    98.16
+   ]
+  ]
+ },
+ {
+  "s": 98.68,
+  "e": 100.62,
+  "text": "His brother. That short little marriage.",
+  "words": [
+   [
+    "his",
+    98.68
+   ],
+   [
+    "brother",
+    98.85
+   ],
+   [
+    "that",
+    99.27
+   ],
+   [
+    "short",
+    99.5
+   ],
+   [
+    "little",
+    99.8
+   ],
+   [
+    "marriage",
+    100.15
+   ]
+  ]
+ },
+ {
+  "s": 100.79,
+  "e": 102.73,
+  "text": "She swears that nothing ever happened.",
+  "words": [
+   [
+    "she",
+    100.79
+   ],
+   [
+    "swears",
+    100.97
+   ],
+   [
+    "that",
+    101.34
+   ],
+   [
+    "nothing",
+    101.58
+   ],
+   [
+    "ever",
+    102.0
+   ],
+   [
+    "happened",
+    102.24
+   ]
+  ]
+ },
+ {
+  "s": 103.78,
+  "e": 105.84,
+  "text": "I was a true maid, without touch of man.",
+  "words": [
+   [
+    "i",
+    103.78
+   ],
+   [
+    "was",
+    103.85
+   ],
+   [
+    "a",
+    104.06
+   ],
+   [
+    "true",
+    104.12
+   ],
+   [
+    "maid",
+    104.4
+   ],
+   [
+    "without",
+    104.67
+   ],
+   [
+    "touch",
+    105.15
+   ],
+   [
+    "of",
+    105.5
+   ],
+   [
+    "man",
+    105.64
+   ]
+  ]
+ },
+ {
+  "s": 107.51,
+  "e": 109.52,
+  "text": "Then she stands up, and she walks out.",
+  "words": [
+   [
+    "then",
+    107.51
+   ],
+   [
+    "she",
+    107.78
+   ],
+   [
+    "stands",
+    107.99
+   ],
+   [
+    "up",
+    108.41
+   ],
+   [
+    "and",
+    108.55
+   ],
+   [
+    "she",
+    108.75
+   ],
+   [
+    "walks",
+    108.96
+   ],
+   [
+    "out",
+    109.31
+   ]
+  ]
+ },
+ {
+  "s": 109.89,
+  "e": 112.76,
+  "text": "They shout for her to come back. She keeps on walking.",
+  "words": [
+   [
+    "they",
+    109.89
+   ],
+   [
+    "shout",
+    110.16
+   ],
+   [
+    "for",
+    110.5
+   ],
+   [
+    "her",
+    110.71
+   ],
+   [
+    "to",
+    110.91
+   ],
+   [
+    "come",
+    111.05
+   ],
+   [
+    "back",
+    111.32
+   ],
+   [
+    "she",
+    111.6
+   ],
+   [
+    "keeps",
+    111.8
+   ],
+   [
+    "on",
+    112.14
+   ],
+   [
+    "walking",
+    112.28
+   ]
+  ]
+ },
+ {
+  "s": 113.52,
+  "e": 115.7,
+  "text": "So what Henry needs is a different Pope.",
+  "words": [
+   [
+    "so",
+    113.52
+   ],
+   [
+    "what",
+    113.66
+   ],
+   [
+    "henry",
+    113.93
+   ],
+   [
+    "needs",
+    114.27
+   ],
+   [
+    "is",
+    114.61
+   ],
+   [
+    "a",
+    114.74
+   ],
+   [
+    "different",
+    114.81
+   ],
+   [
+    "pope",
+    115.42
+   ]
+  ]
+ },
+ {
+  "s": 116.63,
+  "e": 117.95,
+  "text": "And he knows just the man.",
+  "words": [
+   [
+    "and",
+    116.63
+   ],
+   [
+    "he",
+    116.83
+   ],
+   [
+    "knows",
+    116.96
+   ],
+   [
+    "just",
+    117.29
+   ],
+   [
+    "the",
+    117.55
+   ],
+   [
+    "man",
+    117.75
+   ]
+  ]
+ },
+ {
+  "s": 118.87,
+  "e": 119.57,
+  "text": "It's him.",
+  "words": [
+   [
+    "its",
+    118.87
+   ],
+   [
+    "him",
+    119.22
+   ]
+  ]
+ },
+ {
+  "s": 120.4,
+  "e": 124.05,
+  "text": "Which is awkward, because he once wrote a whole book defending the Pope.",
+  "words": [
+   [
+    "which",
+    120.4
+   ],
+   [
+    "is",
+    120.71
+   ],
+   [
+    "awkward",
+    120.84
+   ],
+   [
+    "because",
+    121.28
+   ],
+   [
+    "he",
+    121.72
+   ],
+   [
+    "once",
+    121.85
+   ],
+   [
+    "wrote",
+    122.1
+   ],
+   [
+    "a",
+    122.41
+   ],
+   [
+    "whole",
+    122.48
+   ],
+   [
+    "book",
+    122.79
+   ],
+   [
+    "defending",
+    123.04
+   ],
+   [
+    "the",
+    123.61
+   ],
+   [
+    "pope",
+    123.8
+   ]
+  ]
+ },
+ {
+  "s": 124.61,
+  "e": 127.47,
+  "text": "He even got a title for it. Defender of the Faith.",
+  "words": [
+   [
+    "he",
+    124.61
+   ],
+   [
+    "even",
+    124.76
+   ],
+   [
+    "got",
+    125.06
+   ],
+   [
+    "a",
+    125.29
+   ],
+   [
+    "title",
+    125.36
+   ],
+   [
+    "for",
+    125.74
+   ],
+   [
+    "it",
+    125.96
+   ],
+   [
+    "defender",
+    126.11
+   ],
+   [
+    "of",
+    126.72
+   ],
+   [
+    "the",
+    126.87
+   ],
+   [
+    "faith",
+    127.09
+   ]
+  ]
+ },
+ {
+  "s": 127.92,
+  "e": 129.21,
+  "text": "He kept that, by the way.",
+  "words": [
+   [
+    "he",
+    127.92
+   ],
+   [
+    "kept",
+    128.06
+   ],
+   [
+    "that",
+    128.35
+   ],
+   [
+    "by",
+    128.64
+   ],
+   [
+    "the",
+    128.78
+   ],
+   [
+    "way",
+    129.0
+   ]
+  ]
+ },
+ {
+  "s": 129.35,
+  "e": 132.47,
+  "text": "Find a British coin, and look for the letters F.D.",
+  "words": [
+   [
+    "find",
+    129.35
+   ],
+   [
+    "a",
+    129.68
+   ],
+   [
+    "british",
+    129.76
+   ],
+   [
+    "coin",
+    130.34
+   ],
+   [
+    "and",
+    130.66
+   ],
+   [
+    "look",
+    130.91
+   ],
+   [
+    "for",
+    131.24
+   ],
+   [
+    "the",
+    131.48
+   ],
+   [
+    "letters",
+    131.73
+   ],
+   [
+    "fd",
+    132.3
+   ]
+  ]
+ },
+ {
+  "s": 132.99,
+  "e": 134.04,
+  "text": "It's still on there.",
+  "words": [
+   [
+    "its",
+    132.99
+   ],
+   [
+    "still",
+    133.2
+   ],
+   [
+    "on",
+    133.55
+   ],
+   [
+    "there",
+    133.69
+   ]
+  ]
+ },
+ {
+  "s": 134.95,
+  "e": 138.66,
+  "text": "In the winter of fifteen thirty-two, in secret, he marries Anne.",
+  "words": [
+   [
+    "in",
+    134.95
+   ],
+   [
+    "the",
+    135.09
+   ],
+   [
+    "winter",
+    135.32
+   ],
+   [
+    "of",
+    135.76
+   ],
+   [
+    "fifteen",
+    135.91
+   ],
+   [
+    "thirtytwo",
+    136.43
+   ],
+   [
+    "in",
+    137.1
+   ],
+   [
+    "secret",
+    137.25
+   ],
+   [
+    "he",
+    137.69
+   ],
+   [
+    "marries",
+    137.84
+   ],
+   [
+    "anne",
+    138.36
+   ]
+  ]
+ },
+ {
+  "s": 139.04,
+  "e": 142.16,
+  "text": "His new archbishop says the first wedding never counted.",
+  "words": [
+   [
+    "his",
+    139.04
+   ],
+   [
+    "new",
+    139.24
+   ],
+   [
+    "archbishop",
+    139.44
+   ],
+   [
+    "says",
+    140.1
+   ],
+   [
+    "the",
+    140.37
+   ],
+   [
+    "first",
+    140.57
+   ],
+   [
+    "wedding",
+    140.9
+   ],
+   [
+    "never",
+    141.36
+   ],
+   [
+    "counted",
+    141.69
+   ]
+  ]
+ },
+ {
+  "s": 142.25,
+  "e": 146.42,
+  "text": "So after nearly twenty-four years, Catherine's told she was never the queen.",
+  "words": [
+   [
+    "so",
+    142.25
+   ],
+   [
+    "after",
+    142.39
+   ],
+   [
+    "nearly",
+    142.73
+   ],
+   [
+    "twentyfour",
+    143.14
+   ],
+   [
+    "years",
+    143.82
+   ],
+   [
+    "catherines",
+    144.17
+   ],
+   [
+    "told",
+    144.85
+   ],
+   [
+    "she",
+    145.12
+   ],
+   [
+    "was",
+    145.33
+   ],
+   [
+    "never",
+    145.53
+   ],
+   [
+    "the",
+    145.87
+   ],
+   [
+    "queen",
+    146.08
+   ]
+  ]
+ },
+ {
+  "s": 147.41,
+  "e": 149.77,
+  "text": "I am the King's true and legitimate wife.",
+  "words": [
+   [
+    "i",
+    147.41
+   ],
+   [
+    "am",
+    147.49
+   ],
+   [
+    "the",
+    147.64
+   ],
+   [
+    "kings",
+    147.86
+   ],
+   [
+    "true",
+    148.22
+   ],
+   [
+    "and",
+    148.52
+   ],
+   [
+    "legitimate",
+    148.74
+   ],
+   [
+    "wife",
+    149.47
+   ]
+  ]
+ },
+ {
+  "s": 150.59,
+  "e": 153.88,
+  "text": "In June, Anne's crowned, and she's six months pregnant.",
+  "words": [
+   [
+    "in",
+    150.59
+   ],
+   [
+    "june",
+    150.75
+   ],
+   [
+    "annes",
+    151.06
+   ],
+   [
+    "crowned",
+    151.45
+   ],
+   [
+    "and",
+    152.0
+   ],
+   [
+    "shes",
+    152.24
+   ],
+   [
+    "six",
+    152.55
+   ],
+   [
+    "months",
+    152.78
+   ],
+   [
+    "pregnant",
+    153.25
+   ]
+  ]
+ },
+ {
+  "s": 154.41,
+  "e": 157.46,
+  "text": "At Hampton Court, they're putting her arms up in the windows.",
+  "words": [
+   [
+    "at",
+    154.41
+   ],
+   [
+    "hampton",
+    154.54
+   ],
+   [
+    "court",
+    154.98
+   ],
+   [
+    "theyre",
+    155.3
+   ],
+   [
+    "putting",
+    155.68
+   ],
+   [
+    "her",
+    156.13
+   ],
+   [
+    "arms",
+    156.32
+   ],
+   [
+    "up",
+    156.57
+   ],
+   [
+    "in",
+    156.7
+   ],
+   [
+    "the",
+    156.82
+   ],
+   [
+    "windows",
+    157.01
+   ]
+  ]
+ },
+ {
+  "s": 157.85,
+  "e": 159.47,
+  "text": "The letter's as good as written.",
+  "words": [
+   [
+    "the",
+    157.85
+   ],
+   [
+    "letters",
+    158.05
+   ],
+   [
+    "as",
+    158.5
+   ],
+   [
+    "good",
+    158.63
+   ],
+   [
+    "as",
+    158.89
+   ],
+   [
+    "written",
+    159.02
+   ]
+  ]
+ },
+ {
+  "s": 160.15,
+  "e": 160.76,
+  "text": "Prince.",
+  "words": [
+   [
+    "prince",
+    160.15
+   ]
+  ]
+ },
+ {
+  "s": 160.93,
+  "e": 163.09,
+  "text": "And now there's nothing left to do but wait.",
+  "words": [
+   [
+    "and",
+    160.93
+   ],
+   [
+    "now",
+    161.12
+   ],
+   [
+    "theres",
+    161.31
+   ],
+   [
+    "nothing",
+    161.69
+   ],
+   [
+    "left",
+    162.13
+   ],
+   [
+    "to",
+    162.39
+   ],
+   [
+    "do",
+    162.52
+   ],
+   [
+    "but",
+    162.64
+   ],
+   [
+    "wait",
+    162.83
+   ]
+  ]
+ },
+ {
+  "s": 163.93,
+  "e": 165.24,
+  "text": "September the seventh.",
+  "words": [
+   [
+    "september",
+    163.93
+   ],
+   [
+    "the",
+    164.55
+   ],
+   [
+    "seventh",
+    164.76
+   ]
+  ]
+ },
+ {
+  "s": 166.05,
+  "e": 168.86,
+  "text": "Behind a door at Greenwich, a baby starts to cry.",
+  "words": [
+   [
+    "behind",
+    166.05
+   ],
+   [
+    "a",
+    166.5
+   ],
+   [
+    "door",
+    166.57
+   ],
+   [
+    "at",
+    166.87
+   ],
+   [
+    "greenwich",
+    167.01
+   ],
+   [
+    "a",
+    167.68
+   ],
+   [
+    "baby",
+    167.75
+   ],
+   [
+    "starts",
+    168.05
+   ],
+   [
+    "to",
+    168.49
+   ],
+   [
+    "cry",
+    168.64
+   ]
+  ]
+ },
+ {
+  "s": 169.51,
+  "e": 172.01,
+  "text": "And somebody's got to go and tell him.",
+  "words": [
+   [
+    "and",
+    169.51
+   ],
+   [
+    "somebodys",
+    169.76
+   ],
+   [
+    "got",
+    170.54
+   ],
+   [
+    "to",
+    170.8
+   ],
+   [
+    "go",
+    170.97
+   ],
+   [
+    "and",
+    171.14
+   ],
+   [
+    "tell",
+    171.4
+   ],
+   [
+    "him",
+    171.75
+   ]
+  ]
+ }
+]

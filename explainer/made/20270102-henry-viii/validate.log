@@ -1,0 +1,15 @@
+VALIDATE PASS (long, 1358.8s)
+  pass decode
+  pass length 20-25 min  (22.65 min)
+  pass 1920x1080  (1920x1080)
+  pass audio as long as video  (video 1358.83s audio 1358.77s)
+  pass loudness -17..-14 LUFS  (-15.9 LUFS)
+  pass true peak <= -1 dBTP  (-1.6 dBTP)
+  pass qc.py  (QC PASS (long, 1358.8s))
+  pass meta fields
+  pass title <= 60 chars  (33: Why Henry VIII Really Had 6 Wives)
+  pass 3-6 source URLs  (6)
+  pass hashtags  (#henryviii #history #documentary)
+  pass description chapters  (9 chapters, first 0s)
+  pass chapters match meta  (meta 9 / description 9)
+  pass thumbnail >= 1280x720  (1280x720)

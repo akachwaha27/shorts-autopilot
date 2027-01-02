@@ -1,0 +1,3 @@
+PH = __PH__; DURATION = 4; const TF = '"Alfa Slab One"'; try { document.fonts.load('400 40px "Alfa Slab One"', "GIRL'"); } catch (e) { }
+sc(0, (ctx, t) => { diaper(ctx, 'lap'); rays(ctx, 1180, 800, 'rgba(255,236,160,0.55)', 20, 0.1, 1900); man(ctx, 'henryM', 420, 1600, 2.95, { mood: 'shock', arm: [1.0, 1.0], armL: 'down', look: 1, noShadow: true }); babyP(ctx, 1000, 790, 1.9, { rot: 0.1, band: C.gold }); big(ctx, "IT'S A", 1410, 190, 200, 1, { max: 700, f: TF, c: C.ink }); big(ctx, 'GIRL', 1440, 430, 330, 1, { max: 740, f: TF }); big(ctx, '?!', 1560, 800, 330, 1, { max: 500, f: TF, c: C.gold, plate: C.ink }); }, { nopush: true });
+kitExport({});
