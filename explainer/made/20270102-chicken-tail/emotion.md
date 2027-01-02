@@ -1,0 +1,10 @@
+# Emotional curve (Short, 55.9 s)
+0-3 curious 4 (absurd question, tail wobble)
+3-10 funny/rising 3 (the kit: stick, clay, Velcro coat; tease the failed weight)
+10-24 curious 2-3 (why: living dinosaurs, CoM, T. rex) - calm explaining, quiet low at 'The reason?'
+24-36 rising 4 (chicks grow, thighs upright, 3x swing)
+36.6-40 triumph 5 (MID-POINT reward, 65%: DINO WALK stamp, T. rex shadow walks in step, punch-in + hit)
+40.7-42 dread/suspense 3 (music cut to silence, dark secret folder)
+42-49 shock 4 (same weight on hips -> NO DINO WALK stamp; it had to hang behind)
+49-52 happy/funny 4 (Ig Nobel, applause)
+53-56 curious 3 (which animal next? lineup, loops to the hook mugshot)

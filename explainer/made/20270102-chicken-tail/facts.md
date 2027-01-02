@@ -1,0 +1,12 @@
+# Facts: why scientists gave chickens fake tails
+- Grossi B, Iriarte-Diaz J, Larach O, Canals M, Vasquez RA. "Walking Like Dinosaurs: Chickens with Artificial Tails Provide Clues about Non-Avian Theropod Locomotion". PLoS ONE, 5 Feb 2014. Universidad de Chile (Santiago); Iriarte-Diaz also Univ. of Chicago / UIC. https://pmc.ncbi.nlm.nih.gov/articles/PMC3915051
+- 12 domestic chickens (Gallus gallus), 3 groups of 4: control, control-weight (lead mass over the pelvis, same added weight), experimental (tail). (PMC)
+- Tail = 7 mm wooden stick in a conical base of Fimo modelling clay shaped to the pelvis; held on by a fabric coat with Velcro. (PMC)
+- Fitted from two days after hatching; coat and tail replaced every five days as the chick grew; raised to ~12 weeks. Tail length ~ body length (9-28 cm); tail mass 15% of the chicken's mass. (PMC)
+- Standing femur angle: C 27.1 deg, CW 28.0, E 38.3 -> experimental femur "40% more vertical" (PMC). We say "thighs more upright".
+- Walking femur range of motion in stance: E 43.7 deg vs C 15.4 deg, "almost three times larger" (PMC). We say "swung them almost three times as far".
+- Shift from knee-driven (standard bird) to more hip-driven locomotion, the way non-avian theropods are thought to have walked (hedged: "scientists think"). (PMC; Science News https://www.sciencenews.org/blog/scicurious/weighted-butt-gives-chickens-dinosaur-strut)
+- Control-weight birds (same weight over the hips) did NOT show this; they held the femur MORE horizontally while walking. (PMC) -> "No dino walk."
+- Birds are living theropod dinosaurs; birds' centre of mass sits forward (reduced tail, big forelimbs/breast), so the femur is held near horizontal and the knee does the work; long-tailed theropods had the centre of mass near the hips. Authors note tail loss is probably not the main cause in birds (forelimb enlargement more important) -> we only say "lost the heavy tail" and "weight sits up front", no claim it is the only reason.
+- 2015 Ig Nobel Prize in Biology to Grossi et al. for observing that a weighted stick attached to a chicken's rear makes it walk like dinosaurs are thought to have walked. https://www.mentalfloss.com/article/68763/2015-ig-nobel-prize-winners-announced-chicken-stick-tied-its-rump-rejoices
+- proven_by: Zack D. Films "Why Scientists Gave Chickens Fake Tails 🤔" 1,937,887 views in 0.3 days (published 2027-01-01) https://www.youtube.com/watch?v=Wg6mGFIP1yg (content/reference_signals.json, 2027-01-02). Subject only; script, visuals, title are Zorbly's own.
