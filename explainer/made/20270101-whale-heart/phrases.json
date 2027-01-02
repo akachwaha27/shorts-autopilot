@@ -1,0 +1,712 @@
+[
+ {
+  "s": 0.25,
+  "e": 2.43,
+  "text": "Your heart beats about seventy times a minute.",
+  "words": [
+   [
+    "your",
+    0.25
+   ],
+   [
+    "heart",
+    0.48
+   ],
+   [
+    "beats",
+    0.77
+   ],
+   [
+    "about",
+    1.05
+   ],
+   [
+    "seventy",
+    1.34
+   ],
+   [
+    "times",
+    1.74
+   ],
+   [
+    "a",
+    2.03
+   ],
+   [
+    "minute",
+    2.09
+   ]
+  ]
+ },
+ {
+  "s": 3.05,
+  "e": 4.76,
+  "text": "A blue whale's? As few as two.",
+  "words": [
+   [
+    "a",
+    3.05
+   ],
+   [
+    "blue",
+    3.13
+   ],
+   [
+    "whales",
+    3.46
+   ],
+   [
+    "as",
+    3.94
+   ],
+   [
+    "few",
+    4.11
+   ],
+   [
+    "as",
+    4.35
+   ],
+   [
+    "two",
+    4.51
+   ]
+  ]
+ },
+ {
+  "s": 4.87,
+  "e": 7.78,
+  "text": "And that heart may be why nothing alive gets bigger.",
+  "words": [
+   [
+    "and",
+    4.87
+   ],
+   [
+    "that",
+    5.08
+   ],
+   [
+    "heart",
+    5.36
+   ],
+   [
+    "may",
+    5.7
+   ],
+   [
+    "be",
+    5.91
+   ],
+   [
+    "why",
+    6.05
+   ],
+   [
+    "nothing",
+    6.25
+   ],
+   [
+    "alive",
+    6.74
+   ],
+   [
+    "gets",
+    7.08
+   ],
+   [
+    "bigger",
+    7.36
+   ]
+  ]
+ },
+ {
+  "s": 8.47,
+  "e": 11.27,
+  "text": "It's the biggest heart on Earth, about four hundred pounds.",
+  "words": [
+   [
+    "its",
+    8.47
+   ],
+   [
+    "the",
+    8.65
+   ],
+   [
+    "biggest",
+    8.83
+   ],
+   [
+    "heart",
+    9.24
+   ],
+   [
+    "on",
+    9.54
+   ],
+   [
+    "earth",
+    9.66
+   ],
+   [
+    "about",
+    9.96
+   ],
+   [
+    "four",
+    10.26
+   ],
+   [
+    "hundred",
+    10.49
+   ],
+   [
+    "pounds",
+    10.91
+   ]
+  ]
+ },
+ {
+  "s": 11.4,
+  "e": 14.56,
+  "text": "In 2018, scientists finally clocked one.",
+  "words": [
+   [
+    "in",
+    11.4
+   ],
+   [
+    "2018",
+    11.59
+   ],
+   [
+    "scientists",
+    11.97
+   ],
+   [
+    "finally",
+    12.93
+   ],
+   [
+    "clocked",
+    13.6
+   ],
+   [
+    "one",
+    14.27
+   ]
+  ]
+ },
+ {
+  "s": 15.24,
+  "e": 19.23,
+  "text": "A sensor the size of a lunchbox. Four suction cups. A twenty-foot pole.",
+  "words": [
+   [
+    "a",
+    15.24
+   ],
+   [
+    "sensor",
+    15.32
+   ],
+   [
+    "the",
+    15.75
+   ],
+   [
+    "size",
+    15.97
+   ],
+   [
+    "of",
+    16.26
+   ],
+   [
+    "a",
+    16.4
+   ],
+   [
+    "lunchbox",
+    16.48
+   ],
+   [
+    "four",
+    17.05
+   ],
+   [
+    "suction",
+    17.34
+   ],
+   [
+    "cups",
+    17.85
+   ],
+   [
+    "a",
+    18.14
+   ],
+   [
+    "twentyfoot",
+    18.21
+   ],
+   [
+    "pole",
+    18.94
+   ]
+  ]
+ },
+ {
+  "s": 19.56,
+  "e": 20.33,
+  "text": "First try.",
+  "words": [
+   [
+    "first",
+    19.56
+   ],
+   [
+    "try",
+    20.04
+   ]
+  ]
+ },
+ {
+  "s": 20.44,
+  "e": 21.41,
+  "text": "Then the whale dove.",
+  "words": [
+   [
+    "then",
+    20.44
+   ],
+   [
+    "the",
+    20.68
+   ],
+   [
+    "whale",
+    20.86
+   ],
+   [
+    "dove",
+    21.17
+   ]
+  ]
+ },
+ {
+  "s": 21.73,
+  "e": 24.97,
+  "text": "Down deep, its heart slowed to four to eight beats a minute.",
+  "words": [
+   [
+    "down",
+    21.73
+   ],
+   [
+    "deep",
+    22.0
+   ],
+   [
+    "its",
+    22.28
+   ],
+   [
+    "heart",
+    22.49
+   ],
+   [
+    "slowed",
+    22.83
+   ],
+   [
+    "to",
+    23.24
+   ],
+   [
+    "four",
+    23.38
+   ],
+   [
+    "to",
+    23.66
+   ],
+   [
+    "eight",
+    23.8
+   ],
+   [
+    "beats",
+    24.14
+   ],
+   [
+    "a",
+    24.49
+   ],
+   [
+    "minute",
+    24.55
+   ]
+  ]
+ },
+ {
+  "s": 25.74,
+  "e": 28.89,
+  "text": "Sometimes just two. One beat every thirty seconds.",
+  "words": [
+   [
+    "sometimes",
+    25.74
+   ],
+   [
+    "just",
+    26.43
+   ],
+   [
+    "two",
+    26.74
+   ],
+   [
+    "one",
+    26.97
+   ],
+   [
+    "beat",
+    27.2
+   ],
+   [
+    "every",
+    27.51
+   ],
+   [
+    "thirty",
+    27.89
+   ],
+   [
+    "seconds",
+    28.35
+   ]
+  ]
+ },
+ {
+  "s": 29.06,
+  "e": 30.64,
+  "text": "So how does the blood keep moving?",
+  "words": [
+   [
+    "so",
+    29.06
+   ],
+   [
+    "how",
+    29.18
+   ],
+   [
+    "does",
+    29.35
+   ],
+   [
+    "the",
+    29.59
+   ],
+   [
+    "blood",
+    29.76
+   ],
+   [
+    "keep",
+    30.06
+   ],
+   [
+    "moving",
+    30.29
+   ]
+  ]
+ },
+ {
+  "s": 31.22,
+  "e": 36.11,
+  "text": "Scientists think a stretchy artery squeezes between beats, like a balloon letting go.",
+  "words": [
+   [
+    "scientists",
+    31.22
+   ],
+   [
+    "think",
+    31.91
+   ],
+   [
+    "a",
+    32.26
+   ],
+   [
+    "stretchy",
+    32.32
+   ],
+   [
+    "artery",
+    32.88
+   ],
+   [
+    "squeezes",
+    33.29
+   ],
+   [
+    "between",
+    33.84
+   ],
+   [
+    "beats",
+    34.32
+   ],
+   [
+    "like",
+    34.67
+   ],
+   [
+    "a",
+    34.94
+   ],
+   [
+    "balloon",
+    35.01
+   ],
+   [
+    "letting",
+    35.49
+   ],
+   [
+    "go",
+    35.97
+   ]
+  ]
+ },
+ {
+  "s": 36.4,
+  "e": 38.34,
+  "text": "When it lunged for krill, the heart sped up.",
+  "words": [
+   [
+    "when",
+    36.4
+   ],
+   [
+    "it",
+    36.63
+   ],
+   [
+    "lunged",
+    36.74
+   ],
+   [
+    "for",
+    37.08
+   ],
+   [
+    "krill",
+    37.25
+   ],
+   [
+    "the",
+    37.54
+   ],
+   [
+    "heart",
+    37.71
+   ],
+   [
+    "sped",
+    37.99
+   ],
+   [
+    "up",
+    38.22
+   ]
+  ]
+ },
+ {
+  "s": 38.44,
+  "e": 40.88,
+  "text": "And back at the surface, it raced to thirty-seven.",
+  "words": [
+   [
+    "and",
+    38.44
+   ],
+   [
+    "back",
+    38.62
+   ],
+   [
+    "at",
+    38.88
+   ],
+   [
+    "the",
+    39.0
+   ],
+   [
+    "surface",
+    39.19
+   ],
+   [
+    "it",
+    39.63
+   ],
+   [
+    "raced",
+    39.75
+   ],
+   [
+    "to",
+    40.06
+   ],
+   [
+    "thirtyseven",
+    40.19
+   ]
+  ]
+ },
+ {
+  "s": 41.37,
+  "e": 43.25,
+  "text": "Scientists think that's near its limit.",
+  "words": [
+   [
+    "scientists",
+    41.37
+   ],
+   [
+    "think",
+    41.96
+   ],
+   [
+    "thats",
+    42.25
+   ],
+   [
+    "near",
+    42.55
+   ],
+   [
+    "its",
+    42.78
+   ],
+   [
+    "limit",
+    42.96
+   ]
+  ]
+ },
+ {
+  "s": 44.21,
+  "e": 46.63,
+  "text": "So a bigger whale's heart might just not keep up.",
+  "words": [
+   [
+    "so",
+    44.21
+   ],
+   [
+    "a",
+    44.34
+   ],
+   [
+    "bigger",
+    44.4
+   ],
+   [
+    "whales",
+    44.79
+   ],
+   [
+    "heart",
+    45.17
+   ],
+   [
+    "might",
+    45.49
+   ],
+   [
+    "just",
+    45.8
+   ],
+   [
+    "not",
+    46.06
+   ],
+   [
+    "keep",
+    46.25
+   ],
+   [
+    "up",
+    46.5
+   ]
+  ]
+ },
+ {
+  "s": 47.14,
+  "e": 48.6,
+  "text": "Thirty seconds between beats.",
+  "words": [
+   [
+    "thirty",
+    47.14
+   ],
+   [
+    "seconds",
+    47.49
+   ],
+   [
+    "between",
+    47.9
+   ],
+   [
+    "beats",
+    48.31
+   ]
+  ]
+ },
+ {
+  "s": 49.2,
+  "e": 51.29,
+  "text": "Now count your own. What did you get?",
+  "words": [
+   [
+    "now",
+    49.2
+   ],
+   [
+    "count",
+    49.42
+   ],
+   [
+    "your",
+    49.8
+   ],
+   [
+    "own",
+    50.09
+   ],
+   [
+    "what",
+    50.32
+   ],
+   [
+    "did",
+    50.62
+   ],
+   [
+    "you",
+    50.84
+   ],
+   [
+    "get",
+    51.07
+   ]
+  ]
+ }
+]

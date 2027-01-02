@@ -1,0 +1,14 @@
+# Facts: blue whale heart rate (20270101-whale-heart)
+- First ECG of a free-diving blue whale, Monterey Bay CA, published PNAS Nov 2019 (Goldbogen et al.). https://news.stanford.edu/stories/2019/11/first-ever-recording-blue-whales-heart-rate
+- During dives: average minimum 4-8 bpm, low of 2 bpm (Stanford). Surface: 25-37 bpm while breathing (Stanford).
+- 37 bpm after deep dives is near the whale's maximum; heart "appears to work near its limits, which may explain why no animal has been larger" (Stanford; EurekAlert https://www.eurekalert.org/news-releases/506792).
+- At the bottom while lunge feeding the rate rose to ~2.5x the minimum, then fell (Stanford, EurekAlert).
+- Dives up to 16.5 min, max 184 m; 8.5 h of dive data (EurekAlert).
+- Tag: lunchbox-sized, 4 suction cups near the left flipper, electrodes in two suction feet; placed by David Cade on the first attempt (Stanford); 20-foot pole (The Scientist https://www.the-scientist.com/blue-whales-hearts-can-beat-exceptionally-slowly-66782). Whale: 72 ft male (The Scientist).
+- Stretchy aortic arch likely contracts between beats to keep blood flowing (Stanford; hedged "scientists think").
+- Heart weighs about 400 lb (NOAA https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale) ~180 kg; largest heart of any animal.
+- Human resting heart rate 60-100 bpm (AHA); "about seventy" used as typical.
+- 2 bpm = one beat every 30 s (arithmetic).
+- Tag deployed August 2018 in Monterey Bay (Cascadia Research https://cascadiaresearch.org/?p=473); results published 2019.
+- Human heart weighs 7-15 oz (200-425 g) (Cleveland Clinic https://health.clevelandclinic.org/fun-facts-about-your-heart).
+- Blue whale = "the world's largest animal" (title of the 2019 PNAS paper, Stanford record https://purl.stanford.edu/zp260dk8787).

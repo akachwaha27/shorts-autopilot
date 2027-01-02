@@ -1,0 +1,51 @@
+{
+ "kind": "short",
+ "title": "How Does a Whale Live on 2 Heartbeats a Minute? 🐋",
+ "description": "How slow can a blue whale's heart beat? On a deep dive the biggest heart on Earth can drop to just 2 beats a minute, then race to 37 at the surface.\n\nFollow Zorbly for a new mystery every day.\n\n#shorts #bluewhale #animals #science\n\nSources: https://news.stanford.edu/stories/2019/11/first-ever-recording-blue-whales-heart-rate | https://www.eurekalert.org/news-releases/506792 | https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ (cut and level-shaped to the edit). Sound effects: Rubberduck, Kenney, artisticdude (CC0).\nAnimated in the Data Storytelling style.",
+ "hashtags": [
+  "#shorts",
+  "#bluewhale",
+  "#animals",
+  "#science"
+ ],
+ "tags": [
+  "blue whale",
+  "blue whale heart",
+  "blue whale heart rate",
+  "whale heartbeat",
+  "2 beats per minute",
+  "biggest heart",
+  "largest animal",
+  "marine biology",
+  "ocean animals",
+  "animal facts",
+  "science shorts",
+  "heart rate",
+  "zorbly"
+ ],
+ "pinned_comment": "Count your pulse for one minute: what did you get? ❤️👇 (A diving blue whale can get by on 2.)",
+ "thumbnail_text": "30 SECONDS PER BEAT",
+ "style": "Data Storytelling (Monterey fog palette: grey-blue chart paper, navy-slate ink, rose ECG strip paper, red lead for the whale's beats, blue lead for human notes, blue-grey whale, muscle-red heart, muted safety-orange tag, coral krill; no neon)",
+ "topic": "Blue whale heart rate: first ECG of a free-diving blue whale (tag Aug 2018, Monterey Bay; PNAS 2019, Goldbogen et al.): 4-8 bpm on dives, low of 2, 2.5x when lunge feeding, up to 37 at the surface, near its limit (may explain why no animal is bigger); stretchy aortic arch keeps blood moving between beats; heart ~400 lb; tag lunchbox-sized, 4 suction cups, 20-ft pole, first try.",
+ "script": "Your heart beats about seventy times a minute. A blue whale's? As few as two. And that heart may be why nothing alive gets bigger. It's the biggest heart on Earth, about four hundred pounds. In 2018, scientists finally clocked one. A sensor the size of a lunchbox. Four suction cups. A twenty-foot pole. First try. Then the whale dove. Down deep, its heart slowed to four to eight beats a minute. Sometimes just two. One beat every thirty seconds. So how does the blood keep moving? Scientists think a stretchy artery squeezes between beats, like a balloon letting go. When it lunged for krill, the heart sped up. And back at the surface, it raced to thirty-seven. Scientists think that's near its limit. So a bigger whale's heart might just not keep up. Thirty seconds between beats. Now count your own. What did you get?",
+ "key_facts": [
+  "First ECG of a free-diving blue whale, Monterey Bay CA, published PNAS Nov 2019 (Goldbogen et al.). https://news.stanford.edu/stories/2019/11/first-ever-recording-blue-whales-heart-rate",
+  "During dives: average minimum 4-8 bpm, low of 2 bpm (Stanford). Surface: 25-37 bpm while breathing (Stanford).",
+  "37 bpm after deep dives is near the whale's maximum; heart \"appears to work near its limits, which may explain why no animal has been larger\" (Stanford; EurekAlert https://www.eurekalert.org/news-releases/506792).",
+  "At the bottom while lunge feeding the rate rose to ~2.5x the minimum, then fell (Stanford, EurekAlert).",
+  "Dives up to 16.5 min, max 184 m; 8.5 h of dive data (EurekAlert).",
+  "Tag: lunchbox-sized, 4 suction cups near the left flipper, electrodes in two suction feet; placed by David Cade on the first attempt (Stanford); 20-foot pole (The Scientist https://www.the-scientist.com/blue-whales-hearts-can-beat-exceptionally-slowly-66782). Whale: 72 ft male (The Scientist).",
+  "Stretchy aortic arch likely contracts between beats to keep blood flowing (Stanford; hedged \"scientists think\").",
+  "Heart weighs about 400 lb (NOAA https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale) ~180 kg; largest heart of any animal.",
+  "Human resting heart rate 60-100 bpm (AHA); \"about seventy\" used as typical.",
+  "2 bpm = one beat every 30 s (arithmetic).",
+  "Tag deployed August 2018 in Monterey Bay (Cascadia Research https://cascadiaresearch.org/?p=473); results published 2019.",
+  "Human heart weighs 7-15 oz (200-425 g) (Cleveland Clinic https://health.clevelandclinic.org/fun-facts-about-your-heart).",
+  "Blue whale = \"the world's largest animal\" (title of the 2019 PNAS paper, Stanford record https://purl.stanford.edu/zp260dk8787)."
+ ],
+ "category": "27",
+ "engine": "canvas harness + Lemo-Opuscar dataviz engine (MIT)",
+ "voice": "am_fenrir",
+ "proven_by": "Archevault Daily: A Blue Whale's Heart Can Beat Just 2 Times Per Minute! (3,842,060 views since Nov 4 2026) https://www.youtube.com/watch?v=3grGyD2K85U; also Zack D. Films: How Big Is A Blue Whale's Heart? (11,417,312) https://www.youtube.com/watch?v=uMxR4rB4X14. Script, visuals and title are Zorbly's own.",
+ "recipe": "Zorbly 'How + number' question title (title.py 98) on a subject going viral now (3.8M in 2 months); hook = your 70 vs the whale's 2 with both ECG strips on frame 0; twist planted at 5 s (may be why nothing gets bigger) and paid at 45 s; comment question asks viewers to count their own pulse, looping to frame 0's YOU strip."
+}

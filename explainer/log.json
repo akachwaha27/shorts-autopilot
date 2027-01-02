@@ -6158,5 +6158,33 @@
   "title_score": 100,
   "drop": "drop/20270101-stickman-automatic-sink",
   "credits_used": 0
+ },
+ {
+  "date": "2027-01-01",
+  "id": "20270101-whale-heart",
+  "kind": "short",
+  "style": "Data Storytelling (Monterey fog palette: grey-blue chart paper, navy-slate ink, rose ECG strip paper, red lead for the whale's beats, blue lead for human notes, blue-grey whale, muscle-red heart, muted safety-orange tag, coral krill; no neon)",
+  "style_sample": null,
+  "topic": "Blue whale heart rate: first ECG of a free-diving blue whale (tag Aug 2018, Monterey Bay; PNAS 2019, Goldbogen et al.): 4-8 bpm on dives, low of 2, 2.5x when lunge feeding, up to 37 at the surface, near its limit (may explain why no animal is bigger); stretchy aortic arch keeps blood moving between beats; heart ~400 lb; tag lunchbox-sized, 4 suction cups, 20-ft pole, first try.",
+  "title": "How Does a Whale Live on 2 Heartbeats a Minute? 🐋",
+  "seconds": 52.3,
+  "words": 146,
+  "voice": "am_fenrir (Kokoro natural mode); last explainer short was af_heart",
+  "proven_by": "Archevault Daily: A Blue Whale's Heart Can Beat Just 2 Times Per Minute! (3,842,060 views since Nov 4 2026) https://www.youtube.com/watch?v=3grGyD2K85U; also Zack D. Films: How Big Is A Blue Whale's Heart? (11,417,312) https://www.youtube.com/watch?v=uMxR4rB4X14. Script, visuals and title are Zorbly's own.",
+  "recipe": "Zorbly 'How + number' question title (title.py 98) on a subject going viral now (3.8M in 2 months); hook = your 70 vs the whale's 2 with both ECG strips on frame 0; twist planted at 5 s (may be why nothing gets bigger) and paid at 45 s; comment question asks viewers to count their own pulse, looping to frame 0's YOU strip.",
+  "retention_plan": "open loop at 0 s (70 vs 2: how?) closed by the dive chart 22-29 s; second loop planted at 5 s ('that heart may be why nothing alive gets bigger') closed at 45 s (NEEDED bar past LIMIT? crossed out); 16 scenes + in-shot reframes, a new picture every ~1-1.5 s; mid-point reward 26-29 s (music silence, one beat, huge 2, RECORD stamp, punch-in); finish reward: count-your-own question over the frame-0 layout (seamless loop)",
+  "first_frame": "Finished blue whale diving diagonally across the upper half with an x-ray heart window; blue YOU ECG strip (dense, scrolling) over a red WHALE strip (one minute, two beats); '30 SECONDS / BETWEEN BEATS' full size with 'BLUE WHALE · RECORD LOW'; whale, flukes and strip already moving",
+  "hook": "Your heart beats about seventy times a minute. A blue whale's? As few as two.",
+  "hook_score": 41,
+  "title_score": 98,
+  "qc": "QC PASS (short, 52.3s) -16.2 LUFS, -3.5 dBTP, frozen 0.0%",
+  "loudness": "-16.2 LUFS integrated, -3.5 dBTP; 10 s windows within 0.8 dB (measured, not heard)",
+  "review": "3 passes: picture (6 fixes), sound (boost.json +9..12 dB on UI clicks; 4 near-still stretches fixed), story agent (9 of 10 notes fixed: tease blamed the slow rate -> 'that heart', 2019 -> 2018 tagging, MAX -> PEAK, new count-your-pulse ending, artery zoom over captions, counters on their words, hook text, sourced labels); pass 2 clean",
+  "studio_audit": "hook yes / continuity yes / high-low yes / loop yes (production.md)",
+  "sound": "library foley (Rubberduck, Kenney, artisticdude, CC0) + synthesized heartbeats + 'Investigations' Kevin MacLeod CC BY 4.0; see made/20270101-whale-heart/sound.md",
+  "storyboard": "none (unattended run)",
+  "drop": "drop/20270101-whale-heart",
+  "sheet_id": "S176",
+  "engine": "canvas harness + Lemo-Opuscar dataviz engine (MIT)"
  }
 ]
